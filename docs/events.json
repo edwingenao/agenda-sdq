@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-11-27T19:36:45+00:00",
-  "today": "2026-11-27",
-  "count": 113,
+  "generated_at": "2026-11-28T18:23:01+00:00",
+  "today": "2026-11-28",
+  "count": 107,
   "events": [
     {
       "id": "a5ea091833762784",
@@ -271,7 +271,7 @@
       "title": "BULIN 47💙",
       "venue": "Lucia SDQ",
       "zone": "",
-      "cat": "Música",
+      "cat": "Cultura",
       "price": null,
       "price_max": null,
       "time": "",
@@ -317,288 +317,6 @@
       "venueId": "centro-cultural-banreservas"
     },
     {
-      "id": "83b0570dc37d67f4",
-      "source": "teatro_nacional",
-      "date": "2026-11-27",
-      "end": null,
-      "sessions": null,
-      "title": "Viaje al Infinito",
-      "venue": "Sala Aida Bonnelly de Díaz, Teatro Nacional",
-      "zone": "Plaza de la Cultura",
-      "cat": "Música",
-      "price": 1000,
-      "price_max": 1500,
-      "time": "",
-      "kids": false,
-      "tags": [],
-      "description": "",
-      "ticketUrl": "https://boleteria.com.do/",
-      "srcName": "Teatro Nacional",
-      "srcUrl": "https://teatronacional.gob.do/events/viaje-al-infinito/",
-      "sources": [
-        {
-          "srcName": "Teatro Nacional",
-          "srcUrl": "https://teatronacional.gob.do/events/viaje-al-infinito/"
-        }
-      ],
-      "venueId": "teatro-nacional",
-      "address": "Plaza de la Cultura Juan Pablo Duarte",
-      "lat": 18.47056,
-      "lng": -69.91083,
-      "geoPrecision": "edificio"
-    },
-    {
-      "id": "09b544f9decd4cb8",
-      "source": "zona_colonial",
-      "date": "2026-11-27",
-      "end": null,
-      "sessions": null,
-      "title": "Descubre Santo Domingo Subterraneo",
-      "venue": "Museo del Ámbar, Ciudad Colonial, Santo Domingo",
-      "zone": "Ciudad Colonial",
-      "cat": "Cultura",
-      "price": 1300,
-      "price_max": 1300,
-      "time": "09:30",
-      "kids": false,
-      "tags": [],
-      "description": "",
-      "ticketUrl": "",
-      "srcName": "Zona Colonial",
-      "srcUrl": "https://zonacolonial.do/actividad/descubre-santo-domingo-subterraneo/",
-      "sources": [
-        {
-          "srcName": "Zona Colonial",
-          "srcUrl": "https://zonacolonial.do/actividad/descubre-santo-domingo-subterraneo/"
-        },
-        {
-          "srcName": "Zona Colonial",
-          "srcUrl": "https://zonacolonial.do/actividad/alcantarilla-de-las-atarazanas-reales-4/"
-        }
-      ]
-    },
-    {
-      "id": "0caf87dff26ae897",
-      "source": "ticketmax",
-      "date": "2026-11-27",
-      "end": null,
-      "sessions": null,
-      "title": "Vino & Tinta 27.11.26 | 6:00 PM - 8:00 PM",
-      "venue": "Centro Cultural Casa Libros",
-      "zone": "",
-      "cat": "Arte",
-      "price": 300,
-      "price_max": null,
-      "time": "18:00",
-      "kids": false,
-      "tags": [],
-      "description": "¡Hay palabras que también tienen música! Vive la poesía y narrativa de Eduardo Díaz Guerra. Viernes 27, 6 p. m., Casa Libros. ¡Reserva antes de que se complete el aforo! 829-264-8185.",
-      "ticketUrl": "https://ticketmax.org/evento/900669/",
-      "srcName": "Ticketmax",
-      "srcUrl": "https://ticketmax.org/evento/900669/",
-      "sources": [
-        {
-          "srcName": "Ticketmax",
-          "srcUrl": "https://ticketmax.org/evento/900669/"
-        }
-      ]
-    },
-    {
-      "id": "71e3fb04b1f5ef30",
-      "source": "ticketmax",
-      "date": "2026-11-27",
-      "end": null,
-      "sessions": null,
-      "title": "ESCUELA PARA MUJERES 161 | 7:00 PM - 9:00 PM",
-      "venue": "Velvet Room",
-      "zone": "",
-      "cat": "Teatro",
-      "price": 1500,
-      "price_max": null,
-      "time": "19:00",
-      "kids": false,
-      "tags": [],
-      "description": "Raeldo López celebra 10 años de presentaciones de su emblemático show ESCUELA PARA MUJERES, donde el Dr. Amor convoca a sus alumnas para convencerlas de que los hombres no somos tan complicados, el amor con nosotros si es posible. Luego del cierre de Chao Café Teatro, esta es la…",
-      "ticketUrl": "https://ticketmax.org/evento/900301/",
-      "srcName": "Ticketmax",
-      "srcUrl": "https://ticketmax.org/evento/900301/",
-      "sources": [
-        {
-          "srcName": "Ticketmax",
-          "srcUrl": "https://ticketmax.org/evento/900301/"
-        }
-      ],
-      "venueId": "velvet-room"
-    },
-    {
-      "id": "f9b69f12af0d1c0e",
-      "source": "cce",
-      "date": "2026-11-27",
-      "end": null,
-      "sessions": null,
-      "title": "Exposición de Carmen Talavera",
-      "venue": "CCESD",
-      "zone": "Ciudad Colonial",
-      "cat": "Arte",
-      "price": 0,
-      "price_max": null,
-      "time": "19:00",
-      "kids": false,
-      "tags": [],
-      "description": "Entrada libre hasta completar aforoPrograma Fortalecimiento Iberoamericano",
-      "ticketUrl": "",
-      "srcName": "Centro Cultural de España",
-      "srcUrl": "https://ccesd.aecid.es/w/exposici%C3%B3n-de-carmen-talavera",
-      "sources": [
-        {
-          "srcName": "Centro Cultural de España",
-          "srcUrl": "https://ccesd.aecid.es/w/exposici%C3%B3n-de-carmen-talavera"
-        }
-      ],
-      "venueId": "centro-cultural-de-espana"
-    },
-    {
-      "id": "22927afc11034172",
-      "source": "jazz_en_dominicana",
-      "date": "2026-11-27",
-      "end": null,
-      "sessions": null,
-      "title": "Fiesta Sunset Jazz presenta - Marjorie Jiménez - Boleros y Bolemengues",
-      "venue": "Dominican Fiesta Hotel & Casino",
-      "zone": "Mirador Sur",
-      "cat": "Música",
-      "price": 0,
-      "price_max": null,
-      "time": "20:00",
-      "kids": false,
-      "tags": [
-        "jazz"
-      ],
-      "description": "El viernes 27 , y para cerrar las presentaciones del mes de noviembre, Marjorie Jiménez retorna al Dominican Fiesta Hotel para tomar el control de la noche desde la tarima de La Azotea para dirigir un festejo musical, rindiendo honor al Bolero y al Bolemengue, en el Fiesta Sunset",
-      "ticketUrl": "",
-      "srcName": "Jazz en Dominicana",
-      "srcUrl": "https://www.jazzendominicana.com/2026/11/jazz-en-vivo-en-rd-del-22-al-28-de.html#2026-11-27-fiesta-sunset-jazz-presenta-marjorie-jiménez-boler",
-      "sources": [
-        {
-          "srcName": "Jazz en Dominicana",
-          "srcUrl": "https://www.jazzendominicana.com/2026/11/jazz-en-vivo-en-rd-del-22-al-28-de.html#2026-11-27-fiesta-sunset-jazz-presenta-marjorie-jiménez-boler"
-        }
-      ],
-      "venueId": "dominican-fiesta"
-    },
-    {
-      "id": "0cdfbbc6958070f3",
-      "source": "zona_colonial",
-      "date": "2026-11-27",
-      "end": null,
-      "sessions": null,
-      "title": "IVANA LOYOLA PRESENTA: “CUERDAS EN EL OCASO”",
-      "venue": "Casa de Teatro",
-      "zone": "Ciudad Colonial",
-      "cat": "Música",
-      "price": 1200,
-      "price_max": 1200,
-      "time": "20:00",
-      "kids": false,
-      "tags": [],
-      "description": "",
-      "ticketUrl": "",
-      "srcName": "Zona Colonial",
-      "srcUrl": "https://zonacolonial.do/actividad/ivana-loyola-presenta-cuerdas-en-el-ocaso/",
-      "sources": [
-        {
-          "srcName": "Zona Colonial",
-          "srcUrl": "https://zonacolonial.do/actividad/ivana-loyola-presenta-cuerdas-en-el-ocaso/"
-        },
-        {
-          "srcName": "Zona Colonial",
-          "srcUrl": "https://zonacolonial.do/actividad/presentacion-en-vivo-del-album-debut-cuerdas-en-el-ocaso-banda-completa-por-ivana-loyola/"
-        }
-      ],
-      "venueId": "casa-de-teatro"
-    },
-    {
-      "id": "49549f5a6a637140",
-      "source": "ticketmax",
-      "date": "2026-11-27",
-      "end": null,
-      "sessions": null,
-      "title": "Throwback Friday \"El Recreo Old School\"",
-      "venue": "Izbira Centro de Eventos",
-      "zone": "",
-      "cat": "Música",
-      "price": 500,
-      "price_max": null,
-      "time": "20:00",
-      "kids": false,
-      "tags": [],
-      "description": "El Equipo Táctico de Egedonbosco, Izbira y Kaifoa Group invitan al Retro Party de Marquesina donde los DJs tocarán los Greatest hits de todos los tiempos SEVERINO JOMAX BAEZI",
-      "ticketUrl": "https://ticketmax.org/evento/900293/",
-      "srcName": "Ticketmax",
-      "srcUrl": "https://ticketmax.org/evento/900293/",
-      "sources": [
-        {
-          "srcName": "Ticketmax",
-          "srcUrl": "https://ticketmax.org/evento/900293/"
-        }
-      ],
-      "venueId": "izbira"
-    },
-    {
-      "id": "e5ab435923752366",
-      "source": "ticketmax",
-      "date": "2026-11-27",
-      "end": null,
-      "sessions": null,
-      "title": "FDT 10X10 | SUEÑO DE UNA NOCHE DE VERANO",
-      "venue": "Casa de Teatro",
-      "zone": "Ciudad Colonial",
-      "cat": "Teatro",
-      "price": 800,
-      "price_max": null,
-      "time": "20:30",
-      "kids": false,
-      "tags": [],
-      "description": "Una boda está a punto de celebrarse… pero antes de llegar al “sí, acepto”, el amor deberá atravesar un bosque encantado donde nada ocurre como debería. Entre hechizos, enredos románticos, personajes extravagantes y situaciones inesperadas, esta nueva versión de Sueño de una noch…",
-      "ticketUrl": "https://ticketmax.org/evento/254783/",
-      "srcName": "Ticketmax",
-      "srcUrl": "https://ticketmax.org/evento/254783/",
-      "sources": [
-        {
-          "srcName": "Ticketmax",
-          "srcUrl": "https://ticketmax.org/evento/254783/"
-        }
-      ],
-      "venueId": "casa-de-teatro"
-    },
-    {
-      "id": "b652e37fd8a34d48",
-      "source": "ticketmax",
-      "date": "2026-11-27",
-      "end": null,
-      "sessions": null,
-      "title": "Sí y… Nights! Improv Show",
-      "venue": "Velvet Room",
-      "zone": "",
-      "cat": "Teatro",
-      "price": 700,
-      "price_max": null,
-      "time": "21:30",
-      "kids": false,
-      "tags": [],
-      "description": "Sí y Nights: Improv Show Una noche de pura improvisación. Cinco actores en escena, sin guion ni dirección: lo que pase dependerá del momento… y del público. ¡Entretenimiento fuera de lo común y risas garantizadas! ⭐️ Host: Suzette Reyes 📍 Velvet Room, Bloom, Av. Enriquillo 28 🍹🍔…",
-      "ticketUrl": "https://ticketmax.org/evento/900147/",
-      "srcName": "Ticketmax",
-      "srcUrl": "https://ticketmax.org/evento/900147/",
-      "sources": [
-        {
-          "srcName": "Ticketmax",
-          "srcUrl": "https://ticketmax.org/evento/900147/"
-        }
-      ],
-      "venueId": "velvet-room"
-    },
-    {
       "id": "e946e2e3cef612a2",
       "source": "teatro_nacional",
       "date": "2026-11-28",
@@ -639,7 +357,7 @@
       "venue": "Bloom SDQ",
       "zone": "",
       "cat": "Música",
-      "price": 2500,
+      "price": 3000,
       "price_max": null,
       "time": "11:00",
       "kids": false,
@@ -657,12 +375,12 @@
       "venueId": "bloom-sdq"
     },
     {
-      "id": "f40539aa504f8998",
-      "source": "museosrd",
+      "id": "a149cacd25374aa8",
+      "source": "zona_colonial",
       "date": "2026-11-28",
       "end": null,
       "sessions": null,
-      "title": "Visita guiada: Plantas endémicas de La Española",
+      "title": "VISITA GUIADA: “PLANTAS ENDÉMICAS DE LA ESPAÑOLA",
       "venue": "Quinta Dominica",
       "zone": "Ciudad Colonial",
       "cat": "Cultura",
@@ -673,9 +391,13 @@
       "tags": [],
       "description": ", en las instalaciones de Quinta Dominica, ubicada en la Ciudad Colonial de Santo Domingo.",
       "ticketUrl": "",
-      "srcName": "Red Nacional de Museos",
-      "srcUrl": "https://museosrd.gob.do/evento/visita-guiada-plantas-endemicas-de-la-espanola/",
+      "srcName": "Zona Colonial",
+      "srcUrl": "https://zonacolonial.do/actividad/visita-guiada-plantas-endemicas-de-la-espanola/",
       "sources": [
+        {
+          "srcName": "Zona Colonial",
+          "srcUrl": "https://zonacolonial.do/actividad/visita-guiada-plantas-endemicas-de-la-espanola/"
+        },
         {
           "srcName": "Red Nacional de Museos",
           "srcUrl": "https://museosrd.gob.do/evento/visita-guiada-plantas-endemicas-de-la-espanola/"
@@ -717,7 +439,7 @@
       "end": null,
       "sessions": null,
       "title": "Gran Concierto por Vidas Libres de Violencia",
-      "venue": "NOV",
+      "venue": "$",
       "zone": "Ciudad Colonial",
       "cat": "Música",
       "price": null,
@@ -743,7 +465,7 @@
       "end": null,
       "sessions": null,
       "title": "CONCIERTO DE POOLPO",
-      "venue": "NOV",
+      "venue": "Fuerte del Ángulo, Santa Bárbara, Ciudad Colonial, Santo Domingo",
       "zone": "Ciudad Colonial",
       "cat": "Música",
       "price": 0,
@@ -768,8 +490,8 @@
       "date": "2026-11-28",
       "end": null,
       "sessions": null,
-      "title": "Jazz en la Loma 2026 - Andy James y amigos",
-      "venue": "Salón de Asambleas, Cooperativa San José, Guajaca, entrada San José de las Matas",
+      "title": "Jazz en la Loma 2026",
+      "venue": "Salón de Asambleas, Cooperativa San José, Guajaca, San José de las Matas",
       "zone": "",
       "cat": "Música",
       "price": 1500,
@@ -875,33 +597,6 @@
       "address": "Arzobispo Portes 205, Ciudad Colonial"
     },
     {
-      "id": "223478797134913e",
-      "source": "tix",
-      "date": "2026-11-28",
-      "end": null,
-      "sessions": null,
-      "title": "A NEW DAY",
-      "venue": "Casa de Teatro",
-      "zone": "Ciudad Colonial",
-      "cat": "Música",
-      "price": null,
-      "price_max": null,
-      "time": "21:00",
-      "kids": false,
-      "tags": [],
-      "description": "\"A New Day\" llega el 28 de noviembre a Casa de Teatro. Una noche llena de energía y buena música para celebrar un nuevo comienzo. ¡Ven a vivir esta experiencia con nosotros!",
-      "ticketUrl": "https://tix.do/event/ANEWDAY-1",
-      "srcName": "TIX",
-      "srcUrl": "https://tix.do/event/ANEWDAY-1",
-      "sources": [
-        {
-          "srcName": "TIX",
-          "srcUrl": "https://tix.do/event/ANEWDAY-1"
-        }
-      ],
-      "venueId": "casa-de-teatro"
-    },
-    {
       "id": "7d67e47153f35aea",
       "source": "zona_colonial",
       "date": "2026-11-28",
@@ -910,20 +605,28 @@
       "title": "SHALONDY",
       "venue": "Casa de Teatro",
       "zone": "Ciudad Colonial",
-      "cat": "Cultura",
+      "cat": "Música",
       "price": 500,
       "price_max": 500,
       "time": "21:00",
       "kids": false,
       "tags": [],
-      "description": "",
-      "ticketUrl": "",
+      "description": "\"A New Day\" llega el 28 de noviembre a Casa de Teatro. Una noche llena de energía y buena música para celebrar un nuevo comienzo. ¡Ven a vivir esta experiencia con nosotros!",
+      "ticketUrl": "https://tix.do/event/ANEWDAY-1",
       "srcName": "Zona Colonial",
       "srcUrl": "https://zonacolonial.do/actividad/shalondy/",
       "sources": [
         {
           "srcName": "Zona Colonial",
           "srcUrl": "https://zonacolonial.do/actividad/shalondy/"
+        },
+        {
+          "srcName": "Zona Colonial",
+          "srcUrl": "https://zonacolonial.do/actividad/shalondy-en-vivo-a-new-day/"
+        },
+        {
+          "srcName": "TIX",
+          "srcUrl": "https://tix.do/event/ANEWDAY-1"
         }
       ],
       "venueId": "casa-de-teatro"
@@ -1135,8 +838,8 @@
       "venue": "Centro Cultural Narciso González",
       "zone": "",
       "cat": "Teatro",
-      "price": 1000,
-      "price_max": 1250,
+      "price": 1250,
+      "price_max": null,
       "time": "19:00",
       "kids": true,
       "tags": [],
@@ -1407,6 +1110,34 @@
       "venueId": "museo-de-la-catedral"
     },
     {
+      "id": "5514dc0fbf7b2c98",
+      "source": "jazz_en_dominicana",
+      "date": "2026-12-03",
+      "end": null,
+      "sessions": null,
+      "title": "Live Jazz Sessions",
+      "venue": "Casa Luca",
+      "zone": "",
+      "cat": "Música",
+      "price": null,
+      "price_max": null,
+      "time": "20:00",
+      "kids": false,
+      "tags": [
+        "jazz"
+      ],
+      "description": "El jueves 3 de diciembre Gustavo Rodríguez & Q-I Jazz Quartet, del gran amigo Hipólito (Cuino) Herrera, se presentan en Casa Luca. Cuino en piano estará acompañado por el también pianista Gustavo Rodríguez, Hidekel Martinez en batería, Marcos Asencio en contrabajo y Ronald Feliz ",
+      "ticketUrl": "",
+      "srcName": "Jazz en Dominicana",
+      "srcUrl": "https://www.jazzendominicana.com/2026/11/jazz-en-vivo-en-rd-del-29-de-noviembre.html#2026-12-03-live-jazz-sessions",
+      "sources": [
+        {
+          "srcName": "Jazz en Dominicana",
+          "srcUrl": "https://www.jazzendominicana.com/2026/11/jazz-en-vivo-en-rd-del-29-de-noviembre.html#2026-12-03-live-jazz-sessions"
+        }
+      ]
+    },
+    {
       "id": "b8c538f653cec4ea",
       "source": "ticketmax",
       "date": "2026-12-03",
@@ -1432,6 +1163,35 @@
         }
       ],
       "venueId": "casa-de-teatro"
+    },
+    {
+      "id": "60b6cb85cce2cd5a",
+      "source": "jazz_en_dominicana",
+      "date": "2026-12-03",
+      "end": null,
+      "sessions": null,
+      "title": "Jazz Night",
+      "venue": "The Green Room",
+      "zone": "Piantini",
+      "cat": "Música",
+      "price": 0,
+      "price_max": null,
+      "time": "21:30",
+      "kids": false,
+      "tags": [
+        "jazz"
+      ],
+      "description": "El jazz vuelve a encender, cada jueves, la noche de Jazz que ofrece The Green Room. Este jueves 3 su invitado especial será el baterista J-Rod Sullivan, además de The Green Room Jazz Band. Jazz Night at The Green Room, cada jueves a partir de las 9:30PM en The Green Room en la Ca",
+      "ticketUrl": "",
+      "srcName": "Jazz en Dominicana",
+      "srcUrl": "https://www.jazzendominicana.com/2026/11/jazz-en-vivo-en-rd-del-29-de-noviembre.html#2026-12-03-jazz-night",
+      "sources": [
+        {
+          "srcName": "Jazz en Dominicana",
+          "srcUrl": "https://www.jazzendominicana.com/2026/11/jazz-en-vivo-en-rd-del-29-de-noviembre.html#2026-12-03-jazz-night"
+        }
+      ],
+      "venueId": "the-green-room"
     },
     {
       "id": "7621121fef173804",
@@ -1463,6 +1223,35 @@
       "lat": 18.47056,
       "lng": -69.91083,
       "geoPrecision": "edificio"
+    },
+    {
+      "id": "fdcfe018e67d4baf",
+      "source": "jazz_en_dominicana",
+      "date": "2026-12-04",
+      "end": null,
+      "sessions": null,
+      "title": "Fiesta Sunset Jazz presenta - Eric Litman - El Jazz",
+      "venue": "Dominican Fiesta Hotel & Casino",
+      "zone": "Mirador Sur",
+      "cat": "Música",
+      "price": 0,
+      "price_max": null,
+      "time": "20:00",
+      "kids": false,
+      "tags": [
+        "jazz"
+      ],
+      "description": "Arranca el último mes del 2026, diciembre, el más bello y colorido del año y el viernes 4 el Fiesta Sunset Jazz presentará el concierto ¨Eric Litman – El Jazz en la Temporada Navideña¨. Como regalo del reconocido espacio y saxofonista, una noche en la que los más afamados estánda",
+      "ticketUrl": "",
+      "srcName": "Jazz en Dominicana",
+      "srcUrl": "https://www.jazzendominicana.com/2026/11/jazz-en-vivo-en-rd-del-29-de-noviembre.html#2026-12-04-fiesta-sunset-jazz-presenta-eric-litman-el-jazz",
+      "sources": [
+        {
+          "srcName": "Jazz en Dominicana",
+          "srcUrl": "https://www.jazzendominicana.com/2026/11/jazz-en-vivo-en-rd-del-29-de-noviembre.html#2026-12-04-fiesta-sunset-jazz-presenta-eric-litman-el-jazz"
+        }
+      ],
+      "venueId": "dominican-fiesta"
     },
     {
       "id": "15170ae4e0edb16d",
@@ -1576,8 +1365,8 @@
       "date": "2026-12-05",
       "end": null,
       "sessions": null,
-      "title": "Haina de Jazz 2026 - 12ª Versión",
-      "venue": "Centro Educativo profesor Manuel Feliz Peña, Municipio Bajos de Haina",
+      "title": "Haina de Jazz 2026 - 12ª Edición",
+      "venue": "Centro Educativo Profesor Manuel Feliz Peña, Municipio Bajos de Haina",
       "zone": "",
       "cat": "Música",
       "price": null,
@@ -2021,7 +1810,7 @@
       "title": "TRASLADO AL FESTIVAL PRESIDENTE",
       "venue": "Estadio Olímpico Félix Sánchez",
       "zone": "",
-      "cat": "Teatro",
+      "cat": "Cultura",
       "price": 1650,
       "price_max": 2950,
       "time": "13:00",
@@ -2101,7 +1890,7 @@
       "title": "TRASLADO AL FESTIVAL PRESIDENTE",
       "venue": "Estadio Olímpico Félix Sánchez",
       "zone": "",
-      "cat": "Teatro",
+      "cat": "Cultura",
       "price": 1650,
       "price_max": 2950,
       "time": "13:00",
@@ -2958,6 +2747,32 @@
       "venueId": "auditorio-casa-san-pablo"
     },
     {
+      "id": "c1ef0a4ea164ac25",
+      "source": "ticketmax",
+      "date": "2027-02-13",
+      "end": null,
+      "sessions": null,
+      "title": "TRASLADO A ROMEO & PRINCE ROYCE",
+      "venue": "Mcdonalds Nuñez de Caceres",
+      "zone": "",
+      "cat": "Cultura",
+      "price": 2300,
+      "price_max": null,
+      "time": "14:30",
+      "kids": false,
+      "tags": [],
+      "description": "Experiencia Incluye: * Traslado Ida y Vuelta * Open Bar * Refrigerio * Asistencia de nuestros #4RutasStaff * Botiquín de Primeros Auxilios. * Seguro de Viaje. * Seguridad abordo",
+      "ticketUrl": "https://ticketmax.org/evento/900820/",
+      "srcName": "Ticketmax",
+      "srcUrl": "https://ticketmax.org/evento/900820/",
+      "sources": [
+        {
+          "srcName": "Ticketmax",
+          "srcUrl": "https://ticketmax.org/evento/900820/"
+        }
+      ]
+    },
+    {
       "id": "3f2ee6ab2c9344d4",
       "source": "teatro_nacional",
       "date": "2027-02-14",
@@ -2987,6 +2802,32 @@
       "lat": 18.47056,
       "lng": -69.91083,
       "geoPrecision": "edificio"
+    },
+    {
+      "id": "2161fa4754fda14a",
+      "source": "ticketmax",
+      "date": "2027-02-14",
+      "end": null,
+      "sessions": null,
+      "title": "TRASLADO A ROMEO & PRINCE ROYCE",
+      "venue": "Mcdonalds Nuñez de Caceres",
+      "zone": "",
+      "cat": "Cultura",
+      "price": 2300,
+      "price_max": null,
+      "time": "14:30",
+      "kids": false,
+      "tags": [],
+      "description": "Experiencia Incluye: * Traslado Ida y Vuelta * Open Bar * Refrigerio * Asistencia de nuestros #4RutasStaff * Botiquín de Primeros Auxilios. * Seguro de Viaje. * Seguridad abordo",
+      "ticketUrl": "https://ticketmax.org/evento/900821/",
+      "srcName": "Ticketmax",
+      "srcUrl": "https://ticketmax.org/evento/900821/",
+      "sources": [
+        {
+          "srcName": "Ticketmax",
+          "srcUrl": "https://ticketmax.org/evento/900821/"
+        }
+      ]
     },
     {
       "id": "7ab67affbb41ff21",
@@ -3109,14 +2950,12 @@
       "title": "MI HIJA ES ASTRONAUTA. DEL LIBRO AL ESCENARIO DE CLAUDIA VALDES",
       "venue": "Escenario 360",
       "zone": "",
-      "cat": "Cultura",
+      "cat": "Teatro",
       "price": 2100,
       "price_max": 2900,
       "time": "20:30",
       "kids": false,
-      "tags": [
-        "formacion"
-      ],
+      "tags": [],
       "description": "🚀✨ MI HIJA ES ASTRONAUTA: DEL LIBRO AL ESCENARIO 🌌 No es solo la historia de una madre y su hija. Es la historia de todos los que, alguna vez, hemos tenido que enfrentarnos a lo inesperado y encontrar fuerza donde creíamos que no la había. ❤️ En este espectáculo inspirado en su…",
       "ticketUrl": "https://ticketmax.org/evento/900092/",
       "srcName": "Ticketmax",

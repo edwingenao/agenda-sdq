@@ -1,19 +1,10 @@
 {
-  "generated_at": "2026-11-28T18:23:01+00:00",
-  "count": 28,
+  "generated_at": "2026-11-29T18:50:22+00:00",
+  "count": 24,
   "venues": [
     {
       "id": "auditorio-casa-san-pablo",
       "name": "Auditorio Casa San Pablo",
-      "address": null,
-      "zone": "",
-      "lat": null,
-      "lng": null,
-      "precision": null
-    },
-    {
-      "id": "bloom-sdq",
-      "name": "Bloom SDQ",
       "address": null,
       "zone": "",
       "lat": null,
@@ -120,15 +111,6 @@
       "precision": null
     },
     {
-      "id": "lucia-sdq",
-      "name": "Lucia SDQ",
-      "address": null,
-      "zone": "",
-      "lat": null,
-      "lng": null,
-      "precision": null
-    },
-    {
       "id": "max-henriquez-urena-33",
       "name": "Local 3, Calle Max Henríquez Ureña 33",
       "address": "Local 3: Calle Max. Henríquez Ureña 33",
@@ -163,15 +145,6 @@
       "lat": 18.47056,
       "lng": -69.91083,
       "precision": "sector"
-    },
-    {
-      "id": "quinta-dominica",
-      "name": "Quinta Dominica",
-      "address": null,
-      "zone": "Ciudad Colonial",
-      "lat": null,
-      "lng": null,
-      "precision": null
     },
     {
       "id": "ruinas-san-francisco",
@@ -226,15 +199,6 @@
       "lat": 18.47056,
       "lng": -69.91083,
       "precision": "edificio"
-    },
-    {
-      "id": "the-box-working-space",
-      "name": "The Box Working Space",
-      "address": null,
-      "zone": "",
-      "lat": null,
-      "lng": null,
-      "precision": null
     },
     {
       "id": "the-green-room",

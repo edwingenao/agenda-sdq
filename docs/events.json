@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-11-28T18:23:01+00:00",
-  "today": "2026-11-28",
-  "count": 107,
+  "generated_at": "2026-11-29T18:50:22+00:00",
+  "today": "2026-11-29",
+  "count": 98,
   "events": [
     {
       "id": "a5ea091833762784",
@@ -103,7 +103,7 @@
       "time": "",
       "kids": false,
       "tags": [],
-      "description": "¿Se puede prestar lo que se ama... o el matrimonio requiere de un alerta al buen sentido para sobrevivir? 💍✨ Regresa a las tablas de Teatro Las Máscaras «Señora, ¿me presta su marido?», una comedia imperdible que combina el humor fino, la chispa de la convivencia diaria y reflex…",
+      "description": "Funciones: Viernes y Sábados 8:30 p.m. | Domingos 6:30 p.m. «Señora, ¿me presta su marido?» Una comedia audaz, ingeniosa y llena de verdades conyugales.",
       "ticketUrl": "https://tix.do/event/Senorameprestasumarido-1",
       "srcName": "Teatro Las Máscaras",
       "srcUrl": "https://teatrolasmascaras.com/#senora-me-presta-su-marido",
@@ -111,10 +111,6 @@
         {
           "srcName": "Teatro Las Máscaras",
           "srcUrl": "https://teatrolasmascaras.com/#senora-me-presta-su-marido"
-        },
-        {
-          "srcName": "TIX",
-          "srcUrl": "https://tix.do/event/Senorameprestasumarido-1"
         }
       ],
       "venueId": "teatro-las-mascaras"
@@ -177,59 +173,6 @@
       ]
     },
     {
-      "id": "aa2199a5478bf817",
-      "source": "ticketmax",
-      "date": "2026-11-21",
-      "end": "2026-11-28",
-      "sessions": null,
-      "title": "Mixología y Mujer. La Pijamada | Sábado 21 al Sábado 28 Noviembre 2026",
-      "venue": "The Box Working Space",
-      "zone": "",
-      "cat": "Cultura",
-      "price": 6000,
-      "price_max": null,
-      "time": "19:00",
-      "kids": false,
-      "tags": [],
-      "description": "",
-      "ticketUrl": "https://ticketmax.org/evento/266187/",
-      "srcName": "Ticketmax",
-      "srcUrl": "https://ticketmax.org/evento/266187/",
-      "sources": [
-        {
-          "srcName": "Ticketmax",
-          "srcUrl": "https://ticketmax.org/evento/266187/"
-        }
-      ],
-      "venueId": "the-box-working-space"
-    },
-    {
-      "id": "e7f04a5083921479",
-      "source": "zona_colonial",
-      "date": "2026-11-25",
-      "end": "2026-11-28",
-      "sessions": null,
-      "title": "III Congreso para la Reunificación de la Hispanidad",
-      "venue": "$",
-      "zone": "Ciudad Colonial",
-      "cat": "Cultura",
-      "price": null,
-      "price_max": null,
-      "time": "",
-      "kids": false,
-      "tags": [],
-      "description": "",
-      "ticketUrl": "",
-      "srcName": "Zona Colonial",
-      "srcUrl": "https://zonacolonial.do/actividad/iii-congreso-para-la-reunificacion-de-la-hispanidad/",
-      "sources": [
-        {
-          "srcName": "Zona Colonial",
-          "srcUrl": "https://zonacolonial.do/actividad/iii-congreso-para-la-reunificacion-de-la-hispanidad/"
-        }
-      ]
-    },
-    {
       "id": "64e68cf28ef631be",
       "source": "recurring",
       "date": "2026-11-27",
@@ -263,33 +206,6 @@
       "geoPrecision": "sector"
     },
     {
-      "id": "01c1280f350f2cc6",
-      "source": "tix",
-      "date": "2026-11-27",
-      "end": "2026-11-28",
-      "sessions": null,
-      "title": "BULIN 47💙",
-      "venue": "Lucia SDQ",
-      "zone": "",
-      "cat": "Cultura",
-      "price": null,
-      "price_max": null,
-      "time": "",
-      "kids": false,
-      "tags": [],
-      "description": "",
-      "ticketUrl": "https://tix.do/event/BULIN47-1",
-      "srcName": "TIX",
-      "srcUrl": "https://tix.do/event/BULIN47-1",
-      "sources": [
-        {
-          "srcName": "TIX",
-          "srcUrl": "https://tix.do/event/BULIN47-1"
-        }
-      ],
-      "venueId": "lucia-sdq"
-    },
-    {
       "id": "c657ea76ce8245a6",
       "source": "zona_colonial",
       "date": "2026-11-27",
@@ -317,346 +233,31 @@
       "venueId": "centro-cultural-banreservas"
     },
     {
-      "id": "e946e2e3cef612a2",
-      "source": "teatro_nacional",
-      "date": "2026-11-28",
+      "id": "f2756fc1bff00806",
+      "source": "zona_colonial",
+      "date": "2026-11-29",
       "end": null,
       "sessions": null,
-      "title": "Todo Hollywood vol.2",
-      "venue": "Sala Carlos Piantini, Teatro Nacional",
-      "zone": "Plaza de la Cultura",
-      "cat": "Música",
-      "price": 2290,
-      "price_max": 5640,
+      "title": "EXPOSICIÓN: «ARQUEOLOGÍA DEL CONECTAR» DE CARMEN TALAVERA",
+      "venue": "Centro Cultural de España",
+      "zone": "Ciudad Colonial",
+      "cat": "Arte",
+      "price": 0,
+      "price_max": null,
       "time": "",
       "kids": false,
       "tags": [],
-      "description": "Los grandes éxitos de la industria del cine, bajo la dirección de Amaury Sánchez, junto a la Filarmónica de Santo Domingo.",
-      "ticketUrl": "https://boleteria.com.do/",
-      "srcName": "Teatro Nacional",
-      "srcUrl": "https://teatronacional.gob.do/events/todo-hollywood-vol-2/",
-      "sources": [
-        {
-          "srcName": "Teatro Nacional",
-          "srcUrl": "https://teatronacional.gob.do/events/todo-hollywood-vol-2/"
-        }
-      ],
-      "venueId": "teatro-nacional",
-      "address": "Plaza de la Cultura Juan Pablo Duarte",
-      "lat": 18.47056,
-      "lng": -69.91083,
-      "geoPrecision": "edificio"
-    },
-    {
-      "id": "cf1b29b95f40655a",
-      "source": "ticketmax",
-      "date": "2026-11-28",
-      "end": null,
-      "sessions": null,
-      "title": "Social Brunch Party | Hennesy @Bloom 🌼 Sábado 28 Noviembre",
-      "venue": "Bloom SDQ",
-      "zone": "",
-      "cat": "Música",
-      "price": 3000,
-      "price_max": null,
-      "time": "11:00",
-      "kids": false,
-      "tags": [],
-      "description": "SOCIAL BRUNCH PARTY ☀️🥂 | 28 de noviembre Early Bird RD$2,500 Válido hasta agotar existencias o hasta el 16 de agosto, lo que ocurra primero. Entrada general: RD$3,000 Tu entrada incluye 4 horas de Open Bar de 11:00 a.m. a 3:00p.m. con: 🍾 Mimosas 🍹 Palomas 🍷 Bandarra Spritz 🍺 Ce…",
-      "ticketUrl": "https://ticketmax.org/evento/900014/",
-      "srcName": "Ticketmax",
-      "srcUrl": "https://ticketmax.org/evento/900014/",
-      "sources": [
-        {
-          "srcName": "Ticketmax",
-          "srcUrl": "https://ticketmax.org/evento/900014/"
-        }
-      ],
-      "venueId": "bloom-sdq"
-    },
-    {
-      "id": "a149cacd25374aa8",
-      "source": "zona_colonial",
-      "date": "2026-11-28",
-      "end": null,
-      "sessions": null,
-      "title": "VISITA GUIADA: “PLANTAS ENDÉMICAS DE LA ESPAÑOLA",
-      "venue": "Quinta Dominica",
-      "zone": "Ciudad Colonial",
-      "cat": "Cultura",
-      "price": 0,
-      "price_max": null,
-      "time": "18:00",
-      "kids": false,
-      "tags": [],
-      "description": ", en las instalaciones de Quinta Dominica, ubicada en la Ciudad Colonial de Santo Domingo.",
-      "ticketUrl": "",
-      "srcName": "Zona Colonial",
-      "srcUrl": "https://zonacolonial.do/actividad/visita-guiada-plantas-endemicas-de-la-espanola/",
-      "sources": [
-        {
-          "srcName": "Zona Colonial",
-          "srcUrl": "https://zonacolonial.do/actividad/visita-guiada-plantas-endemicas-de-la-espanola/"
-        },
-        {
-          "srcName": "Red Nacional de Museos",
-          "srcUrl": "https://museosrd.gob.do/evento/visita-guiada-plantas-endemicas-de-la-espanola/"
-        }
-      ],
-      "venueId": "quinta-dominica"
-    },
-    {
-      "id": "a0adfd9e32c6a168",
-      "source": "ticketmax",
-      "date": "2026-11-28",
-      "end": null,
-      "sessions": null,
-      "title": "Gordita al fallo",
-      "venue": "Velvet Room",
-      "zone": "",
-      "cat": "Teatro",
-      "price": 800,
-      "price_max": null,
-      "time": "19:00",
-      "kids": false,
-      "tags": [],
-      "description": "Luego de varias funciones de su primer show en solitario \"Eso e' de la gente\", la stand-up comic dominicana Laura Nanita presenta la 3ra función de su segundo show unipersonal con la chispa, frescura, desinhibición y el ojo crítico que le caracterizan. \"Gordita al fallo\" es una…",
-      "ticketUrl": "https://ticketmax.org/evento/900203/",
-      "srcName": "Ticketmax",
-      "srcUrl": "https://ticketmax.org/evento/900203/",
-      "sources": [
-        {
-          "srcName": "Ticketmax",
-          "srcUrl": "https://ticketmax.org/evento/900203/"
-        }
-      ],
-      "venueId": "velvet-room"
-    },
-    {
-      "id": "714b08cb5912675e",
-      "source": "zona_colonial",
-      "date": "2026-11-28",
-      "end": null,
-      "sessions": null,
-      "title": "Gran Concierto por Vidas Libres de Violencia",
-      "venue": "$",
-      "zone": "Ciudad Colonial",
-      "cat": "Música",
-      "price": null,
-      "price_max": null,
-      "time": "19:30",
-      "kids": false,
-      "tags": [],
       "description": "",
       "ticketUrl": "",
       "srcName": "Zona Colonial",
-      "srcUrl": "https://zonacolonial.do/actividad/gran-concierto-por-vidas-libres-de-violencia/",
+      "srcUrl": "https://zonacolonial.do/actividad/exposicion-arqueologia-del-conectar-de-carmen-talavera/",
       "sources": [
         {
           "srcName": "Zona Colonial",
-          "srcUrl": "https://zonacolonial.do/actividad/gran-concierto-por-vidas-libres-de-violencia/"
-        }
-      ]
-    },
-    {
-      "id": "240f479e8f175154",
-      "source": "zona_colonial",
-      "date": "2026-11-28",
-      "end": null,
-      "sessions": null,
-      "title": "CONCIERTO DE POOLPO",
-      "venue": "Fuerte del Ángulo, Santa Bárbara, Ciudad Colonial, Santo Domingo",
-      "zone": "Ciudad Colonial",
-      "cat": "Música",
-      "price": 0,
-      "price_max": null,
-      "time": "20:00",
-      "kids": false,
-      "tags": [],
-      "description": "",
-      "ticketUrl": "",
-      "srcName": "Zona Colonial",
-      "srcUrl": "https://zonacolonial.do/actividad/concierto-de-poolpo/",
-      "sources": [
-        {
-          "srcName": "Zona Colonial",
-          "srcUrl": "https://zonacolonial.do/actividad/concierto-de-poolpo/"
-        }
-      ]
-    },
-    {
-      "id": "7a5693224986057a",
-      "source": "jazz_en_dominicana",
-      "date": "2026-11-28",
-      "end": null,
-      "sessions": null,
-      "title": "Jazz en la Loma 2026",
-      "venue": "Salón de Asambleas, Cooperativa San José, Guajaca, San José de las Matas",
-      "zone": "",
-      "cat": "Música",
-      "price": 1500,
-      "price_max": 1500,
-      "time": "20:00",
-      "kids": false,
-      "tags": [
-        "jazz"
-      ],
-      "description": "",
-      "ticketUrl": "",
-      "srcName": "Jazz en Dominicana",
-      "srcUrl": "https://www.jazzendominicana.com/2026/11/jazz-en-la-loma-2026-desde-estados.html",
-      "sources": [
-        {
-          "srcName": "Jazz en Dominicana",
-          "srcUrl": "https://www.jazzendominicana.com/2026/11/jazz-en-la-loma-2026-desde-estados.html"
-        }
-      ]
-    },
-    {
-      "id": "9e5878a706a45cf0",
-      "source": "jazz_en_dominicana",
-      "date": "2026-11-28",
-      "end": null,
-      "sessions": null,
-      "title": "Jazz en la Loma 2026 (SAJOMA Jazz Festival)",
-      "venue": "Salón de Asambleas, Cooperativa San José, Guajaca, entrada San José de las Matas",
-      "zone": "",
-      "cat": "Música",
-      "price": 1500,
-      "price_max": 1500,
-      "time": "20:00",
-      "kids": false,
-      "tags": [
-        "jazz"
-      ],
-      "description": "",
-      "ticketUrl": "",
-      "srcName": "Jazz en Dominicana",
-      "srcUrl": "https://www.jazzendominicana.com/2026/11/jazz-en-la-loma-2026-sajoma-jazz.html",
-      "sources": [
-        {
-          "srcName": "Jazz en Dominicana",
-          "srcUrl": "https://www.jazzendominicana.com/2026/11/jazz-en-la-loma-2026-sajoma-jazz.html"
-        }
-      ]
-    },
-    {
-      "id": "db7d83e64401ca78",
-      "source": "jazz_en_dominicana",
-      "date": "2026-11-28",
-      "end": null,
-      "sessions": null,
-      "title": "Jazz en la Loma 2026 (SAJOMA Jazz Festival)",
-      "venue": "Salón de Asambleas, Cooperativa San José, Guajaca, entrada San José de las Matas",
-      "zone": "",
-      "cat": "Música",
-      "price": 1500,
-      "price_max": 1500,
-      "time": "20:00",
-      "kids": false,
-      "tags": [
-        "jazz"
-      ],
-      "description": "",
-      "ticketUrl": "",
-      "srcName": "Jazz en Dominicana",
-      "srcUrl": "https://www.jazzendominicana.com/2026/11/jazz-en-la-loma-2026-sajoma-jazz_0625474232.html",
-      "sources": [
-        {
-          "srcName": "Jazz en Dominicana",
-          "srcUrl": "https://www.jazzendominicana.com/2026/11/jazz-en-la-loma-2026-sajoma-jazz_0625474232.html"
-        }
-      ]
-    },
-    {
-      "id": "6d926b1638c50bc6",
-      "source": "ticketmax",
-      "date": "2026-11-28",
-      "end": null,
-      "sessions": null,
-      "title": "FDT 10X10 | RUIDO",
-      "venue": "Teatro Guloya",
-      "zone": "",
-      "cat": "Teatro",
-      "price": 800,
-      "price_max": null,
-      "time": "20:30",
-      "kids": true,
-      "tags": [],
-      "description": "En medio de apagones, toques de queda y escasez, una familia excéntrica y su vecina en bata se enredan en conversaciones absurdas, copas de vino y alarmas que nunca dejan de sonar. Ruido es una comedia delirante donde lo cotidiano se vuelve extravagante y el caos político se con…",
-      "ticketUrl": "https://ticketmax.org/evento/254937/",
-      "srcName": "Ticketmax",
-      "srcUrl": "https://ticketmax.org/evento/254937/",
-      "sources": [
-        {
-          "srcName": "Ticketmax",
-          "srcUrl": "https://ticketmax.org/evento/254937/"
+          "srcUrl": "https://zonacolonial.do/actividad/exposicion-arqueologia-del-conectar-de-carmen-talavera/"
         }
       ],
-      "venueId": "teatro-guloya",
-      "address": "Arzobispo Portes 205, Ciudad Colonial"
-    },
-    {
-      "id": "7d67e47153f35aea",
-      "source": "zona_colonial",
-      "date": "2026-11-28",
-      "end": null,
-      "sessions": null,
-      "title": "SHALONDY",
-      "venue": "Casa de Teatro",
-      "zone": "Ciudad Colonial",
-      "cat": "Música",
-      "price": 500,
-      "price_max": 500,
-      "time": "21:00",
-      "kids": false,
-      "tags": [],
-      "description": "\"A New Day\" llega el 28 de noviembre a Casa de Teatro. Una noche llena de energía y buena música para celebrar un nuevo comienzo. ¡Ven a vivir esta experiencia con nosotros!",
-      "ticketUrl": "https://tix.do/event/ANEWDAY-1",
-      "srcName": "Zona Colonial",
-      "srcUrl": "https://zonacolonial.do/actividad/shalondy/",
-      "sources": [
-        {
-          "srcName": "Zona Colonial",
-          "srcUrl": "https://zonacolonial.do/actividad/shalondy/"
-        },
-        {
-          "srcName": "Zona Colonial",
-          "srcUrl": "https://zonacolonial.do/actividad/shalondy-en-vivo-a-new-day/"
-        },
-        {
-          "srcName": "TIX",
-          "srcUrl": "https://tix.do/event/ANEWDAY-1"
-        }
-      ],
-      "venueId": "casa-de-teatro"
-    },
-    {
-      "id": "426ba98c2295aa7e",
-      "source": "ticketmax",
-      "date": "2026-11-28",
-      "end": null,
-      "sessions": null,
-      "title": "TERTULIA NAVIDEÑA, AQUÍ NADIE SE SALVA",
-      "venue": "Velvet Room",
-      "zone": "",
-      "cat": "Teatro",
-      "price": 1800,
-      "price_max": null,
-      "time": "21:30",
-      "kids": false,
-      "tags": [],
-      "description": "",
-      "ticketUrl": "https://ticketmax.org/evento/900556/",
-      "srcName": "Ticketmax",
-      "srcUrl": "https://ticketmax.org/evento/900556/",
-      "sources": [
-        {
-          "srcName": "Ticketmax",
-          "srcUrl": "https://ticketmax.org/evento/900556/"
-        }
-      ],
-      "venueId": "velvet-room"
+      "venueId": "centro-cultural-de-espana"
     },
     {
       "id": "dad2d0c8b225d810",
@@ -715,6 +316,60 @@
       "lat": 18.47056,
       "lng": -69.91083,
       "geoPrecision": "edificio"
+    },
+    {
+      "id": "3ff9a00589854853",
+      "source": "tix",
+      "date": "2026-11-29",
+      "end": null,
+      "sessions": null,
+      "title": "Señora, ¿me presta su marido?",
+      "venue": "Teatro Las Máscaras",
+      "zone": "Ciudad Colonial",
+      "cat": "Teatro",
+      "price": null,
+      "price_max": null,
+      "time": "",
+      "kids": false,
+      "tags": [],
+      "description": "¿Se puede prestar lo que se ama... o el matrimonio requiere de un alerta al buen sentido para sobrevivir? 💍✨ Regresa a las tablas de Teatro Las Máscaras «Señora, ¿me presta su marido?», una comedia imperdible que combina el humor fino, la chispa de la convivencia diaria y reflex…",
+      "ticketUrl": "https://tix.do/event/Senorameprestasumarido-1",
+      "srcName": "TIX",
+      "srcUrl": "https://tix.do/event/Senorameprestasumarido-1",
+      "sources": [
+        {
+          "srcName": "TIX",
+          "srcUrl": "https://tix.do/event/Senorameprestasumarido-1"
+        }
+      ],
+      "venueId": "teatro-las-mascaras"
+    },
+    {
+      "id": "93edbd818f4b2be6",
+      "source": "zona_colonial",
+      "date": "2026-11-29",
+      "end": null,
+      "sessions": null,
+      "title": "PONTE EN SU LUGAR: GRAN JORNADA ARTÍSTICA HUMANITARIA",
+      "venue": "Casa de Teatro",
+      "zone": "Ciudad Colonial",
+      "cat": "Cultura",
+      "price": 1000,
+      "price_max": 1000,
+      "time": "10:00",
+      "kids": false,
+      "tags": [],
+      "description": "",
+      "ticketUrl": "",
+      "srcName": "Zona Colonial",
+      "srcUrl": "https://zonacolonial.do/actividad/ponte-en-su-lugar-gran-jornada-artistica-humanitaria/",
+      "sources": [
+        {
+          "srcName": "Zona Colonial",
+          "srcUrl": "https://zonacolonial.do/actividad/ponte-en-su-lugar-gran-jornada-artistica-humanitaria/"
+        }
+      ],
+      "venueId": "casa-de-teatro"
     },
     {
       "id": "0f78f23eeda40bd0",
@@ -883,6 +538,32 @@
       "address": "Arzobispo Portes 205, Ciudad Colonial"
     },
     {
+      "id": "4026295eb2e79c96",
+      "source": "zona_colonial",
+      "date": "2026-11-29",
+      "end": null,
+      "sessions": null,
+      "title": "WHEATS @ LOS REALES COLONIAL",
+      "venue": "Desde",
+      "zone": "Ciudad Colonial",
+      "cat": "Cultura",
+      "price": 1000,
+      "price_max": 1000,
+      "time": "21:00",
+      "kids": false,
+      "tags": [],
+      "description": "",
+      "ticketUrl": "",
+      "srcName": "Zona Colonial",
+      "srcUrl": "https://zonacolonial.do/actividad/wheats-los-reales-colonial/",
+      "sources": [
+        {
+          "srcName": "Zona Colonial",
+          "srcUrl": "https://zonacolonial.do/actividad/wheats-los-reales-colonial/"
+        }
+      ]
+    },
+    {
       "id": "f001d58222b77ce3",
       "source": "ticketmax",
       "date": "2026-11-30",
@@ -908,6 +589,33 @@
         }
       ],
       "venueId": "velvet-room"
+    },
+    {
+      "id": "dbac94c23218681c",
+      "source": "zona_colonial",
+      "date": "2026-11-30",
+      "end": null,
+      "sessions": null,
+      "title": "COMEDIA: «Y ESO, ¿A QUÉ SABE?» CON LEONARD DE LEÓN",
+      "venue": "Casa de Teatro",
+      "zone": "Ciudad Colonial",
+      "cat": "Teatro",
+      "price": 0,
+      "price_max": null,
+      "time": "20:00",
+      "kids": false,
+      "tags": [],
+      "description": "",
+      "ticketUrl": "",
+      "srcName": "Zona Colonial",
+      "srcUrl": "https://zonacolonial.do/actividad/comedia-y-eso-a-que-sabe-con-leonard-de-leon/",
+      "sources": [
+        {
+          "srcName": "Zona Colonial",
+          "srcUrl": "https://zonacolonial.do/actividad/comedia-y-eso-a-que-sabe-con-leonard-de-leon/"
+        }
+      ],
+      "venueId": "casa-de-teatro"
     },
     {
       "id": "41951820bc82a995",
@@ -1365,8 +1073,8 @@
       "date": "2026-12-05",
       "end": null,
       "sessions": null,
-      "title": "Haina de Jazz 2026 - 12ª Edición",
-      "venue": "Centro Educativo Profesor Manuel Feliz Peña, Municipio Bajos de Haina",
+      "title": "Haina de Jazz 2026",
+      "venue": "Centro Educativo profesor Manuel Feliz Peña, Municipio Bajos de Haina",
       "zone": "",
       "cat": "Música",
       "price": null,
@@ -2388,6 +2096,40 @@
         }
       ],
       "venueId": "auditorio-casa-san-pablo"
+    },
+    {
+      "id": "9a2da45627a1ce09",
+      "source": "recurring",
+      "date": "2026-12-27",
+      "end": null,
+      "sessions": null,
+      "title": "Domingos de Bonyé",
+      "venue": "Ruinas de San Francisco, calle Hostos, Zona Colonial",
+      "zone": "Ciudad Colonial",
+      "cat": "Música",
+      "price": 0,
+      "price_max": null,
+      "time": "18:00",
+      "kids": false,
+      "tags": [
+        "cultura",
+        "serie"
+      ],
+      "description": "Música en vivo al aire libre con el grupo Bonyé: tambora, son, salsa y merengue.",
+      "ticketUrl": "",
+      "srcName": "SalsaVida",
+      "srcUrl": "https://www.salsavida.com/event/dominican-republic/santo-domingo/bonye-at-the-ruins-of-san-francisco/#bonye-domingos-2026-12-27",
+      "sources": [
+        {
+          "srcName": "SalsaVida",
+          "srcUrl": "https://www.salsavida.com/event/dominican-republic/santo-domingo/bonye-at-the-ruins-of-san-francisco/#bonye-domingos-2026-12-27"
+        }
+      ],
+      "venueId": "ruinas-san-francisco",
+      "address": "Calle Hostos, Zona Colonial",
+      "lat": 18.47694,
+      "lng": -69.88567,
+      "geoPrecision": "edificio"
     },
     {
       "id": "942f744fe0686eda",

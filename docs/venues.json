@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T18:50:22+00:00",
+  "generated_at": "2026-11-30T23:34:50+00:00",
   "count": 24,
   "venues": [
     {
@@ -12,17 +12,17 @@
       "precision": null
     },
     {
-      "id": "casa-de-teatro",
-      "name": "Casa de Teatro",
+      "id": "bloom-sdq",
+      "name": "Bloom SDQ",
       "address": null,
-      "zone": "Ciudad Colonial",
+      "zone": "",
       "lat": null,
       "lng": null,
       "precision": null
     },
     {
-      "id": "centro-cultural-banreservas",
-      "name": "Centro Cultural Banreservas",
+      "id": "casa-de-teatro",
+      "name": "Casa de Teatro",
       "address": null,
       "zone": "Ciudad Colonial",
       "lat": null,
@@ -120,6 +120,15 @@
       "precision": null
     },
     {
+      "id": "museo-arte-moderno",
+      "name": "Museo de Arte Moderno",
+      "address": "Plaza de la Cultura Juan Pablo Duarte",
+      "zone": "Plaza de la Cultura",
+      "lat": 18.47056,
+      "lng": -69.91083,
+      "precision": "sector"
+    },
+    {
       "id": "museo-de-la-catedral",
       "name": "Museo de la Catedral",
       "address": null,
@@ -129,6 +138,15 @@
       "precision": null
     },
     {
+      "id": "museo-historia-natural",
+      "name": "Museo Nacional de Historia Natural",
+      "address": null,
+      "zone": "Plaza de la Cultura",
+      "lat": 18.47056,
+      "lng": -69.91083,
+      "precision": "sector"
+    },
+    {
       "id": "pabellon-fama-deporte",
       "name": "Pabellón de la Fama del Deporte Dominicano",
       "address": null,
@@ -136,15 +154,6 @@
       "lat": null,
       "lng": null,
       "precision": null
-    },
-    {
-      "id": "plaza-de-la-cultura",
-      "name": "Plaza de la Cultura Juan Pablo Duarte",
-      "address": null,
-      "zone": "Plaza de la Cultura",
-      "lat": 18.47056,
-      "lng": -69.91083,
-      "precision": "sector"
     },
     {
       "id": "ruinas-san-francisco",
@@ -177,15 +186,6 @@
       "id": "teatro-guloya",
       "name": "Teatro Guloya",
       "address": "Arzobispo Portes 205, Ciudad Colonial",
-      "zone": "Ciudad Colonial",
-      "lat": null,
-      "lng": null,
-      "precision": null
-    },
-    {
-      "id": "teatro-las-mascaras",
-      "name": "Teatro Las Máscaras",
-      "address": null,
       "zone": "Ciudad Colonial",
       "lat": null,
       "lng": null,

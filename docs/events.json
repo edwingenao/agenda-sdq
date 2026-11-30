@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-11-29T18:50:22+00:00",
-  "today": "2026-11-29",
-  "count": 98,
+  "generated_at": "2026-11-30T23:34:50+00:00",
+  "today": "2026-11-30",
+  "count": 87,
   "events": [
     {
       "id": "a5ea091833762784",
@@ -62,91 +62,6 @@
       "geoPrecision": "edificio"
     },
     {
-      "id": "34614044015ba971",
-      "source": "teatro_las_mascaras",
-      "date": "2026-11-13",
-      "end": "2026-11-29",
-      "sessions": null,
-      "title": "Las Locuras de Papi y Mami",
-      "venue": "Teatro Las Máscaras",
-      "zone": "Ciudad Colonial",
-      "cat": "Teatro",
-      "price": 875,
-      "price_max": 875,
-      "time": "",
-      "kids": false,
-      "tags": [],
-      "description": "Funciones: Viernes y Sábados 8:30 p.m. | Domingos 6:30 p.m. El amor en la edad otoñal y la oposición de unos hijos que no asimilan que sus padres viudos, ambos de la tercera edad, se sientan profundamente enamorados, son los sentimientos que se juegan en la obra.",
-      "ticketUrl": "",
-      "srcName": "Teatro Las Máscaras",
-      "srcUrl": "https://teatrolasmascaras.com/#las-locuras-de-papi-y-mami",
-      "sources": [
-        {
-          "srcName": "Teatro Las Máscaras",
-          "srcUrl": "https://teatrolasmascaras.com/#las-locuras-de-papi-y-mami"
-        }
-      ],
-      "venueId": "teatro-las-mascaras"
-    },
-    {
-      "id": "27fd3306c86532bc",
-      "source": "teatro_las_mascaras",
-      "date": "2026-11-13",
-      "end": "2026-11-29",
-      "sessions": null,
-      "title": "Señora, ¿Me Presta su Marido?",
-      "venue": "Teatro Las Máscaras",
-      "zone": "Ciudad Colonial",
-      "cat": "Teatro",
-      "price": 875,
-      "price_max": 875,
-      "time": "",
-      "kids": false,
-      "tags": [],
-      "description": "Funciones: Viernes y Sábados 8:30 p.m. | Domingos 6:30 p.m. «Señora, ¿me presta su marido?» Una comedia audaz, ingeniosa y llena de verdades conyugales.",
-      "ticketUrl": "https://tix.do/event/Senorameprestasumarido-1",
-      "srcName": "Teatro Las Máscaras",
-      "srcUrl": "https://teatrolasmascaras.com/#senora-me-presta-su-marido",
-      "sources": [
-        {
-          "srcName": "Teatro Las Máscaras",
-          "srcUrl": "https://teatrolasmascaras.com/#senora-me-presta-su-marido"
-        }
-      ],
-      "venueId": "teatro-las-mascaras"
-    },
-    {
-      "id": "acc0de42a02e5e20",
-      "source": "teatro_nacional",
-      "date": "2026-11-18",
-      "end": "2026-11-29",
-      "sessions": null,
-      "title": "Festival Internacional de Teatro Mujeres Sobre las Tablas",
-      "venue": "Sala José de Jesus Ravelo, Teatro Nacional",
-      "zone": "Plaza de la Cultura",
-      "cat": "Teatro",
-      "price": 400,
-      "price_max": 500,
-      "time": "",
-      "kids": false,
-      "tags": [],
-      "description": "Del 18 al 29 de noviembre llega la XI edición del Festival Internacional de Teatro Mujeres Sobre Las Tablas — FITMUT-RD 2026, un espacio de encuentro, creación y celebración de las artes escénicas, con presentaciones nacionales e internacionales en República Dominicana.",
-      "ticketUrl": "https://boleteria.com.do/",
-      "srcName": "Teatro Nacional",
-      "srcUrl": "https://teatronacional.gob.do/events/festival-internacional-de-teatro-mujeres-sobre-las-tablas/",
-      "sources": [
-        {
-          "srcName": "Teatro Nacional",
-          "srcUrl": "https://teatronacional.gob.do/events/festival-internacional-de-teatro-mujeres-sobre-las-tablas/"
-        }
-      ],
-      "venueId": "teatro-nacional",
-      "address": "Plaza de la Cultura Juan Pablo Duarte",
-      "lat": 18.47056,
-      "lng": -69.91083,
-      "geoPrecision": "edificio"
-    },
-    {
       "id": "1918bc91dc820b07",
       "source": "ticketmax",
       "date": "2026-11-18",
@@ -171,93 +86,6 @@
           "srcUrl": "https://ticketmax.org/evento/900717/"
         }
       ]
-    },
-    {
-      "id": "64e68cf28ef631be",
-      "source": "recurring",
-      "date": "2026-11-27",
-      "end": "2026-11-29",
-      "sessions": null,
-      "title": "Bocao Food Fest 2026",
-      "venue": "Plaza de la Cultura Juan Pablo Duarte",
-      "zone": "Plaza de la Cultura",
-      "cat": "Gastronomía",
-      "price": 1090,
-      "price_max": null,
-      "time": "",
-      "kids": false,
-      "tags": [
-        "música",
-        "serie"
-      ],
-      "description": "Festival gastronómico «Ensanche Bocao» en la Plaza de la Cultura: restaurantes, bares, música y experiencias. Entrada por turnos (sábado 12:00–3:00 y 5:00–10:00 p. m.; domingo desde las 12:00 m.); boleta desde RD$1,090 más servicio, en boletu.com.",
-      "ticketUrl": "",
-      "srcName": "Boletu (venta de boletas)",
-      "srcUrl": "https://boletu.com/experiencia/bocao-food-fest-2026#bocao-food-fest-2026-11-hasta-2026-11-29",
-      "sources": [
-        {
-          "srcName": "Boletu (venta de boletas)",
-          "srcUrl": "https://boletu.com/experiencia/bocao-food-fest-2026#bocao-food-fest-2026-11-hasta-2026-11-29"
-        }
-      ],
-      "venueId": "plaza-de-la-cultura",
-      "lat": 18.47056,
-      "lng": -69.91083,
-      "geoPrecision": "sector"
-    },
-    {
-      "id": "c657ea76ce8245a6",
-      "source": "zona_colonial",
-      "date": "2026-11-27",
-      "end": "2026-11-29",
-      "sessions": null,
-      "title": "Festival Minutos Escénicos 2026 (FME2026)",
-      "venue": "Centro Cultural Banreservas",
-      "zone": "Ciudad Colonial",
-      "cat": "Teatro",
-      "price": 0,
-      "price_max": null,
-      "time": "",
-      "kids": false,
-      "tags": [],
-      "description": "",
-      "ticketUrl": "",
-      "srcName": "Zona Colonial",
-      "srcUrl": "https://zonacolonial.do/actividad/festival-minutos-escenicos-2026-fme2026/",
-      "sources": [
-        {
-          "srcName": "Zona Colonial",
-          "srcUrl": "https://zonacolonial.do/actividad/festival-minutos-escenicos-2026-fme2026/"
-        }
-      ],
-      "venueId": "centro-cultural-banreservas"
-    },
-    {
-      "id": "f2756fc1bff00806",
-      "source": "zona_colonial",
-      "date": "2026-11-29",
-      "end": null,
-      "sessions": null,
-      "title": "EXPOSICIÓN: «ARQUEOLOGÍA DEL CONECTAR» DE CARMEN TALAVERA",
-      "venue": "Centro Cultural de España",
-      "zone": "Ciudad Colonial",
-      "cat": "Arte",
-      "price": 0,
-      "price_max": null,
-      "time": "",
-      "kids": false,
-      "tags": [],
-      "description": "",
-      "ticketUrl": "",
-      "srcName": "Zona Colonial",
-      "srcUrl": "https://zonacolonial.do/actividad/exposicion-arqueologia-del-conectar-de-carmen-talavera/",
-      "sources": [
-        {
-          "srcName": "Zona Colonial",
-          "srcUrl": "https://zonacolonial.do/actividad/exposicion-arqueologia-del-conectar-de-carmen-talavera/"
-        }
-      ],
-      "venueId": "centro-cultural-de-espana"
     },
     {
       "id": "dad2d0c8b225d810",
@@ -287,281 +115,31 @@
       "venueId": "the-green-room"
     },
     {
-      "id": "f173f90395af05ce",
-      "source": "teatro_nacional",
-      "date": "2026-11-29",
-      "end": null,
-      "sessions": null,
-      "title": "Natalia Jiménez",
-      "venue": "Sala Carlos Piantini, Teatro Nacional",
-      "zone": "Plaza de la Cultura",
-      "cat": "Música",
-      "price": 5500,
-      "price_max": 12000,
-      "time": "",
-      "kids": false,
-      "tags": [],
-      "description": "",
-      "ticketUrl": "https://boleteria.com.do/",
-      "srcName": "Teatro Nacional",
-      "srcUrl": "https://teatronacional.gob.do/events/natalia-jimenez/",
-      "sources": [
-        {
-          "srcName": "Teatro Nacional",
-          "srcUrl": "https://teatronacional.gob.do/events/natalia-jimenez/"
-        }
-      ],
-      "venueId": "teatro-nacional",
-      "address": "Plaza de la Cultura Juan Pablo Duarte",
-      "lat": 18.47056,
-      "lng": -69.91083,
-      "geoPrecision": "edificio"
-    },
-    {
-      "id": "3ff9a00589854853",
-      "source": "tix",
-      "date": "2026-11-29",
-      "end": null,
-      "sessions": null,
-      "title": "Señora, ¿me presta su marido?",
-      "venue": "Teatro Las Máscaras",
-      "zone": "Ciudad Colonial",
-      "cat": "Teatro",
-      "price": null,
-      "price_max": null,
-      "time": "",
-      "kids": false,
-      "tags": [],
-      "description": "¿Se puede prestar lo que se ama... o el matrimonio requiere de un alerta al buen sentido para sobrevivir? 💍✨ Regresa a las tablas de Teatro Las Máscaras «Señora, ¿me presta su marido?», una comedia imperdible que combina el humor fino, la chispa de la convivencia diaria y reflex…",
-      "ticketUrl": "https://tix.do/event/Senorameprestasumarido-1",
-      "srcName": "TIX",
-      "srcUrl": "https://tix.do/event/Senorameprestasumarido-1",
-      "sources": [
-        {
-          "srcName": "TIX",
-          "srcUrl": "https://tix.do/event/Senorameprestasumarido-1"
-        }
-      ],
-      "venueId": "teatro-las-mascaras"
-    },
-    {
-      "id": "93edbd818f4b2be6",
+      "id": "9acf4ff656cd03e9",
       "source": "zona_colonial",
-      "date": "2026-11-29",
+      "date": "2026-11-30",
       "end": null,
       "sessions": null,
-      "title": "PONTE EN SU LUGAR: GRAN JORNADA ARTÍSTICA HUMANITARIA",
-      "venue": "Casa de Teatro",
+      "title": "EXPOSICIÓN: «ARQUEOLOGÍA DEL CONECTAR» DE CARMEN TALAVERA · 30 DE NOVIEMBRE",
+      "venue": "Centro Cultural de España",
       "zone": "Ciudad Colonial",
-      "cat": "Cultura",
-      "price": 1000,
-      "price_max": 1000,
-      "time": "10:00",
-      "kids": false,
-      "tags": [],
-      "description": "",
-      "ticketUrl": "",
-      "srcName": "Zona Colonial",
-      "srcUrl": "https://zonacolonial.do/actividad/ponte-en-su-lugar-gran-jornada-artistica-humanitaria/",
-      "sources": [
-        {
-          "srcName": "Zona Colonial",
-          "srcUrl": "https://zonacolonial.do/actividad/ponte-en-su-lugar-gran-jornada-artistica-humanitaria/"
-        }
-      ],
-      "venueId": "casa-de-teatro"
-    },
-    {
-      "id": "0f78f23eeda40bd0",
-      "source": "ticketmax",
-      "date": "2026-11-29",
-      "end": null,
-      "sessions": null,
-      "title": "Érase Una Vez. Versión Abuela En Navidad",
-      "venue": "Centro Cultural Narciso González",
-      "zone": "",
-      "cat": "Teatro",
-      "price": 1000,
-      "price_max": 1300,
-      "time": "15:00",
-      "kids": false,
-      "tags": [],
-      "description": "Érase una vez versión abuela en Navidad En esta segunda versión de Érase una vez, versión Abuela, nuestra querida Abuela regresa para contarnos una historia muy particular, esta vez envuelta en la magia de la Navidad. En un reino donde la Navidad ha sido prohibida por una reina…",
-      "ticketUrl": "https://ticketmax.org/evento/900051/",
-      "srcName": "Ticketmax",
-      "srcUrl": "https://ticketmax.org/evento/900051/",
-      "sources": [
-        {
-          "srcName": "Ticketmax",
-          "srcUrl": "https://ticketmax.org/evento/900051/"
-        }
-      ]
-    },
-    {
-      "id": "de0a8b35e93fbba5",
-      "source": "ticketmax",
-      "date": "2026-11-29",
-      "end": null,
-      "sessions": null,
-      "title": "Cuentacuentos con Tia Veroushka | 4:00 PM - 6:00 PM",
-      "venue": "Centro Cultural Casa Libros",
-      "zone": "",
-      "cat": "Teatro",
-      "price": 300,
-      "price_max": null,
-      "time": "16:00",
-      "kids": true,
-      "tags": [],
-      "description": "🐈‍⬛✨ ¡ALERTA! ¡UN GATO MAGO ANDA SUELTO EN CASA LIBROS! 🎩 🌙 ¡La magia está por comenzar! Verouschka Freixas llega con Caspar, el gato mago para regalarles a tus peques una tarde de cuentos, risas y aventuras inolvidables. 📚💜 📅 Domingo 29 de noviembre | 4:00 p. m. 📍 Casa Libros,…",
-      "ticketUrl": "https://ticketmax.org/evento/900694/",
-      "srcName": "Ticketmax",
-      "srcUrl": "https://ticketmax.org/evento/900694/",
-      "sources": [
-        {
-          "srcName": "Ticketmax",
-          "srcUrl": "https://ticketmax.org/evento/900694/"
-        }
-      ]
-    },
-    {
-      "id": "667cee35a6bd2bb5",
-      "source": "ticketmax",
-      "date": "2026-11-29",
-      "end": null,
-      "sessions": null,
-      "title": "La Tarde Más Corta",
-      "venue": "Centro Cultural Narciso González",
-      "zone": "",
-      "cat": "Teatro",
-      "price": 1000,
-      "price_max": 1400,
-      "time": "16:30",
-      "kids": false,
-      "tags": [],
-      "description": "LA TARDE MÁS CORTA La poética entre el día y la noche, la luz y la oscuridad, reúne el amor, la locura, secretos y risas… donde seis historias completamente diferentes se unen en un mismo escenario para hacerte vivir un espectáculo lleno de sorpresas y emociones intensas. Seis o…",
-      "ticketUrl": "https://ticketmax.org/evento/900054/",
-      "srcName": "Ticketmax",
-      "srcUrl": "https://ticketmax.org/evento/900054/",
-      "sources": [
-        {
-          "srcName": "Ticketmax",
-          "srcUrl": "https://ticketmax.org/evento/900054/"
-        }
-      ]
-    },
-    {
-      "id": "ee98fd7064aab58e",
-      "source": "recurring",
-      "date": "2026-11-29",
-      "end": null,
-      "sessions": null,
-      "title": "Domingos de Bonyé",
-      "venue": "Ruinas de San Francisco, calle Hostos, Zona Colonial",
-      "zone": "Ciudad Colonial",
-      "cat": "Música",
+      "cat": "Arte",
       "price": 0,
       "price_max": null,
-      "time": "18:00",
-      "kids": false,
-      "tags": [
-        "cultura",
-        "serie"
-      ],
-      "description": "Música en vivo al aire libre con el grupo Bonyé: tambora, son, salsa y merengue.",
-      "ticketUrl": "",
-      "srcName": "SalsaVida",
-      "srcUrl": "https://www.salsavida.com/event/dominican-republic/santo-domingo/bonye-at-the-ruins-of-san-francisco/#bonye-domingos-2026-11-29",
-      "sources": [
-        {
-          "srcName": "SalsaVida",
-          "srcUrl": "https://www.salsavida.com/event/dominican-republic/santo-domingo/bonye-at-the-ruins-of-san-francisco/#bonye-domingos-2026-11-29"
-        }
-      ],
-      "venueId": "ruinas-san-francisco",
-      "address": "Calle Hostos, Zona Colonial",
-      "lat": 18.47694,
-      "lng": -69.88567,
-      "geoPrecision": "edificio"
-    },
-    {
-      "id": "81ad67a2939d8a2e",
-      "source": "ticketmax",
-      "date": "2026-11-29",
-      "end": null,
-      "sessions": null,
-      "title": "Noche ¿Buena?",
-      "venue": "Centro Cultural Narciso González",
-      "zone": "",
-      "cat": "Teatro",
-      "price": 1250,
-      "price_max": null,
-      "time": "19:00",
-      "kids": true,
-      "tags": [],
-      "description": "Noche ¿Buena? Como cada 24 de Diciembre en todo hogar dominicano, la familia Echavarriga se reúne para celebrar Nochebuena, pero esta vez algo cambiará. Lo que debía ser una noche llena de risas y buenos recuerdos se convertirá en un escenario de secretos, tensiones y decisiones…",
-      "ticketUrl": "https://ticketmax.org/evento/900062/",
-      "srcName": "Ticketmax",
-      "srcUrl": "https://ticketmax.org/evento/900062/",
-      "sources": [
-        {
-          "srcName": "Ticketmax",
-          "srcUrl": "https://ticketmax.org/evento/900062/"
-        }
-      ]
-    },
-    {
-      "id": "e3b37e2c64e0c72b",
-      "source": "ticketmax",
-      "date": "2026-11-29",
-      "end": null,
-      "sessions": null,
-      "title": "FDT 10X10 | RUIDO",
-      "venue": "Teatro Guloya",
-      "zone": "",
-      "cat": "Teatro",
-      "price": 800,
-      "price_max": null,
-      "time": "19:30",
-      "kids": true,
-      "tags": [],
-      "description": "En medio de apagones, toques de queda y escasez, una familia excéntrica y su vecina en bata se enredan en conversaciones absurdas, copas de vino y alarmas que nunca dejan de sonar. Ruido es una comedia delirante donde lo cotidiano se vuelve extravagante y el caos político se con…",
-      "ticketUrl": "https://ticketmax.org/evento/254945/",
-      "srcName": "Ticketmax",
-      "srcUrl": "https://ticketmax.org/evento/254945/",
-      "sources": [
-        {
-          "srcName": "Ticketmax",
-          "srcUrl": "https://ticketmax.org/evento/254945/"
-        }
-      ],
-      "venueId": "teatro-guloya",
-      "address": "Arzobispo Portes 205, Ciudad Colonial"
-    },
-    {
-      "id": "4026295eb2e79c96",
-      "source": "zona_colonial",
-      "date": "2026-11-29",
-      "end": null,
-      "sessions": null,
-      "title": "WHEATS @ LOS REALES COLONIAL",
-      "venue": "Desde",
-      "zone": "Ciudad Colonial",
-      "cat": "Cultura",
-      "price": 1000,
-      "price_max": 1000,
-      "time": "21:00",
+      "time": "",
       "kids": false,
       "tags": [],
       "description": "",
       "ticketUrl": "",
       "srcName": "Zona Colonial",
-      "srcUrl": "https://zonacolonial.do/actividad/wheats-los-reales-colonial/",
+      "srcUrl": "https://zonacolonial.do/actividad/exposicion-arqueologia-del-conectar-de-carmen-talavera-%c2%b7-30-de-noviembre/",
       "sources": [
         {
           "srcName": "Zona Colonial",
-          "srcUrl": "https://zonacolonial.do/actividad/wheats-los-reales-colonial/"
+          "srcUrl": "https://zonacolonial.do/actividad/exposicion-arqueologia-del-conectar-de-carmen-talavera-%c2%b7-30-de-noviembre/"
         }
-      ]
+      ],
+      "venueId": "centro-cultural-de-espana"
     },
     {
       "id": "f001d58222b77ce3",
@@ -789,6 +367,37 @@
         }
       ],
       "venueId": "casa-de-teatro"
+    },
+    {
+      "id": "27d4a63163bfceba",
+      "source": "museosrd",
+      "date": "2026-12-03",
+      "end": null,
+      "sessions": null,
+      "title": "Los Belenes de Cayuco",
+      "venue": "Mediateca Aquiles Azar, Museo de Arte Moderno",
+      "zone": "Plaza de la Cultura",
+      "cat": "Arte",
+      "price": null,
+      "price_max": null,
+      "time": "",
+      "kids": false,
+      "tags": [],
+      "description": "Narrativa de arte en la Mediateca Aquiles Azar del Museo de Arte Moderno.",
+      "ticketUrl": "",
+      "srcName": "Red Nacional de Museos",
+      "srcUrl": "https://museosrd.gob.do/evento/los-belenes-de-cayuco/",
+      "sources": [
+        {
+          "srcName": "Red Nacional de Museos",
+          "srcUrl": "https://museosrd.gob.do/evento/los-belenes-de-cayuco/"
+        }
+      ],
+      "venueId": "museo-arte-moderno",
+      "address": "Plaza de la Cultura Juan Pablo Duarte",
+      "lat": 18.47056,
+      "lng": -69.91083,
+      "geoPrecision": "sector"
     },
     {
       "id": "39e0d02d5ba84d31",
@@ -1203,6 +812,36 @@
       ]
     },
     {
+      "id": "7a0fd753b1bd9876",
+      "source": "museosrd",
+      "date": "2026-12-06",
+      "end": null,
+      "sessions": null,
+      "title": "Navidad bajo el Mar",
+      "venue": "Museo Nacional de Historia Natural «Prof. Eugenio de Jesús Marcano»",
+      "zone": "Plaza de la Cultura",
+      "cat": "Cultura",
+      "price": 0,
+      "price_max": null,
+      "time": "",
+      "kids": true,
+      "tags": [],
+      "description": "Una celebración navideña llena de actividades familiares en el Museo Nacional de Historia Natural.",
+      "ticketUrl": "",
+      "srcName": "Red Nacional de Museos",
+      "srcUrl": "https://museosrd.gob.do/evento/navidad-bajo-el-mar/",
+      "sources": [
+        {
+          "srcName": "Red Nacional de Museos",
+          "srcUrl": "https://museosrd.gob.do/evento/navidad-bajo-el-mar/"
+        }
+      ],
+      "venueId": "museo-historia-natural",
+      "lat": 18.47056,
+      "lng": -69.91083,
+      "geoPrecision": "sector"
+    },
+    {
       "id": "7168276957b9a139",
       "source": "teatro_nacional",
       "date": "2026-12-06",
@@ -1345,6 +984,33 @@
           "srcUrl": "https://ticketmax.org/evento/900753/"
         }
       ]
+    },
+    {
+      "id": "01716ac3ec335d3b",
+      "source": "museosrd",
+      "date": "2026-12-08",
+      "end": null,
+      "sessions": null,
+      "title": "Concierto Blanco a la Madre Inmaculada",
+      "venue": "Museo de la Catedral de Santo Domingo",
+      "zone": "Ciudad Colonial",
+      "cat": "Música",
+      "price": 2000,
+      "price_max": 2000,
+      "time": "20:00",
+      "kids": false,
+      "tags": [],
+      "description": "Concierto a cargo de la soprano Nathalie Peña-Comas en el Museo de la Catedral de Santo Domingo.",
+      "ticketUrl": "",
+      "srcName": "Red Nacional de Museos",
+      "srcUrl": "https://museosrd.gob.do/evento/concierto-blanco-a-la-madre-inmaculada/",
+      "sources": [
+        {
+          "srcName": "Red Nacional de Museos",
+          "srcUrl": "https://museosrd.gob.do/evento/concierto-blanco-a-la-madre-inmaculada/"
+        }
+      ],
+      "venueId": "museo-de-la-catedral"
     },
     {
       "id": "897280ad63aead25",
@@ -1981,6 +1647,33 @@
       "lat": 18.47056,
       "lng": -69.91083,
       "geoPrecision": "edificio"
+    },
+    {
+      "id": "eecd35a3d2b08a0e",
+      "source": "ticketmax",
+      "date": "2026-12-19",
+      "end": null,
+      "sessions": null,
+      "title": "Social Brunch Party | Hennesy @Bloom 🌼 Sábado 19 Diciembre",
+      "venue": "Bloom SDQ",
+      "zone": "",
+      "cat": "Música",
+      "price": 2500,
+      "price_max": null,
+      "time": "",
+      "kids": false,
+      "tags": [],
+      "description": "SOCIAL BRUNCH PARTY ☀️🥂 | 19 de diciembre Early Bird RD$2,500 Válido hasta agotar existencias o hasta el 18 de diciembre, lo que ocurra primero. Entrada general: RD$3,000 Tu entrada incluye 4 horas de Open Bar de 11:00 a.m. a 3:00p.m. con: 🍾 Mimosas 🍹 Palomas 🍷 Bandarra Spritz 🍺…",
+      "ticketUrl": "https://ticketmax.org/evento/900822/",
+      "srcName": "Ticketmax",
+      "srcUrl": "https://ticketmax.org/evento/900822/",
+      "sources": [
+        {
+          "srcName": "Ticketmax",
+          "srcUrl": "https://ticketmax.org/evento/900822/"
+        }
+      ],
+      "venueId": "bloom-sdq"
     },
     {
       "id": "32746b5d510d22c3",

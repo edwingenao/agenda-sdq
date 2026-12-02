@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-11-30T23:34:50+00:00",
-  "today": "2026-11-30",
-  "count": 87,
+  "generated_at": "2026-12-02T08:11:00+00:00",
+  "today": "2026-12-02",
+  "count": 89,
   "events": [
     {
       "id": "a5ea091833762784",
@@ -88,200 +88,6 @@
       ]
     },
     {
-      "id": "dad2d0c8b225d810",
-      "source": "tix",
-      "date": "2026-11-29",
-      "end": "2026-11-30",
-      "sessions": null,
-      "title": "MATINE DE SALSA",
-      "venue": "The Green Room",
-      "zone": "Piantini",
-      "cat": "Música",
-      "price": null,
-      "price_max": null,
-      "time": "",
-      "kids": false,
-      "tags": [],
-      "description": "Matiné de Salsa en The Green Room. Domingo 29 de noviembre, a partir de las 5:00PM. Reserva gratis. Calle Andrés Julio Aybar 17, Piantini.",
-      "ticketUrl": "https://tix.do/event/MATINEDESALSA-20",
-      "srcName": "TIX",
-      "srcUrl": "https://tix.do/event/MATINEDESALSA-20",
-      "sources": [
-        {
-          "srcName": "TIX",
-          "srcUrl": "https://tix.do/event/MATINEDESALSA-20"
-        }
-      ],
-      "venueId": "the-green-room"
-    },
-    {
-      "id": "9acf4ff656cd03e9",
-      "source": "zona_colonial",
-      "date": "2026-11-30",
-      "end": null,
-      "sessions": null,
-      "title": "EXPOSICIÓN: «ARQUEOLOGÍA DEL CONECTAR» DE CARMEN TALAVERA · 30 DE NOVIEMBRE",
-      "venue": "Centro Cultural de España",
-      "zone": "Ciudad Colonial",
-      "cat": "Arte",
-      "price": 0,
-      "price_max": null,
-      "time": "",
-      "kids": false,
-      "tags": [],
-      "description": "",
-      "ticketUrl": "",
-      "srcName": "Zona Colonial",
-      "srcUrl": "https://zonacolonial.do/actividad/exposicion-arqueologia-del-conectar-de-carmen-talavera-%c2%b7-30-de-noviembre/",
-      "sources": [
-        {
-          "srcName": "Zona Colonial",
-          "srcUrl": "https://zonacolonial.do/actividad/exposicion-arqueologia-del-conectar-de-carmen-talavera-%c2%b7-30-de-noviembre/"
-        }
-      ],
-      "venueId": "centro-cultural-de-espana"
-    },
-    {
-      "id": "f001d58222b77ce3",
-      "source": "ticketmax",
-      "date": "2026-11-30",
-      "end": null,
-      "sessions": null,
-      "title": "Los Monólogos De La Vagina : Hony Estrella | Yorlla Castillo | Johanna González",
-      "venue": "Velvet Room",
-      "zone": "",
-      "cat": "Teatro",
-      "price": 1800,
-      "price_max": 3000,
-      "time": "19:30",
-      "kids": false,
-      "tags": [],
-      "description": "LOS MONÓLOGOS DE LA VAGINA Tres mujeres. Tres voces. Una noche sin tabúes. Yorlla Castillo, Hony Estrella y Johanna González se reúnen en el escenario de Velvet Room para dar vida a una de las obras teatrales más emblemáticas y atrevidas de las últimas décadas. Basada en la reco…",
-      "ticketUrl": "https://ticketmax.org/evento/900713/",
-      "srcName": "Ticketmax",
-      "srcUrl": "https://ticketmax.org/evento/900713/",
-      "sources": [
-        {
-          "srcName": "Ticketmax",
-          "srcUrl": "https://ticketmax.org/evento/900713/"
-        }
-      ],
-      "venueId": "velvet-room"
-    },
-    {
-      "id": "dbac94c23218681c",
-      "source": "zona_colonial",
-      "date": "2026-11-30",
-      "end": null,
-      "sessions": null,
-      "title": "COMEDIA: «Y ESO, ¿A QUÉ SABE?» CON LEONARD DE LEÓN",
-      "venue": "Casa de Teatro",
-      "zone": "Ciudad Colonial",
-      "cat": "Teatro",
-      "price": 0,
-      "price_max": null,
-      "time": "20:00",
-      "kids": false,
-      "tags": [],
-      "description": "",
-      "ticketUrl": "",
-      "srcName": "Zona Colonial",
-      "srcUrl": "https://zonacolonial.do/actividad/comedia-y-eso-a-que-sabe-con-leonard-de-leon/",
-      "sources": [
-        {
-          "srcName": "Zona Colonial",
-          "srcUrl": "https://zonacolonial.do/actividad/comedia-y-eso-a-que-sabe-con-leonard-de-leon/"
-        }
-      ],
-      "venueId": "casa-de-teatro"
-    },
-    {
-      "id": "41951820bc82a995",
-      "source": "ticketmax",
-      "date": "2026-11-30",
-      "end": null,
-      "sessions": null,
-      "title": "Un Candidato Ideal",
-      "venue": "Sala Aida Bonelly, Teatro Nacional Eduardo Brito.",
-      "zone": "Plaza de la Cultura",
-      "cat": "Arte",
-      "price": 400,
-      "price_max": null,
-      "time": "20:00",
-      "kids": true,
-      "tags": [],
-      "description": "¿Y si el poder estuviera en las manos equivocadas? Las apariencias engañan, las cartas se juegan y cada quien tiene sus propias intenciones… ¿Será realmente un candidato ideal? DRAMATIKAS TEATRO presenta: UN CANDIDATO IDEAL. Una comedia para toda la familia.",
-      "ticketUrl": "https://ticketmax.org/evento/900570/",
-      "srcName": "Ticketmax",
-      "srcUrl": "https://ticketmax.org/evento/900570/",
-      "sources": [
-        {
-          "srcName": "Ticketmax",
-          "srcUrl": "https://ticketmax.org/evento/900570/"
-        }
-      ],
-      "venueId": "teatro-nacional",
-      "address": "Plaza de la Cultura Juan Pablo Duarte",
-      "lat": 18.47056,
-      "lng": -69.91083,
-      "geoPrecision": "edificio"
-    },
-    {
-      "id": "1da849a3caffd071",
-      "source": "tix",
-      "date": "2026-12-01",
-      "end": null,
-      "sessions": null,
-      "title": "ROMÁN MOSTEIRO · CASA CRUDA TOUR",
-      "venue": "Casa de Teatro",
-      "zone": "Ciudad Colonial",
-      "cat": "Música",
-      "price": null,
-      "price_max": null,
-      "time": "16:00",
-      "kids": false,
-      "tags": [],
-      "description": "Román Mosteiro vuelve un año después de su primera visita a la ciudad para presentar su tercer disco de autor CASA CRUDA. Será desde el corazón de la Zona Colonial de Santo Domingo en Casa de Teatro. Un concierto en el cual se podrán escuchar todas las nuevas canciones de este t…",
-      "ticketUrl": "https://tix.do/event/ROMANMOSTEIROCASACRUDATOUR-1",
-      "srcName": "TIX",
-      "srcUrl": "https://tix.do/event/ROMANMOSTEIROCASACRUDATOUR-1",
-      "sources": [
-        {
-          "srcName": "TIX",
-          "srcUrl": "https://tix.do/event/ROMANMOSTEIROCASACRUDATOUR-1"
-        }
-      ],
-      "venueId": "casa-de-teatro"
-    },
-    {
-      "id": "d2141a626c900dd3",
-      "source": "tix",
-      "date": "2026-12-01",
-      "end": null,
-      "sessions": null,
-      "title": "El show de: Harú, C.Cordero y Begoña Guillén",
-      "venue": "Local 3 : Calle Max. Herriquez Ureña 33",
-      "zone": "",
-      "cat": "Teatro",
-      "price": null,
-      "price_max": null,
-      "time": "21:00",
-      "kids": false,
-      "tags": [],
-      "description": "Comedia Local presenta a Harú, C.Cordero y Begoña Guillén. Tres comediantes, tres maneras de ver la vida y ninguna intención de quedarse callados. Haru llega con humor ácido y políticamente incorrecto; C. Cordero convierte la historia y las situaciones cotidianas en material par…",
-      "ticketUrl": "https://tix.do/event/ElshowdeHaruCCorderoyBegonaGuillen-1",
-      "srcName": "TIX",
-      "srcUrl": "https://tix.do/event/ElshowdeHaruCCorderoyBegonaGuillen-1",
-      "sources": [
-        {
-          "srcName": "TIX",
-          "srcUrl": "https://tix.do/event/ElshowdeHaruCCorderoyBegonaGuillen-1"
-        }
-      ],
-      "venueId": "max-henriquez-urena-33",
-      "address": "Local 3: Calle Max. Henríquez Ureña 33"
-    },
-    {
       "id": "06b6dbcdbb792e0b",
       "source": "cce",
       "date": "2026-12-01",
@@ -313,6 +119,32 @@
         }
       ],
       "venueId": "centro-cultural-de-espana"
+    },
+    {
+      "id": "d46a20ca955ebc99",
+      "source": "ticketmax",
+      "date": "2026-12-02",
+      "end": null,
+      "sessions": null,
+      "title": "Vino & Tinta 03.12.26 | 6:00 PM - 8:00 PM",
+      "venue": "Centro Cultural Casa Libros",
+      "zone": "",
+      "cat": "Arte",
+      "price": 300,
+      "price_max": null,
+      "time": "18:00",
+      "kids": true,
+      "tags": [],
+      "description": "🍷 Hay palabras que iluminan lugares donde la luz no llega. Descubre junto a Eduardo Gautreau de Windt, médico, poeta y escritor, el poder de la literatura para comprender el amor, la memoria y la esencia humana. Una noche para sentir, reflexionar y conectar. 📅 Miércoles 2 de dic…",
+      "ticketUrl": "https://ticketmax.org/evento/900877/",
+      "srcName": "Ticketmax",
+      "srcUrl": "https://ticketmax.org/evento/900877/",
+      "sources": [
+        {
+          "srcName": "Ticketmax",
+          "srcUrl": "https://ticketmax.org/evento/900877/"
+        }
+      ]
     },
     {
       "id": "383c0f4cfdb819fa",
@@ -542,6 +374,32 @@
       "geoPrecision": "edificio"
     },
     {
+      "id": "eead5bfede1f5fc0",
+      "source": "ticketmax",
+      "date": "2026-12-04",
+      "end": null,
+      "sessions": null,
+      "title": "Vino & Tinta 04.12.26 | 6:00 PM - 8:00 PM",
+      "venue": "Centro Cultural Casa Libros",
+      "zone": "",
+      "cat": "Gastronomía",
+      "price": 300,
+      "price_max": null,
+      "time": "18:00",
+      "kids": false,
+      "tags": [],
+      "description": "🍷 Hay ciudades que se recorren y otras que se leen. Descubre junto al poeta y arquitecto José Enrique Delmonte Soñé, Alberto Garrido y Edwin Disla, cómo la poesía transforma nuestra manera de mirar la ciudad, la memoria y la vida. 📅 Viernes 4 de diciembre | 6:00 p. m. 📍 Casa Lib…",
+      "ticketUrl": "https://ticketmax.org/evento/900870/",
+      "srcName": "Ticketmax",
+      "srcUrl": "https://ticketmax.org/evento/900870/",
+      "sources": [
+        {
+          "srcName": "Ticketmax",
+          "srcUrl": "https://ticketmax.org/evento/900870/"
+        }
+      ]
+    },
+    {
       "id": "fdcfe018e67d4baf",
       "source": "jazz_en_dominicana",
       "date": "2026-12-04",
@@ -651,6 +509,32 @@
       ]
     },
     {
+      "id": "8b1bf46ba3bb5177",
+      "source": "ticketmax",
+      "date": "2026-12-05",
+      "end": null,
+      "sessions": null,
+      "title": "¿Y si lo mágico no fuera ficción, sino parte de nuestra identidad? | 10:00 AM - 12:00 PM",
+      "venue": "Centro Cultural Casa Libros",
+      "zone": "",
+      "cat": "Arte",
+      "price": 0,
+      "price_max": null,
+      "time": "10:00",
+      "kids": true,
+      "tags": [],
+      "description": "¿Y si lo mágico no fuera ficción, sino parte de nuestra identidad? Del misterio ancestral del cemí a las historias cotidianas del concho, descubre cómo el realismo mágico dominicano conecta nuestras raíces, tradiciones y memoria caribeña. Acompáñanos en la conferencia «Del cemí…",
+      "ticketUrl": "https://ticketmax.org/evento/900854/",
+      "srcName": "Ticketmax",
+      "srcUrl": "https://ticketmax.org/evento/900854/",
+      "sources": [
+        {
+          "srcName": "Ticketmax",
+          "srcUrl": "https://ticketmax.org/evento/900854/"
+        }
+      ]
+    },
+    {
       "id": "0db389c920351b88",
       "source": "ticketmax",
       "date": "2026-12-05",
@@ -682,8 +566,8 @@
       "date": "2026-12-05",
       "end": null,
       "sessions": null,
-      "title": "Haina de Jazz 2026",
-      "venue": "Centro Educativo profesor Manuel Feliz Peña, Municipio Bajos de Haina",
+      "title": "Haina de Jazz 2026 - 12ª Versión",
+      "venue": "Centro Educativo profesor Manuel Feliz Peña, Bajos de Haina",
       "zone": "",
       "cat": "Música",
       "price": null,
@@ -1039,6 +923,32 @@
       ]
     },
     {
+      "id": "3b88a9490c0305f8",
+      "source": "ticketmax",
+      "date": "2026-12-09",
+      "end": null,
+      "sessions": null,
+      "title": "Vino & Tinta 09.12.26 | 6:00 PM - 8:00 PM",
+      "venue": "Centro Cultural Casa Libros",
+      "zone": "",
+      "cat": "Arte",
+      "price": 300,
+      "price_max": null,
+      "time": "18:00",
+      "kids": true,
+      "tags": [],
+      "description": "🍷 Las palabras también pueden transformar el mundo. Una conversación con Rita Evelin Díaz Blanco sobre literatura, educación y el extraordinario poder de las historias para formar nuevas generaciones. 📅 Miércoles 9 de diciembre | 6:00 p. m. 📍 Casa Libros, Gazcue. 📲 Asegura tu as…",
+      "ticketUrl": "https://ticketmax.org/evento/900867/",
+      "srcName": "Ticketmax",
+      "srcUrl": "https://ticketmax.org/evento/900867/",
+      "sources": [
+        {
+          "srcName": "Ticketmax",
+          "srcUrl": "https://ticketmax.org/evento/900867/"
+        }
+      ]
+    },
+    {
       "id": "a9c7f30f52b94ba4",
       "source": "ticketmax",
       "date": "2026-12-09",
@@ -1147,6 +1057,33 @@
         }
       ],
       "venueId": "hard-rock-cafe"
+    },
+    {
+      "id": "987a57b4ccb0b8fc",
+      "source": "ticketmax",
+      "date": "2026-12-10",
+      "end": null,
+      "sessions": null,
+      "title": "Los Monólogos De La Vagina : Hony Estrella | Yorlla Castillo | Johanna González",
+      "venue": "Velvet Room",
+      "zone": "",
+      "cat": "Teatro",
+      "price": 1800,
+      "price_max": 3000,
+      "time": "20:00",
+      "kids": false,
+      "tags": [],
+      "description": "LOS MONÓLOGOS DE LA VAGINA Tres mujeres. Tres voces. Una noche sin tabúes. Yorlla Castillo, Hony Estrella y Johanna González se reúnen en el escenario de Velvet Room para dar vida a una de las obras teatrales más emblemáticas y atrevidas de las últimas décadas. Basada en la reco…",
+      "ticketUrl": "https://ticketmax.org/evento/900844/",
+      "srcName": "Ticketmax",
+      "srcUrl": "https://ticketmax.org/evento/900844/",
+      "sources": [
+        {
+          "srcName": "Ticketmax",
+          "srcUrl": "https://ticketmax.org/evento/900844/"
+        }
+      ],
+      "venueId": "velvet-room"
     },
     {
       "id": "d20294df6b1a9ec3",
@@ -1281,6 +1218,32 @@
         }
       ],
       "venueId": "estadio-olimpico"
+    },
+    {
+      "id": "31daa9527c09a737",
+      "source": "ticketmax",
+      "date": "2026-12-12",
+      "end": null,
+      "sessions": null,
+      "title": "🔥 HAY PALABRAS QUE NO SE ESCRIBEN… ¡ARDEN! EVENTO GRATUITO | 4:00 PM - 6:00 PM",
+      "venue": "Centro Cultural Casa Libros",
+      "zone": "",
+      "cat": "Arte",
+      "price": 0,
+      "price_max": null,
+      "time": "16:00",
+      "kids": true,
+      "tags": [],
+      "description": "🔥 HAY PALABRAS QUE NO SE ESCRIBEN… ¡ARDEN! ¿Qué sucede cuando la tinta se convierte en fuego y las palabras adquieren el filo de un machete? Descúbrelo en el lanzamiento de «Machete, tinta y fuego», del escritor José Antonio de Jesús Reinoso. Una invitación a despertar la curios…",
+      "ticketUrl": "https://ticketmax.org/evento/900857/",
+      "srcName": "Ticketmax",
+      "srcUrl": "https://ticketmax.org/evento/900857/",
+      "sources": [
+        {
+          "srcName": "Ticketmax",
+          "srcUrl": "https://ticketmax.org/evento/900857/"
+        }
+      ]
     },
     {
       "id": "4ad63f98d694fd56",
@@ -1564,6 +1527,32 @@
       "geoPrecision": "edificio"
     },
     {
+      "id": "788fd8173510ef46",
+      "source": "ticketmax",
+      "date": "2026-12-18",
+      "end": null,
+      "sessions": null,
+      "title": "Vino & Tinta 18.12.26 | 6:00 PM - 8:00 PM",
+      "venue": "Centro Cultural Casa Libros",
+      "zone": "",
+      "cat": "Arte",
+      "price": 300,
+      "price_max": null,
+      "time": "18:00",
+      "kids": false,
+      "tags": [],
+      "description": "🍷 ¿Y si una conversación pudiera cambiar tu manera de pensar? Comparte con Alejandro Arvelo Polanco una noche de filosofía, literatura y reflexión. Una invitación a cuestionar certezas y descubrir nuevas perspectivas. 📅 Viernes 18 de diciembre | 6:00 p. m. 📍 Casa Libros, Gazcue.…",
+      "ticketUrl": "https://ticketmax.org/evento/900860/",
+      "srcName": "Ticketmax",
+      "srcUrl": "https://ticketmax.org/evento/900860/",
+      "sources": [
+        {
+          "srcName": "Ticketmax",
+          "srcUrl": "https://ticketmax.org/evento/900860/"
+        }
+      ]
+    },
+    {
       "id": "d2c43b15a1e7b514",
       "source": "ticketmax",
       "date": "2026-12-18",
@@ -1676,6 +1665,33 @@
       "venueId": "bloom-sdq"
     },
     {
+      "id": "0a77b0c5ff7cef25",
+      "source": "ticketmax",
+      "date": "2026-12-19",
+      "end": null,
+      "sessions": null,
+      "title": "EL PIO RD : LMDLP SANTO DOMINGO",
+      "venue": "Velvet Room",
+      "zone": "",
+      "cat": "Teatro",
+      "price": 2000,
+      "price_max": null,
+      "time": "21:30",
+      "kids": false,
+      "tags": [],
+      "description": "",
+      "ticketUrl": "https://ticketmax.org/evento/900840/",
+      "srcName": "Ticketmax",
+      "srcUrl": "https://ticketmax.org/evento/900840/",
+      "sources": [
+        {
+          "srcName": "Ticketmax",
+          "srcUrl": "https://ticketmax.org/evento/900840/"
+        }
+      ],
+      "venueId": "velvet-room"
+    },
+    {
       "id": "32746b5d510d22c3",
       "source": "ticketmax",
       "date": "2026-12-20",
@@ -1735,6 +1751,33 @@
       "lat": 18.47694,
       "lng": -69.88567,
       "geoPrecision": "edificio"
+    },
+    {
+      "id": "20ed32f923a3e2d8",
+      "source": "ticketmax",
+      "date": "2026-12-23",
+      "end": null,
+      "sessions": null,
+      "title": "JAZZ A DÚO: MANUEL TEJADA & DIEGO PAYAN",
+      "venue": "Velvet Room",
+      "zone": "",
+      "cat": "Música",
+      "price": 2000,
+      "price_max": null,
+      "time": "20:00",
+      "kids": false,
+      "tags": [],
+      "description": "Jazz a Dúo con Manuel Tejada y Diego Payan Este 23 de diciembre, Manuel Tejada al piano y Diego Payan al contrabajo se reúnen en Velvet Room para una noche de jazz en vivo. Desde tu mesa podrás escuchar de cerca cómo el piano propone una melodía, el contrabajo le responde y la m…",
+      "ticketUrl": "https://ticketmax.org/evento/900837/",
+      "srcName": "Ticketmax",
+      "srcUrl": "https://ticketmax.org/evento/900837/",
+      "sources": [
+        {
+          "srcName": "Ticketmax",
+          "srcUrl": "https://ticketmax.org/evento/900837/"
+        }
+      ],
+      "venueId": "velvet-room"
     },
     {
       "id": "1d4be3cbb01c1b07",

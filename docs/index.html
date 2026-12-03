@@ -268,7 +268,8 @@ const CAT={musica:"Música",teatro:"Teatro y danza",arte:"Arte",gastronomia:"Gas
 const SUB={cine:"Cine",literatura:"Literatura",charlas:"Charlas",talleres:"Talleres"};
 // Categoría del scraper -> [categoría principal, subcategoría] de la app
 const MAPCAT={"Música":["musica",null],"Gastronomía":["gastronomia",null],"Teatro":["teatro",null],"Danza":["teatro",null],"Arte":["arte",null],"Cine":["cultura","cine"],"Literatura":["cultura","literatura"],"Cultura":["cultura",null]};
-const etq=e=>CAT[e.categorias[0]]+(e.subcategoria?" · "+SUB[e.subcategoria]:"");
+// Hasta 2 categorías: la etiqueta las muestra en orden; la primera da el color.
+const etq=e=>CAT[e.categorias[0]]+(e.subcategoria?" · "+SUB[e.subcategoria]:"")+(e.categorias[1]?" · "+CAT[e.categorias[1]]:"");
 const PUNTO={musica:"#D43F2A",teatro:"#3A7BD5",arte:"#7C5CD6",gastronomia:"#FFB62E",cultura:"#0B7A75"};
 const HERO={musica:["#D43F2A","#B3301D","#FFB62E","#FBE3DE"],teatro:["#3A7BD5","#1F4E8C","#FFB62E","#DDE8F8"],arte:["#7C5CD6","#4B2A8A","#FFB62E","#E9E1F7"],gastronomia:["#FFB62E","#E39A10","#D43F2A","#FFF0CC"],cultura:["#0B7A75","#086660","#FFB62E","#D6EFEC"]};
 const ZONA="America/Santo_Domingo";
@@ -282,10 +283,12 @@ function expandir(lista,hoy){
   const out=[];
   for(const e of lista){
     const[cat,sub]=MAPCAT[e.cat]||["cultura",null];
+    // "cats" trae hasta 2 categorías del scraper; dos que caen en el mismo chip (Teatro y Danza) cuentan una vez.
+    const cats=[...new Set([cat,...(e.cats||[]).map(c=>(MAPCAT[c]||["cultura"])[0])])].slice(0,2);
     const precio=e.price===0?{estado:"gratis",min:0,max:null}
       :e.price>0?{estado:"con_precio",min:e.price,max:e.price_max&&e.price_max!==e.price?e.price_max:null}
       :{estado:"por_confirmar",min:null,max:null};
-    const base={titulo:e.title,descripcion:e.description||null,categorias:[cat],subcategoria:sub,
+    const base={titulo:e.title,descripcion:e.description||null,categorias:cats,subcategoria:sub,
       hora_inicio:e.time||null,horario:e.time?"hora":"por_confirmar",
       lugar:{nombre:e.venue||"Lugar por confirmar",sector:e.zone||null,direccion:e.address||null},
       precio,enlace:e.srcUrl,enlace_boletos:e.ticketUrl||null,
@@ -425,14 +428,14 @@ function guardadosVista(){
   <div class="lista">${cuerpo||`<div class="vacio"><b>Aún no guardas nada</b><span>Toca el marcador de un evento para verlo aquí. Se guarda solo en este dispositivo.</span><button data-n="hoy">Ver eventos de hoy</button></div>`}</div>`}
 const DESK=window.matchMedia("(min-width:1180px)");
 const TABS=[["hoy","Hoy"],["cal","Mes"],["gua","Guardados"]];
-const pasa=e=>e.fecha>=hoy&&(!st.gratis||e.precio.estado==="gratis")&&!st.off[e.categorias[0]];
+const pasa=e=>e.fecha>=hoy&&(!st.gratis||e.precio.estado==="gratis")&&e.categorias.some(c=>!st.off[c]);
 const barra=()=>`<header class="barra"><button class="top" data-n="inicio" aria-label="Ir al inicio">${LOGO}<b>Agenda SDQ</b></button><div class="tabs" role="group" aria-label="Vista">${TABS.map(([k,t])=>`<button data-n="${k}" aria-pressed="${st.vista===k}">${t}</button>`).join("")}</div></header>`;
 function lateral(){
   const base=EV.filter(e=>e.fecha>=hoy&&(!st.gratis||e.precio.estado==="gratis"));
   return`<aside class="lat" aria-label="Filtros"><div class="lbl">Precio</div>
   <button class="fbtn pill" data-g="1" aria-pressed="${st.gratis}"><i></i>Solo gratis</button>
   <div class="lbl">Categorías</div>
-  ${Object.keys(CAT).map(k=>`<button class="fbtn" data-o="${k}" aria-pressed="${!st.off[k]}"><i class="box" style="--c:${PUNTO[k]}"></i><span>${CAT[k]}</span><b>${base.filter(e=>e.categorias[0]===k).length}</b></button>`).join("")}
+  ${Object.keys(CAT).map(k=>`<button class="fbtn" data-o="${k}" aria-pressed="${!st.off[k]}"><i class="box" style="--c:${PUNTO[k]}"></i><span>${CAT[k]}</span><b>${base.filter(e=>e.categorias.includes(k)).length}</b></button>`).join("")}
   <div class="src"><b>Fuentes</b>${esc(nombresFuentes())}<br>Actualizado el ${esc(actualizado())}${muestra?" (muestra)":""}</div></aside>`}
 function mainHoy(){
   const[a,b]=ventana();

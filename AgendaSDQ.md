@@ -202,7 +202,7 @@ virtuales y las convocatorias (concursos con fecha límite): no son eventos para
 | Teatro Guloya | Su cuenta anuncia "Sola" (4 oct) y "Liborio" (9 al 11 oct). Revisada otra vez el 7 oct: la API sigue con los mismos datos de prueba (Liborio con descripción de relleno, precio RD$1 y una función del 20 sep; sin cambios desde el 19 sep) | No hay adaptador todavía: se mantiene la serie curada `liborio-teatro-guloya-2026-10`. Volver a mirar cuando la boletería tenga funciones de octubre |
 | Bellas Artes, DEFAE, ENAD, Cinemateca, Galería 360, The Green Room, Club Arroyo Hondo | Solo publican en Instagram (o su sitio bloquea lectura automática) | Carga manual; The Green Room vende por TIX, así que la fuente `tix` ya trae su programación (incluido Omar Quezada, 7 oct) |
 
-Circuito de Galerías (AGA, @agadominicana): cargado el 12 de octubre desde una captura (jueves 15 de oct, 7:00 p. m., Arawak Gallery, gratis, con reserva de cupo). Es el tercer jueves de cada mes de agosto a diciembre: cargar el 19 de nov y el 17 de dic cuando anuncien lugar y hora. Falta el enlace exacto del post y la dirección de Arawak Gallery.
+Circuito de Galerías (AGA, @agadominicana): cargado el 12 de octubre desde una captura (jueves 15 de oct, 7:00 p. m., Arawak Gallery, gratis, con reserva de cupo). Es el tercer jueves de cada mes de agosto a diciembre, pero según Edwin (3 dic 2026) no vuelve hasta 2027: no se carga diciembre. Volver a mirar @agadominicana cuando anuncien la temporada. Falta el enlace exacto del post y la dirección de Arawak Gallery.
 
 Quedan por confirmar: la hora y el precio de casi todos los eventos cargados de esta guía (la columna "confirmar" del sitio
 los marca), y que Velvet Room, Hard Rock Cafe y el Auditorio Patrick N. Hughson estén en Santo Domingo.

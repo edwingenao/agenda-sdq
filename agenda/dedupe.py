@@ -67,7 +67,11 @@ STOPWORDS = {
 VENUE_ALIASES = {
     "teatro nacional eduardo brito": "teatro nacional",
     "teatro nacional": "teatro nacional",
-    "palacio de bellas artes": "teatro nacional",
+    # Bellas Artes es otro edificio (Av. Máximo Gómez esq. Independencia), no el Teatro Nacional: unirlos juntaba
+    # por error funciones de dos sedes. La Sala Manuel Rueda está en Bellas Artes.
+    "palacio de bellas artes": "bellas artes",
+    "bellas artes": "bellas artes",
+    "sala manuel rueda": "bellas artes",
     "centro cultural de espana": "cce",
     "centro cultural de espana en santo domingo": "cce",
     "cce": "cce",

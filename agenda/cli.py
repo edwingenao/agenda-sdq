@@ -13,7 +13,9 @@ from agenda.dates import today_sdq
 from agenda.db import DB
 from agenda.export import export_json
 from agenda.htmlutil import parse, text_lines
-from agenda.http import Disallowed, Fetcher
+import httpx
+
+from agenda.http import Disallowed, Fetcher, Unreachable
 from agenda.sources import SOURCES
 
 
@@ -22,6 +24,24 @@ def _today(args) -> date:
 
 
 ALERT_FILE = "data/alerta.txt"
+
+# Un sitio que no responde (DNS, conexión, 5xx) suele volver solo: el Teatro Nacional falla así desde GitHub algunos
+# días. Esas caídas solo son aviso hasta la 3.ª corrida seguida; desde ahí alertan (corrida en rojo y correo) ese día
+# y luego una vez por semana mientras siga caído. Un error de otro tipo (la página cambió, un bug) alerta enseguida.
+UNREACHABLE_ALERT_AFTER = 3
+UNREACHABLE_REPEAT_EVERY = 7
+
+
+def _is_unreachable(e: Exception) -> bool:
+    if isinstance(e, Unreachable):
+        return True
+    if isinstance(e, (httpx.TimeoutException, httpx.TransportError)):
+        return True
+    return isinstance(e, httpx.HTTPStatusError) and e.response.status_code >= 500
+
+
+def unreachable_should_alert(streak: int) -> bool:
+    return streak >= UNREACHABLE_ALERT_AFTER and (streak - UNREACHABLE_ALERT_AFTER) % UNREACHABLE_REPEAT_EVERY == 0
 
 
 def write_alert(path: str | Path, problems: list[tuple[str, str]], notices: list[str]) -> None:
@@ -48,22 +68,32 @@ def cmd_run(args) -> int:
         return 2
     failures = 0
     problems: list[tuple[str, str]] = []
+    down: list[str] = []  # caídas de red que todavía no alertan
     try:
         for sid in wanted:
             src = SOURCES[sid](fetcher, db, today, now, max_details=args.max_details)
             print(f"== {src.name} ({sid})")
             try:
                 events = src.run()
-            except Disallowed as e:
-                print(f"   omitida: {e}")
-                failures += 1
-                problems.append((sid, f"omitida: {e}"))
-                continue
             except Exception as e:  # una fuente rota no debe tumbar a las demás
-                print(f"   ERROR: {type(e).__name__}: {e}")
                 failures += 1
-                problems.append((sid, f"{type(e).__name__}: {e}"))
+                streak = db.bump_failure(sid, now)
+                if isinstance(e, Disallowed):
+                    print(f"   omitida: {e}")
+                    msg = f"omitida: {e}"
+                else:
+                    print(f"   ERROR: {type(e).__name__}: {e}")
+                    msg = f"{type(e).__name__}: {e}"
+                if _is_unreachable(e):
+                    msg += f" (sitio inalcanzable, {streak} corrida(s) seguida(s))"
+                    if not unreachable_should_alert(streak):
+                        print(f"   sitio inalcanzable ({streak} corrida(s) seguida(s)): solo aviso; alerta desde la "
+                              f"{UNREACHABLE_ALERT_AFTER}.ª seguida")
+                        down.append(f"{sid} {msg}")
+                        continue
+                problems.append((sid, msg))
                 continue
+            db.clear_failure(sid)
             counts = {"new": 0, "updated": 0, "same": 0}
             for ev in events:
                 counts[db.upsert_event(ev, now)] += 1
@@ -77,6 +107,7 @@ def cmd_run(args) -> int:
     # Fuentes sin ningún evento próximo en la base: puede ser normal (SIC, Casa de Teatro) o una fuente muerta.
     have = {ev.get("source") for ev in db.upcoming(today)}
     notices = [f"{sid} no tiene eventos próximos en la base" for sid in wanted if sid not in have]
+    notices = down + notices
     for notice in notices:
         print(f"AVISO: {notice}")
     write_alert(os.environ.get("AGENDA_ALERT", ALERT_FILE), problems, notices)

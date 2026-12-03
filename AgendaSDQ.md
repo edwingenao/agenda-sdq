@@ -42,7 +42,10 @@ Si un documento y el código no coinciden, manda el código; actualiza el docume
    solo sale como aviso en el log (puede ser normal: SIC, Casa de Teatro); esos avisos se copian al resumen solo cuando hay
    una falla, así que no son errores nuevos. Un fallo de red al leer robots.txt (DNS, conexión, 5xx) se reintenta 3 veces
    (esperas de 10 y 20 s) antes de omitir la fuente; si el sitio sigue caído, la fuente queda fuera ese día y sus eventos ya
-   guardados en la base se siguen publicando.
+   guardados en la base se siguen publicando. Esa caída de red (sitio inalcanzable) solo es aviso las dos primeras corridas
+   seguidas; alerta (rojo y correo) a la 3.ª y luego una vez por semana mientras siga caído. La racha vive en la tabla
+   `source_failures` de `data/agenda.db` y se borra cuando la fuente vuelve. Un error de otro tipo (la página cambió, un bug)
+   alerta enseguida. Antes del 3 dic 2026 el Teatro Nacional ponía en rojo casi cada corrida por fallas de DNS desde GitHub.
 4. **Sitio** (`docs/index.html`): una sola página sin dependencias que carga `events.json`. Al compartir el enlace sale una vista
    previa (etiquetas Open Graph y `docs/og.png`, 1200×630). Pantallas Bienvenida, Hoy,
    Calendario, Guardados y detalle. Desde 1180 px de ancho usa el diseño de escritorio (barra superior, filtros

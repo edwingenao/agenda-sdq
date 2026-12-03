@@ -8,7 +8,8 @@
     "lat / lng": "grados decimales (WGS84) o null",
     "precision": "edificio (unos 75 m) | calle (unos 300 m) | sector (hasta 1 km, ubicación aproximada) | null",
     "coord_source": "de dónde salió la coordenada",
-    "verified": "true solo si alguien la comprobó en el mapa"
+    "verified": "true solo si alguien la comprobó en el mapa",
+    "address_source": "de dónde salió la dirección (sitio oficial, ficha de la fuente o muestra en samples/) y cuándo se consultó"
   },
   "venues": [
     {
@@ -110,7 +111,8 @@
         "Plaza Iberoamérica",
         "Escuela de Bellas Artes"
       ],
-      "address": null,
+      "address": "Palacio de Bellas Artes, Av. Máximo Gómez esq. Av. Independencia",
+      "address_source": "Sitio oficial de Bellas Artes (bellasartesrd.gob.do, pie de página), consultado el 3 dic 2026",
       "zone": "",
       "city": "Santo Domingo",
       "lat": null,
@@ -193,7 +195,8 @@
       "aliases": [
         "Casa de Teatro"
       ],
-      "address": null,
+      "address": "Calle Arzobispo Meriño, Ciudad Colonial",
+      "address_source": "JSON-LD de su evento en Ticketmax (samples/ticketmax_evento_253550.html: streetAddress «Calle Azobispo Meriño», sin número), consultado el 3 dic 2026",
       "zone": "Ciudad Colonial",
       "city": "Santo Domingo",
       "lat": null,
@@ -244,7 +247,8 @@
         "CCESD",
         "CCE"
       ],
-      "address": null,
+      "address": "Calle Arzobispo Meriño 2, Ciudad Colonial",
+      "address_source": "Sitio oficial del CCE, «Sobre el CCE» (ccesd.aecid.es/cce/sobre-el-cce), consultado el 3 dic 2026",
       "zone": "Ciudad Colonial",
       "city": "Santo Domingo",
       "lat": null,
@@ -325,7 +329,8 @@
       "aliases": [
         "Quinta Dominica"
       ],
-      "address": null,
+      "address": "Calle Padre Billini 202, Ciudad Colonial",
+      "address_source": "Red Nacional de Museos, ficha de evento (samples/museosrd_plantas_endemicas.txt), consultado el 3 dic 2026",
       "zone": "Ciudad Colonial",
       "city": "Santo Domingo",
       "lat": null,
@@ -341,7 +346,8 @@
       "aliases": [
         "Casa del Cordón"
       ],
-      "address": null,
+      "address": "Calle Isabel la Católica, Ciudad Colonial",
+      "address_source": "Sitio oficial de turismo (es.godominicanrepublic.com/que-hacer/museo-centro-cultural-taino-casa-del-cordon), sin número, consultado el 3 dic 2026",
       "zone": "Ciudad Colonial",
       "city": "Santo Domingo",
       "lat": null,
@@ -357,7 +363,8 @@
       "aliases": [
         "Museo de la Catedral"
       ],
-      "address": null,
+      "address": "Calle Isabel la Católica 103, Ciudad Colonial",
+      "address_source": "Red Nacional de Museos, ficha de evento (samples/museosrd_custodia.txt), consultado el 3 dic 2026",
       "zone": "Ciudad Colonial",
       "city": "Santo Domingo",
       "lat": null,
@@ -761,7 +768,8 @@
         "Jardín Botánico Nacional",
         "Jardín Botánico"
       ],
-      "address": null,
+      "address": "Av. República de Colombia esq. Av. Los Próceres, Los Altos de Galá",
+      "address_source": "Sitio oficial del Jardín Botánico (jbn.gob.do), consultado el 3 dic 2026",
       "zone": "",
       "city": "Santo Domingo",
       "lat": null,
@@ -779,7 +787,8 @@
         "UNPHU",
         "Auditorio Horacio Álvarez Saviñón"
       ],
-      "address": null,
+      "address": "Av. John F. Kennedy Km 7½",
+      "address_source": "Sitio oficial de la UNPHU (unphu.edu.do), consultado el 3 dic 2026",
       "zone": "",
       "city": "Santo Domingo",
       "lat": 18.486,
@@ -1006,7 +1015,8 @@
       "aliases": [
         "Alianza Francesa"
       ],
-      "address": null,
+      "address": "Calle Horacio Vicioso 103, Centro de los Héroes",
+      "address_source": "Sitio oficial (afsd.net) y Diario Libre, 4 oct 2024 («Centro de los Héroes, c/ Horacio Vicioso #103 (La Feria)»), consultado el 3 dic 2026",
       "zone": "",
       "city": "Santo Domingo",
       "lat": null,

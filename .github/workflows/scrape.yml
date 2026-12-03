@@ -32,7 +32,8 @@ jobs:
       - run: python -m agenda run
         env:
           AGENDA_CONTACT: ${{ vars.AGENDA_CONTACT }}
-          # Extracción con IA (Acento Cultural). Sin el secreto ANTHROPIC_API_KEY esa fuente no publica nada.
+          # Extracción de respaldo con IA (agenda/llm.py): solo cuando el CCE o el Teatro Nacional cambian su HTML y los
+          # selectores fallan, y para los anuncios sueltos de Jazz en Dominicana. Todo lo que sale así queda para revisión.
           AGENDA_LLM: "1"
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
       - name: Publicar events.json, venues.json, la lista de index.html y sitemap.xml

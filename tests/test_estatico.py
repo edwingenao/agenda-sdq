@@ -106,8 +106,9 @@ def test_export_escribe_lista_y_sitemap_junto_a_events_json(tmp_path):
                           start_time="19:00", venue="Sala", is_free=True), "2026-12-03T10:00:00")
     export_json(db, tmp_path / "events.json", HOY, venues=None)
     html = (tmp_path / "index.html").read_text(encoding="utf-8")
-    assert "<h3>Recital</h3>" in html and "7:00 PM" in html and "Gratis" in html
-    assert (tmp_path / "sitemap.xml").exists()
+    assert '<h3><a href="/evento/recital-2026-12-05/">Recital</a></h3>' in html and "7:00 PM" in html and "Gratis" in html
+    assert (tmp_path / "evento" / "recital-2026-12-05" / "index.html").exists()  # Fase 2: página propia
+    assert "https://agendasdq.com/evento/recital-2026-12-05/" in (tmp_path / "sitemap.xml").read_text(encoding="utf-8")
     assert (tmp_path / "CNAME").read_text(encoding="utf-8") == "agendasdq.com\n"  # la exportación no toca el dominio
 
 
@@ -116,7 +117,7 @@ def test_index_publicado_tiene_marcadores_y_cabecera():
     head = html.split("</head>", 1)[0]
     assert html.count("<!--lista-->") == 1 and html.count("<!--/lista-->") == 1
     assert "<title>Agenda cultural de Santo Domingo: qué hacer hoy y eventos gratis · Agenda SDQ</title>" in head
-    assert 'href="favicon.svg"' in head and 'href="apple-touch-icon.png"' in head
+    assert 'href="/favicon.svg"' in head and 'href="/apple-touch-icon.png"' in head  # absolutas: las páginas de la Fase 2 están en subcarpetas
     ld = json.loads(re.search(r'<script type="application/ld\+json">(.*?)</script>', head, re.S).group(1))
     tipos = {n["@type"] for n in ld["@graph"]}
     assert tipos == {"WebSite", "Organization"}

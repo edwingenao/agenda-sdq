@@ -5,8 +5,8 @@ Aquí se escribe dentro de index.html, entre <!--lista--> y <!--/lista-->, la li
 7 días, agrupada por día y con las mismas reglas que el sitio (hora y precio por confirmar, «Hasta» en los rangos).
 El JavaScript reemplaza el contenido de #app al cargar, así que en el navegador no cambia nada.
 
-También se regenera docs/sitemap.xml. Por ahora tiene una sola URL; `escribir_sitemap` recibe más cuando la Fase 2
-agregue páginas.
+También se regenera docs/sitemap.xml, con la portada y las páginas de la Fase 2 (agenda/paginas.py). Si el evento
+tiene página propia (`url`), su título enlaza a ella.
 """
 
 from __future__ import annotations
@@ -96,7 +96,8 @@ def _articulo(dia: date, ev: dict, cierre: str | None) -> str:
         cuando += f" · Hasta el {c.day} de {MESES[c.month - 1]}"
     partes = [
         "<article>",
-        f"<h3>{_e(ev.get('title'))}</h3>",
+        (f'<h3><a href="{_e(ev["url"])}">{_e(ev.get("title"))}</a></h3>' if ev.get("url")
+         else f"<h3>{_e(ev.get('title'))}</h3>"),
         f"<p>{_e(cuando)}</p>",
         f"<p>{_e(lugar)}</p>",
         f"<p>{_e(texto_precio(ev))}</p>",
@@ -105,6 +106,21 @@ def _articulo(dia: date, ev: dict, cierre: str | None) -> str:
         partes.append(f'<p><a href="{_e(ev["srcUrl"])}" rel="noopener">Ver fuente original</a></p>')
     partes.append("</article>")
     return "".join(partes)
+
+
+def bloque_dias(occ: list[tuple[date, dict, str | None]]) -> list[str]:
+    """Las ocurrencias agrupadas por día: una <section> con su <h2> por día."""
+    trozos, dia_actual = [], None
+    for dia, ev, cierre in occ:
+        if dia != dia_actual:
+            if dia_actual is not None:
+                trozos.append("</section>")
+            trozos.append(f"<section><h2>{_e(nombre_dia(dia))}</h2>")
+            dia_actual = dia
+        trozos.append(_articulo(dia, ev, cierre))
+    if dia_actual is not None:
+        trozos.append("</section>")
+    return trozos
 
 
 def html_lista(eventos: list[dict], hoy: date) -> str:
@@ -119,16 +135,7 @@ def html_lista(eventos: list[dict], hoy: date) -> str:
     if not occ:
         trozos.append("<p>No encontramos eventos para los próximos 7 días. Vuelve mañana: la agenda se actualiza "
                       "cada día.</p>")
-    dia_actual = None
-    for dia, ev, cierre in occ:
-        if dia != dia_actual:
-            if dia_actual is not None:
-                trozos.append("</section>")
-            trozos.append(f"<section><h2>{_e(nombre_dia(dia))}</h2>")
-            dia_actual = dia
-        trozos.append(_articulo(dia, ev, cierre))
-    if dia_actual is not None:
-        trozos.append("</section>")
+    trozos += bloque_dias(occ)
     trozos.append(f"<p>Actualizado el {hoy.day} de {MESES[hoy.month - 1]} de {hoy.year}. Los datos vienen de cada "
                   "fuente: confirma fecha, hora y precio en la fuente original antes de ir.</p>")
     trozos.append("</div>")
@@ -158,10 +165,10 @@ def escribir_sitemap(path: Path, hoy: date, urls: list[str] | None = None) -> No
                     encoding="utf-8")
 
 
-def publicar(docs: Path, eventos: list[dict], hoy: date, log=None) -> None:
+def publicar(docs: Path, eventos: list[dict], hoy: date, log=None, urls: list[str] | None = None) -> None:
     """Escribe la lista en docs/index.html y regenera docs/sitemap.xml. Sin index.html (pruebas), no hace nada."""
     index = docs / "index.html"
     if not index.exists():
         return
     escribir_lista(index, eventos, hoy, log)
-    escribir_sitemap(docs / "sitemap.xml", hoy)
+    escribir_sitemap(docs / "sitemap.xml", hoy, urls)

@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-02T08:11:00+00:00",
-  "count": 24,
+  "generated_at": "2026-12-03T12:49:29+00:00",
+  "count": 25,
   "venues": [
     {
       "id": "auditorio-casa-san-pablo",
@@ -37,6 +37,15 @@
       "lat": null,
       "lng": null,
       "precision": null
+    },
+    {
+      "id": "cinemateca-dominicana",
+      "name": "Cinemateca Dominicana",
+      "address": null,
+      "zone": "Plaza de la Cultura",
+      "lat": 18.47056,
+      "lng": -69.91083,
+      "precision": "sector"
     },
     {
       "id": "dominican-fiesta",

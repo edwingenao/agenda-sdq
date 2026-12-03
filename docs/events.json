@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-02T08:11:00+00:00",
-  "today": "2026-12-02",
-  "count": 89,
+  "generated_at": "2026-12-03T12:49:29+00:00",
+  "today": "2026-12-03",
+  "count": 90,
   "events": [
     {
       "id": "a5ea091833762784",
@@ -119,86 +119,6 @@
         }
       ],
       "venueId": "centro-cultural-de-espana"
-    },
-    {
-      "id": "d46a20ca955ebc99",
-      "source": "ticketmax",
-      "date": "2026-12-02",
-      "end": null,
-      "sessions": null,
-      "title": "Vino & Tinta 03.12.26 | 6:00 PM - 8:00 PM",
-      "venue": "Centro Cultural Casa Libros",
-      "zone": "",
-      "cat": "Arte",
-      "price": 300,
-      "price_max": null,
-      "time": "18:00",
-      "kids": true,
-      "tags": [],
-      "description": "🍷 Hay palabras que iluminan lugares donde la luz no llega. Descubre junto a Eduardo Gautreau de Windt, médico, poeta y escritor, el poder de la literatura para comprender el amor, la memoria y la esencia humana. Una noche para sentir, reflexionar y conectar. 📅 Miércoles 2 de dic…",
-      "ticketUrl": "https://ticketmax.org/evento/900877/",
-      "srcName": "Ticketmax",
-      "srcUrl": "https://ticketmax.org/evento/900877/",
-      "sources": [
-        {
-          "srcName": "Ticketmax",
-          "srcUrl": "https://ticketmax.org/evento/900877/"
-        }
-      ]
-    },
-    {
-      "id": "383c0f4cfdb819fa",
-      "source": "museosrd",
-      "date": "2026-12-02",
-      "end": null,
-      "sessions": null,
-      "title": "Flauta y Arpa: un viaje sonoro entre épocas",
-      "venue": "Museo de la Catedral de Santo Domingo",
-      "zone": "Ciudad Colonial",
-      "cat": "Música",
-      "price": 1500,
-      "price_max": 1500,
-      "time": "20:00",
-      "kids": false,
-      "tags": [],
-      "description": "El Museo de la Catedral de Santo Domingo presenta el concierto",
-      "ticketUrl": "",
-      "srcName": "Red Nacional de Museos",
-      "srcUrl": "https://museosrd.gob.do/evento/flauta-y-arpa-un-viaje-sonoro-entre-epocas/",
-      "sources": [
-        {
-          "srcName": "Red Nacional de Museos",
-          "srcUrl": "https://museosrd.gob.do/evento/flauta-y-arpa-un-viaje-sonoro-entre-epocas/"
-        }
-      ],
-      "venueId": "museo-de-la-catedral"
-    },
-    {
-      "id": "0addca6c0292ae72",
-      "source": "tix",
-      "date": "2026-12-02",
-      "end": null,
-      "sessions": null,
-      "title": "Pavel Núñez: Tú en mi vida Sessions",
-      "venue": "Casa de Teatro",
-      "zone": "Ciudad Colonial",
-      "cat": "Música",
-      "price": null,
-      "price_max": null,
-      "time": "21:00",
-      "kids": false,
-      "tags": [],
-      "description": "Luego de su paso por Estados Unidos con su “Tu en vida Tour “, Pavel y el Corredor de la 27 regresan a RD con “Tu en mi vida SESSIONS” para una hermosa residencia melódica en Casa De teatro, los primeros 4 miércoles de diciembre. Hasta entonces la canción queda pausa, suspendida…",
-      "ticketUrl": "https://tix.do/event/Pavel-19",
-      "srcName": "TIX",
-      "srcUrl": "https://tix.do/event/Pavel-19",
-      "sources": [
-        {
-          "srcName": "TIX",
-          "srcUrl": "https://tix.do/event/Pavel-19"
-        }
-      ],
-      "venueId": "casa-de-teatro"
     },
     {
       "id": "27d4a63163bfceba",
@@ -561,13 +481,70 @@
       ]
     },
     {
+      "id": "ba4f39a7c6f2e1a1",
+      "source": "cce",
+      "date": "2026-12-05",
+      "end": null,
+      "sessions": null,
+      "title": "Cuentacuentos",
+      "venue": "Centro Cultural de España",
+      "zone": "Ciudad Colonial",
+      "cat": "Cultura",
+      "price": 0,
+      "price_max": null,
+      "time": "16:00",
+      "kids": false,
+      "tags": [],
+      "description": "Imparte Estefany VásquezEntrada libre hasta completar aforoPrograma Construcción y Ciudadanía",
+      "ticketUrl": "",
+      "srcName": "Centro Cultural de España",
+      "srcUrl": "https://ccesd.aecid.es/w/cuentacuentos",
+      "sources": [
+        {
+          "srcName": "Centro Cultural de España",
+          "srcUrl": "https://ccesd.aecid.es/w/cuentacuentos"
+        }
+      ],
+      "venueId": "centro-cultural-de-espana"
+    },
+    {
+      "id": "049aba1f436200ef",
+      "source": "cce",
+      "date": "2026-12-05",
+      "end": null,
+      "sessions": null,
+      "title": "Miradas desde España",
+      "venue": "En la Cinemateca Dominicana.",
+      "zone": "Ciudad Colonial",
+      "cat": "Cultura",
+      "price": 0,
+      "price_max": null,
+      "time": "16:00",
+      "kids": false,
+      "tags": [],
+      "description": "Entrada libre hasta completar aforoPrograma Promoción y Difusión Cultural en el ExteriorLa Asociación Dominicana de Prensa y Crítica Cinematográfica (ADOPRESCI) propone el ciclo “Miradas de España” como una ventana sostenida al cine español, integrando obras contemporáneas y un c",
+      "ticketUrl": "",
+      "srcName": "Centro Cultural de España",
+      "srcUrl": "https://ccesd.aecid.es/w/miradas-desde-espa%C3%B1a%C2%A0-2",
+      "sources": [
+        {
+          "srcName": "Centro Cultural de España",
+          "srcUrl": "https://ccesd.aecid.es/w/miradas-desde-espa%C3%B1a%C2%A0-2"
+        }
+      ],
+      "venueId": "cinemateca-dominicana",
+      "lat": 18.47056,
+      "lng": -69.91083,
+      "geoPrecision": "sector"
+    },
+    {
       "id": "6c575200b88a8e15",
       "source": "jazz_en_dominicana",
       "date": "2026-12-05",
       "end": null,
       "sessions": null,
-      "title": "Haina de Jazz 2026 - 12ª Versión",
-      "venue": "Centro Educativo profesor Manuel Feliz Peña, Bajos de Haina",
+      "title": "Haina de Jazz 2026 - 12ª Edición",
+      "venue": "Centro Educativo profesor Manuel Feliz Peña, Municipio Bajos de Haina",
       "zone": "",
       "cat": "Música",
       "price": null,
@@ -1388,6 +1365,32 @@
       "venueId": "velvet-room"
     },
     {
+      "id": "18b32beaac34b3b3",
+      "source": "ticketmax",
+      "date": "2026-12-16",
+      "end": null,
+      "sessions": null,
+      "title": "TRASLADO A ALEX ZURDO",
+      "venue": "Mcdonalds Nuñez de Caceres",
+      "zone": "",
+      "cat": "Cultura",
+      "price": 2150,
+      "price_max": null,
+      "time": "17:00",
+      "kids": false,
+      "tags": [],
+      "description": "Experiencia Incluye: * Traslado Ida y Vuelta * Hidratación * Refrigerio * Asistencia de nuestros #4RutasStaff * Botiquín de Primeros Auxilios. * Seguro de Viaje. * Seguridad abordo",
+      "ticketUrl": "https://ticketmax.org/evento/900889/",
+      "srcName": "Ticketmax",
+      "srcUrl": "https://ticketmax.org/evento/900889/",
+      "sources": [
+        {
+          "srcName": "Ticketmax",
+          "srcUrl": "https://ticketmax.org/evento/900889/"
+        }
+      ]
+    },
+    {
       "id": "571b3769eab9a2d3",
       "source": "tix",
       "date": "2026-12-16",
@@ -1549,6 +1552,32 @@
         {
           "srcName": "Ticketmax",
           "srcUrl": "https://ticketmax.org/evento/900860/"
+        }
+      ]
+    },
+    {
+      "id": "456d85060c231ac6",
+      "source": "ticketmax",
+      "date": "2026-12-18",
+      "end": null,
+      "sessions": null,
+      "title": "El Último del Año. 🎄🎄🎄",
+      "venue": "Scissors Bar & Lounge",
+      "zone": "",
+      "cat": "Arte",
+      "price": 750,
+      "price_max": null,
+      "time": "19:30",
+      "kids": false,
+      "tags": [],
+      "description": "Espectáculo de Humor picante y de doble sentido con el comediante Alexander Corleone que cuenta con Rutinas de Stand-Up Comedy, Parodias, Cuentos e Invitados Especiales en Scissors Bar and Lounge. Un compendio de sus principales shows de humor donde el público será el gran prota…",
+      "ticketUrl": "https://ticketmax.org/evento/900849/",
+      "srcName": "Ticketmax",
+      "srcUrl": "https://ticketmax.org/evento/900849/",
+      "sources": [
+        {
+          "srcName": "Ticketmax",
+          "srcUrl": "https://ticketmax.org/evento/900849/"
         }
       ]
     },

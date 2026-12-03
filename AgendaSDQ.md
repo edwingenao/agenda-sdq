@@ -48,14 +48,30 @@ Si un documento y el código no coinciden, manda el código; actualiza el docume
    seguidas; alerta (rojo y correo) a la 3.ª y luego una vez por semana mientras siga caído. La racha vive en la tabla
    `source_failures` de `data/agenda.db` y se borra cuando la fuente vuelve. Un error de otro tipo (la página cambió, un bug)
    alerta enseguida. Antes del 3 dic 2026 el Teatro Nacional ponía en rojo casi cada corrida por fallas de DNS desde GitHub.
-4. **Sitio** (`docs/index.html`): una sola página sin dependencias que carga `events.json`. Al compartir el enlace sale una vista
+4. **Sitio** (`docs/index.html`, con su CSS en `docs/app.css` y su JavaScript en `docs/app.js`, compartidos por todas las páginas):
+   una sola página sin dependencias que carga `/events.json`. Al compartir el enlace sale una vista
    previa (etiquetas Open Graph y `docs/og.png`, 1200×630). Pantallas Bienvenida, Hoy,
    Calendario, Guardados y detalle. Desde 1180 px de ancho usa el diseño de escritorio (barra superior, filtros
    a la izquierda, mes en cuadrícula y panel de agenda o detalle a la derecha); abajo de eso, el de celular.
    **Para buscadores (Fase 1 de SEO, dic 2026):** al exportar, `agenda/estatico.py` escribe dentro de `index.html`, entre
    `<!--lista-->` y `<!--/lista-->`, la lista de eventos de hoy y los próximos 7 días (HTML simple, mismas reglas de hora y precio),
    y regenera `docs/sitemap.xml`. El JavaScript la reemplaza al cargar. Si faltan los marcadores, avisa en el log y no toca el archivo.
-   Archivos fijos en `docs/`: `robots.txt`, `404.html`, `favicon.svg`, `apple-touch-icon.png` y `CNAME` (nunca se borra).
+   **Páginas propias (Fase 2 de SEO, 3 dic 2026):** al exportar, `agenda/paginas.py` escribe en `docs/` una página por evento
+   (`/evento/<titulo>-<aaaa-mm-dd>/`, decisión de Edwin del 3 dic: título + fecha de la primera función), una por serie curada que se
+   repite (`/serie/<titulo>/`, por ejemplo Domingos de Bonyé, en vez de una por domingo), `/hoy/`, `/fin-de-semana/`, `/gratis/`, una por
+   chip (`/musica/`, `/teatro-y-danza/`, `/arte/`, `/gastronomia/`, `/cultura/`), una por lugar de `venues.json` (`/lugares/<id>/`) y
+   `/acerca/`. Cada evento de `events.json` trae su `url`. **Las URLs no cambian:** `docs/paginas.json` guarda el slug de cada página con
+   las claves de todas las fuentes del evento, así que si la fuente corrige el título o el evento se une con otra fuente, sigue en la misma
+   URL (no se edita a mano). Cada página de evento lleva datos estructurados `Event` (uno por función; `startDate` solo con fecha si no hay
+   hora; `offers` solo con precio conocido; `isAccessibleForFree` solo si la fuente dice gratis; `geo` solo con precisión `edificio`) y su
+   imagen por categoría (`docs/og/<chip>.png`, 1200×630). Un evento que ya pasó conserva su página con «Este evento ya pasó», `noindex`
+   y fuera del sitemap (uno que la fuente quitó antes de su fecha dice que ya no aparece en la agenda); se borra un año después. Un
+   lugar sin eventos próximos queda `noindex`. En las páginas de lista y de evento vigente la app toma el control en ese estado
+   (`data-ruta` en `#app`); las tarjetas son enlaces `<a href>`, el detalle abierto cambia la dirección (`history.pushState`, Atrás
+   lo cierra) y «Compartir por WhatsApp» manda la URL del evento, que trae su propia vista previa. El sitemap lleva todas las páginas indexables.
+   **Freno:** si una corrida trae menos de la mitad de los eventos ya publicados (con 20 o más publicados), no publica nada y la corrida
+   termina en rojo (correo de GitHub). Si la baja es real, correr el workflow a mano marcando «forzar» (`AGENDA_FORZAR_PUBLICACION=1`).
+   Archivos fijos en `docs/`: `robots.txt`, `404.html`, `favicon.svg`, `apple-touch-icon.png`, `og/` y `CNAME` (nunca se borra).
    Search Console (propiedad de dominio, verificada por DNS) tiene enviado `https://agendasdq.com/sitemap.xml`; Bing Webmaster Tools
    se importó desde Search Console el 3 dic 2026. Cuando una corrida publica cambios, el workflow avisa por **IndexNow**
    (`python -m agenda.indexnow`, Bing y otros) con las URLs del sitemap; la clave es pública por diseño y vive en `docs/<clave>.txt`.
@@ -172,13 +188,8 @@ completas, y gana el alias más largo. La corrida lista en el log los lugares qu
   Av. Lope de Vega 29, C. 19 de Marzo 113) y si «Hard Rock Cafe Blue Mall» y «Hard Rock Cafe Santo Domingo» son el mismo local.
 - Funglode (funglode.org/agenda/): fuente pedida el 27 nov 2026, **sin adaptador todavía**. Desde la nube no se puede leer (no está permitida) y falta verificar a mano robots.txt y el formato (desde la PC, con Code). La agenda mezcla cultura (Festival de Cine Global, colectivas) con conferencias académicas y foros; decidir con Edwin si entran solo los culturales. Cada tarjeta trae fecha, categoría, título y una línea; hora, lugar y precio estarían en la página de cada evento. Mientras tanto, el XIX Festival de Cine Global Santo Domingo (28 ene al 3 feb 2027) está como serie curada.
 
-- **SEO Fase 2 (propuesta, espera el visto bueno de Edwin):** una vez indexadas, las URLs no conviene cambiarlas, así que se acuerdan antes.
-  URLs: `/hoy/`, `/fin-de-semana/`, `/gratis/`, una por chip (`/musica/`, `/teatro-y-danza/`, `/arte/`, `/gastronomia/`, `/cultura/`),
-  `/lugares/<lugar>/`, `/evento/<titulo>-<aaaa-mm-dd>/` y `/acerca/`. Slug estable por `id` aunque la fuente cambie el título; una página por
-  evento ya unido, con todas sus funciones. Datos estructurados `Event` por página (`startDate` solo fecha si no hay hora; `offers` solo con
-  precio conocido; `isAccessibleForFree` solo si la fuente dice gratis; imagen propia por categoría). Tarjetas como `<a href>` con
-  `history.pushState`. Eventos pasados: «Este evento ya pasó», `noindex` y fuera del sitemap. WhatsApp comparte la URL del evento.
-  Freno en el workflow: si una corrida trae muchos menos eventos que la anterior, no publica y avisa.
+- SEO Fase 2 (hecha, ver "Cómo funciona" punto 4): después de publicarla, pedir indexación en Search Console de `/hoy/`, `/gratis/` y un par
+  de eventos, y revisar en unas semanas el informe de «Eventos» (datos estructurados) por si Google marca campos que faltan.
 
 ## Fuentes revisadas que no se integran todavía
 

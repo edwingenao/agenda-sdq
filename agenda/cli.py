@@ -11,7 +11,7 @@ from urllib.parse import urlparse
 
 from agenda.dates import today_sdq
 from agenda.db import DB
-from agenda.export import export_json
+from agenda.export import FrenoPublicacion, export_json
 from agenda.htmlutil import parse, text_lines
 import httpx
 
@@ -102,7 +102,12 @@ def cmd_run(args) -> int:
     finally:
         fetcher.close()
     print()
-    n = export_json(db, args.out, today, log=print)
+    try:
+        n = export_json(db, args.out, today, log=print)
+    except FrenoPublicacion as exc:
+        print(f"ALERTA: {exc}")
+        problems.append(("publicacion", str(exc)))
+        n = 0
     review = db.review_queue(today)
     # Fuentes sin ningún evento próximo en la base: puede ser normal (SIC, Casa de Teatro) o una fuente muerta.
     have = {ev.get("source") for ev in db.upcoming(today)}
@@ -144,7 +149,11 @@ def cmd_inspect(args) -> int:
 
 
 def cmd_export(args) -> int:
-    n = export_json(DB(args.db), args.out, _today(args), log=print)
+    try:
+        n = export_json(DB(args.db), args.out, _today(args), log=print)
+    except FrenoPublicacion as exc:
+        print(f"ALERTA: {exc}")
+        return 1
     print(f"Exportados {n} eventos a {args.out}")
     return 0
 

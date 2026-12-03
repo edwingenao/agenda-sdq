@@ -38,7 +38,7 @@ def test_etiquetas_basicas_presentes():
 
 def test_etiquetas_og_antes_del_css():
     # Algunos rastreadores solo leen el principio de la página.
-    assert HEAD.index('property="og:image"') < HEAD.index("<style")
+    assert HEAD.index('property="og:image"') < HEAD.index('href="/app.css"')  # el CSS está en docs/app.css desde la Fase 2
 
 
 def test_imagen_liviana_y_del_tamano_declarado():

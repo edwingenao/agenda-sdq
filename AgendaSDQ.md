@@ -156,7 +156,7 @@ completas, y gana el alias más largo. La corrida lista en el log los lugares qu
 - Fuentes de Gastronomía que publiquen con regularidad.
 - Reconfirmar las series curadas antes de que venzan (60 días sin confirmar las marca para revisión) y activar las de temporada cuando anuncien fechas.
 - La hora de los eventos del Teatro Nacional: su página no la publica, pero su API sí trae fecha y hora (ver la nota de abajo). Falta que el adaptador `teatro_nacional` la use.
-- Opcional: ubicar los lugares sin coordenadas con `python -m agenda.geocode` (ya no hace falta para el mapa; ver "Lugares y mapa"). Mejor aprovechado: completar `address` en `venues.json` (hoy 8 de 64 la tienen), porque con dirección el enlace de Google Maps cae en el sitio exacto.
+- Opcional: ubicar los lugares sin coordenadas con `python -m agenda.geocode` (ya no hace falta para el mapa; ver "Lugares y mapa"). Mejor aprovechado: completar `address` en `venues.json` (17 de 64 la tienen desde el 3 dic 2026; cada una nueva cita su fuente en `address_source`), porque con dirección el enlace de Google Maps cae en el sitio exacto. Faltan, entre otros, Teatro Las Máscaras (su sitio no la publica), Centro Cultural Banreservas, Cinemateca y los bares y lounges de TIX.
 - Confirmar el nombre y la dirección de los lugares que TIX publica solo con dirección (Calle Max Henríquez Ureña 33 local 3,
   Av. Lope de Vega 29, C. 19 de Marzo 113) y si «Hard Rock Cafe Blue Mall» y «Hard Rock Cafe Santo Domingo» son el mismo local.
 - Revisar `VENUE_ALIASES` en `agenda/dedupe.py`: mapea «palacio de bellas artes» a «teatro nacional», pero son edificios distintos

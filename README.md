@@ -45,6 +45,7 @@ pytest                                   # pruebas offline (incluye páginas rea
 | `ticketmax` | ticketmax.org (ticketmax.com.do redirige) | Tarjetas de la portada (`data-city`, `data-venue`, `data-cats`) y JSON-LD `Event` de cada /evento/<id>/ | **Verificado con páginas reales** (7 oct): 68 eventos vigentes, 56 en Santo Domingo. Hora de `startDate` (con zona), precio de `offers` en DOP. Fuera congresos, tours, deportes y TV. Hasta 80 páginas por corrida, primero las nuevas |
 | `tix` | tix.do (API Strapi `api.tix.do/api/events`, la que usa su propio sitio) | Una llamada por página (180 eventos activos en 2 páginas), pidiendo solo los campos necesarios | **Verificado con la API real** (7 oct): hora real de cada función, sala y si es gratis; **sin precio ni ciudad**. Solo salas reconocidas de Santo Domingo; la corrida lista las desconocidas para agregarlas a `SDQ_PLACES`. Sin `fields`, la API expone el correo de los organizadores: aquí ni se pide |
 | `museosrd` | museosrd.gob.do (Red Nacional de Museos, WordPress con tema My Listing) | Sitemap `job_listing-sitemap.xml` (solo `/evento/`, editados en los últimos 120 días) y una página por evento. robots.txt solo bloquea `/wp-content/plugins/` | **Verificado con una corrida real** (24 nov 2026, desde la PC: 3 eventos próximos con título, hora, lugar y precio correctos). Se lee el texto visible (`Fecha:`, `Hora:`, `Lugar:`, `Dirección:`, `Entrada:`); el título sale de `<title>`, no del `<h1>` (es el encabezado del sitio). Las muestras de `samples/` son el texto de 2 páginas reales, no el HTML. Sin `Entrada` el precio queda por confirmar. Descarta museos de otras ciudades; ciudad desconocida va a revisión. No se leyeron sus términos de uso |
+| `revista_mercado` | revistamercado.do, categoría «Experiencias» | API de WordPress (posts de los últimos 21 días, filtrados por título) y el `articleBody` del JSON-LD de cada nota, leído con IA (`llm.extract_events`, salida con esquema JSON) | **API y notas reales verificadas** (3 dic); la lectura con IA se probó con respuestas simuladas. Notas sueltas, no semanales. Todo sale `needs_review`; hora, precio y gratis se comprueban en el bloque de cada evento; solo Santo Domingo. Necesita el secreto `ANTHROPIC_API_KEY`. Las muestras de `samples/` van recortadas a los datos |
 | `jazz_en_dominicana` | jazzendominicana.com | Feed Atom de Blogger; parsea la entrada semanal "Jazz en Vivo en RD" (bloques "Jueves 8: … (Ciudad):"), solo Santo Domingo; anuncios sueltos vía IA (opcional) | **Feed verificado con el navegador**; los datos del bloque semanal vienen de texto libre: revisar lugares nuevos (`needs_review`) |
 
 "Verificado" significa que leí las páginas con una herramienta de lectura web que devuelve el contenido
@@ -88,8 +89,8 @@ pip install anthropic
 export AGENDA_LLM=1 ANTHROPIC_API_KEY=...   # modelo: AGENDA_LLM_MODEL (por defecto claude-haiku-4-5)
 ```
 
-Esos eventos quedan marcados `needs_review`. Sin esas variables, nada se envía a ningún servicio. Hoy lo usan el CCE y el
-Teatro Nacional cuando sus selectores fallan, y Jazz en Dominicana para los anuncios sueltos.
+Esos eventos quedan marcados `needs_review`. Sin esas variables, nada se envía a ningún servicio. Hoy lo usan Revista Mercado
+(como lectura principal) y, de respaldo, el CCE y el Teatro Nacional cuando sus selectores fallan, y Jazz en Dominicana para los anuncios sueltos.
 
 Fuente retirada: `acento_cultural` (agenda semanal de acento.com.do leída con IA) se quitó el 3 de diciembre de 2026 porque
 la agenda dejó de publicarse (la última nota, la 61, es del 17 de septiembre). Ver `AgendaSDQ.md`.

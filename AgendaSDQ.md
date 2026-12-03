@@ -36,9 +36,9 @@ Si un documento y el código no coinciden, manda el código; actualiza el docume
    Al exportar, cada evento cuyo lugar está en `agenda/venues.json` gana `venueId` y, si el lugar tiene coordenadas,
    `lat`, `lng` y `geoPrecision`; además se escribe `docs/venues.json` con los lugares de esos eventos (ver "Lugares y mapa").
 3. **Workflow** (`.github/workflows/scrape.yml`): corre a diario a las 6:17 a. m. de Santo Domingo y publica
-   `events.json` y `venues.json`. Necesita la variable de repositorio `AGENDA_CONTACT` (ya definida). El secreto `ANTHROPIC_API_KEY` (ya definido) solo se usa
-   para la extracción de respaldo con IA (`agenda/llm.py`): páginas del CCE o del Teatro Nacional que los selectores no logran leer
-   y anuncios sueltos de Jazz en Dominicana, todo marcado para revisión. Ya no lo usa ninguna fuente como lectura principal.
+   `events.json` y `venues.json`. Necesita la variable de repositorio `AGENDA_CONTACT` (ya definida). El secreto `ANTHROPIC_API_KEY` (ya definido) se usa
+   para leer las notas de Revista Mercado y para la extracción de respaldo con IA (`agenda/llm.py`): páginas del CCE o del Teatro Nacional que los selectores no logran leer
+   y anuncios sueltos de Jazz en Dominicana, todo marcado para revisión.
    Si una fuente falla (error o bloqueo), `python -m agenda run` escribe `data/alerta.txt`, el workflow publica igual lo que sí se
    leyó y luego termina en rojo con la lista en su resumen: GitHub avisa por correo. Una fuente sin eventos próximos en la base
    solo sale como aviso en el log (puede ser normal: SIC, Casa de Teatro); esos avisos se copian al resumen solo cuando hay
@@ -76,6 +76,7 @@ Si un documento y el código no coinciden, manda el código; actualiza el docume
 | `ticketmax` | Ticketmax (ticketera, ticketmax.org) | Nueva. Lee la portada (solo Santo Domingo) y el JSON-LD de cada evento: hora y precio exactos. Detrás de los sitios de las salas en `SOURCE_PRIORITY` |
 | `tix` | TIX (ticketera tix.do, su API pública) | Nueva. Hora real de cada función; sin precio (solo "gratis") ni ciudad: publica solo salas reconocidas de Santo Domingo y la corrida lista las demás. Pendiente: escribirle a info@tix.do (Edwin) |
 | `museosrd` | Red Nacional de Museos (museosrd.gob.do) | Nueva, verificada con una corrida real el 24 nov 2026 (3 eventos próximos bien leídos): lee el texto de cada `/evento/<slug>/` (Fecha, Hora, Lugar, Dirección, Entrada) desde el sitemap. Sin `Entrada`, precio por confirmar. Solo Santo Domingo. El título sale de `<title>` (el `<h1>` es el encabezado del sitio). Las muestras de `samples/museosrd_*.txt` son texto, no HTML |
+| `revista_mercado` | Revista Mercado (revistamercado.do, categoría «Experiencias»), notas de prensa leídas con IA | Nueva (3 dic 2026). Publica **notas sueltas**, no una agenda semanal: 6 útiles entre el 28 oct y el 20 nov. Necesita el secreto `ANTHROPIC_API_KEY`; sin él no publica nada. Todo sale para revisión; hora, precio y gratis se contrastan con el bloque de cada evento. Va detrás de toda fuente directa en `SOURCE_PRIORITY`. **Si pasa 60 días sin notas útiles, se revisa si sigue valiendo la pena**, como pasó con Acento |
 | — | Artsy, muestras de Santo Domingo (artsy.net/shows/santo-domingo-dominican-republic) | Sin adaptador: solo lista 2 galerías (Lyle O. Reitzel y ASR Galería), unas 3 muestras al mes. Se cargan a mano como series con `range` (ASR Galería: Interconexión y ARQUIONIRIAS). Volver a mirar cuando abra una muestra |
 | `recurring` | Series curadas a mano (`agenda/series_recurrentes.json`) | Activa: Domingos de Bonyé, 809 Mercado, EUROCINE 2026, Gerard Ellis en Lyle O. Reitzel (inauguración y muestra), 10 eventos de la guía de letstalkart.rd (7 al 15 oct), 2 muestras de ASR Galería y el Circuito de Galerías (15 oct, @agadominicana). Para agregar o reconfirmar una serie se edita ese archivo (instrucciones dentro). Admite semanal, n-ésimo día del mes, fechas sueltas y rangos (`range`, con "Hasta") |
 

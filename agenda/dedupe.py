@@ -41,6 +41,7 @@ SOURCE_PRIORITY = [
     "museosrd",  # museos estatales: dato oficial, pero el sitio de cada museo o sala manda
     "jazz_en_dominicana",
     "tix",  # ticketera: buena hora, sin precio ni ciudad; manda la sala
+    "revista_mercado",  # notas de prensa leídas con IA: detrás de toda fuente directa
     "recurring",  # listados curados a mano: si una fuente publica el mismo evento, gana esa
 ]
 

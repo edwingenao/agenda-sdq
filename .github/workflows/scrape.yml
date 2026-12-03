@@ -32,7 +32,8 @@ jobs:
       - run: python -m agenda run
         env:
           AGENDA_CONTACT: ${{ vars.AGENDA_CONTACT }}
-          # Extracción de respaldo con IA (agenda/llm.py): solo cuando el CCE o el Teatro Nacional cambian su HTML y los
+          # Lectura con IA (agenda/llm.py) de las notas de Revista Mercado (sin el secreto, esa fuente no publica nada) y
+          # extracción de respaldo: solo cuando el CCE o el Teatro Nacional cambian su HTML y los
           # selectores fallan, y para los anuncios sueltos de Jazz en Dominicana. Todo lo que sale así queda para revisión.
           AGENDA_LLM: "1"
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}

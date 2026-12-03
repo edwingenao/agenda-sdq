@@ -68,7 +68,7 @@ Si un documento y el código no coinciden, manda el código; actualiza el docume
 | `casa_de_teatro` | Casa de Teatro (API JSON) | Activa, pero su API suele venir vacía |
 | `sic` | Ministerio de Cultura, SIC-RD (API pública) | Activa. Todo gratis; a veces pasa semanas sin eventos futuros |
 | `centro_leon` | Centro León | Activa, pero casi todo es en Santiago: aporta solo lo de la extensión en Calle Las Damas |
-| `zona_colonial` | zonacolonial.do | **En pausa**: responde 403 a los servidores de GitHub. Desde una PC funciona |
+| `zona_colonial` | zonacolonial.do | **En pausa**: responde 403 a los servidores de GitHub (y al proxy de la nube de Claude). Desde un navegador funciona. Lector arreglado el 3 dic 2026 (la insignia de fecha pasó a "3 Dic"; ahora lee `data-date` de cada tarjeta). Lee solo las 20 tarjetas de la página: «Ver más» (72 anunciadas) es un POST interno a `admin-ajax.php` con nonce, no una API pública |
 | `cce` | Centro Cultural de España | Activa. Solo la página 1 del buscador (robots.txt), 30 s entre peticiones |
 | `jazz_en_dominicana` | Jazz en Dominicana (feed Atom) | Activa. Solo Santo Domingo |
 | `teatro_las_mascaras` | Teatro Las Máscaras (portada del sitio) | Nueva, sin HTML real verificado: lee el texto de la portada (fechas, precio de la boleta, enlace a tix.do). Sin hora única: viernes y sábado 8:30 p. m., domingo 6:30 p. m. (va en la descripción) |

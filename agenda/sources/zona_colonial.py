@@ -7,12 +7,25 @@ sin paginación) muestra por tarjeta: título (enlace), fecha tipo "OCT 06", rec
 Verificado contra el HTML real (samples/zonacolonial.html, 11 tarjetas). No hay selectores CSS fijos: se localiza cada tarjeta
 buscando el ancestro más pequeño de un enlace que contenga exactamente UNA fecha "MES DD".
 Si la página cambia o devuelve 0 tarjetas, corre `python -m agenda inspect <url>` y ajusta aquí.
+
+Revisado otra vez el 3 dic 2026 desde un navegador (samples/zonacolonial_actividades.html, 20 tarjetas): la insignia de
+fecha pasó a "3 Dic" (día antes del mes, o "HOY" / "Mañana" / "Este Sábado"), así que la búsqueda de "MES DD" ya no
+encontraba ninguna tarjeta. Ahora cada `.ehm-event-card` se lee por sus atributos: `data-date` y `data-date-end` (ISO),
+el título del `<h3>`, y en el botón "Agendar" `data-time` y `data-location`. El precio sale del texto de la tarjeta
+("Gratis", "$1000", "Desde $500"; "$" sin monto = por confirmar): `data-price` vale 0 también cuando no hay monto.
+La búsqueda de "MES DD" queda solo para páginas sin esas tarjetas.
+
+«Ver más»: la página anuncia el total (72 ese día) pero trae 20 tarjetas; el resto lo pide el botón por POST a
+`/wp-admin/admin-ajax.php` (acción `ehm_load_more_events`, con un nonce de la página). Es un punto interno, no una API
+pública (igual que el de la Alianza Francesa), así que no se lee. La API de WordPress (`/wp-json/wp/v2/hub_event`) lista
+las actividades pero sin fecha ni hora.
 """
 
 from __future__ import annotations
 
 import hashlib
 import re
+from datetime import date
 from urllib.parse import urldefrag, urljoin, urlparse
 
 from agenda.dates import month_day, parse_price
@@ -28,7 +41,8 @@ NOT_VENUE = re.compile(
     r"^(ENE|FEB|MAR|ABR|MAY|JUN|JUL|AGO|SEP|OCT|NOV|DIC|\d{1,2}(\s*[-–]\s*\d{1,2})?|PRECIO|ENTRADA|GRATIS|\$\s*[\d.,]+\+?)$",
     re.I,
 )
-SUFFIX = re.compile(r"\s*•\s*Zona Colonial.*$", re.I)
+SUFFIX = re.compile(r"\s*•\s*(Zona Colonial|Ciudad Colonial|Santo Domingo).*$", re.I)
+COLONIAL = re.compile(r"\b(zona|ciudad) colonial\b", re.I)
 BLOCK = {"agendar", "ver mapa", "ver más", "ver mas", "leer más", "leer mas", "más info", "más información"}
 KNOWN_VENUES = [
     "Casa de Teatro",
@@ -56,7 +70,7 @@ class ZonaColonial(Source):
                 f"[{self.id}] 0 tarjetas. La página pudo cambiar: "
                 f"`python -m agenda inspect {LIST_URL}` y revisa parse_listing()."
             )
-        total, cards = listed_total(html), html.count("ehm-event-card ")
+        total, cards = listed_total(html), len(parse(html).css(".ehm-event-card"))
         if total is not None and cards < total:
             self.log(
                 f"[{self.id}] la página dice {total} eventos pero su HTML trae {cards} tarjetas: "
@@ -95,6 +109,107 @@ def clean_venue(line: str) -> str:
 
 def parse_listing(html: str, base_url: str, today) -> list[Event]:
     tree = parse(html)
+    if tree.css(".ehm-event-card[data-date]"):
+        return parse_cards(tree, base_url, today)
+    return _parse_by_text(tree, base_url, today)
+
+
+def _iso(value: str | None):
+    try:
+        return date.fromisoformat((value or "").strip())
+    except ValueError:
+        return None
+
+
+def parse_cards(tree, base_url: str, today) -> list[Event]:
+    """Tarjetas `.ehm-event-card` (dic 2026): fecha, hora y lugar salen de atributos, no del texto de la insignia."""
+    by_url: dict[str, Event] = {}
+    for card in tree.css(".ehm-event-card[data-date]"):
+        dt = _iso(card.attributes.get("data-date"))
+        if dt is None:
+            continue
+        end_dt = _iso(card.attributes.get("data-date-end"))
+        text = card.text(separator="\n", strip=True)
+        if end_dt is None:
+            rm = RANGE_TOKEN.search(text)  # tarjetas viejas sin data-date-end: "NOV 25-28"
+            if rm:
+                end_dt = month_day(rm.group(1), rm.group(3), today)
+        if end_dt is not None and end_dt <= dt:
+            end_dt = None
+        if (end_dt or dt) < today:
+            continue
+
+        h3 = card.css_first("h3")
+        title = h3.text(strip=True) if h3 else ""
+        link = None
+        if h3 is not None:
+            link = h3.css_first("a[href]")
+            node = h3.parent
+            while link is None and node is not None and node is not card:
+                if node.tag == "a" and node.attributes.get("href"):
+                    link = node
+                node = node.parent
+        if link is None:
+            link = card.css_first("a[href]")
+        if not title or link is None:
+            continue
+        url = urldefrag(urljoin(base_url, link.attributes.get("href") or ""))[0]
+
+        cal = card.css_first("[data-date][data-title]")
+        start_time = None
+        location = ""
+        if cal is not None:
+            t = (cal.attributes.get("data-time") or "").strip()
+            if re.fullmatch(r"\d{1,2}:\d{2}", t):
+                start_time = t.zfill(5)
+            location = (cal.attributes.get("data-location") or "").strip()
+
+        lines = [ln.strip() for ln in text.splitlines() if ln.strip()]
+        if location:
+            venue = clean_venue(location)
+            zone = zone_for(location, "Ciudad Colonial" if COLONIAL.search(location) else "")
+        else:
+            venue = next((v for v in KNOWN_VENUES if v.lower() in text.lower()), "")
+            if not venue:
+                for ln in lines:
+                    if ln == title or NOT_VENUE.match(ln) or ln.lower() in BLOCK or parse_price(ln)[0] is not None:
+                        continue
+                    venue = clean_venue(ln)
+                    break
+            zone = zone_for(venue, "Ciudad Colonial")
+
+        rest = [ln for ln in lines if ln != title and ln != location and ln.lower() not in BLOCK]
+        is_free, pmin, pmax = parse_price(" ".join(rest))  # "$1000" se asume RD$; "$" solo = por confirmar
+        cats = (card.attributes.get("data-categories") or "").lower()
+        category = normalize_category(title, " ".join([cats] + [ln for ln in rest if ln != venue]))
+        if "gastronom" in cats:  # la etiqueta del propio sitio manda sobre las palabras del título
+            category = "Gastronomía"
+
+        if url in by_url:  # misma actividad en varias fechas -> una sola entrada
+            ev = by_url[url]
+            if dt.isoformat() not in ev.dates:
+                ev.dates = sorted(ev.dates + [dt.isoformat()])
+            continue
+        by_url[url] = Event(
+            source="zona_colonial",
+            source_name="Zona Colonial",
+            url=url,
+            title=title,
+            dates=[dt.isoformat()] + ([end_dt.isoformat()] if end_dt else []),
+            start_time=start_time,
+            venue=venue,
+            zone=zone,
+            category=category,
+            is_free=is_free,
+            price_min=pmin,
+            price_max=pmax,
+            kids=guess_kids(title),
+        )
+    return list(by_url.values())
+
+
+def _parse_by_text(tree, base_url: str, today) -> list[Event]:
+    """Páginas sin tarjetas `.ehm-event-card`: se busca el ancestro de cada enlace con UNA fecha "MES DD"."""
     times = card_times(tree)
     host = urlparse(base_url).netloc
     cards: dict[str, dict] = {}

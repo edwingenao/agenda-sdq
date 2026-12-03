@@ -87,3 +87,69 @@ def test_site_category_gastronomia_wins_over_title_words():
     html = card("Beaujolais Nouveau 2026", "NOV", 26, "$1000", "Patio de la Alianza Francesa").replace(
         'class="ehm-event-card"', 'class="ehm-event-card" data-categories="gastronomia"')
     assert parse(html)[0].category == "Gastronomía"
+
+
+# --- Muestra real del 3 dic 2026: la insignia pasó a "3 Dic" y la fecha se lee de data-date ---
+
+from pathlib import Path
+
+SAMPLE_DIC = Path(__file__).resolve().parent.parent / "samples" / "zonacolonial_actividades.html"
+
+
+def _dic():
+    from agenda.sources.zona_colonial import LIST_URL
+
+    return {e.title: e for e in parse_listing(SAMPLE_DIC.read_text(encoding="utf-8"), LIST_URL, date(2026, 12, 3))}
+
+
+def test_real_dic_2026_reads_all_20_cards():
+    evs = _dic()
+    assert len(evs) == 20  # antes de este cambio: 0
+    assert all(e.dates[0] in ("2026-12-03", "2026-12-04", "2026-12-05") for e in evs.values())
+
+
+def test_real_dic_2026_time_price_and_venue():
+    evs = _dic()
+    trova = evs["NUEVA TROVA CON PP BERNAL: DESDE CUBA"]
+    assert (trova.dates, trova.start_time, trova.is_free, trova.price_min) == (["2026-12-03"], "22:00", False, 1000)
+    assert trova.venue == "Casa de Teatro" and trova.zone == "Ciudad Colonial"
+    assert trova.category == "Música"
+    desde = evs["SHALIM Y DOS/VEINTISÉIS: TRIBUTO A MANÁ"]
+    assert (desde.is_free, desde.price_min) == (False, 500)  # "Desde $500"
+    custodia = evs["CONFERENCIA: «LA CUSTODIA: ARTE Y DEVOCIÓN»"]
+    assert custodia.is_free is True and custodia.venue == "Museo de la Catedral" and custodia.start_time == "19:30"
+    # "• Santo Domingo" también se quita del lugar, y el paréntesis con la dirección
+    assert evs["Bodas de Sangre en Casa de Teatro · 3 de diciembre"].venue == "Casa de Teatro"
+    assert evs["Noches de Arte y Tradición (Edición Navidad) — En el marco de la Noche Larga de Museos"].venue == "Academia de Ciencias"
+
+
+def test_real_dic_2026_no_time_and_no_amount_stay_unknown():
+    evs = _dic()
+    expo = evs["EXPOSICIÓN: «ARQUEOLOGÍA DEL CONECTAR» DE CARMEN TALAVERA · 3 DE DICIEMBRE"]
+    assert expo.start_time is None  # data-time vacío: nunca se inventa
+    turi = evs["TURIZONEANDO 2026 EN LA CIUDAD COLONIAL"]
+    assert (turi.is_free, turi.price_min) == (None, None)  # "Precio $" sin monto (data-price="0"): por confirmar
+
+
+def test_real_dic_2026_zone_only_when_the_place_says_colonial():
+    evs = _dic()
+    violin = evs["Un Violín en Navidad con Pedro Ubiera"]  # Casa de España, Autopista 30 de Mayo
+    assert violin.zone == ""
+    assert evs["CONSUMIENDO RAP CON BANDA VOL. 2"].zone == "Ciudad Colonial"
+
+
+def test_real_dic_2026_announced_total_is_more_than_the_cards():
+    from agenda.sources.zona_colonial import listed_total
+
+    assert listed_total(SAMPLE_DIC.read_text(encoding="utf-8")) == 72
+
+
+def test_card_with_end_date_attribute_is_a_range():
+    html = """<div class="ehm-event-card" data-date="2026-12-10" data-date-end="2026-12-13">
+      <a href="https://zonacolonial.do/actividad/feria/"><h3>Feria del libro infantil</h3></a>
+      <span>Entrada</span><span>Gratis</span>
+      <button class="ehm-add-cal" data-title="Feria del libro infantil" data-date="2026-12-10" data-time=""
+        data-location="Plaza de España • Zona Colonial, Santo Domingo">Agendar</button></div>"""
+    ev = parse_listing(html, "https://zonacolonial.do/actividades/", date(2026, 12, 11))[0]
+    assert ev.dates == ["2026-12-10", "2026-12-13"]  # sigue vigente aunque empezó ayer
+    assert ev.venue == "Plaza de España" and ev.start_time is None

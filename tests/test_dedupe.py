@@ -223,3 +223,12 @@ def test_gastronomia_only_from_the_title_not_the_description():
     assert nc("PLAYA ERMITAÑO", "Incluye almuerzo buffet y degustación de agua de coco") == "Cultura"
     assert nc("Noche de cata") == "Gastronomía"
     assert nc("Noche de cata", "Con música en vivo") == "Música"  # Música sigue mandando si la descripción la nombra
+
+
+def test_bellas_artes_no_es_el_teatro_nacional():
+    assert norm_venue("Palacio de Bellas Artes") == "bellas artes"
+    assert norm_venue("Sala Manuel Rueda") == "bellas artes"
+    assert norm_venue("Teatro Nacional Eduardo Brito") == "teatro nacional"
+    tn = ev("Gala de danza", 12, "teatro_nacional", 20, venue="Teatro Nacional Eduardo Brito")
+    ba = ev("Gala de danza", 12, "sic", 20, venue="Palacio de Bellas Artes")
+    assert len(dedupe([tn, ba])) == 2

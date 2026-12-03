@@ -323,7 +323,7 @@ def test_shipped_bonye_is_the_next_sunday():
 
 
 def test_shipped_bonye_asks_for_confirmation_when_old():
-    res = recurring.collect(source=recurring.DEFAULT_PATH, today=date(2027, 1, 15), horizon_days=7)
+    res = recurring.collect(source=recurring.DEFAULT_PATH, today=date(2027, 2, 15), horizon_days=7)
     assert "bonye-domingos" in res.stale
     assert all(e.needs_review for e in of(res, "bonye-domingos"))
 

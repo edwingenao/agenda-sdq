@@ -6,7 +6,7 @@ import json
 from datetime import date, datetime, timezone
 from pathlib import Path
 
-from agenda import estatico
+from agenda import descartes, estatico
 from agenda import venues as venues_mod
 from agenda.db import DB
 from agenda.dedupe import dedupe
@@ -23,7 +23,17 @@ def _load_venues(log):
         return None
 
 
-def export_json(db: DB, path: str | Path, today: date, log=None, venues=None) -> int:
+def _load_descartados(log):
+    """Si la lista no se puede leer, se publica todo y se avisa: no debe tumbar la exportación."""
+    try:
+        return descartes.cargar()
+    except (OSError, ValueError) as exc:
+        if log:
+            log(f"AVISO: no se pudo leer agenda/titulos_descartados.json ({exc}); no se descarta ningún título")
+        return set()
+
+
+def export_json(db: DB, path: str | Path, today: date, log=None, venues=None, descartados=None) -> int:
     """Escribe los eventos próximos, con los repetidos entre fuentes ya unidos. Devuelve cuántos.
 
     Si junto a events.json está index.html (docs/), además escribe ahí la lista de los próximos 7 días para los
@@ -33,6 +43,7 @@ def export_json(db: DB, path: str | Path, today: date, log=None, venues=None) ->
     `lat`, `lng` y `geoPrecision`. Junto a events.json se escribe venues.json con los lugares de esos eventos.
     """
     raw = [Event(**p) for p in db.upcoming(today)]
+    raw = descartes.filtrar(raw, descartados if descartados is not None else _load_descartados(log), log)
     merged = dedupe(raw)
     book = venues if venues is not None else _load_venues(log)
     events = []

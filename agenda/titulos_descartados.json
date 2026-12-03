@@ -1,0 +1,11 @@
+{
+  "_instrucciones": "Títulos que la exportación no publica: eventos de prueba y títulos genéricos que no son un evento. Se comparan enteros, sin mayúsculas, acentos ni signos («Inscríbete» = «inscribete»). Agrega uno por línea en «titulos» y anota por qué en «notas».",
+  "titulos": [
+    "prueba jade",
+    "Inscríbete"
+  ],
+  "notas": {
+    "prueba jade": "Evento de prueba de TIX (tix.do/event/pruebajade-1), visto el 3 dic 2026.",
+    "Inscríbete": "Página genérica del CCE (/w/inscríbete) que su buscador lista como tarjeta; no es un curso concreto. Arreglarlo en el adaptador cce exigiría leer la página desde la PC: anotado en Pendientes."
+  }
+}

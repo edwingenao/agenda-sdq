@@ -129,7 +129,16 @@ def test_unlocated_venues_have_no_invented_coordinates():
 
 def test_addresses_only_where_a_source_publishes_one():
     assert BOOK.by_id["teatro-guloya"].address == "Arzobispo Portes 205, Ciudad Colonial"
-    assert BOOK.by_id["casa-de-teatro"].address is None
+    assert BOOK.by_id["teatro-las-mascaras"].address is None  # su sitio no la publica (revisado el 3 dic 2026)
+    # Desde dic 2026 cada dirección nueva cita su fuente en address_source; las 8 anteriores venían de la propia fuente de eventos.
+    import json
+    from pathlib import Path
+    raw = json.loads((Path(__file__).resolve().parent.parent / "agenda" / "venues.json").read_text(encoding="utf-8"))
+    anteriores = {"teatro-nacional", "museo-arte-moderno", "teatro-guloya", "ruinas-san-francisco", "calle-19-de-marzo-113",
+                  "lyle-o-reitzel", "lope-de-vega-29", "max-henriquez-urena-33"}
+    for v in raw["venues"]:
+        if v.get("address") and v["id"] not in anteriores:
+            assert (v.get("address_source") or "").strip(), f"{v['id']}: dirección sin address_source"
 
 
 # ---------------------------------------------------------------- búsqueda ---

@@ -48,10 +48,16 @@
           "url": "https://www.diariolibre.com/revista/cultura/2026/06/22/actividades-de-turizoneando-2026-en-la-ciudad-colonial/3575770",
           "seen": "2026-10-06",
           "says": "Bonyé los domingos en las Ruinas de San Francisco durante Turizoneando (20 jun al 30 ago de 2026)"
+        },
+        {
+          "name": "Edwin (confirmación directa)",
+          "url": "https://www.salsavida.com/event/dominican-republic/santo-domingo/bonye-at-the-ruins-of-san-francisco/",
+          "seen": "2026-12-03",
+          "says": "Los Domingos de Bonyé siguen activos (diciembre de 2026)"
         }
       ],
       "confidence": "listado",
-      "last_confirmed": "2026-10-06",
+      "last_confirmed": "2026-12-03",
       "stale_after_days": 60,
       "notes": "Sin confirmación oficial de 2026. Un listado de Acento de enero de 2026 lo ubicó en las Ruinas de San Nicolás de Bari: confirmar el lugar."
     },

@@ -31,7 +31,8 @@ Si un documento y el código no coinciden, manda el código; actualiza el docume
    (`agenda/models.py`). `python -m agenda run` lee todas las fuentes y guarda cada una por separado en SQLite
    (`data/agenda.db`, no se versiona).
 2. **Exportación** (`agenda/export.py`): toma los eventos próximos, une los repetidos entre fuentes
-   (`agenda/dedupe.py`) y escribe `docs/events.json`.
+   (`agenda/dedupe.py`) y escribe `docs/events.json`. Antes omite los títulos de `agenda/titulos_descartados.json` (eventos de prueba y
+   títulos genéricos, comparados enteros sin mayúsculas ni acentos) y los nombra en el log.
    Al exportar, cada evento cuyo lugar está en `agenda/venues.json` gana `venueId` y, si el lugar tiene coordenadas,
    `lat`, `lng` y `geoPrecision`; además se escribe `docs/venues.json` con los lugares de esos eventos (ver "Lugares y mapa").
 3. **Workflow** (`.github/workflows/scrape.yml`): corre a diario a las 6:17 a. m. de Santo Domingo y publica
@@ -152,18 +153,17 @@ completas, y gana el alias más largo. La corrida lista en el log los lugares qu
 ## Pendientes
 
 - zonacolonial.do: escribirles para pedir acceso desde GitHub, o leerla desde una PC y subir el resultado.
+- CCE: su buscador lista «Inscríbete» (`/w/inscríbete`), una página genérica, como si fuera un curso. Hoy se descarta por título
+  (`agenda/titulos_descartados.json`); si se quiere el curso real, revisar esa página desde la PC y ajustar el adaptador `cce`.
 - Fuentes sin integrar: Quinta Dominica (solo boletín por correo; hace falta un correo del proyecto), PDF "Mi Cultura"
   del Ministerio, Cinemateca (programas fijos, carga manual), Centro Cultural Banreservas (página vacía),
   galerías, ticketeras y medios.
 - Fuentes de Gastronomía que publiquen con regularidad.
 - Reconfirmar las series curadas antes de que venzan (60 días sin confirmar las marca para revisión) y activar las de temporada cuando anuncien fechas.
 - La hora de los eventos del Teatro Nacional: su página no la publica, pero su API sí trae fecha y hora (ver la nota de abajo). Falta que el adaptador `teatro_nacional` la use.
-- Opcional: ubicar los lugares sin coordenadas con `python -m agenda.geocode` (ya no hace falta para el mapa; ver "Lugares y mapa"). Mejor aprovechado: completar `address` en `venues.json` (hoy 8 de 64 la tienen), porque con dirección el enlace de Google Maps cae en el sitio exacto.
+- Opcional: ubicar los lugares sin coordenadas con `python -m agenda.geocode` (ya no hace falta para el mapa; ver "Lugares y mapa"). Mejor aprovechado: completar `address` en `venues.json` (17 de 64 la tienen desde el 3 dic 2026; cada una nueva cita su fuente en `address_source`), porque con dirección el enlace de Google Maps cae en el sitio exacto. Faltan, entre otros, Teatro Las Máscaras (su sitio no la publica), Centro Cultural Banreservas, Cinemateca y los bares y lounges de TIX.
 - Confirmar el nombre y la dirección de los lugares que TIX publica solo con dirección (Calle Max Henríquez Ureña 33 local 3,
   Av. Lope de Vega 29, C. 19 de Marzo 113) y si «Hard Rock Cafe Blue Mall» y «Hard Rock Cafe Santo Domingo» son el mismo local.
-- Revisar `VENUE_ALIASES` en `agenda/dedupe.py`: mapea «palacio de bellas artes» a «teatro nacional», pero son edificios distintos
-  (Sala Manuel Rueda está en Bellas Artes). Podría unir por error eventos de dos sedes.
-
 - Funglode (funglode.org/agenda/): fuente pedida el 27 nov 2026, **sin adaptador todavía**. Desde la nube no se puede leer (no está permitida) y falta verificar a mano robots.txt y el formato (desde la PC, con Code). La agenda mezcla cultura (Festival de Cine Global, colectivas) con conferencias académicas y foros; decidir con Edwin si entran solo los culturales. Cada tarjeta trae fecha, categoría, título y una línea; hora, lugar y precio estarían en la página de cada evento. Mientras tanto, el XIX Festival de Cine Global Santo Domingo (28 ene al 3 feb 2027) está como serie curada.
 
 - **SEO Fase 2 (propuesta, espera el visto bueno de Edwin):** una vez indexadas, las URLs no conviene cambiarlas, así que se acuerdan antes.
@@ -204,7 +204,7 @@ virtuales y las convocatorias (concursos con fecha límite): no son eventos para
 | Teatro Guloya | Su cuenta anuncia "Sola" (4 oct) y "Liborio" (9 al 11 oct). Revisada otra vez el 7 oct: la API sigue con los mismos datos de prueba (Liborio con descripción de relleno, precio RD$1 y una función del 20 sep; sin cambios desde el 19 sep) | No hay adaptador todavía: se mantiene la serie curada `liborio-teatro-guloya-2026-10`. Volver a mirar cuando la boletería tenga funciones de octubre |
 | Bellas Artes, DEFAE, ENAD, Cinemateca, Galería 360, The Green Room, Club Arroyo Hondo | Solo publican en Instagram (o su sitio bloquea lectura automática) | Carga manual; The Green Room vende por TIX, así que la fuente `tix` ya trae su programación (incluido Omar Quezada, 7 oct) |
 
-Circuito de Galerías (AGA, @agadominicana): cargado el 12 de octubre desde una captura (jueves 15 de oct, 7:00 p. m., Arawak Gallery, gratis, con reserva de cupo). Es el tercer jueves de cada mes de agosto a diciembre: cargar el 19 de nov y el 17 de dic cuando anuncien lugar y hora. Falta el enlace exacto del post y la dirección de Arawak Gallery.
+Circuito de Galerías (AGA, @agadominicana): cargado el 12 de octubre desde una captura (jueves 15 de oct, 7:00 p. m., Arawak Gallery, gratis, con reserva de cupo). Es el tercer jueves de cada mes de agosto a diciembre, pero según Edwin (3 dic 2026) no vuelve hasta 2027: no se carga diciembre. Volver a mirar @agadominicana cuando anuncien la temporada. Falta el enlace exacto del post y la dirección de Arawak Gallery.
 
 Quedan por confirmar: la hora y el precio de casi todos los eventos cargados de esta guía (la columna "confirmar" del sitio
 los marca), y que Velvet Room, Hard Rock Cafe y el Auditorio Patrick N. Hughson estén en Santo Domingo.

@@ -78,3 +78,47 @@ def test_run_prints_event_count_not_the_last_notice(monkeypatch, tmp_path, capsy
 
     src = inspect.getsource(cli.cmd_run)
     assert "for n in notices" not in src
+
+
+def test_unreachable_site_alerts_only_from_third_run_in_a_row(tmp_path, monkeypatch, capsys):
+    """Una caída de red (como el DNS del Teatro Nacional desde GitHub) no pone la corrida en rojo el primer día."""
+    from agenda.http import Unreachable
+
+    caido = {"bueno": make("bueno", [ev("bueno")]), "caido": make("caido", Unreachable("DNS"))}
+    alerta = tmp_path / "alerta.txt"
+    for _ in range(2):
+        assert run(tmp_path, monkeypatch, caido) == 0
+        assert not alerta.exists()
+    assert "solo aviso" in capsys.readouterr().out
+    run(tmp_path, monkeypatch, caido)  # 3.ª seguida: ahora sí alerta
+    assert "`caido`: omitida: DNS (sitio inalcanzable, 3 corrida(s) seguida(s))" in alerta.read_text(encoding="utf-8")
+    for _ in range(6):  # luego calla una semana...
+        run(tmp_path, monkeypatch, caido)
+        assert not alerta.exists()
+    run(tmp_path, monkeypatch, caido)  # ...y vuelve a avisar a los 7 días
+    assert alerta.exists()
+
+
+def test_recovery_resets_the_streak(tmp_path, monkeypatch):
+    from agenda.http import Unreachable
+
+    alerta = tmp_path / "alerta.txt"
+    for _ in range(2):
+        run(tmp_path, monkeypatch, {"x": make("x", Unreachable("DNS")), "b": make("b", [ev("b")])})
+    run(tmp_path, monkeypatch, {"x": make("x", [ev("x")]), "b": make("b", [ev("b")])})  # volvió
+    run(tmp_path, monkeypatch, {"x": make("x", Unreachable("DNS")), "b": make("b", [ev("b")])})
+    assert not alerta.exists()  # vuelve a contar desde 1
+
+
+def test_network_errors_inside_a_source_count_as_unreachable(tmp_path, monkeypatch):
+    import httpx
+
+    srcs = {"b": make("b", [ev("b")]), "x": make("x", httpx.ConnectError("Temporary failure in name resolution"))}
+    run(tmp_path, monkeypatch, srcs)
+    assert not (tmp_path / "alerta.txt").exists()
+
+
+def test_a_broken_page_still_alerts_right_away(tmp_path, monkeypatch):
+    srcs = {"b": make("b", [ev("b")]), "x": make("x", ValueError("mismatched tag"))}
+    run(tmp_path, monkeypatch, srcs)
+    assert "`x`: ValueError: mismatched tag" in (tmp_path / "alerta.txt").read_text(encoding="utf-8")

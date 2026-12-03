@@ -26,6 +26,11 @@ CREATE TABLE IF NOT EXISTS pages (
   content_hash TEXT NOT NULL,
   fetched_at   TEXT NOT NULL
 );
+CREATE TABLE IF NOT EXISTS source_failures (
+  source  TEXT PRIMARY KEY,
+  streak  INTEGER NOT NULL,
+  since   TEXT NOT NULL
+);
 """
 
 
@@ -56,6 +61,21 @@ class DB:
     def touch_url(self, url: str, now: str) -> None:
         self.conn.execute("UPDATE events SET last_seen=? WHERE url=?", (now, url))
         self.conn.execute("UPDATE pages SET fetched_at=? WHERE url=?", (now, url))
+        self.conn.commit()
+
+    # --- fallas seguidas por fuente (para no avisar por una caída de un día) ---
+    def bump_failure(self, source: str, now: str) -> int:
+        """Suma una corrida fallida seguida a la fuente y devuelve cuántas lleva."""
+        self.conn.execute(
+            "INSERT INTO source_failures(source, streak, since) VALUES(?,1,?) "
+            "ON CONFLICT(source) DO UPDATE SET streak=streak+1",
+            (source, now),
+        )
+        self.conn.commit()
+        return self.conn.execute("SELECT streak FROM source_failures WHERE source=?", (source,)).fetchone()["streak"]
+
+    def clear_failure(self, source: str) -> None:
+        self.conn.execute("DELETE FROM source_failures WHERE source=?", (source,))
         self.conn.commit()
 
     # --- eventos ---

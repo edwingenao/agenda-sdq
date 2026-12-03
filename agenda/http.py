@@ -18,6 +18,10 @@ class Disallowed(Exception):
     """robots.txt no permite la URL (o no se pudo leer robots.txt)."""
 
 
+class Unreachable(Disallowed):
+    """El sitio no respondió (DNS, conexión, tiempo agotado o 5xx) al leer robots.txt: suele ser pasajero."""
+
+
 class Fetcher:
     ROBOTS_ATTEMPTS = 3
     ROBOTS_RETRY_WAIT = 10.0  # segundos; la espera crece: 10 s y 20 s
@@ -67,7 +71,7 @@ class Fetcher:
             if r.status_code < 500:
                 break
         if r is None:
-            raise Disallowed(
+            raise Unreachable(
                 f"no se pudo leer robots.txt de {origin} tras {self.ROBOTS_ATTEMPTS} intentos: {err}"
             ) from err
         if r.status_code == 200:
@@ -75,7 +79,7 @@ class Fetcher:
         elif 400 <= r.status_code < 500:
             rp = Protego.parse("")  # sin robots.txt: todo permitido
         else:
-            raise Disallowed(f"robots.txt de {origin} respondió {r.status_code}; se omite por precaución")
+            raise Unreachable(f"robots.txt de {origin} respondió {r.status_code}; se omite por precaución")
         self._robots[origin] = rp
         return rp
 

@@ -51,7 +51,9 @@ Si un documento y el código no coinciden, manda el código; actualiza el docume
    `<!--lista-->` y `<!--/lista-->`, la lista de eventos de hoy y los próximos 7 días (HTML simple, mismas reglas de hora y precio),
    y regenera `docs/sitemap.xml`. El JavaScript la reemplaza al cargar. Si faltan los marcadores, avisa en el log y no toca el archivo.
    Archivos fijos en `docs/`: `robots.txt`, `404.html`, `favicon.svg`, `apple-touch-icon.png` y `CNAME` (nunca se borra).
-   Search Console (propiedad de dominio, verificada por DNS) debe tener enviado `https://agendasdq.com/sitemap.xml`.
+   Search Console (propiedad de dominio, verificada por DNS) tiene enviado `https://agendasdq.com/sitemap.xml`; Bing Webmaster Tools
+   se importó desde Search Console el 3 dic 2026. Cuando una corrida publica cambios, el workflow avisa por **IndexNow**
+   (`python -m agenda.indexnow`, Bing y otros) con las URLs del sitemap; la clave es pública por diseño y vive en `docs/<clave>.txt`.
 
 ## Fuentes
 

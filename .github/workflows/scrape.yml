@@ -36,6 +36,7 @@ jobs:
           AGENDA_LLM: "1"
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
       - name: Publicar events.json, venues.json, la lista de index.html y sitemap.xml
+        id: publicar
         run: |
           git config user.name "agenda-bot"
           git config user.email "agenda-bot@users.noreply.github.com"
@@ -44,8 +45,14 @@ jobs:
             git commit -m "Actualizar eventos"
             # Si alguien subió algo a main mientras corría (un cambio de código, el CNAME...), se integra y se reintenta.
             # Los JSON de esta corrida mandan sobre los de la rama.
-            git pull --rebase -X theirs origin main && git push
+            git pull --rebase -X theirs origin main && git push && echo "publicado=1" >> "$GITHUB_OUTPUT"
           }
+      # Solo si la agenda publicada cambió: avisa a Bing y compañía (IndexNow) para que vuelvan a rastrear sin esperar.
+      # La clave está en docs/<clave>.txt. Un fallo aquí no tumba la corrida.
+      - name: Avisar a buscadores (IndexNow)
+        if: steps.publicar.outputs.publicado == '1'
+        continue-on-error: true
+        run: python -m agenda.indexnow
       - name: Avisar si alguna fuente falló
         if: always()
         run: |

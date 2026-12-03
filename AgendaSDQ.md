@@ -154,9 +154,6 @@ completas, y gana el alias más largo. La corrida lista en el log los lugares qu
 - Opcional: ubicar los lugares sin coordenadas con `python -m agenda.geocode` (ya no hace falta para el mapa; ver "Lugares y mapa"). Mejor aprovechado: completar `address` en `venues.json` (hoy 8 de 64 la tienen), porque con dirección el enlace de Google Maps cae en el sitio exacto.
 - Confirmar el nombre y la dirección de los lugares que TIX publica solo con dirección (Calle Max Henríquez Ureña 33 local 3,
   Av. Lope de Vega 29, C. 19 de Marzo 113) y si «Hard Rock Cafe Blue Mall» y «Hard Rock Cafe Santo Domingo» son el mismo local.
-- Revisar `VENUE_ALIASES` en `agenda/dedupe.py`: mapea «palacio de bellas artes» a «teatro nacional», pero son edificios distintos
-  (Sala Manuel Rueda está en Bellas Artes). Podría unir por error eventos de dos sedes.
-
 - Funglode (funglode.org/agenda/): fuente pedida el 27 nov 2026, **sin adaptador todavía**. Desde la nube no se puede leer (no está permitida) y falta verificar a mano robots.txt y el formato (desde la PC, con Code). La agenda mezcla cultura (Festival de Cine Global, colectivas) con conferencias académicas y foros; decidir con Edwin si entran solo los culturales. Cada tarjeta trae fecha, categoría, título y una línea; hora, lugar y precio estarían en la página de cada evento. Mientras tanto, el XIX Festival de Cine Global Santo Domingo (28 ene al 3 feb 2027) está como serie curada.
 
 ## Fuentes revisadas que no se integran todavía

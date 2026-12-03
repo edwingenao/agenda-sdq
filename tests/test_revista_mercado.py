@@ -281,7 +281,7 @@ def test_unusable_extraction_is_retried_next_time(monkeypatch):
 
 def test_registered_just_before_recurring():
     assert SOURCES["revista_mercado"] is RevistaMercado
-    assert SOURCE_PRIORITY[-2:] == ["revista_mercado", "recurring"]
+    assert SOURCE_PRIORITY.index("revista_mercado") == SOURCE_PRIORITY.index("recurring") - 1
 
 
 # --- llm.extract_events con un cliente de Anthropic falso (sin red) ---

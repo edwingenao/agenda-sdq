@@ -4,6 +4,11 @@ on:
   schedule:
     - cron: "17 10 * * *" # 06:17 en Santo Domingo (UTC-4)
   workflow_dispatch:
+    inputs:
+      forzar:
+        description: "Publicar aunque la corrida traiga muchos menos eventos que lo publicado (freno de agenda/export.py)"
+        type: boolean
+        default: false
 
 permissions:
   contents: write
@@ -36,13 +41,15 @@ jobs:
           # extracción de respaldo: solo cuando el CCE o el Teatro Nacional cambian su HTML y los
           # selectores fallan, y para los anuncios sueltos de Jazz en Dominicana. Todo lo que sale así queda para revisión.
           AGENDA_LLM: "1"
+          AGENDA_FORZAR_PUBLICACION: ${{ inputs.forzar && '1' || '' }}
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
-      - name: Publicar events.json, venues.json, la lista de index.html y sitemap.xml
+      - name: Publicar events.json, venues.json, las páginas generadas y sitemap.xml
         id: publicar
         run: |
           git config user.name "agenda-bot"
           git config user.email "agenda-bot@users.noreply.github.com"
-          git add docs/events.json docs/venues.json docs/index.html docs/sitemap.xml
+          # Todo docs/: también las páginas de la Fase 2 de SEO (evento/, serie/, lugares/, listas) y paginas.json.
+          git add -A docs
           git diff --staged --quiet || {
             git commit -m "Actualizar eventos"
             # Si alguien subió algo a main mientras corría (un cambio de código, el CNAME...), se integra y se reintenta.

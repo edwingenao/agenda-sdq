@@ -31,7 +31,8 @@ Si un documento y el código no coinciden, manda el código; actualiza el docume
    (`agenda/models.py`). `python -m agenda run` lee todas las fuentes y guarda cada una por separado en SQLite
    (`data/agenda.db`, no se versiona).
 2. **Exportación** (`agenda/export.py`): toma los eventos próximos, une los repetidos entre fuentes
-   (`agenda/dedupe.py`) y escribe `docs/events.json`.
+   (`agenda/dedupe.py`) y escribe `docs/events.json`. Antes omite los títulos de `agenda/titulos_descartados.json` (eventos de prueba y
+   títulos genéricos, comparados enteros sin mayúsculas ni acentos) y los nombra en el log.
    Al exportar, cada evento cuyo lugar está en `agenda/venues.json` gana `venueId` y, si el lugar tiene coordenadas,
    `lat`, `lng` y `geoPrecision`; además se escribe `docs/venues.json` con los lugares de esos eventos (ver "Lugares y mapa").
 3. **Workflow** (`.github/workflows/scrape.yml`): corre a diario a las 6:17 a. m. de Santo Domingo y publica
@@ -150,6 +151,8 @@ completas, y gana el alias más largo. La corrida lista en el log los lugares qu
 
 - zonacolonial.do: escribirles para pedir acceso desde GitHub, o leerla desde una PC y subir el resultado.
 - Hasta 2 categorías por evento (modelo, exportación y filtros del sitio).
+- CCE: su buscador lista «Inscríbete» (`/w/inscríbete`), una página genérica, como si fuera un curso. Hoy se descarta por título
+  (`agenda/titulos_descartados.json`); si se quiere el curso real, revisar esa página desde la PC y ajustar el adaptador `cce`.
 - Fuentes sin integrar: Quinta Dominica (solo boletín por correo; hace falta un correo del proyecto), PDF "Mi Cultura"
   del Ministerio, Cinemateca (programas fijos, carga manual), Centro Cultural Banreservas (página vacía),
   galerías, ticketeras y medios.

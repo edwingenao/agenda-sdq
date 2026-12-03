@@ -7,11 +7,13 @@ import json
 import re
 from dataclasses import asdict, dataclass, field
 
+_TEATRO_MUSICAL = r"\b(teatro|comedia|obra)\s+musical"
+
 CATEGORY_RULES = [
     ("Danza", r"\b(danza|ballet|baile)"),
     ("Cine", r"\b(cine|audiovisual|pel[ií]cula|proyecci[oó]n|cortometraje|documental|filmoteca)"),
     # El teatro musical es teatro: va antes de Música, que si no se lo queda por "musical".
-    ("Teatro", r"\b(teatro|comedia|obra)\s+musical"),
+    ("Teatro", _TEATRO_MUSICAL),
     (
         "Música",
         r"\b(m[uú]sica|musical|concierto|jazz|sinf[oó]n|recital|sonido|orquesta|banda|canto|coral|[oó]pera|l[ií]rica)",
@@ -76,6 +78,29 @@ def normalize_category(*texts: str) -> str:
     return DEFAULT_CATEGORY
 
 
+# Chip del sitio de cada categoría del scraper: Teatro y Danza comparten chip; Cine y Literatura van dentro de Cultura.
+CHIP = {"Danza": "Teatro", "Cine": "Cultura", "Literatura": "Cultura"}
+MAX_CATEGORIES = 2
+
+
+def second_category(title: str, primary: str) -> str | None:
+    """Segunda categoría, solo si el TÍTULO la dice y cae en otro chip («Vino & Tinta» en una galería: Arte + Gastronomía).
+
+    Solo el título: las descripciones mencionan de todo de pasada. El teatro musical sigue siendo solo teatro.
+    """
+    if not title or primary == DEFAULT_CATEGORY:
+        return None
+    mio = CHIP.get(primary, primary)
+    for name, rx in CATEGORY_RULES:
+        if CHIP.get(name, name) == mio:
+            continue
+        if name == "Música" and mio == "Teatro" and re.search(_TEATRO_MUSICAL, title, re.I):
+            continue
+        if re.search(rx, title, re.I):
+            return name
+    return None
+
+
 def guess_kids(*texts: str) -> bool:
     return bool(_KIDS.search(" ".join(t for t in texts if t)))
 
@@ -99,6 +124,7 @@ class Event:
     venue: str = ""
     zone: str = ""
     category: str = DEFAULT_CATEGORY
+    category2: str | None = None  # segunda categoría (hasta 2 por evento); si falta, se deduce del título al publicar
     is_free: bool | None = None  # None = precio sin confirmar
     price_min: int | None = None
     price_max: int | None = None
@@ -119,6 +145,14 @@ class Event:
     @property
     def key(self) -> str:
         return hashlib.sha1(f"{self.source}|{self.url}".encode()).hexdigest()[:16]
+
+    @property
+    def categories(self) -> list[str]:
+        """Hasta 2 categorías: la principal y, si es de otro chip, la segunda (dada por la fuente o deducida del título)."""
+        otra = self.category2 or second_category(self.title, self.category)
+        if otra and otra != self.category and CHIP.get(otra, otra) != CHIP.get(self.category, self.category):
+            return [self.category, otra]
+        return [self.category]
 
     def to_dict(self) -> dict:
         return asdict(self)
@@ -144,6 +178,7 @@ class Event:
             "venue": self.venue,
             "zone": self.zone,
             "cat": self.category,
+            "cats": self.categories,
             "price": price,
             "price_max": self.price_max if self.is_free is False else None,
             "time": self.start_time or "",

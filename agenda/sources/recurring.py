@@ -372,6 +372,7 @@ def to_events(series: Series, days: list[date], today: date) -> list[Event]:
             venue=series.venue or "",
             zone=zone_for(series.venue or ""),
             category=series.categories[0],
+            category2=series.categories[1] if len(series.categories) > 1 else None,
             is_free=is_free,
             price_min=pmin,
             price_max=pmax if pmax is not None and pmax != pmin else None,

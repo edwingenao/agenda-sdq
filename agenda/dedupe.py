@@ -303,6 +303,7 @@ def merge_group(group: list) -> Merged:
         zone=_first(e.zone for e in g) or "",
         # La categoría específica gana a la genérica "Cultura".
         category=_first(e.category for e in g if e.category != DEFAULT_CATEGORY) or best.category,
+        category2=_first(e.category2 for e in g if e.category2),
         # La descripción más larga suele ser la más útil.
         description=max((e.description for e in g), key=len),
         ticket_url=_first(e.ticket_url for e in g) or "",

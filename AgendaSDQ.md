@@ -95,7 +95,10 @@ El orden de confianza para unir repetidos está en `SOURCE_PRIORITY` (`agenda/de
   reglas de `normalize_category` en `agenda/models.py`.
 - El sitio muestra los chips **Música, Teatro y danza, Arte, Gastronomía y Cultura**. Teatro y Danza se juntan; Cine y
   Literatura van dentro de Cultura.
-- Pendiente: el documento "Campos de cada evento" permite hasta **2** categorías, pero el modelo guarda solo una.
+- **Hasta 2 categorías por evento (dic 2026).** La segunda (`category2`) la da la fuente (las series curadas con dos en `category`)
+  o se deduce **solo del título** con las mismas reglas, y solo si cae en otro chip («Vino & Tinta» en una galería: Arte + Gastronomía;
+  el teatro musical sigue siendo solo Teatro). `events.json` trae `cat` (la principal, da el color) y `cats` (las dos). En el sitio el
+  evento sale con cualquiera de sus dos chips y la etiqueta muestra ambas.
 - Gastronomía solo tiene, por ahora, eventos de las series curadas (809 Mercado).
 
 ## Lugares y mapa
@@ -149,7 +152,6 @@ completas, y gana el alias más largo. La corrida lista en el log los lugares qu
 ## Pendientes
 
 - zonacolonial.do: escribirles para pedir acceso desde GitHub, o leerla desde una PC y subir el resultado.
-- Hasta 2 categorías por evento (modelo, exportación y filtros del sitio).
 - Fuentes sin integrar: Quinta Dominica (solo boletín por correo; hace falta un correo del proyecto), PDF "Mi Cultura"
   del Ministerio, Cinemateca (programas fijos, carga manual), Centro Cultural Banreservas (página vacía),
   galerías, ticketeras y medios.

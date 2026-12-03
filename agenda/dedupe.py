@@ -42,6 +42,7 @@ SOURCE_PRIORITY = [
     "jazz_en_dominicana",
     "tix",  # ticketera: buena hora, sin precio ni ciudad; manda la sala
     "recurring",  # listados curados a mano: si una fuente publica el mismo evento, gana esa
+    "funglode",  # organizador, pero su página da solo el día de apertura: la serie curada (con el rango) manda
 ]
 
 

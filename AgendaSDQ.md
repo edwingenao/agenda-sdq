@@ -47,6 +47,11 @@ Si un documento y el código no coinciden, manda el código; actualiza el docume
    previa (etiquetas Open Graph y `docs/og.png`, 1200×630). Pantallas Bienvenida, Hoy,
    Calendario, Guardados y detalle. Desde 1180 px de ancho usa el diseño de escritorio (barra superior, filtros
    a la izquierda, mes en cuadrícula y panel de agenda o detalle a la derecha); abajo de eso, el de celular.
+   **Para buscadores (Fase 1 de SEO, dic 2026):** al exportar, `agenda/estatico.py` escribe dentro de `index.html`, entre
+   `<!--lista-->` y `<!--/lista-->`, la lista de eventos de hoy y los próximos 7 días (HTML simple, mismas reglas de hora y precio),
+   y regenera `docs/sitemap.xml`. El JavaScript la reemplaza al cargar. Si faltan los marcadores, avisa en el log y no toca el archivo.
+   Archivos fijos en `docs/`: `robots.txt`, `404.html`, `favicon.svg`, `apple-touch-icon.png` y `CNAME` (nunca se borra).
+   Search Console (propiedad de dominio, verificada por DNS) debe tener enviado `https://agendasdq.com/sitemap.xml`.
 
 ## Fuentes
 
@@ -161,6 +166,14 @@ completas, y gana el alias más largo. La corrida lista en el log los lugares qu
   (Sala Manuel Rueda está en Bellas Artes). Podría unir por error eventos de dos sedes.
 
 - Funglode (funglode.org/agenda/): fuente pedida el 27 nov 2026, **sin adaptador todavía**. Desde la nube no se puede leer (no está permitida) y falta verificar a mano robots.txt y el formato (desde la PC, con Code). La agenda mezcla cultura (Festival de Cine Global, colectivas) con conferencias académicas y foros; decidir con Edwin si entran solo los culturales. Cada tarjeta trae fecha, categoría, título y una línea; hora, lugar y precio estarían en la página de cada evento. Mientras tanto, el XIX Festival de Cine Global Santo Domingo (28 ene al 3 feb 2027) está como serie curada.
+
+- **SEO Fase 2 (propuesta, espera el visto bueno de Edwin):** una vez indexadas, las URLs no conviene cambiarlas, así que se acuerdan antes.
+  URLs: `/hoy/`, `/fin-de-semana/`, `/gratis/`, una por chip (`/musica/`, `/teatro-y-danza/`, `/arte/`, `/gastronomia/`, `/cultura/`),
+  `/lugares/<lugar>/`, `/evento/<titulo>-<aaaa-mm-dd>/` y `/acerca/`. Slug estable por `id` aunque la fuente cambie el título; una página por
+  evento ya unido, con todas sus funciones. Datos estructurados `Event` por página (`startDate` solo fecha si no hay hora; `offers` solo con
+  precio conocido; `isAccessibleForFree` solo si la fuente dice gratis; imagen propia por categoría). Tarjetas como `<a href>` con
+  `history.pushState`. Eventos pasados: «Este evento ya pasó», `noindex` y fuera del sitemap. WhatsApp comparte la URL del evento.
+  Freno en el workflow: si una corrida trae muchos menos eventos que la anterior, no publica y avisa.
 
 ## Fuentes revisadas que no se integran todavía
 

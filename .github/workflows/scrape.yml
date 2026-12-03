@@ -35,11 +35,11 @@ jobs:
           # Extracción con IA (Acento Cultural). Sin el secreto ANTHROPIC_API_KEY esa fuente no publica nada.
           AGENDA_LLM: "1"
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
-      - name: Publicar events.json y venues.json
+      - name: Publicar events.json, venues.json, la lista de index.html y sitemap.xml
         run: |
           git config user.name "agenda-bot"
           git config user.email "agenda-bot@users.noreply.github.com"
-          git add docs/events.json docs/venues.json
+          git add docs/events.json docs/venues.json docs/index.html docs/sitemap.xml
           git diff --staged --quiet || {
             git commit -m "Actualizar eventos"
             # Si alguien subió algo a main mientras corría (un cambio de código, el CNAME...), se integra y se reintenta.

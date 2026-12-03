@@ -6,6 +6,7 @@ import json
 from datetime import date, datetime, timezone
 from pathlib import Path
 
+from agenda import estatico
 from agenda import venues as venues_mod
 from agenda.db import DB
 from agenda.dedupe import dedupe
@@ -24,6 +25,9 @@ def _load_venues(log):
 
 def export_json(db: DB, path: str | Path, today: date, log=None, venues=None) -> int:
     """Escribe los eventos próximos, con los repetidos entre fuentes ya unidos. Devuelve cuántos.
+
+    Si junto a events.json está index.html (docs/), además escribe ahí la lista de los próximos 7 días para los
+    buscadores y regenera sitemap.xml (agenda/estatico.py).
 
     Cada evento cuyo lugar está en agenda/venues.json lleva `venueId` (y `address` si se conoce); si el lugar tiene coordenadas, también
     `lat`, `lng` y `geoPrecision`. Junto a events.json se escribe venues.json con los lugares de esos eventos.
@@ -81,4 +85,6 @@ def export_json(db: DB, path: str | Path, today: date, log=None, venues=None) ->
             "venues": [v.to_public() for v in sorted(used.values(), key=lambda v: v.id)],
         }
         path.with_name("venues.json").write_text(json.dumps(places, ensure_ascii=False, indent=2), encoding="utf-8")
+    # Lista para buscadores dentro de index.html y sitemap.xml, si events.json va junto al sitio (docs/).
+    estatico.publicar(path.parent, events, today, log)
     return len(events)

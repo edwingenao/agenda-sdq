@@ -64,6 +64,9 @@ function etiquetaPrecio(p){
   return`<span class="pago nd">Precio por confirmar</span>`}
 const PIN='<svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-7-6.2-7-11a7 7 0 0 1 14 0c0 4.8-7 11-7 11z"/><circle cx="12" cy="10" r="2.5"/></svg>';
 const LOGO='<svg class="logo" width="30" height="30" viewBox="0 0 30 30" aria-hidden="true"><circle cx="30" cy="30" r="24" fill="#0B7A75"/><circle cx="30" cy="30" r="17" fill="#D43F2A"/><circle cx="30" cy="30" r="10" fill="#FFB62E"/></svg>';
+// Botón «Publica tu evento» arriba a la derecha (como en AU Agenda), en la cabecera de cada pantalla.
+const PUB='<a class="publica" href="/publica/">Publica tu evento</a>';
+const CAB=`<div class="cab"><button class="top" data-n="inicio" aria-label="Ir al inicio">${LOGO}<b>Agenda SDQ</b></button>${PUB}</div>`;
 const MARCA='<svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 3h12v18l-6-4-6 4z"/></svg>';
 const botonGuardar=e=>`<button class="gu" data-s="${esc(e.id)}" aria-pressed="${guardados.has(e.id)}" aria-label="${guardados.has(e.id)?"Quitar de guardados":"Guardar evento"}">${MARCA}</button>`;
 function tarjeta(e,i){
@@ -87,7 +90,7 @@ function lista(){
   evs.forEach(({e,i})=>{if(a!==b&&e.fecha!==ult){cuerpo+=`<div class="dia">${esc(nombreDia(e.fecha))}</div>`;ult=e.fecha}cuerpo+=tarjeta(e,i)});
   const rangos=[["hoy","Hoy"],["manana","Mañana"],["finde","Este finde"],["todo","Todo"]];
   const chip=(t,p,on,at)=>`<button class="chip" ${at} aria-pressed="${on}"><i style="background:${p}"></i>${t}</button>`;
-  return`<button class="top" data-n="inicio" aria-label="Ir al inicio">${LOGO}<b>Agenda SDQ</b></button>
+  return`${CAB}
   <div class="fecha">${esc(sub)} · Santo Domingo</div><h1>${titulo}</h1>
   <p class="resumen">${evs.length} ${evs.length===1?"evento":"eventos"} · ${nG} gratis</p>
   <div class="rango" role="group" aria-label="Rango de fechas">${rangos.map(([k,t])=>`<button data-r="${k}" aria-pressed="${st.rango===k}">${t}</button>`).join("")}</div>
@@ -134,7 +137,7 @@ function inicio(){
   const gratis=new Set(prox.filter(e=>e.precio.estado==="gratis").map(e=>e.titulo+"|"+e.lugar.nombre));
   const hayHoy=EV.some(e=>e.fecha===hoy);
   const rapido=(q,t,punto)=>`<button class="chip" data-q="${q}"><i style="background:${punto}"></i>${t}</button>`;
-  return`<div class="bienvenida">
+  return`<div class="bienvenida">${PUB}
   <div class="arte" aria-hidden="true"><svg viewBox="0 0 390 300" preserveAspectRatio="xMaxYMid slice"><circle cx="330" cy="150" r="300" fill="#0B7A75"/><circle cx="330" cy="150" r="226" fill="#D43F2A"/><circle cx="330" cy="150" r="152" fill="#FFB62E"/><circle cx="330" cy="150" r="78" fill="#10222E"/></svg></div>
   <div><div class="kicker">Santo Domingo · actualizada cada día</div>
   <h1>Qué hacer hoy en la ciudad.</h1>
@@ -155,7 +158,7 @@ function calendario(){
     cel+=`<button data-d="${f}" class="${f<hoy?"off":""}${f===hoy?" hoy":""}" aria-pressed="${st.dia===f}" aria-label="${nombreDia(f)}, ${ev.length} eventos">${d}<span class="pts">${cats.map(c=>`<i style="background:${PUNTO[c]}"></i>`).join("")}</span></button>`}
   const mesHoy=hoy.slice(0,7),ultimo=EV.reduce((a,e)=>e.fecha>a?e.fecha:a,hoy).slice(0,7);
   const delDia=indices(e=>e.fecha===st.dia&&e.fecha>=hoy);
-  return`<button class="top" data-n="inicio" aria-label="Ir al inicio">${LOGO}<b>Agenda SDQ</b></button>
+  return`${CAB}
   <div class="fecha">Elige un día</div><h1>Calendario</h1>
   <div class="mes"><button data-mm="-1" aria-label="Mes anterior" ${st.mes<=mesHoy?"disabled":""}>${svgI('<path d="M15 6l-6 6 6 6"/>')}</button><h2>${MESES[m-1]} ${y}</h2><button data-mm="1" aria-label="Mes siguiente" ${st.mes>=ultimo?"disabled":""}>${svgI('<path d="M9 6l6 6-6 6"/>')}</button></div>
   <div class="sem" aria-hidden="true">${"LMMJVSD".split("").map(x=>`<span>${x}</span>`).join("")}</div><div class="rej">${cel}</div>
@@ -164,13 +167,13 @@ function calendario(){
 function guardadosVista(){
   const g=indices(e=>guardados.has(e.id)&&e.fecha>=hoy);
   let cuerpo="",ult="";g.forEach(({e,i})=>{if(e.fecha!==ult){cuerpo+=`<div class="dia">${esc(nombreDia(e.fecha))}</div>`;ult=e.fecha}cuerpo+=tarjeta(e,i)});
-  return`<button class="top" data-n="inicio" aria-label="Ir al inicio">${LOGO}<b>Agenda SDQ</b></button>
+  return`${CAB}
   <div class="fecha">Tu lista</div><h1>Guardados</h1><p class="resumen">${g.length} ${g.length===1?"evento":"eventos"} por venir</p>
   <div class="lista">${cuerpo||`<div class="vacio"><b>Aún no guardas nada</b><span>Toca el marcador de un evento para verlo aquí. Se guarda solo en este dispositivo.</span><button data-n="hoy">Ver eventos de hoy</button></div>`}</div>`}
 const DESK=window.matchMedia("(min-width:1180px)");
 const TABS=[["hoy","Hoy"],["cal","Mes"],["gua","Guardados"]];
 const pasa=e=>e.fecha>=hoy&&(!st.gratis||e.precio.estado==="gratis")&&e.categorias.some(c=>!st.off[c]);
-const barra=()=>`<header class="barra"><button class="top" data-n="inicio" aria-label="Ir al inicio">${LOGO}<b>Agenda SDQ</b></button><div class="tabs" role="group" aria-label="Vista">${TABS.map(([k,t])=>`<button data-n="${k}" aria-pressed="${st.vista===k}">${t}</button>`).join("")}</div></header>`;
+const barra=()=>`<header class="barra"><button class="top" data-n="inicio" aria-label="Ir al inicio">${LOGO}<b>Agenda SDQ</b></button><div class="tabs" role="group" aria-label="Vista">${TABS.map(([k,t])=>`<button data-n="${k}" aria-pressed="${st.vista===k}">${t}</button>`).join("")}</div>${PUB}</header>`;
 function lateral(){
   const base=EV.filter(e=>e.fecha>=hoy&&(!st.gratis||e.precio.estado==="gratis"));
   return`<aside class="lat" aria-label="Filtros"><div class="lbl">Precio</div>
@@ -270,7 +273,7 @@ async function iniciar(){
     if(!r.ok)throw new Error("HTTP "+r.status);
     DATOS=await r.json();
   }catch(err){
-    app.innerHTML=`<button class="top" data-n="inicio" aria-label="Ir al inicio">${LOGO}<b>Agenda SDQ</b></button><div class="vacio"><b>No pude cargar la agenda</b><span>${esc(err.message)}. Intenta de nuevo en un momento.</span><button onclick="location.reload()">Reintentar</button></div>`;
+    app.innerHTML=`${CAB}<div class="vacio"><b>No pude cargar la agenda</b><span>${esc(err.message)}. Intenta de nuevo en un momento.</span><button onclick="location.reload()">Reintentar</button></div>`;
     return}
   hoy=new Intl.DateTimeFormat("en-CA",{timeZone:ZONA}).format(new Date());
   EV=expandir(DATOS.events||[],hoy);

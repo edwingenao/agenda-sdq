@@ -242,7 +242,8 @@ def plantilla(ruta: str, titulo: str, descripcion: str, cuerpo: str, *, data_rut
     pie = ('<p class="pie">Los datos salen de cada fuente: confirma fecha, hora y precio en la fuente original antes de ir. '
            '<a href="/acerca/">Acerca de Agenda SDQ</a> · <a href="/publica/">Publica tu evento</a></p>')
     cuerpo_html = (f'<div class="wrap" id="app"{attrs}><div class="estatico pagina">'
-                   f'<a class="top" href="/" aria-label="Ir a la agenda">{LOGO}<b>Agenda SDQ</b></a>'
+                   f'<div class="cab"><a class="top" href="/" aria-label="Ir a la agenda">{LOGO}<b>Agenda SDQ</b></a>'
+                   f'<a class="publica" href="/publica/"{actual if ruta == "/publica/" else ""}>Publica tu evento</a></div>'
                    f'<nav class="pg-nav" aria-label="Secciones">{nav}</nav>\n{cuerpo}\n{pie}</div></div>')
     return "\n".join(cabeza) + "\n" + cuerpo_html + '\n<script src="/app.js"></script>\n</body>\n</html>\n'
 

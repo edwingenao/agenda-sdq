@@ -39,7 +39,8 @@ def test_formulario_url_es_de_google_forms():
 def test_la_app_enlaza_publica():
     from pathlib import Path
     js = (Path(__file__).parent.parent / "docs" / "app.js").read_text(encoding="utf-8")
-    assert js.count('href="/publica/"') == 2  # pie del celular y del escritorio
+    assert js.count('href="/publica/"') == 3  # botón de la cabecera y pie del celular y del escritorio
+    assert "${PUB}</header>" in js and js.count("${CAB}") >= 3
 
 
 def fila(**kw):
@@ -93,3 +94,12 @@ def test_fila_sin_fecha_legible_es_error(tmp_path):
     ruta = escribir_csv(tmp_path, fila(Fecha="pronto"))
     bloques, errores = envios.aprobados(ruta, HOY)
     assert bloques == [] and "Fila 2" in errores[0]
+
+
+def test_boton_publica_en_la_cabecera_de_las_paginas(tmp_path, monkeypatch):
+    monkeypatch.setattr(paginas, "FORMULARIO_URL", "")
+    sitio(tmp_path)
+    exportar(tmp_path, evento())
+    hoy = leer(tmp_path, "/hoy/")
+    assert '<div class="cab">' in hoy and '<a class="publica" href="/publica/">' in hoy
+    assert '<a class="publica" href="/publica/" aria-current="page">' in leer(tmp_path, "/publica/")

@@ -43,7 +43,7 @@ MAX_FUNCIONES_LD = 20  # funciones por página en los datos estructurados
 # Formulario «Publica tu evento» (Google Forms, dic 2026). Las respuestas llegan a una hoja de Google que se revisa a mano
 # antes de publicar nada (ver «Eventos enviados por el público» en AgendaSDQ.md). Mientras esté vacío, /publica/ explica
 # el criterio, dice que el formulario abre pronto y queda `noindex` y fuera del sitemap.
-FORMULARIO_URL = ""
+FORMULARIO_URL = "https://docs.google.com/forms/d/e/1FAIpQLSdr4AlP9rekFvNszY_p3dwlz4si5b6vPjMs9cgsAHFTtv9CKw/viewform"
 
 # Categoría del scraper -> chip del sitio (igual que MAPCAT en docs/app.js). Clave del chip en la app, URL, nombre.
 CHIPS = {

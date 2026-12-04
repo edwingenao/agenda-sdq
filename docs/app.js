@@ -93,7 +93,7 @@ function lista(){
   <div class="rango" role="group" aria-label="Rango de fechas">${rangos.map(([k,t])=>`<button data-r="${k}" aria-pressed="${st.rango===k}">${t}</button>`).join("")}</div>
   <div class="chips" role="group" aria-label="Filtros">${chip("Gratis","#FFD166",st.gratis,'data-g="1"')}${Object.keys(CAT).map(k=>chip(CAT[k],PUNTO[k],st.cat===k,`data-c="${k}"`)).join("")}</div>
   <div class="lista">${cuerpo||`<div class="vacio"><b>Nada con estos filtros</b><span>Prueba otro día o quita algún filtro.</span><button data-x="1">Ver todos los próximos</button></div>`}</div>
-  <p class="pie">Fuentes: ${esc(nombresFuentes())} · actualizado el ${esc(actualizado())}${muestra?" (muestra: esas fechas ya pasaron)":""}. Confirma en la fuente original antes de ir.</p>`}
+  <p class="pie">Fuentes: ${esc(nombresFuentes())} · actualizado el ${esc(actualizado())}${muestra?" (muestra: esas fechas ya pasaron)":""}. Confirma en la fuente original antes de ir. <a href="/publica/">Publica tu evento</a></p>`}
 const svgI=p=>`<svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${p}</svg>`;
 const SITIO="https://agendasdq.com/";
 // Enlace de búsqueda de Google Maps (esquema público, sin clave): solo se manda el nombre y la dirección o zona del lugar.
@@ -190,7 +190,7 @@ function mainHoy(){
   return`<div><div class="fecha">${esc(sub)} · Santo Domingo</div><h1>${titulo}</h1><p class="resumen">${evs.length} ${evs.length===1?"evento":"eventos"} · ${nG} gratis</p></div>
   <div class="rango" role="group" aria-label="Rango de fechas">${rangos.map(([k,t])=>`<button data-r="${k}" aria-pressed="${st.rango===k}">${t}</button>`).join("")}</div>
   <div class="lista">${cuerpo||`<div class="vacio" style="grid-column:1/-1"><b>Nada con estos filtros</b><span>Prueba otro día o activa más categorías.</span><button data-x="1">Ver todos los próximos</button></div>`}</div>
-  <p class="pie">Confirma en la fuente original antes de ir.</p>`}
+  <p class="pie">Confirma en la fuente original antes de ir. <a href="/publica/">Publica tu evento</a></p>`}
 function mainGua(){
   const g=indices(e=>guardados.has(e.id)&&e.fecha>=hoy);
   let cuerpo="",ult="";g.forEach(({e,i})=>{if(e.fecha!==ult){cuerpo+=`<div class="dia">${esc(nombreDia(e.fecha))}</div>`;ult=e.fecha}cuerpo+=tarjeta(e,i)});

@@ -7,6 +7,7 @@ Cada exportación escribe en docs/:
 - /hoy/, /fin-de-semana/, /gratis/ y una por chip (/musica/, /teatro-y-danza/, /arte/, /gastronomia/, /cultura/).
 - /lugares/<id>/                  una por lugar de agenda/venues.json.
 - /acerca/                        qué es la agenda, de dónde salen los datos y sus reglas.
+- /publica/                       «Publica tu evento»: el criterio de la agenda y el enlace al formulario (FORMULARIO_URL).
 
 Las URLs, una vez publicadas, no cambian (decisión de Edwin, 3 dic 2026: «título + fecha»). El slug se calcula la
 primera vez que aparece el evento y se guarda en docs/paginas.json junto con las claves (`id`) de todas las fuentes que
@@ -38,6 +39,11 @@ REGISTRO = "paginas.json"
 DIAS_LISTA = 60  # ventana de las páginas de gratis y de cada chip
 DIAS_RETENCION = 365  # una entrada se borra un año después de su última fecha
 MAX_FUNCIONES_LD = 20  # funciones por página en los datos estructurados
+
+# Formulario «Publica tu evento» (Google Forms, dic 2026). Las respuestas llegan a una hoja de Google que se revisa a mano
+# antes de publicar nada (ver «Eventos enviados por el público» en AgendaSDQ.md). Mientras esté vacío, /publica/ explica
+# el criterio, dice que el formulario abre pronto y queda `noindex` y fuera del sitemap.
+FORMULARIO_URL = "https://docs.google.com/forms/d/e/1FAIpQLSdr4AlP9rekFvNszY_p3dwlz4si5b6vPjMs9cgsAHFTtv9CKw/viewform"
 
 # Categoría del scraper -> chip del sitio (igual que MAPCAT en docs/app.js). Clave del chip en la app, URL, nombre.
 CHIPS = {
@@ -234,9 +240,10 @@ def plantilla(ruta: str, titulo: str, descripcion: str, cuerpo: str, *, data_rut
     actual = ' aria-current="page"'
     nav = "".join(f'<a href="{r}"{actual if r == ruta else ""}>{_e(t)}</a>' for r, t in NAV)
     pie = ('<p class="pie">Los datos salen de cada fuente: confirma fecha, hora y precio en la fuente original antes de ir. '
-           '<a href="/acerca/">Acerca de Agenda SDQ</a></p>')
+           '<a href="/acerca/">Acerca de Agenda SDQ</a> · <a href="/publica/">Publica tu evento</a></p>')
     cuerpo_html = (f'<div class="wrap" id="app"{attrs}><div class="estatico pagina">'
-                   f'<a class="top" href="/" aria-label="Ir a la agenda">{LOGO}<b>Agenda SDQ</b></a>'
+                   f'<div class="cab"><a class="top" href="/" aria-label="Ir a la agenda">{LOGO}<b>Agenda SDQ</b></a>'
+                   f'<a class="publica" href="/publica/"{actual if ruta == "/publica/" else ""}>Publica tu evento</a></div>'
                    f'<nav class="pg-nav" aria-label="Secciones">{nav}</nav>\n{cuerpo}\n{pie}</div></div>')
     return "\n".join(cabeza) + "\n" + cuerpo_html + '\n<script src="/app.js"></script>\n</body>\n</html>\n'
 
@@ -497,9 +504,46 @@ def pagina_acerca(eventos: list[dict]) -> str:
         "<h2>Fuentes de hoy</h2>",
         f"<p>{_e(', '.join(fuentes)) or 'Ninguna'}.</p>",
         "<p>Es un proyecto personal, sin relación con los organizadores ni con las fuentes.</p>",
+        '<p>¿Organizas un evento en Santo Domingo? <a href="/publica/">Publica tu evento</a>.</p>',
     ])
     return plantilla("/acerca/", "Acerca de Agenda SDQ", "Qué es Agenda SDQ, de dónde salen los eventos y sus reglas.",
                      cuerpo)
+
+
+def pagina_publica(formulario: str = "") -> tuple[str, bool]:
+    """«Publica tu evento»: qué entra en la agenda y el enlace al formulario. Devuelve (html, indexable)."""
+    formulario = formulario.strip()
+    if formulario:
+        boton = (f'<p><a class="boton" href="{_e(formulario)}" rel="noopener">Enviar mi evento</a></p>'
+                 "<p>Es gratis y no hace falta crear una cuenta.</p>")
+    else:
+        boton = "<p><b>El formulario abre pronto.</b> Vuelve en unos días.</p>"
+    cuerpo = "\n".join([
+        "<h1>Publica tu evento</h1>",
+        "<p>¿Organizas un concierto, una obra, una exposición o cualquier plan cultural en Santo Domingo? Envíanos los "
+        "datos y lo revisamos para sumarlo a la agenda. Si fuiste a algo que no está, también puedes enviarlo.</p>",
+        boton,
+        "<h2>Qué publicamos</h2>",
+        "<ul><li>Eventos culturales abiertos al público en Santo Domingo: música, teatro, danza, arte, cine, "
+        "literatura y gastronomía.</li>"
+        "<li>Con fecha y lugar definidos, y un enlace donde se pueda confirmar: la página del evento, la boletería o "
+        "la publicación del organizador.</li></ul>",
+        "<h2>Cómo lo revisamos</h2>",
+        "<ul><li>Cada envío lo revisa una persona antes de publicarse. No todo entra, y puede tardar unos días.</li>"
+        "<li>Comparamos los datos con el enlace que nos des. Si algo no cuadra, te escribimos o lo dejamos fuera.</li>"
+        "<li>No inventamos horas: si todavía no hay hora, sale «Hora por confirmar».</li>"
+        "<li>«Gratis» solo si la entrada es gratis de verdad; si el precio no está claro, sale «Precio por "
+        "confirmar».</li>"
+        "<li>Publicar es gratis. No hay cuentas, pagos ni anuncios destacados.</li></ul>",
+        "<h2>Qué datos piden</h2>",
+        "<p>Título, fecha y hora, lugar, precio, un enlace oficial y, si lo tienes, el enlace del flyer. El correo de "
+        "contacto es opcional y no se publica: solo lo usamos si falta algo.</p>",
+        '<p>¿Dudas sobre cómo funciona la agenda? Lee <a href="/acerca/">Acerca de Agenda SDQ</a>.</p>',
+    ])
+    html = plantilla("/publica/", "Publica tu evento en la agenda cultural de Santo Domingo · Agenda SDQ",
+                     "Envía tu evento cultural en Santo Domingo a Agenda SDQ. Es gratis y sin cuenta; cada envío se "
+                     "revisa antes de publicarse.", cuerpo, noindex=not formulario)
+    return html, bool(formulario)
 
 
 # --------------------------------------------------------------- escribir ---
@@ -577,5 +621,9 @@ def generar(docs: Path, eventos: list[dict], registro: Registro, hoy: date, book
         _limpiar(docs, "lugares", {v.id for v in book.venues}, log)
     _escribir(docs, "/acerca/", pagina_acerca(eventos))
     urls.append(_abs("/acerca/"))
+    html, indexable = pagina_publica(FORMULARIO_URL)
+    _escribir(docs, "/publica/", html)
+    if indexable:
+        urls.append(_abs("/publica/"))
     registro.guardar()
     return urls

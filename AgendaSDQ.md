@@ -60,7 +60,7 @@ Si un documento y el código no coinciden, manda el código; actualiza el docume
    (`/evento/<titulo>-<aaaa-mm-dd>/`, decisión de Edwin del 3 dic: título + fecha de la primera función), una por serie curada que se
    repite (`/serie/<titulo>/`, por ejemplo Domingos de Bonyé, en vez de una por domingo), `/hoy/`, `/fin-de-semana/`, `/gratis/`, una por
    chip (`/musica/`, `/teatro-y-danza/`, `/arte/`, `/gastronomia/`, `/cultura/`), una por lugar de `venues.json` (`/lugares/<id>/`) y
-   `/acerca/`. Cada evento de `events.json` trae su `url`. **Las URLs no cambian:** `docs/paginas.json` guarda el slug de cada página con
+   `/acerca/` y `/publica/` («Publica tu evento», ver abajo). Cada evento de `events.json` trae su `url`. **Las URLs no cambian:** `docs/paginas.json` guarda el slug de cada página con
    las claves de todas las fuentes del evento, así que si la fuente corrige el título o el evento se une con otra fuente, sigue en la misma
    URL (no se edita a mano). Cada página de evento lleva datos estructurados `Event` (uno por función; `startDate` solo con fecha si no hay
    hora; `offers` solo con precio conocido; `isAccessibleForFree` solo si la fuente dice gratis; `geo` solo con precisión `edificio`) y su
@@ -75,6 +75,30 @@ Si un documento y el código no coinciden, manda el código; actualiza el docume
    Search Console (propiedad de dominio, verificada por DNS) tiene enviado `https://agendasdq.com/sitemap.xml`; Bing Webmaster Tools
    se importó desde Search Console el 3 dic 2026. Cuando una corrida publica cambios, el workflow avisa por **IndexNow**
    (`python -m agenda.indexnow`, Bing y otros) con las URLs del sitemap; la clave es pública por diseño y vive en `docs/<clave>.txt`.
+
+## Eventos enviados por el público («Publica tu evento», dic 2026)
+
+Decisión de Edwin (3 dic 2026): un canal abierto para que organizadores y público envíen eventos, inspirado en el «Publica tu
+evento» de au-agenda.com, pero **sin cuentas ni cobros** y con **revisión antes de publicar** (precios verificados y curaduría).
+
+- **Formulario:** Google Forms en la cuenta de Edwin, creado con `scripts/publica_formulario.gs` (instrucciones dentro). Pide
+  título, fecha, hora, otras fechas, lugar, dirección, precio (Gratis / De pago / Todavía no se sabe) y monto, hasta 2 categorías,
+  enlace oficial (obligatorio, para verificar), enlace al flyer, descripción (280), quién envía y un correo opcional. El flyer va
+  como enlace porque Google Forms no deja subir archivos sin iniciar sesión.
+- **Respuestas:** llegan a la hoja «Publica tu evento · respuestas», con dos columnas de revisión a la derecha: `Estado`
+  (Pendiente, Aprobado, Rechazado, Publicado) y `Notas de revisión`. La hoja tiene correos de contacto: **nunca** se copia al repo.
+- **En el sitio:** `/publica/` (generada por `agenda/paginas.py`) explica el criterio y enlaza al formulario. El enlace público va en
+  `FORMULARIO_URL` (`agenda/paginas.py`); mientras esté vacío, la página dice que el formulario abre pronto, queda `noindex` y fuera
+  del sitemap. Enlazan a `/publica/` el pie de todas las páginas generadas, `/acerca/` y el pie de la app (celular y escritorio).
+- **Revisar un envío:** abrir el enlace oficial y comparar fecha, hora, lugar y precio. Se aplican las reglas de siempre: solo
+  Santo Domingo, sin hora no se inventa, «gratis» solo si el enlace lo dice. Si cuadra, `Estado` = Aprobado.
+- **Pasar los aprobados a la agenda (a mano por ahora):** descargar la hoja como CSV y correr
+  `python -m agenda.envios respuestas.csv`. Imprime un bloque de serie por fila aprobada (`freq: dates`, `active: false`,
+  `confidence: sin_verificar`, fuente «Formulario «Publica tu evento»» con el enlace oficial; sin el correo). Revisar cada bloque:
+  agregar las otras fechas que se confirmaron, subir `confidence` a `oficial` si el enlace es del organizador, poner
+  `"active": true`, pegarlo en `series` de `agenda/series_recurrentes.json`, correr `pytest` y hacer commit. Luego marcar la fila
+  como Publicado. Si un lugar envía seguido, considerar una serie semanal o una fuente propia.
+- **Más adelante:** acceso directo para los lugares que envían seguido (sin cuentas por ahora).
 
 ## Fuentes
 

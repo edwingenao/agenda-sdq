@@ -1,66 +1,8 @@
 {
-  "generated_at": "2026-12-03T12:49:29+00:00",
-  "today": "2026-12-03",
-  "count": 90,
+  "generated_at": "2026-12-04T19:21:32+00:00",
+  "today": "2026-12-04",
+  "count": 110,
   "events": [
-    {
-      "id": "a5ea091833762784",
-      "source": "cce",
-      "date": "2026-08-01",
-      "end": "2026-12-20",
-      "sessions": null,
-      "title": "Inscríbete",
-      "venue": "Centro Cultural de España",
-      "zone": "Ciudad Colonial",
-      "cat": "Cultura",
-      "price": null,
-      "price_max": null,
-      "time": "",
-      "kids": false,
-      "tags": [],
-      "description": "Arzobispo Meriño #2, Ciudad Colonial, Santo Domingo, República Dominicana.",
-      "ticketUrl": "",
-      "srcName": "Centro Cultural de España",
-      "srcUrl": "https://ccesd.aecid.es/w/inscr%C3%ADbete",
-      "sources": [
-        {
-          "srcName": "Centro Cultural de España",
-          "srcUrl": "https://ccesd.aecid.es/w/inscr%C3%ADbete"
-        }
-      ],
-      "venueId": "centro-cultural-de-espana"
-    },
-    {
-      "id": "d65de3eea5468ab7",
-      "source": "tix",
-      "date": "2026-10-22",
-      "end": "2027-02-28",
-      "sessions": null,
-      "title": "prueba jade",
-      "venue": "Teatro Nacional Eduardo Brito",
-      "zone": "Plaza de la Cultura",
-      "cat": "Cultura",
-      "price": null,
-      "price_max": null,
-      "time": "",
-      "kids": false,
-      "tags": [],
-      "description": "",
-      "ticketUrl": "https://tix.do/event/pruebajade-1",
-      "srcName": "TIX",
-      "srcUrl": "https://tix.do/event/pruebajade-1",
-      "sources": [
-        {
-          "srcName": "TIX",
-          "srcUrl": "https://tix.do/event/pruebajade-1"
-        }
-      ],
-      "venueId": "teatro-nacional",
-      "address": "Plaza de la Cultura Juan Pablo Duarte",
-      "lat": 18.47056,
-      "lng": -69.91083,
-      "geoPrecision": "edificio"
-    },
     {
       "id": "1918bc91dc820b07",
       "source": "ticketmax",
@@ -71,6 +13,10 @@
       "venue": "Centro Cultural Casa Libros",
       "zone": "",
       "cat": "Arte",
+      "cats": [
+        "Arte",
+        "Gastronomía"
+      ],
       "price": 300,
       "price_max": null,
       "time": "18:00",
@@ -85,7 +31,8 @@
           "srcName": "Ticketmax",
           "srcUrl": "https://ticketmax.org/evento/900717/"
         }
-      ]
+      ],
+      "url": "/evento/vino-tinta-miercoles-18-noviembre-al-viernes-11-diciembre-2026-11-18/"
     },
     {
       "id": "06b6dbcdbb792e0b",
@@ -101,6 +48,9 @@
       "venue": "Centro Cultural de España en Santo Domingo",
       "zone": "Ciudad Colonial",
       "cat": "Cultura",
+      "cats": [
+        "Cultura"
+      ],
       "price": 0,
       "price_max": null,
       "time": "21:00",
@@ -118,149 +68,39 @@
           "srcUrl": "https://ccesd.aecid.es/w/taller-de-cer%C3%A1mica-con-carmen-talavera"
         }
       ],
-      "venueId": "centro-cultural-de-espana"
+      "venueId": "centro-cultural-de-espana",
+      "address": "Calle Arzobispo Meriño 2, Ciudad Colonial",
+      "url": "/evento/taller-de-ceramica-con-carmen-talavera-2026-12-01/"
     },
     {
-      "id": "27d4a63163bfceba",
-      "source": "museosrd",
-      "date": "2026-12-03",
+      "id": "95faef8c9cd69e09",
+      "source": "zona_colonial",
+      "date": "2026-12-04",
       "end": null,
       "sessions": null,
-      "title": "Los Belenes de Cayuco",
-      "venue": "Mediateca Aquiles Azar, Museo de Arte Moderno",
-      "zone": "Plaza de la Cultura",
-      "cat": "Arte",
-      "price": null,
+      "title": "ÁRBOL DE LOS DESEOS · 4 DE DICIEMBRE",
+      "venue": "Explanada del Convento de los Dominicos, Ciudad Colonial",
+      "zone": "Ciudad Colonial",
+      "cat": "Cultura",
+      "cats": [
+        "Cultura"
+      ],
+      "price": 0,
       "price_max": null,
       "time": "",
       "kids": false,
       "tags": [],
-      "description": "Narrativa de arte en la Mediateca Aquiles Azar del Museo de Arte Moderno.",
+      "description": "",
       "ticketUrl": "",
-      "srcName": "Red Nacional de Museos",
-      "srcUrl": "https://museosrd.gob.do/evento/los-belenes-de-cayuco/",
+      "srcName": "Zona Colonial",
+      "srcUrl": "https://zonacolonial.do/actividad/arbol-de-los-deseos-4-de-diciembre/",
       "sources": [
         {
-          "srcName": "Red Nacional de Museos",
-          "srcUrl": "https://museosrd.gob.do/evento/los-belenes-de-cayuco/"
+          "srcName": "Zona Colonial",
+          "srcUrl": "https://zonacolonial.do/actividad/arbol-de-los-deseos-4-de-diciembre/"
         }
       ],
-      "venueId": "museo-arte-moderno",
-      "address": "Plaza de la Cultura Juan Pablo Duarte",
-      "lat": 18.47056,
-      "lng": -69.91083,
-      "geoPrecision": "sector"
-    },
-    {
-      "id": "39e0d02d5ba84d31",
-      "source": "museosrd",
-      "date": "2026-12-03",
-      "end": null,
-      "sessions": null,
-      "title": "La custodia: arte y devoción",
-      "venue": "Museo de la Catedral de Santo Domingo",
-      "zone": "Ciudad Colonial",
-      "cat": "Arte",
-      "price": null,
-      "price_max": null,
-      "time": "19:30",
-      "kids": false,
-      "tags": [],
-      "description": "El Museo de la Catedral de Santo Domingo presenta la conferencia",
-      "ticketUrl": "",
-      "srcName": "Red Nacional de Museos",
-      "srcUrl": "https://museosrd.gob.do/evento/la-custodia-arte-y-devocion/",
-      "sources": [
-        {
-          "srcName": "Red Nacional de Museos",
-          "srcUrl": "https://museosrd.gob.do/evento/la-custodia-arte-y-devocion/"
-        }
-      ],
-      "venueId": "museo-de-la-catedral"
-    },
-    {
-      "id": "5514dc0fbf7b2c98",
-      "source": "jazz_en_dominicana",
-      "date": "2026-12-03",
-      "end": null,
-      "sessions": null,
-      "title": "Live Jazz Sessions",
-      "venue": "Casa Luca",
-      "zone": "",
-      "cat": "Música",
-      "price": null,
-      "price_max": null,
-      "time": "20:00",
-      "kids": false,
-      "tags": [
-        "jazz"
-      ],
-      "description": "El jueves 3 de diciembre Gustavo Rodríguez & Q-I Jazz Quartet, del gran amigo Hipólito (Cuino) Herrera, se presentan en Casa Luca. Cuino en piano estará acompañado por el también pianista Gustavo Rodríguez, Hidekel Martinez en batería, Marcos Asencio en contrabajo y Ronald Feliz ",
-      "ticketUrl": "",
-      "srcName": "Jazz en Dominicana",
-      "srcUrl": "https://www.jazzendominicana.com/2026/11/jazz-en-vivo-en-rd-del-29-de-noviembre.html#2026-12-03-live-jazz-sessions",
-      "sources": [
-        {
-          "srcName": "Jazz en Dominicana",
-          "srcUrl": "https://www.jazzendominicana.com/2026/11/jazz-en-vivo-en-rd-del-29-de-noviembre.html#2026-12-03-live-jazz-sessions"
-        }
-      ]
-    },
-    {
-      "id": "b8c538f653cec4ea",
-      "source": "ticketmax",
-      "date": "2026-12-03",
-      "end": null,
-      "sessions": null,
-      "title": "FDT 10x10 | BODAS DE SANGRE",
-      "venue": "Casa de Teatro",
-      "zone": "Ciudad Colonial",
-      "cat": "Teatro",
-      "price": 800,
-      "price_max": null,
-      "time": "20:30",
-      "kids": false,
-      "tags": [],
-      "description": "Una boda. Un deseo prohibido. Un destino que ya está escrito. La Novia y Leonardo arrastran un amor imposible que irrumpe en medio de un matrimonio marcado por la sangre y la tradición. Cuando deciden huir, desatan una fuerza inevitable donde la pasión, la honra y la muerte se e…",
-      "ticketUrl": "https://ticketmax.org/evento/255078/",
-      "srcName": "Ticketmax",
-      "srcUrl": "https://ticketmax.org/evento/255078/",
-      "sources": [
-        {
-          "srcName": "Ticketmax",
-          "srcUrl": "https://ticketmax.org/evento/255078/"
-        }
-      ],
-      "venueId": "casa-de-teatro"
-    },
-    {
-      "id": "60b6cb85cce2cd5a",
-      "source": "jazz_en_dominicana",
-      "date": "2026-12-03",
-      "end": null,
-      "sessions": null,
-      "title": "Jazz Night",
-      "venue": "The Green Room",
-      "zone": "Piantini",
-      "cat": "Música",
-      "price": 0,
-      "price_max": null,
-      "time": "21:30",
-      "kids": false,
-      "tags": [
-        "jazz"
-      ],
-      "description": "El jazz vuelve a encender, cada jueves, la noche de Jazz que ofrece The Green Room. Este jueves 3 su invitado especial será el baterista J-Rod Sullivan, además de The Green Room Jazz Band. Jazz Night at The Green Room, cada jueves a partir de las 9:30PM en The Green Room en la Ca",
-      "ticketUrl": "",
-      "srcName": "Jazz en Dominicana",
-      "srcUrl": "https://www.jazzendominicana.com/2026/11/jazz-en-vivo-en-rd-del-29-de-noviembre.html#2026-12-03-jazz-night",
-      "sources": [
-        {
-          "srcName": "Jazz en Dominicana",
-          "srcUrl": "https://www.jazzendominicana.com/2026/11/jazz-en-vivo-en-rd-del-29-de-noviembre.html#2026-12-03-jazz-night"
-        }
-      ],
-      "venueId": "the-green-room"
+      "url": "/evento/arbol-de-los-deseos-4-de-diciembre-2026-12-04/"
     },
     {
       "id": "7621121fef173804",
@@ -272,6 +112,9 @@
       "venue": "Sala José de Jesus Ravelo, Teatro Nacional",
       "zone": "Plaza de la Cultura",
       "cat": "Teatro",
+      "cats": [
+        "Teatro"
+      ],
       "price": 1500,
       "price_max": 1500,
       "time": "",
@@ -291,7 +134,161 @@
       "address": "Plaza de la Cultura Juan Pablo Duarte",
       "lat": 18.47056,
       "lng": -69.91083,
-      "geoPrecision": "edificio"
+      "geoPrecision": "edificio",
+      "url": "/evento/brito-2026-12-04/"
+    },
+    {
+      "id": "67a7d81f528d937e",
+      "source": "zona_colonial",
+      "date": "2026-12-04",
+      "end": null,
+      "sessions": null,
+      "title": "EXPOSICIÓN: «ARQUEOLOGÍA DEL CONECTAR» DE CARMEN TALAVERA · 4 DE DICIEMBRE",
+      "venue": "Centro Cultural de España en Santo Domingo",
+      "zone": "Ciudad Colonial",
+      "cat": "Arte",
+      "cats": [
+        "Arte"
+      ],
+      "price": 0,
+      "price_max": null,
+      "time": "",
+      "kids": false,
+      "tags": [],
+      "description": "",
+      "ticketUrl": "",
+      "srcName": "Zona Colonial",
+      "srcUrl": "https://zonacolonial.do/actividad/exposicion-arqueologia-del-conectar-de-carmen-talavera-%c2%b7-4-de-diciembre/",
+      "sources": [
+        {
+          "srcName": "Zona Colonial",
+          "srcUrl": "https://zonacolonial.do/actividad/exposicion-arqueologia-del-conectar-de-carmen-talavera-%c2%b7-4-de-diciembre/"
+        }
+      ],
+      "venueId": "centro-cultural-de-espana",
+      "address": "Calle Arzobispo Meriño 2, Ciudad Colonial",
+      "url": "/evento/exposicion-arqueologia-del-conectar-de-carmen-talavera-4-de-2026-12-04/"
+    },
+    {
+      "id": "ab3ca710f2cb3360",
+      "source": "zona_colonial",
+      "date": "2026-12-04",
+      "end": null,
+      "sessions": null,
+      "title": "FENART 2026 · FERIA NACIONAL DE ARTESANÍA",
+      "venue": "Plaza España",
+      "zone": "Ciudad Colonial",
+      "cat": "Arte",
+      "cats": [
+        "Arte"
+      ],
+      "price": 0,
+      "price_max": null,
+      "time": "",
+      "kids": false,
+      "tags": [],
+      "description": "",
+      "ticketUrl": "",
+      "srcName": "Zona Colonial",
+      "srcUrl": "https://zonacolonial.do/actividad/fenart-2026-%c2%b7-feria-nacional-de-artesania/",
+      "sources": [
+        {
+          "srcName": "Zona Colonial",
+          "srcUrl": "https://zonacolonial.do/actividad/fenart-2026-%c2%b7-feria-nacional-de-artesania/"
+        }
+      ],
+      "url": "/evento/fenart-2026-feria-nacional-de-artesania-2026-12-04/"
+    },
+    {
+      "id": "56378731d31079ff",
+      "source": "zona_colonial",
+      "date": "2026-12-04",
+      "end": null,
+      "sessions": null,
+      "title": "TURIZONEANDO 2026 EN LA CIUDAD COLONIAL",
+      "venue": "Ciudad Colonial",
+      "zone": "Ciudad Colonial",
+      "cat": "Cultura",
+      "cats": [
+        "Cultura"
+      ],
+      "price": null,
+      "price_max": null,
+      "time": "",
+      "kids": false,
+      "tags": [],
+      "description": "",
+      "ticketUrl": "",
+      "srcName": "Zona Colonial",
+      "srcUrl": "https://zonacolonial.do/actividad/turizoneando-2026-en-la-ciudad-colonial/",
+      "sources": [
+        {
+          "srcName": "Zona Colonial",
+          "srcUrl": "https://zonacolonial.do/actividad/turizoneando-2026-en-la-ciudad-colonial/"
+        }
+      ],
+      "url": "/evento/turizoneando-2026-en-la-ciudad-colonial-2026-12-04/"
+    },
+    {
+      "id": "6a537cefc1af3cee",
+      "source": "zona_colonial",
+      "date": "2026-12-04",
+      "end": null,
+      "sessions": null,
+      "title": "NOCHE LARGA DE MUSEOS · VERSIÓN NAVIDAD",
+      "venue": "Palacio Virreinal Museo Diego Colón",
+      "zone": "",
+      "cat": "Cultura",
+      "cats": [
+        "Cultura"
+      ],
+      "price": 0,
+      "price_max": null,
+      "time": "10:00",
+      "kids": false,
+      "tags": [],
+      "description": "",
+      "ticketUrl": "",
+      "srcName": "Zona Colonial",
+      "srcUrl": "https://zonacolonial.do/actividad/noche-larga-de-museos-version-navidad/",
+      "sources": [
+        {
+          "srcName": "Zona Colonial",
+          "srcUrl": "https://zonacolonial.do/actividad/noche-larga-de-museos-version-navidad/"
+        }
+      ],
+      "url": "/evento/noche-larga-de-museos-version-navidad-2026-12-04/"
+    },
+    {
+      "id": "71290cc0e1500fc0",
+      "source": "zona_colonial",
+      "date": "2026-12-04",
+      "end": null,
+      "sessions": null,
+      "title": "TALLER: «CURADURÍA Y PRÁCTICAS EXPOSITIVAS DESDE UNA MIRADA REGIONAL»",
+      "venue": "Centro Cultural Banreservas",
+      "zone": "Ciudad Colonial",
+      "cat": "Arte",
+      "cats": [
+        "Arte"
+      ],
+      "price": 0,
+      "price_max": null,
+      "time": "18:00",
+      "kids": false,
+      "tags": [],
+      "description": "",
+      "ticketUrl": "",
+      "srcName": "Zona Colonial",
+      "srcUrl": "https://zonacolonial.do/actividad/taller-curaduria-y-practicas-expositivas-desde-una-mirada-regional/",
+      "sources": [
+        {
+          "srcName": "Zona Colonial",
+          "srcUrl": "https://zonacolonial.do/actividad/taller-curaduria-y-practicas-expositivas-desde-una-mirada-regional/"
+        }
+      ],
+      "venueId": "centro-cultural-banreservas",
+      "url": "/evento/taller-curaduria-y-practicas-expositivas-desde-una-mirada-2026-12-04/"
     },
     {
       "id": "eead5bfede1f5fc0",
@@ -303,6 +300,9 @@
       "venue": "Centro Cultural Casa Libros",
       "zone": "",
       "cat": "Gastronomía",
+      "cats": [
+        "Gastronomía"
+      ],
       "price": 300,
       "price_max": null,
       "time": "18:00",
@@ -317,7 +317,8 @@
           "srcName": "Ticketmax",
           "srcUrl": "https://ticketmax.org/evento/900870/"
         }
-      ]
+      ],
+      "url": "/evento/vino-tinta-04-12-26-6-00-pm-8-00-pm-2026-12-04/"
     },
     {
       "id": "fdcfe018e67d4baf",
@@ -329,6 +330,9 @@
       "venue": "Dominican Fiesta Hotel & Casino",
       "zone": "Mirador Sur",
       "cat": "Música",
+      "cats": [
+        "Música"
+      ],
       "price": 0,
       "price_max": null,
       "time": "20:00",
@@ -346,7 +350,8 @@
           "srcUrl": "https://www.jazzendominicana.com/2026/11/jazz-en-vivo-en-rd-del-29-de-noviembre.html#2026-12-04-fiesta-sunset-jazz-presenta-eric-litman-el-jazz"
         }
       ],
-      "venueId": "dominican-fiesta"
+      "venueId": "dominican-fiesta",
+      "url": "/evento/fiesta-sunset-jazz-presenta-eric-litman-el-jazz-2026-12-04/"
     },
     {
       "id": "15170ae4e0edb16d",
@@ -358,6 +363,9 @@
       "venue": "Centro Cultural de España",
       "zone": "Ciudad Colonial",
       "cat": "Música",
+      "cats": [
+        "Música"
+      ],
       "price": 0,
       "price_max": null,
       "time": "20:00",
@@ -373,7 +381,73 @@
           "srcUrl": "https://ccesd.aecid.es/w/suns-en-el-centro"
         }
       ],
-      "venueId": "centro-cultural-de-espana"
+      "venueId": "centro-cultural-de-espana",
+      "address": "Calle Arzobispo Meriño 2, Ciudad Colonial",
+      "url": "/evento/suns-en-el-centro-2026-12-04/"
+    },
+    {
+      "id": "8e3d444e3af99d6c",
+      "source": "zona_colonial",
+      "date": "2026-12-04",
+      "end": null,
+      "sessions": null,
+      "title": "SUNS en vivo en el ciclo Escucha",
+      "venue": "Centro Cultural de España, Arzobispo Meriño esq. Arzobispo Portes",
+      "zone": "Ciudad Colonial",
+      "cat": "Cultura",
+      "cats": [
+        "Cultura"
+      ],
+      "price": 0,
+      "price_max": null,
+      "time": "20:00",
+      "kids": false,
+      "tags": [],
+      "description": "",
+      "ticketUrl": "",
+      "srcName": "Zona Colonial",
+      "srcUrl": "https://zonacolonial.do/actividad/suns-en-vivo-ciclo-escucha/",
+      "sources": [
+        {
+          "srcName": "Zona Colonial",
+          "srcUrl": "https://zonacolonial.do/actividad/suns-en-vivo-ciclo-escucha/"
+        }
+      ],
+      "venueId": "centro-cultural-de-espana",
+      "address": "Calle Arzobispo Meriño 2, Ciudad Colonial",
+      "url": "/evento/suns-en-vivo-en-el-ciclo-escucha-2026-12-04/"
+    },
+    {
+      "id": "ddd3990fe7a23c43",
+      "source": "zona_colonial",
+      "date": "2026-12-04",
+      "end": null,
+      "sessions": null,
+      "title": "Bodas de Sangre en Casa de Teatro · 4 de diciembre",
+      "venue": "Casa de Teatro",
+      "zone": "Ciudad Colonial",
+      "cat": "Teatro",
+      "cats": [
+        "Teatro"
+      ],
+      "price": 0,
+      "price_max": null,
+      "time": "20:30",
+      "kids": false,
+      "tags": [],
+      "description": "",
+      "ticketUrl": "",
+      "srcName": "Zona Colonial",
+      "srcUrl": "https://zonacolonial.do/actividad/bodas-de-sangre-en-casa-de-teatro-%c2%b7-4-de-diciembre/",
+      "sources": [
+        {
+          "srcName": "Zona Colonial",
+          "srcUrl": "https://zonacolonial.do/actividad/bodas-de-sangre-en-casa-de-teatro-%c2%b7-4-de-diciembre/"
+        }
+      ],
+      "venueId": "casa-de-teatro",
+      "address": "Calle Arzobispo Meriño, Ciudad Colonial",
+      "url": "/evento/bodas-de-sangre-en-casa-de-teatro-4-de-diciembre-2026-12-04/"
     },
     {
       "id": "fdf0637cd75c74a6",
@@ -385,6 +459,9 @@
       "venue": "Casa de Teatro",
       "zone": "Ciudad Colonial",
       "cat": "Teatro",
+      "cats": [
+        "Teatro"
+      ],
       "price": 800,
       "price_max": null,
       "time": "20:30",
@@ -400,7 +477,71 @@
           "srcUrl": "https://ticketmax.org/evento/255088/"
         }
       ],
-      "venueId": "casa-de-teatro"
+      "venueId": "casa-de-teatro",
+      "address": "Calle Arzobispo Meriño, Ciudad Colonial",
+      "url": "/evento/fdt-10x10-bodas-de-sangre-2026-12-04/"
+    },
+    {
+      "id": "ca7a3a9a7b079dfb",
+      "source": "zona_colonial",
+      "date": "2026-12-04",
+      "end": null,
+      "sessions": null,
+      "title": "DIEGO FRANCO: TRIBUTO A SILVIO, SABINA Y SERRAT",
+      "venue": "Casa de Teatro",
+      "zone": "Ciudad Colonial",
+      "cat": "Música",
+      "cats": [
+        "Música"
+      ],
+      "price": 1000,
+      "price_max": 1000,
+      "time": "21:00",
+      "kids": false,
+      "tags": [],
+      "description": "",
+      "ticketUrl": "",
+      "srcName": "Zona Colonial",
+      "srcUrl": "https://zonacolonial.do/actividad/diego-franco-tributo-a-silvio-sabina-y-serrat/",
+      "sources": [
+        {
+          "srcName": "Zona Colonial",
+          "srcUrl": "https://zonacolonial.do/actividad/diego-franco-tributo-a-silvio-sabina-y-serrat/"
+        }
+      ],
+      "venueId": "casa-de-teatro",
+      "address": "Calle Arzobispo Meriño, Ciudad Colonial",
+      "url": "/evento/diego-franco-tributo-a-silvio-sabina-y-serrat-2026-12-04/"
+    },
+    {
+      "id": "c25f740e9cb90f12",
+      "source": "zona_colonial",
+      "date": "2026-12-04",
+      "end": null,
+      "sessions": null,
+      "title": "Un Violín en Navidad con Pedro Ubiera",
+      "venue": "Terraza del Mediterráneo, Casa de España, Autopista 30 de Mayo km 10½",
+      "zone": "",
+      "cat": "Cultura",
+      "cats": [
+        "Cultura"
+      ],
+      "price": 0,
+      "price_max": null,
+      "time": "21:00",
+      "kids": false,
+      "tags": [],
+      "description": "",
+      "ticketUrl": "",
+      "srcName": "Zona Colonial",
+      "srcUrl": "https://zonacolonial.do/actividad/un-violin-en-navidad-pedro-ubiera/",
+      "sources": [
+        {
+          "srcName": "Zona Colonial",
+          "srcUrl": "https://zonacolonial.do/actividad/un-violin-en-navidad-pedro-ubiera/"
+        }
+      ],
+      "url": "/evento/un-violin-en-navidad-con-pedro-ubiera-2026-12-04/"
     },
     {
       "id": "37be24b203cc76df",
@@ -412,6 +553,9 @@
       "venue": "Cielo SDQ",
       "zone": "",
       "cat": "Música",
+      "cats": [
+        "Música"
+      ],
       "price": null,
       "price_max": null,
       "time": "",
@@ -426,7 +570,8 @@
           "srcName": "TIX",
           "srcUrl": "https://tix.do/event/MohikaaandFriends-6"
         }
-      ]
+      ],
+      "url": "/evento/mohikaa-friends-2026-12-05/"
     },
     {
       "id": "8b1bf46ba3bb5177",
@@ -438,6 +583,9 @@
       "venue": "Centro Cultural Casa Libros",
       "zone": "",
       "cat": "Arte",
+      "cats": [
+        "Arte"
+      ],
       "price": 0,
       "price_max": null,
       "time": "10:00",
@@ -452,7 +600,38 @@
           "srcName": "Ticketmax",
           "srcUrl": "https://ticketmax.org/evento/900854/"
         }
-      ]
+      ],
+      "url": "/evento/y-si-lo-magico-no-fuera-ficcion-sino-parte-de-nuestra-2026-12-05/"
+    },
+    {
+      "id": "f056da48463230ac",
+      "source": "zona_colonial",
+      "date": "2026-12-05",
+      "end": null,
+      "sessions": null,
+      "title": "Historia Habitada: la Ciudad Colonial sale a la calle",
+      "venue": "Calle El Conde esq. Arzobispo Meriño",
+      "zone": "",
+      "cat": "Cultura",
+      "cats": [
+        "Cultura"
+      ],
+      "price": 0,
+      "price_max": null,
+      "time": "10:30",
+      "kids": false,
+      "tags": [],
+      "description": "",
+      "ticketUrl": "",
+      "srcName": "Zona Colonial",
+      "srcUrl": "https://zonacolonial.do/actividad/historia-habitada-la-ciudad-colonial-sale-a-la-calle/",
+      "sources": [
+        {
+          "srcName": "Zona Colonial",
+          "srcUrl": "https://zonacolonial.do/actividad/historia-habitada-la-ciudad-colonial-sale-a-la-calle/"
+        }
+      ],
+      "url": "/evento/historia-habitada-la-ciudad-colonial-sale-a-la-calle-2026-12-05/"
     },
     {
       "id": "0db389c920351b88",
@@ -464,6 +643,9 @@
       "venue": "Coliseo Teo Cruz",
       "zone": "",
       "cat": "Música",
+      "cats": [
+        "Música"
+      ],
       "price": 1350,
       "price_max": 3100,
       "time": "13:00",
@@ -478,7 +660,38 @@
           "srcName": "Ticketmax",
           "srcUrl": "https://ticketmax.org/evento/900761/"
         }
-      ]
+      ],
+      "url": "/evento/traslado-al-concierto-de-yailin-la-mas-viral-en-el-coliseo-2026-12-05/"
+    },
+    {
+      "id": "cbd31aefd78c9e9a",
+      "source": "zona_colonial",
+      "date": "2026-12-05",
+      "end": null,
+      "sessions": null,
+      "title": "Noches de Arte y Tradición (Edición Navidad) — En el marco de la Noche Larga de Museos",
+      "venue": "Academia de Ciencias",
+      "zone": "Ciudad Colonial",
+      "cat": "Arte",
+      "cats": [
+        "Arte"
+      ],
+      "price": 0,
+      "price_max": null,
+      "time": "15:00",
+      "kids": false,
+      "tags": [],
+      "description": "",
+      "ticketUrl": "",
+      "srcName": "Zona Colonial",
+      "srcUrl": "https://zonacolonial.do/actividad/noches-de-arte-y-tradicion-edicion-navidad-en-el-marco-de-la-noche-larga-de-museos/",
+      "sources": [
+        {
+          "srcName": "Zona Colonial",
+          "srcUrl": "https://zonacolonial.do/actividad/noches-de-arte-y-tradicion-edicion-navidad-en-el-marco-de-la-noche-larga-de-museos/"
+        }
+      ],
+      "url": "/evento/noches-de-arte-y-tradicion-edicion-navidad-en-el-marco-de-2026-12-05/"
     },
     {
       "id": "ba4f39a7c6f2e1a1",
@@ -490,6 +703,9 @@
       "venue": "Centro Cultural de España",
       "zone": "Ciudad Colonial",
       "cat": "Cultura",
+      "cats": [
+        "Cultura"
+      ],
       "price": 0,
       "price_max": null,
       "time": "16:00",
@@ -505,7 +721,9 @@
           "srcUrl": "https://ccesd.aecid.es/w/cuentacuentos"
         }
       ],
-      "venueId": "centro-cultural-de-espana"
+      "venueId": "centro-cultural-de-espana",
+      "address": "Calle Arzobispo Meriño 2, Ciudad Colonial",
+      "url": "/evento/cuentacuentos-2026-12-05/"
     },
     {
       "id": "049aba1f436200ef",
@@ -517,6 +735,9 @@
       "venue": "En la Cinemateca Dominicana.",
       "zone": "Ciudad Colonial",
       "cat": "Cultura",
+      "cats": [
+        "Cultura"
+      ],
       "price": 0,
       "price_max": null,
       "time": "16:00",
@@ -535,7 +756,100 @@
       "venueId": "cinemateca-dominicana",
       "lat": 18.47056,
       "lng": -69.91083,
-      "geoPrecision": "sector"
+      "geoPrecision": "sector",
+      "url": "/evento/miradas-desde-espana-2026-12-05/"
+    },
+    {
+      "id": "5217e4b0f26186a0",
+      "source": "zona_colonial",
+      "date": "2026-12-05",
+      "end": null,
+      "sessions": null,
+      "title": "ENTREPATIO NAVIDEÑO · TARDEO CULTURAL",
+      "venue": "Quinta Dominica y Museo del Ron Dominicano",
+      "zone": "Ciudad Colonial",
+      "cat": "Cultura",
+      "cats": [
+        "Cultura"
+      ],
+      "price": 0,
+      "price_max": null,
+      "time": "17:00",
+      "kids": false,
+      "tags": [],
+      "description": "",
+      "ticketUrl": "",
+      "srcName": "Zona Colonial",
+      "srcUrl": "https://zonacolonial.do/actividad/entrepatio-navideno-%c2%b7-tardeo-cultural/",
+      "sources": [
+        {
+          "srcName": "Zona Colonial",
+          "srcUrl": "https://zonacolonial.do/actividad/entrepatio-navideno-%c2%b7-tardeo-cultural/"
+        }
+      ],
+      "venueId": "quinta-dominica",
+      "address": "Calle Padre Billini 202, Ciudad Colonial",
+      "url": "/evento/entrepatio-navideno-tardeo-cultural-2026-12-05/"
+    },
+    {
+      "id": "cddfba792d5fa390",
+      "source": "zona_colonial",
+      "date": "2026-12-05",
+      "end": null,
+      "sessions": null,
+      "title": "CONSUMIENDO RAP CON BANDA VOL. 2",
+      "venue": "Mercedes 313",
+      "zone": "Ciudad Colonial",
+      "cat": "Música",
+      "cats": [
+        "Música"
+      ],
+      "price": 700,
+      "price_max": 700,
+      "time": "18:00",
+      "kids": false,
+      "tags": [],
+      "description": "",
+      "ticketUrl": "",
+      "srcName": "Zona Colonial",
+      "srcUrl": "https://zonacolonial.do/actividad/consumiendo-rap-con-banda-vol-2/",
+      "sources": [
+        {
+          "srcName": "Zona Colonial",
+          "srcUrl": "https://zonacolonial.do/actividad/consumiendo-rap-con-banda-vol-2/"
+        }
+      ],
+      "url": "/evento/consumiendo-rap-con-banda-vol-2-2026-12-05/"
+    },
+    {
+      "id": "8baf6da2a51c034f",
+      "source": "zona_colonial",
+      "date": "2026-12-05",
+      "end": null,
+      "sessions": null,
+      "title": "Corito en la Zona en Música en el Parque",
+      "venue": "Parque Duarte, Ciudad Colonial",
+      "zone": "Ciudad Colonial",
+      "cat": "Música",
+      "cats": [
+        "Música"
+      ],
+      "price": 0,
+      "price_max": null,
+      "time": "19:00",
+      "kids": false,
+      "tags": [],
+      "description": "",
+      "ticketUrl": "",
+      "srcName": "Zona Colonial",
+      "srcUrl": "https://zonacolonial.do/actividad/corito-en-la-zona-musica-en-el-parque/",
+      "sources": [
+        {
+          "srcName": "Zona Colonial",
+          "srcUrl": "https://zonacolonial.do/actividad/corito-en-la-zona-musica-en-el-parque/"
+        }
+      ],
+      "url": "/evento/corito-en-la-zona-en-musica-en-el-parque-2026-12-05/"
     },
     {
       "id": "6c575200b88a8e15",
@@ -543,10 +857,13 @@
       "date": "2026-12-05",
       "end": null,
       "sessions": null,
-      "title": "Haina de Jazz 2026 - 12ª Edición",
-      "venue": "Centro Educativo profesor Manuel Feliz Peña, Municipio Bajos de Haina",
+      "title": "Haina de Jazz 2026 - 12ª Versión",
+      "venue": "Centro Educativo Profesor Manuel Feliz Peña, Municipio Bajos de Haina",
       "zone": "",
       "cat": "Música",
+      "cats": [
+        "Música"
+      ],
       "price": null,
       "price_max": null,
       "time": "19:00",
@@ -563,7 +880,8 @@
           "srcName": "Jazz en Dominicana",
           "srcUrl": "https://www.jazzendominicana.com/2026/11/haina-de-jazz-arriba-sus-12-anos-y-es.html"
         }
-      ]
+      ],
+      "url": "/evento/haina-de-jazz-2026-12a-version-2026-12-05/"
     },
     {
       "id": "cf31168b2d24e6c2",
@@ -575,6 +893,9 @@
       "venue": "The Green Room",
       "zone": "Piantini",
       "cat": "Música",
+      "cats": [
+        "Música"
+      ],
       "price": null,
       "price_max": null,
       "time": "20:00",
@@ -590,7 +911,39 @@
           "srcUrl": "https://tix.do/event/AndresObregonenConcierto-1"
         }
       ],
-      "venueId": "the-green-room"
+      "venueId": "the-green-room",
+      "url": "/evento/andres-obregon-en-concierto-2026-12-05/"
+    },
+    {
+      "id": "d8b050ee9717dbd6",
+      "source": "ticketmax",
+      "date": "2026-12-05",
+      "end": null,
+      "sessions": null,
+      "title": "Comedia Navideña: Jochy Jochy | Daniel Colón | Randy Medina",
+      "venue": "Velvet Room",
+      "zone": "",
+      "cat": "Teatro",
+      "cats": [
+        "Teatro"
+      ],
+      "price": 799,
+      "price_max": null,
+      "time": "20:00",
+      "kids": false,
+      "tags": [],
+      "description": "¡Este año el coro navideño se arma en Velvet Room! Jochy Jochy, Daniel Colón y Randy Medina se juntan en Comedia Navideña, una noche de stand-up para arrancar diciembre entre risas. Si en el chat llevan semanas diciendo «tenemos que juntarnos», ya tienen fecha y lugar. Sábado 5…",
+      "ticketUrl": "https://ticketmax.org/evento/900898/",
+      "srcName": "Ticketmax",
+      "srcUrl": "https://ticketmax.org/evento/900898/",
+      "sources": [
+        {
+          "srcName": "Ticketmax",
+          "srcUrl": "https://ticketmax.org/evento/900898/"
+        }
+      ],
+      "venueId": "velvet-room",
+      "url": "/evento/comedia-navidena-jochy-jochy-daniel-colon-randy-medina-2026-12-05/"
     },
     {
       "id": "2fd79917e6539551",
@@ -602,6 +955,9 @@
       "venue": "Seven Lounge",
       "zone": "",
       "cat": "Música",
+      "cats": [
+        "Música"
+      ],
       "price": 1000,
       "price_max": null,
       "time": "20:00",
@@ -617,7 +973,8 @@
           "srcUrl": "https://ticketmax.org/evento/264599/"
         }
       ],
-      "venueId": "seven-lounge"
+      "venueId": "seven-lounge",
+      "url": "/evento/el-rey-latino-show-by-carlos-moore-2026-12-05/"
     },
     {
       "id": "8f179ea8ff689fbb",
@@ -629,6 +986,9 @@
       "venue": "Casa de Teatro",
       "zone": "Ciudad Colonial",
       "cat": "Teatro",
+      "cats": [
+        "Teatro"
+      ],
       "price": 800,
       "price_max": null,
       "time": "20:30",
@@ -644,7 +1004,9 @@
           "srcUrl": "https://ticketmax.org/evento/255179/"
         }
       ],
-      "venueId": "casa-de-teatro"
+      "venueId": "casa-de-teatro",
+      "address": "Calle Arzobispo Meriño, Ciudad Colonial",
+      "url": "/evento/fdt-10x10-75-punaladas-2026-12-05/"
     },
     {
       "id": "b6aea8882f385f54",
@@ -656,6 +1018,9 @@
       "venue": "Centro Cultural Casa Libros",
       "zone": "",
       "cat": "Arte",
+      "cats": [
+        "Arte"
+      ],
       "price": 300,
       "price_max": null,
       "time": "20:30",
@@ -670,7 +1035,167 @@
           "srcName": "Ticketmax",
           "srcUrl": "https://ticketmax.org/evento/900749/"
         }
-      ]
+      ],
+      "url": "/evento/microrrelato-en-casa-sabado-5-al-lunes-28-diciembre-2026-2026-12-05/"
+    },
+    {
+      "id": "bf27cce757fa45e7",
+      "source": "zona_colonial",
+      "date": "2026-12-05",
+      "end": null,
+      "sessions": null,
+      "title": "ROMEO Y JULIETA · TEATRO GULOYA (SÁBADO 5 DE DICIEMBRE)",
+      "venue": "Sala Otto Coro, Teatro Guloya",
+      "zone": "Ciudad Colonial",
+      "cat": "Teatro",
+      "cats": [
+        "Teatro"
+      ],
+      "price": 700,
+      "price_max": 700,
+      "time": "20:30",
+      "kids": false,
+      "tags": [],
+      "description": "",
+      "ticketUrl": "",
+      "srcName": "Zona Colonial",
+      "srcUrl": "https://zonacolonial.do/actividad/romeo-y-julieta-%c2%b7-teatro-guloya-sabado-5-de-diciembre/",
+      "sources": [
+        {
+          "srcName": "Zona Colonial",
+          "srcUrl": "https://zonacolonial.do/actividad/romeo-y-julieta-%c2%b7-teatro-guloya-sabado-5-de-diciembre/"
+        }
+      ],
+      "venueId": "teatro-guloya",
+      "address": "Arzobispo Portes 205, Ciudad Colonial",
+      "url": "/evento/romeo-y-julieta-teatro-guloya-sabado-5-de-diciembre-2026-12-05/"
+    },
+    {
+      "id": "ef9a80d1b4c18440",
+      "source": "zona_colonial",
+      "date": "2026-12-05",
+      "end": null,
+      "sessions": null,
+      "title": "Jochy Melo en Música en el Parque",
+      "venue": "Parque Duarte, Ciudad Colonial",
+      "zone": "Ciudad Colonial",
+      "cat": "Música",
+      "cats": [
+        "Música"
+      ],
+      "price": 0,
+      "price_max": null,
+      "time": "21:00",
+      "kids": false,
+      "tags": [],
+      "description": "",
+      "ticketUrl": "",
+      "srcName": "Zona Colonial",
+      "srcUrl": "https://zonacolonial.do/actividad/jochy-melo-musica-en-el-parque/",
+      "sources": [
+        {
+          "srcName": "Zona Colonial",
+          "srcUrl": "https://zonacolonial.do/actividad/jochy-melo-musica-en-el-parque/"
+        }
+      ],
+      "url": "/evento/jochy-melo-en-musica-en-el-parque-2026-12-05/"
+    },
+    {
+      "id": "82dddca8d3cdc333",
+      "source": "zona_colonial",
+      "date": "2026-12-05",
+      "end": null,
+      "sessions": null,
+      "title": "RINCONCITO TIMBALERO · TURIZONEANDO NAVIDAD",
+      "venue": "Ruinas de San Francisco",
+      "zone": "Ciudad Colonial",
+      "cat": "Música",
+      "cats": [
+        "Música"
+      ],
+      "price": 0,
+      "price_max": null,
+      "time": "21:00",
+      "kids": false,
+      "tags": [],
+      "description": "",
+      "ticketUrl": "",
+      "srcName": "Zona Colonial",
+      "srcUrl": "https://zonacolonial.do/actividad/rinconcito-timbalero-%c2%b7-turizoneando-navidad/",
+      "sources": [
+        {
+          "srcName": "Zona Colonial",
+          "srcUrl": "https://zonacolonial.do/actividad/rinconcito-timbalero-%c2%b7-turizoneando-navidad/"
+        }
+      ],
+      "venueId": "ruinas-san-francisco",
+      "address": "Calle Hostos, Zona Colonial",
+      "lat": 18.47694,
+      "lng": -69.88567,
+      "geoPrecision": "edificio",
+      "url": "/evento/rinconcito-timbalero-turizoneando-navidad-2026-12-05/"
+    },
+    {
+      "id": "1c9142c2ebea655c",
+      "source": "zona_colonial",
+      "date": "2026-12-05",
+      "end": null,
+      "sessions": null,
+      "title": "SHALIM Y DOS/VEINTISÉIS: TRIBUTO A MANÁ",
+      "venue": "Casa de Teatro",
+      "zone": "Ciudad Colonial",
+      "cat": "Música",
+      "cats": [
+        "Música"
+      ],
+      "price": 500,
+      "price_max": 500,
+      "time": "21:00",
+      "kids": false,
+      "tags": [],
+      "description": "",
+      "ticketUrl": "",
+      "srcName": "Zona Colonial",
+      "srcUrl": "https://zonacolonial.do/actividad/shalim-y-dos-veintiseis-tributo-a-mana/",
+      "sources": [
+        {
+          "srcName": "Zona Colonial",
+          "srcUrl": "https://zonacolonial.do/actividad/shalim-y-dos-veintiseis-tributo-a-mana/"
+        }
+      ],
+      "venueId": "casa-de-teatro",
+      "address": "Calle Arzobispo Meriño, Ciudad Colonial",
+      "url": "/evento/shalim-y-dos-veintiseis-tributo-a-mana-2026-12-05/"
+    },
+    {
+      "id": "5dd635ec4c58bbe7",
+      "source": "zona_colonial",
+      "date": "2026-12-05",
+      "end": null,
+      "sessions": null,
+      "title": "Mercedes en Vivo · Turizoneando Navidad",
+      "venue": "Plaza Tirso de Molina, Ciudad Colonial",
+      "zone": "Ciudad Colonial",
+      "cat": "Cultura",
+      "cats": [
+        "Cultura"
+      ],
+      "price": 0,
+      "price_max": null,
+      "time": "22:00",
+      "kids": false,
+      "tags": [],
+      "description": "",
+      "ticketUrl": "",
+      "srcName": "Zona Colonial",
+      "srcUrl": "https://zonacolonial.do/actividad/mercedes-en-vivo-turizoneando-navidad/",
+      "sources": [
+        {
+          "srcName": "Zona Colonial",
+          "srcUrl": "https://zonacolonial.do/actividad/mercedes-en-vivo-turizoneando-navidad/"
+        }
+      ],
+      "url": "/evento/mercedes-en-vivo-turizoneando-navidad-2026-12-05/"
     },
     {
       "id": "7a0fd753b1bd9876",
@@ -682,6 +1207,9 @@
       "venue": "Museo Nacional de Historia Natural «Prof. Eugenio de Jesús Marcano»",
       "zone": "Plaza de la Cultura",
       "cat": "Cultura",
+      "cats": [
+        "Cultura"
+      ],
       "price": 0,
       "price_max": null,
       "time": "",
@@ -700,7 +1228,8 @@
       "venueId": "museo-historia-natural",
       "lat": 18.47056,
       "lng": -69.91083,
-      "geoPrecision": "sector"
+      "geoPrecision": "sector",
+      "url": "/evento/navidad-bajo-el-mar-2026-12-06/"
     },
     {
       "id": "7168276957b9a139",
@@ -712,6 +1241,9 @@
       "venue": "Sala Aida Bonnelly de Díaz, Teatro Nacional",
       "zone": "Plaza de la Cultura",
       "cat": "Música",
+      "cats": [
+        "Música"
+      ],
       "price": 1050,
       "price_max": 1050,
       "time": "",
@@ -731,7 +1263,8 @@
       "address": "Plaza de la Cultura Juan Pablo Duarte",
       "lat": 18.47056,
       "lng": -69.91083,
-      "geoPrecision": "edificio"
+      "geoPrecision": "edificio",
+      "url": "/evento/recital-de-navidad-2026-12-06/"
     },
     {
       "id": "d76a9daac79f0a3b",
@@ -743,6 +1276,9 @@
       "venue": "Colegio San Francisco de Asis",
       "zone": "",
       "cat": "Cultura",
+      "cats": [
+        "Cultura"
+      ],
       "price": 1000,
       "price_max": null,
       "time": "12:00",
@@ -757,7 +1293,8 @@
           "srcName": "Ticketmax",
           "srcUrl": "https://ticketmax.org/evento/900568/"
         }
-      ]
+      ],
+      "url": "/evento/pasadia-familiar-2026-parroquia-san-francisco-de-asis-2026-12-06/"
     },
     {
       "id": "2db66bde32773881",
@@ -769,6 +1306,10 @@
       "venue": "Ruinas de San Francisco, calle Hostos, Zona Colonial",
       "zone": "Ciudad Colonial",
       "cat": "Música",
+      "cats": [
+        "Música",
+        "Cultura"
+      ],
       "price": 0,
       "price_max": null,
       "time": "18:00",
@@ -791,7 +1332,8 @@
       "address": "Calle Hostos, Zona Colonial",
       "lat": 18.47694,
       "lng": -69.88567,
-      "geoPrecision": "edificio"
+      "geoPrecision": "edificio",
+      "url": "/serie/domingos-de-bonye/"
     },
     {
       "id": "1c256d19fa6745c0",
@@ -803,6 +1345,9 @@
       "venue": "Casa de Teatro",
       "zone": "Ciudad Colonial",
       "cat": "Teatro",
+      "cats": [
+        "Teatro"
+      ],
       "price": 800,
       "price_max": null,
       "time": "19:30",
@@ -818,7 +1363,9 @@
           "srcUrl": "https://ticketmax.org/evento/255189/"
         }
       ],
-      "venueId": "casa-de-teatro"
+      "venueId": "casa-de-teatro",
+      "address": "Calle Arzobispo Meriño, Ciudad Colonial",
+      "url": "/evento/fdt-10x10-75-punaladas-2026-12-06/"
     },
     {
       "id": "5b1008df4d9bba22",
@@ -830,6 +1377,9 @@
       "venue": "Centro Cultural Casa Libros",
       "zone": "",
       "cat": "Arte",
+      "cats": [
+        "Arte"
+      ],
       "price": 300,
       "price_max": null,
       "time": "20:30",
@@ -844,7 +1394,8 @@
           "srcName": "Ticketmax",
           "srcUrl": "https://ticketmax.org/evento/900753/"
         }
-      ]
+      ],
+      "url": "/evento/microrrelato-en-casa-8-30-pm-12-00-am-2026-12-06/"
     },
     {
       "id": "01716ac3ec335d3b",
@@ -856,6 +1407,9 @@
       "venue": "Museo de la Catedral de Santo Domingo",
       "zone": "Ciudad Colonial",
       "cat": "Música",
+      "cats": [
+        "Música"
+      ],
       "price": 2000,
       "price_max": 2000,
       "time": "20:00",
@@ -871,7 +1425,40 @@
           "srcUrl": "https://museosrd.gob.do/evento/concierto-blanco-a-la-madre-inmaculada/"
         }
       ],
-      "venueId": "museo-de-la-catedral"
+      "venueId": "museo-de-la-catedral",
+      "address": "Calle Isabel la Católica 103, Ciudad Colonial",
+      "url": "/evento/concierto-blanco-a-la-madre-inmaculada-2026-12-08/"
+    },
+    {
+      "id": "f816ee686fa22f03",
+      "source": "ticketmax",
+      "date": "2026-12-08",
+      "end": null,
+      "sessions": null,
+      "title": "Diana Gabriela : Canciones de los 80's",
+      "venue": "Velvet Room",
+      "zone": "",
+      "cat": "Música",
+      "cats": [
+        "Música"
+      ],
+      "price": 1000,
+      "price_max": null,
+      "time": "20:00",
+      "kids": false,
+      "tags": [],
+      "description": "Diana Gabriela en vivo | Canciones de los 80's Este martes 8 de diciembre, Diana Gabriela te espera en Velvet Room para una noche de música en vivo dedicada a los 80's. Ven con tu gente a disfrutar de su voz y a cantar desde tu mesa esos coros que todavía te sabes de memoria.",
+      "ticketUrl": "https://ticketmax.org/evento/900896/",
+      "srcName": "Ticketmax",
+      "srcUrl": "https://ticketmax.org/evento/900896/",
+      "sources": [
+        {
+          "srcName": "Ticketmax",
+          "srcUrl": "https://ticketmax.org/evento/900896/"
+        }
+      ],
+      "venueId": "velvet-room",
+      "url": "/evento/diana-gabriela-canciones-de-los-80-s-2026-12-08/"
     },
     {
       "id": "897280ad63aead25",
@@ -883,6 +1470,9 @@
       "venue": "Local 3",
       "zone": "",
       "cat": "Teatro",
+      "cats": [
+        "Teatro"
+      ],
       "price": 1000,
       "price_max": null,
       "time": "20:30",
@@ -897,7 +1487,40 @@
           "srcName": "Ticketmax",
           "srcUrl": "https://ticketmax.org/evento/900732/"
         }
-      ]
+      ],
+      "url": "/evento/el-hijo-del-pollero-en-local-3-2026-12-08/"
+    },
+    {
+      "id": "0addca6c0292ae72",
+      "source": "tix",
+      "date": "2026-12-09",
+      "end": "2026-12-23",
+      "sessions": null,
+      "title": "Pavel Núñez: Tú en mi vida Sessions",
+      "venue": "Casa de Teatro",
+      "zone": "Ciudad Colonial",
+      "cat": "Música",
+      "cats": [
+        "Música"
+      ],
+      "price": null,
+      "price_max": null,
+      "time": "",
+      "kids": false,
+      "tags": [],
+      "description": "Luego de su paso por Estados Unidos con su “Tu en vida Tour “, Pavel y el Corredor de la 27 regresan a RD con “Tu en mi vida SESSIONS” para una hermosa residencia melódica en Casa De teatro, los primeros 4 miércoles de diciembre. Hasta entonces la canción queda pausa, suspendida…",
+      "ticketUrl": "https://tix.do/event/Pavel-19",
+      "srcName": "TIX",
+      "srcUrl": "https://tix.do/event/Pavel-19",
+      "sources": [
+        {
+          "srcName": "TIX",
+          "srcUrl": "https://tix.do/event/Pavel-19"
+        }
+      ],
+      "venueId": "casa-de-teatro",
+      "address": "Calle Arzobispo Meriño, Ciudad Colonial",
+      "url": "/evento/pavel-nunez-tu-en-mi-vida-sessions-2026-12-09/"
     },
     {
       "id": "3b88a9490c0305f8",
@@ -909,6 +1532,10 @@
       "venue": "Centro Cultural Casa Libros",
       "zone": "",
       "cat": "Arte",
+      "cats": [
+        "Arte",
+        "Gastronomía"
+      ],
       "price": 300,
       "price_max": null,
       "time": "18:00",
@@ -923,7 +1550,8 @@
           "srcName": "Ticketmax",
           "srcUrl": "https://ticketmax.org/evento/900867/"
         }
-      ]
+      ],
+      "url": "/evento/vino-tinta-09-12-26-6-00-pm-8-00-pm-2026-12-09/"
     },
     {
       "id": "a9c7f30f52b94ba4",
@@ -935,6 +1563,9 @@
       "venue": "Teatro Guloya",
       "zone": "",
       "cat": "Arte",
+      "cats": [
+        "Arte"
+      ],
       "price": 400,
       "price_max": null,
       "time": "20:00",
@@ -951,7 +1582,8 @@
         }
       ],
       "venueId": "teatro-guloya",
-      "address": "Arzobispo Portes 205, Ciudad Colonial"
+      "address": "Arzobispo Portes 205, Ciudad Colonial",
+      "url": "/evento/izquierdo-y-derecho-2026-12-09/"
     },
     {
       "id": "004e56ab7bc00356",
@@ -963,6 +1595,9 @@
       "venue": "Local 3 : Calle Max. Herriquez Ureña 33",
       "zone": "",
       "cat": "Teatro",
+      "cats": [
+        "Teatro"
+      ],
       "price": null,
       "price_max": null,
       "time": "",
@@ -979,7 +1614,8 @@
         }
       ],
       "venueId": "max-henriquez-urena-33",
-      "address": "Local 3: Calle Max. Henríquez Ureña 33"
+      "address": "Local 3: Calle Max. Henríquez Ureña 33",
+      "url": "/evento/terapia-intensiva-2026-12-10/"
     },
     {
       "id": "221ad20c185551ba",
@@ -991,6 +1627,9 @@
       "venue": "Auditorio Pabellón de la Fama",
       "zone": "",
       "cat": "Cultura",
+      "cats": [
+        "Cultura"
+      ],
       "price": 900,
       "price_max": 1100,
       "time": "11:00",
@@ -1006,7 +1645,8 @@
           "srcUrl": "https://ticketmax.org/evento/900610/"
         }
       ],
-      "venueId": "pabellon-fama-deporte"
+      "venueId": "pabellon-fama-deporte",
+      "url": "/evento/10-days-to-christmas-the-toy-factory-2026-12-10/"
     },
     {
       "id": "32b49125b586579e",
@@ -1018,6 +1658,9 @@
       "venue": "Hard Rock Cafe Santo Domingo",
       "zone": "",
       "cat": "Teatro",
+      "cats": [
+        "Teatro"
+      ],
       "price": 1000,
       "price_max": 2000,
       "time": "20:00",
@@ -1033,7 +1676,8 @@
           "srcUrl": "https://ticketmax.org/evento/245257/"
         }
       ],
-      "venueId": "hard-rock-cafe"
+      "venueId": "hard-rock-cafe",
+      "url": "/evento/emilio-y-laureano-tierra-de-gracia-2026-12-10/"
     },
     {
       "id": "987a57b4ccb0b8fc",
@@ -1045,6 +1689,9 @@
       "venue": "Velvet Room",
       "zone": "",
       "cat": "Teatro",
+      "cats": [
+        "Teatro"
+      ],
       "price": 1800,
       "price_max": 3000,
       "time": "20:00",
@@ -1060,7 +1707,8 @@
           "srcUrl": "https://ticketmax.org/evento/900844/"
         }
       ],
-      "venueId": "velvet-room"
+      "venueId": "velvet-room",
+      "url": "/evento/los-monologos-de-la-vagina-hony-estrella-yorlla-castillo-2026-12-10/"
     },
     {
       "id": "d20294df6b1a9ec3",
@@ -1072,6 +1720,9 @@
       "venue": "Casa de Teatro",
       "zone": "Ciudad Colonial",
       "cat": "Teatro",
+      "cats": [
+        "Teatro"
+      ],
       "price": 1600,
       "price_max": null,
       "time": "20:30",
@@ -1087,7 +1738,39 @@
           "srcUrl": "https://ticketmax.org/evento/900151/"
         }
       ],
-      "venueId": "casa-de-teatro"
+      "venueId": "casa-de-teatro",
+      "address": "Calle Arzobispo Meriño, Ciudad Colonial",
+      "url": "/evento/todo-estara-bien-2026-12-10/"
+    },
+    {
+      "id": "28ca9de1800e6a97",
+      "source": "museosrd",
+      "date": "2026-12-11",
+      "end": null,
+      "sessions": null,
+      "title": "Taller de Voz con Pedro Pablo Reyes",
+      "venue": "Museo de las Atarazanas Reales (MAR)",
+      "zone": "Ciudad Colonial",
+      "cat": "Cultura",
+      "cats": [
+        "Cultura"
+      ],
+      "price": null,
+      "price_max": null,
+      "time": "",
+      "kids": false,
+      "tags": [],
+      "description": "Taller de voz abierto a todo público, impartido por Pedro Pablo Reyes en el Museo de las Atarazanas Reales.",
+      "ticketUrl": "",
+      "srcName": "Red Nacional de Museos",
+      "srcUrl": "https://museosrd.gob.do/evento/taller-de-voz-con-pedro-pablo-reyes/",
+      "sources": [
+        {
+          "srcName": "Red Nacional de Museos",
+          "srcUrl": "https://museosrd.gob.do/evento/taller-de-voz-con-pedro-pablo-reyes/"
+        }
+      ],
+      "url": "/evento/taller-de-voz-con-pedro-pablo-reyes-2026-12-11/"
     },
     {
       "id": "616a915e6c94108f",
@@ -1099,6 +1782,9 @@
       "venue": "Estadio Olímpico Félix Sánchez",
       "zone": "",
       "cat": "Cultura",
+      "cats": [
+        "Cultura"
+      ],
       "price": 1650,
       "price_max": 2950,
       "time": "13:00",
@@ -1114,7 +1800,8 @@
           "srcUrl": "https://ticketmax.org/evento/254996/"
         }
       ],
-      "venueId": "estadio-olimpico"
+      "venueId": "estadio-olimpico",
+      "url": "/evento/traslado-al-festival-presidente-2026-12-11/"
     },
     {
       "id": "5bc17c53f617828b",
@@ -1126,6 +1813,10 @@
       "venue": "Centro Cultural Casa Libros",
       "zone": "",
       "cat": "Arte",
+      "cats": [
+        "Arte",
+        "Gastronomía"
+      ],
       "price": 300,
       "price_max": null,
       "time": "18:00",
@@ -1140,7 +1831,8 @@
           "srcName": "Ticketmax",
           "srcUrl": "https://ticketmax.org/evento/900662/"
         }
-      ]
+      ],
+      "url": "/evento/vino-tinta-11-12-26-6-00-pm-8-00-pm-2026-12-11/"
     },
     {
       "id": "37ba4c4208431e92",
@@ -1152,6 +1844,9 @@
       "venue": "Casa de Teatro",
       "zone": "Ciudad Colonial",
       "cat": "Teatro",
+      "cats": [
+        "Teatro"
+      ],
       "price": 1600,
       "price_max": null,
       "time": "20:30",
@@ -1167,7 +1862,9 @@
           "srcUrl": "https://ticketmax.org/evento/900153/"
         }
       ],
-      "venueId": "casa-de-teatro"
+      "venueId": "casa-de-teatro",
+      "address": "Calle Arzobispo Meriño, Ciudad Colonial",
+      "url": "/evento/todo-estara-bien-2026-12-11/"
     },
     {
       "id": "56d9b753bff50ba1",
@@ -1179,6 +1876,9 @@
       "venue": "Estadio Olímpico Félix Sánchez",
       "zone": "",
       "cat": "Cultura",
+      "cats": [
+        "Cultura"
+      ],
       "price": 1650,
       "price_max": 2950,
       "time": "13:00",
@@ -1194,7 +1894,8 @@
           "srcUrl": "https://ticketmax.org/evento/255031/"
         }
       ],
-      "venueId": "estadio-olimpico"
+      "venueId": "estadio-olimpico",
+      "url": "/evento/traslado-al-festival-presidente-2026-12-12/"
     },
     {
       "id": "31daa9527c09a737",
@@ -1206,6 +1907,9 @@
       "venue": "Centro Cultural Casa Libros",
       "zone": "",
       "cat": "Arte",
+      "cats": [
+        "Arte"
+      ],
       "price": 0,
       "price_max": null,
       "time": "16:00",
@@ -1220,7 +1924,8 @@
           "srcName": "Ticketmax",
           "srcUrl": "https://ticketmax.org/evento/900857/"
         }
-      ]
+      ],
+      "url": "/evento/hay-palabras-que-no-se-escriben-arden-evento-gratuito-4-00-2026-12-12/"
     },
     {
       "id": "4ad63f98d694fd56",
@@ -1232,6 +1937,9 @@
       "venue": "The Green Room",
       "zone": "Piantini",
       "cat": "Música",
+      "cats": [
+        "Música"
+      ],
       "price": null,
       "price_max": null,
       "time": "21:00",
@@ -1247,7 +1955,8 @@
           "srcUrl": "https://tix.do/event/MiguelInzunza-1"
         }
       ],
-      "venueId": "the-green-room"
+      "venueId": "the-green-room",
+      "url": "/evento/miguel-inzunza-2026-12-12/"
     },
     {
       "id": "65a85341b5f63ebd",
@@ -1259,6 +1968,9 @@
       "venue": "Velvet Room",
       "zone": "",
       "cat": "Música",
+      "cats": [
+        "Música"
+      ],
       "price": 1000,
       "price_max": null,
       "time": "21:30",
@@ -1274,7 +1986,8 @@
           "srcUrl": "https://ticketmax.org/evento/900706/"
         }
       ],
-      "venueId": "velvet-room"
+      "venueId": "velvet-room",
+      "url": "/evento/valerie-morales-del-mil-maneras-2026-12-12/"
     },
     {
       "id": "d9502c7909c91214",
@@ -1286,6 +1999,9 @@
       "venue": "Sala Manuel Rueda",
       "zone": "",
       "cat": "Cultura",
+      "cats": [
+        "Cultura"
+      ],
       "price": null,
       "price_max": null,
       "time": "16:00",
@@ -1301,7 +2017,9 @@
           "srcUrl": "https://tix.do/event/N-4138"
         }
       ],
-      "venueId": "sala-manuel-rueda"
+      "venueId": "sala-manuel-rueda",
+      "address": "Palacio de Bellas Artes, Av. Máximo Gómez esq. Av. Independencia",
+      "url": "/evento/el-grinch-desde-la-montana-2026-12-13/"
     },
     {
       "id": "824479ba7666adca",
@@ -1313,6 +2031,10 @@
       "venue": "Ruinas de San Francisco, calle Hostos, Zona Colonial",
       "zone": "Ciudad Colonial",
       "cat": "Música",
+      "cats": [
+        "Música",
+        "Cultura"
+      ],
       "price": 0,
       "price_max": null,
       "time": "18:00",
@@ -1335,7 +2057,8 @@
       "address": "Calle Hostos, Zona Colonial",
       "lat": 18.47694,
       "lng": -69.88567,
-      "geoPrecision": "edificio"
+      "geoPrecision": "edificio",
+      "url": "/serie/domingos-de-bonye/"
     },
     {
       "id": "57cabc7fdbcec953",
@@ -1347,6 +2070,9 @@
       "venue": "Velvet Room",
       "zone": "",
       "cat": "Teatro",
+      "cats": [
+        "Teatro"
+      ],
       "price": 800,
       "price_max": null,
       "time": "19:30",
@@ -1362,7 +2088,8 @@
           "srcUrl": "https://ticketmax.org/evento/900768/"
         }
       ],
-      "venueId": "velvet-room"
+      "venueId": "velvet-room",
+      "url": "/evento/frublazita-navideno-2026-12-13/"
     },
     {
       "id": "18b32beaac34b3b3",
@@ -1374,6 +2101,9 @@
       "venue": "Mcdonalds Nuñez de Caceres",
       "zone": "",
       "cat": "Cultura",
+      "cats": [
+        "Cultura"
+      ],
       "price": 2150,
       "price_max": null,
       "time": "17:00",
@@ -1388,7 +2118,8 @@
           "srcName": "Ticketmax",
           "srcUrl": "https://ticketmax.org/evento/900889/"
         }
-      ]
+      ],
+      "url": "/evento/traslado-a-alex-zurdo-2026-12-16/"
     },
     {
       "id": "571b3769eab9a2d3",
@@ -1400,6 +2131,9 @@
       "venue": "The Green Room",
       "zone": "Piantini",
       "cat": "Cultura",
+      "cats": [
+        "Cultura"
+      ],
       "price": null,
       "price_max": null,
       "time": "21:30",
@@ -1415,7 +2149,8 @@
           "srcUrl": "https://tix.do/event/CUSITEOCUIDAOSITEOFENDESVOL4-1"
         }
       ],
-      "venueId": "the-green-room"
+      "venueId": "the-green-room",
+      "url": "/evento/cusiteo-cuidao-si-te-ofendes-vol-4-2026-12-16/"
     },
     {
       "id": "16a909a97c4cc4d5",
@@ -1427,6 +2162,9 @@
       "venue": "Los Reales Colonial",
       "zone": "",
       "cat": "Música",
+      "cats": [
+        "Música"
+      ],
       "price": null,
       "price_max": null,
       "time": "20:00",
@@ -1442,7 +2180,8 @@
           "srcUrl": "https://tix.do/event/GiorgioSiladienLosRealesColonial-1"
         }
       ],
-      "venueId": "los-reales-colonial"
+      "venueId": "los-reales-colonial",
+      "url": "/evento/giorgio-siladi-en-los-reales-colonial-2026-12-17/"
     },
     {
       "id": "8d6e3c07ecbfc317",
@@ -1454,6 +2193,9 @@
       "venue": "Velvet Room",
       "zone": "",
       "cat": "Teatro",
+      "cats": [
+        "Teatro"
+      ],
       "price": 1500,
       "price_max": null,
       "time": "20:00",
@@ -1469,7 +2211,8 @@
           "srcUrl": "https://ticketmax.org/evento/900519/"
         }
       ],
-      "venueId": "velvet-room"
+      "venueId": "velvet-room",
+      "url": "/evento/lo-que-la-cama-sabe-y-la-boca-calla-elaine-feliz-2026-12-17/"
     },
     {
       "id": "caeae21559164576",
@@ -1481,6 +2224,9 @@
       "venue": "Casa de Teatro",
       "zone": "Ciudad Colonial",
       "cat": "Música",
+      "cats": [
+        "Música"
+      ],
       "price": null,
       "price_max": null,
       "time": "",
@@ -1496,7 +2242,9 @@
           "srcUrl": "https://tix.do/event/AndresRubioysusamigos-5"
         }
       ],
-      "venueId": "casa-de-teatro"
+      "venueId": "casa-de-teatro",
+      "address": "Calle Arzobispo Meriño, Ciudad Colonial",
+      "url": "/evento/andres-rubio-y-sus-amigos-2026-12-18/"
     },
     {
       "id": "5fa51b21920761db",
@@ -1508,6 +2256,9 @@
       "venue": "Sala Carlos Piantini, Teatro Nacional",
       "zone": "Plaza de la Cultura",
       "cat": "Música",
+      "cats": [
+        "Música"
+      ],
       "price": 3405,
       "price_max": 6760,
       "time": "",
@@ -1527,7 +2278,8 @@
       "address": "Plaza de la Cultura Juan Pablo Duarte",
       "lat": 18.47056,
       "lng": -69.91083,
-      "geoPrecision": "edificio"
+      "geoPrecision": "edificio",
+      "url": "/evento/vicente-garcia-sinfonico-2026-12-18/"
     },
     {
       "id": "788fd8173510ef46",
@@ -1539,6 +2291,10 @@
       "venue": "Centro Cultural Casa Libros",
       "zone": "",
       "cat": "Arte",
+      "cats": [
+        "Arte",
+        "Gastronomía"
+      ],
       "price": 300,
       "price_max": null,
       "time": "18:00",
@@ -1553,7 +2309,38 @@
           "srcName": "Ticketmax",
           "srcUrl": "https://ticketmax.org/evento/900860/"
         }
-      ]
+      ],
+      "url": "/evento/vino-tinta-18-12-26-6-00-pm-8-00-pm-2026-12-18/"
+    },
+    {
+      "id": "2fd5bd040b334f00",
+      "source": "funglode",
+      "date": "2026-12-18",
+      "end": null,
+      "sessions": null,
+      "title": "Fuerza visual: Unidad en la mirada",
+      "venue": "Galeria de arte de Funglode",
+      "zone": "",
+      "cat": "Arte",
+      "cats": [
+        "Arte"
+      ],
+      "price": null,
+      "price_max": null,
+      "time": "19:00",
+      "kids": false,
+      "tags": [],
+      "description": "Fecha: jueves 5 de noviembre al 18 de diciembre del 2026 Organizado por el Centro de Estudios de la Cultura de Funglode Artistas invitados: Claudio Espejo, José Ramón Medina, Clinton López, Dioniscio de la Paz, Reyes Ocre, Alejandro Asencio, Roque Gómez, Genraro Phillips, Josefi…",
+      "ticketUrl": "",
+      "srcName": "Funglode",
+      "srcUrl": "https://funglode.org/agenda/fuerza-visual-unidad-en-la-mirada/",
+      "sources": [
+        {
+          "srcName": "Funglode",
+          "srcUrl": "https://funglode.org/agenda/fuerza-visual-unidad-en-la-mirada/"
+        }
+      ],
+      "url": "/evento/fuerza-visual-unidad-en-la-mirada-2026-12-18/"
     },
     {
       "id": "456d85060c231ac6",
@@ -1565,6 +2352,9 @@
       "venue": "Scissors Bar & Lounge",
       "zone": "",
       "cat": "Arte",
+      "cats": [
+        "Arte"
+      ],
       "price": 750,
       "price_max": null,
       "time": "19:30",
@@ -1579,7 +2369,8 @@
           "srcName": "Ticketmax",
           "srcUrl": "https://ticketmax.org/evento/900849/"
         }
-      ]
+      ],
+      "url": "/evento/el-ultimo-del-ano-2026-12-18/"
     },
     {
       "id": "d2c43b15a1e7b514",
@@ -1591,6 +2382,9 @@
       "venue": "Velvet Room",
       "zone": "",
       "cat": "Música",
+      "cats": [
+        "Música"
+      ],
       "price": 1500,
       "price_max": null,
       "time": "20:00",
@@ -1606,7 +2400,8 @@
           "srcUrl": "https://ticketmax.org/evento/900475/"
         }
       ],
-      "venueId": "velvet-room"
+      "venueId": "velvet-room",
+      "url": "/evento/how-high-the-moon-a-naughty-christmas-by-pirou-2026-12-18/"
     },
     {
       "id": "8369de0d42a7b897",
@@ -1618,6 +2413,9 @@
       "venue": "Izbira Centro de Eventos",
       "zone": "",
       "cat": "Música",
+      "cats": [
+        "Música"
+      ],
       "price": 1500,
       "price_max": 2000,
       "time": "20:00",
@@ -1633,7 +2431,8 @@
           "srcUrl": "https://ticketmax.org/evento/900720/"
         }
       ],
-      "venueId": "izbira"
+      "venueId": "izbira",
+      "url": "/evento/navidad-venezolana-2026-2026-12-18/"
     },
     {
       "id": "036552aa045b929b",
@@ -1645,6 +2444,9 @@
       "venue": "Sala Aida Bonnelly de Díaz, Teatro Nacional",
       "zone": "Plaza de la Cultura",
       "cat": "Música",
+      "cats": [
+        "Música"
+      ],
       "price": 2000,
       "price_max": 2500,
       "time": "",
@@ -1664,7 +2466,8 @@
       "address": "Plaza de la Cultura Juan Pablo Duarte",
       "lat": 18.47056,
       "lng": -69.91083,
-      "geoPrecision": "edificio"
+      "geoPrecision": "edificio",
+      "url": "/evento/recital-de-fin-de-ano-2026-12-19/"
     },
     {
       "id": "eecd35a3d2b08a0e",
@@ -1676,6 +2479,10 @@
       "venue": "Bloom SDQ",
       "zone": "",
       "cat": "Música",
+      "cats": [
+        "Música",
+        "Gastronomía"
+      ],
       "price": 2500,
       "price_max": null,
       "time": "",
@@ -1691,7 +2498,8 @@
           "srcUrl": "https://ticketmax.org/evento/900822/"
         }
       ],
-      "venueId": "bloom-sdq"
+      "venueId": "bloom-sdq",
+      "url": "/evento/social-brunch-party-hennesy-bloom-sabado-19-diciembre-2026-12-19/"
     },
     {
       "id": "0a77b0c5ff7cef25",
@@ -1703,6 +2511,9 @@
       "venue": "Velvet Room",
       "zone": "",
       "cat": "Teatro",
+      "cats": [
+        "Teatro"
+      ],
       "price": 2000,
       "price_max": null,
       "time": "21:30",
@@ -1718,7 +2529,8 @@
           "srcUrl": "https://ticketmax.org/evento/900840/"
         }
       ],
-      "venueId": "velvet-room"
+      "venueId": "velvet-room",
+      "url": "/evento/el-pio-rd-lmdlp-santo-domingo-2026-12-19/"
     },
     {
       "id": "32746b5d510d22c3",
@@ -1730,6 +2542,9 @@
       "venue": "Iglesia Metodista Libre",
       "zone": "",
       "cat": "Teatro",
+      "cats": [
+        "Teatro"
+      ],
       "price": 500,
       "price_max": null,
       "time": "17:30",
@@ -1745,7 +2560,8 @@
           "srcUrl": "https://ticketmax.org/evento/259078/"
         }
       ],
-      "venueId": "iglesia-metodista-libre"
+      "venueId": "iglesia-metodista-libre",
+      "url": "/evento/noti-antano-2026-12-20/"
     },
     {
       "id": "7261dc8955011635",
@@ -1757,6 +2573,10 @@
       "venue": "Ruinas de San Francisco, calle Hostos, Zona Colonial",
       "zone": "Ciudad Colonial",
       "cat": "Música",
+      "cats": [
+        "Música",
+        "Cultura"
+      ],
       "price": 0,
       "price_max": null,
       "time": "18:00",
@@ -1779,7 +2599,39 @@
       "address": "Calle Hostos, Zona Colonial",
       "lat": 18.47694,
       "lng": -69.88567,
-      "geoPrecision": "edificio"
+      "geoPrecision": "edificio",
+      "url": "/serie/domingos-de-bonye/"
+    },
+    {
+      "id": "45ce26c73ace1ea5",
+      "source": "ticketmax",
+      "date": "2026-12-21",
+      "end": null,
+      "sessions": null,
+      "title": "Sordera Selectiva",
+      "venue": "Velvet Room",
+      "zone": "",
+      "cat": "Teatro",
+      "cats": [
+        "Teatro"
+      ],
+      "price": 1000,
+      "price_max": null,
+      "time": "19:30",
+      "kids": false,
+      "tags": [],
+      "description": "85% de pérdida auditiva en el oído derecho. 100% de historias graciosas que contar. 🎤 Estrené esta rutina que tenía un año escribiendo SORDERA SELECTIVA, donde la discapacidad se convierte en el chiste más fino de la noche y transformo mi pérdida auditiva en un monólogo honesto…",
+      "ticketUrl": "https://ticketmax.org/evento/900891/",
+      "srcName": "Ticketmax",
+      "srcUrl": "https://ticketmax.org/evento/900891/",
+      "sources": [
+        {
+          "srcName": "Ticketmax",
+          "srcUrl": "https://ticketmax.org/evento/900891/"
+        }
+      ],
+      "venueId": "velvet-room",
+      "url": "/evento/sordera-selectiva-2026-12-21/"
     },
     {
       "id": "20ed32f923a3e2d8",
@@ -1791,6 +2643,9 @@
       "venue": "Velvet Room",
       "zone": "",
       "cat": "Música",
+      "cats": [
+        "Música"
+      ],
       "price": 2000,
       "price_max": null,
       "time": "20:00",
@@ -1806,7 +2661,8 @@
           "srcUrl": "https://ticketmax.org/evento/900837/"
         }
       ],
-      "venueId": "velvet-room"
+      "venueId": "velvet-room",
+      "url": "/evento/jazz-a-duo-manuel-tejada-diego-payan-2026-12-23/"
     },
     {
       "id": "1d4be3cbb01c1b07",
@@ -1818,6 +2674,9 @@
       "venue": "The Green Room",
       "zone": "Piantini",
       "cat": "Teatro",
+      "cats": [
+        "Teatro"
+      ],
       "price": null,
       "price_max": null,
       "time": "20:30",
@@ -1833,7 +2692,8 @@
           "srcUrl": "https://tix.do/event/CarlosSanchezenTheGreenRoom-6"
         }
       ],
-      "venueId": "the-green-room"
+      "venueId": "the-green-room",
+      "url": "/evento/carlos-sanchez-en-the-green-room-2026-12-23/"
     },
     {
       "id": "d4d552df80f7da9d",
@@ -1845,6 +2705,9 @@
       "venue": "Auditorio Casa San Pablo",
       "zone": "",
       "cat": "Música",
+      "cats": [
+        "Música"
+      ],
       "price": 1500,
       "price_max": null,
       "time": "18:00",
@@ -1860,7 +2723,8 @@
           "srcUrl": "https://ticketmax.org/evento/900518/"
         }
       ],
-      "venueId": "auditorio-casa-san-pablo"
+      "venueId": "auditorio-casa-san-pablo",
+      "url": "/evento/el-party-la-ultima-cena-6-00-pm-12-00-am-2026-12-26/"
     },
     {
       "id": "9a2da45627a1ce09",
@@ -1872,6 +2736,10 @@
       "venue": "Ruinas de San Francisco, calle Hostos, Zona Colonial",
       "zone": "Ciudad Colonial",
       "cat": "Música",
+      "cats": [
+        "Música",
+        "Cultura"
+      ],
       "price": 0,
       "price_max": null,
       "time": "18:00",
@@ -1894,7 +2762,8 @@
       "address": "Calle Hostos, Zona Colonial",
       "lat": 18.47694,
       "lng": -69.88567,
-      "geoPrecision": "edificio"
+      "geoPrecision": "edificio",
+      "url": "/serie/domingos-de-bonye/"
     },
     {
       "id": "942f744fe0686eda",
@@ -1906,6 +2775,9 @@
       "venue": "Velvet Room",
       "zone": "",
       "cat": "Música",
+      "cats": [
+        "Música"
+      ],
       "price": 2800,
       "price_max": null,
       "time": "20:30",
@@ -1921,7 +2793,8 @@
           "srcUrl": "https://ticketmax.org/evento/900565/"
         }
       ],
-      "venueId": "velvet-room"
+      "venueId": "velvet-room",
+      "url": "/evento/retro-jazz-the-velvet-sessions-martes-29-al-miercoles-30-2026-12-29/"
     },
     {
       "id": "809fb615a79c191e",
@@ -1933,6 +2806,9 @@
       "venue": "Mcdonalds Nuñez de Caceres",
       "zone": "",
       "cat": "Cultura",
+      "cats": [
+        "Cultura"
+      ],
       "price": 3950,
       "price_max": null,
       "time": "05:00",
@@ -1947,7 +2823,8 @@
           "srcName": "Ticketmax",
           "srcUrl": "https://ticketmax.org/evento/900711/"
         }
-      ]
+      ],
+      "url": "/evento/playa-ermitano-2027-01-03/"
     },
     {
       "id": "71676bac0d4fd3a9",
@@ -1959,6 +2836,9 @@
       "venue": "Campamento Los Nazarenos, SDO",
       "zone": "",
       "cat": "Cultura",
+      "cats": [
+        "Cultura"
+      ],
       "price": 3200,
       "price_max": null,
       "time": "13:00",
@@ -1973,7 +2853,8 @@
           "srcName": "Ticketmax",
           "srcUrl": "https://ticketmax.org/evento/259081/"
         }
-      ]
+      ],
+      "url": "/evento/legado-campamento-de-varones-viernes-8-al-domingo-10-enero-2027-01-08/"
     },
     {
       "id": "786e3a4c632c6a65",
@@ -1985,6 +2866,9 @@
       "venue": "Auditorio Pabellón de la Fama",
       "zone": "",
       "cat": "Música",
+      "cats": [
+        "Música"
+      ],
       "price": 600,
       "price_max": 1000,
       "time": "17:30",
@@ -2000,7 +2884,8 @@
           "srcUrl": "https://ticketmax.org/evento/900090/"
         }
       ],
-      "venueId": "pabellon-fama-deporte"
+      "venueId": "pabellon-fama-deporte",
+      "url": "/evento/musical-infantil-tunicas-de-colores-2027-01-09/"
     },
     {
       "id": "b867046060968580",
@@ -2012,6 +2897,9 @@
       "venue": "Velvet Room",
       "zone": "",
       "cat": "Teatro",
+      "cats": [
+        "Teatro"
+      ],
       "price": 600,
       "price_max": null,
       "time": "20:00",
@@ -2027,7 +2915,8 @@
           "srcUrl": "https://ticketmax.org/evento/900810/"
         }
       ],
-      "venueId": "velvet-room"
+      "venueId": "velvet-room",
+      "url": "/evento/comedy-coro-2027-01-12/"
     },
     {
       "id": "d1748f7cfdf64126",
@@ -2039,6 +2928,9 @@
       "venue": "Sala José de Jesus Ravelo, Teatro Nacional",
       "zone": "Plaza de la Cultura",
       "cat": "Teatro",
+      "cats": [
+        "Teatro"
+      ],
       "price": 1500,
       "price_max": 1500,
       "time": "",
@@ -2058,7 +2950,8 @@
       "address": "Plaza de la Cultura Juan Pablo Duarte",
       "lat": 18.47056,
       "lng": -69.91083,
-      "geoPrecision": "edificio"
+      "geoPrecision": "edificio",
+      "url": "/evento/metastasis-2027-01-14/"
     },
     {
       "id": "576ac6bfe3d44821",
@@ -2070,6 +2963,9 @@
       "venue": "The Green Room",
       "zone": "Piantini",
       "cat": "Música",
+      "cats": [
+        "Música"
+      ],
       "price": null,
       "price_max": null,
       "time": "21:30",
@@ -2085,7 +2981,8 @@
           "srcUrl": "https://tix.do/event/JRODSULLIVANTHEGREENROOM-1"
         }
       ],
-      "venueId": "the-green-room"
+      "venueId": "the-green-room",
+      "url": "/evento/j-rod-sullivan-the-green-room-2027-01-14/"
     },
     {
       "id": "c52bd05d25504279",
@@ -2097,6 +2994,9 @@
       "venue": "Jardin Botanico",
       "zone": "",
       "cat": "Cultura",
+      "cats": [
+        "Cultura"
+      ],
       "price": null,
       "price_max": null,
       "time": "06:30",
@@ -2112,7 +3012,9 @@
           "srcUrl": "https://tix.do/event/NextGenRun5krunconnectwellness-1"
         }
       ],
-      "venueId": "jardin-botanico"
+      "venueId": "jardin-botanico",
+      "address": "Av. República de Colombia esq. Av. Los Próceres, Los Altos de Galá",
+      "url": "/evento/next-gen-run-5k-run-connect-wellness-2027-01-16/"
     },
     {
       "id": "8893b0a95e233726",
@@ -2124,6 +3026,9 @@
       "venue": "Pabellon de la Fama del Deporte Dominicano",
       "zone": "",
       "cat": "Cultura",
+      "cats": [
+        "Cultura"
+      ],
       "price": null,
       "price_max": null,
       "time": "10:00",
@@ -2139,7 +3044,8 @@
           "srcUrl": "https://tix.do/event/NEGOCIANTESRDSUMMIT2027-1"
         }
       ],
-      "venueId": "pabellon-fama-deporte"
+      "venueId": "pabellon-fama-deporte",
+      "url": "/evento/negociantes-rd-summit-2027-2027-01-17/"
     },
     {
       "id": "7bd974c97f55eac5",
@@ -2151,6 +3057,9 @@
       "venue": "Auditorio Casa San Pablo",
       "zone": "",
       "cat": "Música",
+      "cats": [
+        "Música"
+      ],
       "price": 1700,
       "price_max": 3000,
       "time": "16:30",
@@ -2166,7 +3075,46 @@
           "srcUrl": "https://ticketmax.org/evento/900487/"
         }
       ],
-      "venueId": "auditorio-casa-san-pablo"
+      "venueId": "auditorio-casa-san-pablo",
+      "url": "/evento/katseye-the-tribute-experience-2027-01-24/"
+    },
+    {
+      "id": "df4e7b5ebe1aeb4f",
+      "source": "recurring",
+      "date": "2027-01-28",
+      "end": "2027-02-03",
+      "sessions": null,
+      "title": "XIX Festival de Cine Global Santo Domingo",
+      "venue": "Caribbean Cinemas Galería 360",
+      "zone": "",
+      "cat": "Cine",
+      "cats": [
+        "Cine"
+      ],
+      "price": null,
+      "price_max": null,
+      "time": "19:00",
+      "kids": false,
+      "tags": [
+        "cultura",
+        "serie"
+      ],
+      "description": "«XIX Festival de Cine Global Santo Domingo» Organizado por la Fundación Global Democracia y Desarrollo (Funglode) El evento cinematográfico más importante del Caribe Información : https://tamoencine.org/",
+      "ticketUrl": "",
+      "srcName": "Funglode, agenda (página del evento)",
+      "srcUrl": "https://funglode.org/agenda/xix-festival-de-cine-global-santo-domingo/#festival-cine-global-sd-2027-hasta-2027-02-03",
+      "sources": [
+        {
+          "srcName": "Funglode, agenda (página del evento)",
+          "srcUrl": "https://funglode.org/agenda/xix-festival-de-cine-global-santo-domingo/#festival-cine-global-sd-2027-hasta-2027-02-03"
+        },
+        {
+          "srcName": "Funglode",
+          "srcUrl": "https://funglode.org/agenda/xix-festival-de-cine-global-santo-domingo/"
+        }
+      ],
+      "venueId": "galeria-360",
+      "url": "/evento/xix-festival-de-cine-global-santo-domingo-2027-01-28/"
     },
     {
       "id": "0884ce0254451012",
@@ -2178,6 +3126,9 @@
       "venue": "Sala Carlos Piantini, Teatro Nacional",
       "zone": "Plaza de la Cultura",
       "cat": "Música",
+      "cats": [
+        "Música"
+      ],
       "price": 5100,
       "price_max": 10200,
       "time": "",
@@ -2197,7 +3148,8 @@
       "address": "Plaza de la Cultura Juan Pablo Duarte",
       "lat": 18.47056,
       "lng": -69.91083,
-      "geoPrecision": "edificio"
+      "geoPrecision": "edificio",
+      "url": "/evento/gian-marco-bajo-la-manga-tour-2027-01-30/"
     },
     {
       "id": "a5d42225c8395274",
@@ -2209,6 +3161,9 @@
       "venue": "Velvet Room",
       "zone": "",
       "cat": "Teatro",
+      "cats": [
+        "Teatro"
+      ],
       "price": 700,
       "price_max": null,
       "time": "19:00",
@@ -2224,7 +3179,8 @@
           "srcUrl": "https://ticketmax.org/evento/900463/"
         }
       ],
-      "venueId": "velvet-room"
+      "venueId": "velvet-room",
+      "url": "/evento/cupido-esta-borracho-show-de-stand-up-comedy-improv-krystal-2027-02-05/"
     },
     {
       "id": "cfa587443ea3ea25",
@@ -2236,6 +3192,9 @@
       "venue": "Auditorio Casa San Pablo",
       "zone": "",
       "cat": "Cultura",
+      "cats": [
+        "Cultura"
+      ],
       "price": 1800,
       "price_max": 3000,
       "time": "14:00",
@@ -2251,7 +3210,8 @@
           "srcUrl": "https://ticketmax.org/evento/900788/"
         }
       ],
-      "venueId": "auditorio-casa-san-pablo"
+      "venueId": "auditorio-casa-san-pablo",
+      "url": "/evento/blipi-santo-domingo-2027-02-06/"
     },
     {
       "id": "c1ef0a4ea164ac25",
@@ -2263,6 +3223,9 @@
       "venue": "Mcdonalds Nuñez de Caceres",
       "zone": "",
       "cat": "Cultura",
+      "cats": [
+        "Cultura"
+      ],
       "price": 2300,
       "price_max": null,
       "time": "14:30",
@@ -2277,7 +3240,8 @@
           "srcName": "Ticketmax",
           "srcUrl": "https://ticketmax.org/evento/900820/"
         }
-      ]
+      ],
+      "url": "/evento/traslado-a-romeo-prince-royce-2027-02-13/"
     },
     {
       "id": "3f2ee6ab2c9344d4",
@@ -2289,6 +3253,9 @@
       "venue": "Sala Carlos Piantini, Teatro Nacional",
       "zone": "Plaza de la Cultura",
       "cat": "Música",
+      "cats": [
+        "Música"
+      ],
       "price": 6200,
       "price_max": 11800,
       "time": "",
@@ -2308,7 +3275,8 @@
       "address": "Plaza de la Cultura Juan Pablo Duarte",
       "lat": 18.47056,
       "lng": -69.91083,
-      "geoPrecision": "edificio"
+      "geoPrecision": "edificio",
+      "url": "/evento/jorge-drexler-gira-taraca-2027-02-14/"
     },
     {
       "id": "2161fa4754fda14a",
@@ -2320,6 +3288,9 @@
       "venue": "Mcdonalds Nuñez de Caceres",
       "zone": "",
       "cat": "Cultura",
+      "cats": [
+        "Cultura"
+      ],
       "price": 2300,
       "price_max": null,
       "time": "14:30",
@@ -2334,7 +3305,8 @@
           "srcName": "Ticketmax",
           "srcUrl": "https://ticketmax.org/evento/900821/"
         }
-      ]
+      ],
+      "url": "/evento/traslado-a-romeo-prince-royce-2027-02-14/"
     },
     {
       "id": "7ab67affbb41ff21",
@@ -2346,6 +3318,9 @@
       "venue": "Hard Rock Cafe Santo Domingo",
       "zone": "",
       "cat": "Música",
+      "cats": [
+        "Música"
+      ],
       "price": 1600,
       "price_max": 2900,
       "time": "20:00",
@@ -2361,7 +3336,8 @@
           "srcUrl": "https://ticketmax.org/evento/900098/"
         }
       ],
-      "venueId": "hard-rock-cafe"
+      "venueId": "hard-rock-cafe",
+      "url": "/evento/cuando-el-amor-sonaba-asi-una-noche-romantica-santo-domingo-2027-02-14/"
     },
     {
       "id": "e526aa31f7b2dd23",
@@ -2373,6 +3349,9 @@
       "venue": "Sala José de Jesus Ravelo, Teatro Nacional",
       "zone": "Plaza de la Cultura",
       "cat": "Teatro",
+      "cats": [
+        "Teatro"
+      ],
       "price": 1575,
       "price_max": 1575,
       "time": "",
@@ -2392,7 +3371,8 @@
       "address": "Plaza de la Cultura Juan Pablo Duarte",
       "lat": 18.47056,
       "lng": -69.91083,
-      "geoPrecision": "edificio"
+      "geoPrecision": "edificio",
+      "url": "/evento/medea-2027-02-18/"
     },
     {
       "id": "ddbe6b17a3945f85",
@@ -2404,6 +3384,9 @@
       "venue": "Velvet Room",
       "zone": "",
       "cat": "Teatro",
+      "cats": [
+        "Teatro"
+      ],
       "price": 1800,
       "price_max": 3000,
       "time": "19:30",
@@ -2419,7 +3402,8 @@
           "srcUrl": "https://ticketmax.org/evento/900512/"
         }
       ],
-      "venueId": "velvet-room"
+      "venueId": "velvet-room",
+      "url": "/evento/poly-diaz-santo-domingo-2027-02-19/"
     },
     {
       "id": "1df72c1f36956bf2",
@@ -2431,6 +3415,9 @@
       "venue": "Auditorio Casa San Pablo",
       "zone": "",
       "cat": "Música",
+      "cats": [
+        "Música"
+      ],
       "price": 1000,
       "price_max": 3500,
       "time": "18:00",
@@ -2446,7 +3433,8 @@
           "srcUrl": "https://ticketmax.org/evento/900499/"
         }
       ],
-      "venueId": "auditorio-casa-san-pablo"
+      "venueId": "auditorio-casa-san-pablo",
+      "url": "/evento/el-party-la-ultima-cena-2027-03-06/"
     },
     {
       "id": "9ada2b558527cfde",
@@ -2458,6 +3446,9 @@
       "venue": "Escenario 360",
       "zone": "",
       "cat": "Teatro",
+      "cats": [
+        "Teatro"
+      ],
       "price": 2100,
       "price_max": 2900,
       "time": "20:30",
@@ -2473,7 +3464,8 @@
           "srcUrl": "https://ticketmax.org/evento/900092/"
         }
       ],
-      "venueId": "escenario-360"
+      "venueId": "escenario-360",
+      "url": "/evento/mi-hija-es-astronauta-del-libro-al-escenario-de-claudia-2027-03-06/"
     },
     {
       "id": "cfb6cd196872aecd",
@@ -2485,6 +3477,9 @@
       "venue": "Auditorio Pabellón de la Fama",
       "zone": "",
       "cat": "Teatro",
+      "cats": [
+        "Teatro"
+      ],
       "price": 3365,
       "price_max": 5047,
       "time": "20:00",
@@ -2500,7 +3495,8 @@
           "srcUrl": "https://ticketmax.org/evento/900065/"
         }
       ],
-      "venueId": "pabellon-fama-deporte"
+      "venueId": "pabellon-fama-deporte",
+      "url": "/evento/dalia-gutmann-no-me-calmo-nada-2027-03-10/"
     }
   ]
 }

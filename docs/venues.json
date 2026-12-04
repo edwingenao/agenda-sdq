@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-03T12:49:29+00:00",
-  "count": 25,
+  "generated_at": "2026-12-04T19:21:32+00:00",
+  "count": 27,
   "venues": [
     {
       "id": "auditorio-casa-san-pablo",
@@ -23,6 +23,15 @@
     {
       "id": "casa-de-teatro",
       "name": "Casa de Teatro",
+      "address": "Calle Arzobispo Meriño, Ciudad Colonial",
+      "zone": "Ciudad Colonial",
+      "lat": null,
+      "lng": null,
+      "precision": null
+    },
+    {
+      "id": "centro-cultural-banreservas",
+      "name": "Centro Cultural Banreservas",
       "address": null,
       "zone": "Ciudad Colonial",
       "lat": null,
@@ -32,7 +41,7 @@
     {
       "id": "centro-cultural-de-espana",
       "name": "Centro Cultural de España (CCE)",
-      "address": null,
+      "address": "Calle Arzobispo Meriño 2, Ciudad Colonial",
       "zone": "Ciudad Colonial",
       "lat": null,
       "lng": null,
@@ -75,6 +84,15 @@
       "precision": null
     },
     {
+      "id": "galeria-360",
+      "name": "Galería 360",
+      "address": null,
+      "zone": "",
+      "lat": null,
+      "lng": null,
+      "precision": null
+    },
+    {
       "id": "hard-rock-cafe",
       "name": "Hard Rock Cafe Santo Domingo",
       "address": null,
@@ -104,7 +122,7 @@
     {
       "id": "jardin-botanico",
       "name": "Jardín Botánico Nacional Dr. Rafael María Moscoso",
-      "address": null,
+      "address": "Av. República de Colombia esq. Av. Los Próceres, Los Altos de Galá",
       "zone": "",
       "lat": null,
       "lng": null,
@@ -129,18 +147,9 @@
       "precision": null
     },
     {
-      "id": "museo-arte-moderno",
-      "name": "Museo de Arte Moderno",
-      "address": "Plaza de la Cultura Juan Pablo Duarte",
-      "zone": "Plaza de la Cultura",
-      "lat": 18.47056,
-      "lng": -69.91083,
-      "precision": "sector"
-    },
-    {
       "id": "museo-de-la-catedral",
       "name": "Museo de la Catedral",
-      "address": null,
+      "address": "Calle Isabel la Católica 103, Ciudad Colonial",
       "zone": "Ciudad Colonial",
       "lat": null,
       "lng": null,
@@ -165,6 +174,15 @@
       "precision": null
     },
     {
+      "id": "quinta-dominica",
+      "name": "Quinta Dominica",
+      "address": "Calle Padre Billini 202, Ciudad Colonial",
+      "zone": "Ciudad Colonial",
+      "lat": null,
+      "lng": null,
+      "precision": null
+    },
+    {
       "id": "ruinas-san-francisco",
       "name": "Ruinas de San Francisco",
       "address": "Calle Hostos, Zona Colonial",
@@ -176,7 +194,7 @@
     {
       "id": "sala-manuel-rueda",
       "name": "Sala Manuel Rueda (Bellas Artes)",
-      "address": null,
+      "address": "Palacio de Bellas Artes, Av. Máximo Gómez esq. Av. Independencia",
       "zone": "",
       "lat": null,
       "lng": null,

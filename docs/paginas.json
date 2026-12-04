@@ -1,0 +1,3000 @@
+{
+ "_comentario": "Lo escribe agenda/paginas.py: el slug de cada página ya publicada y de qué fuentes viene. No editar a mano: cambiar un slug rompe una URL ya indexada.",
+ "eventos": {
+  "10-days-to-christmas-the-toy-factory-2026-12-10": {
+   "ids": [
+    "221ad20c185551ba"
+   ],
+   "datos": {
+    "id": "221ad20c185551ba",
+    "date": "2026-12-10",
+    "title": "10 DAYS TO CHRISTMAS, THE TOY FACTORY",
+    "venue": "Auditorio Pabellón de la Fama",
+    "venueId": "pabellon-fama-deporte",
+    "cat": "Cultura",
+    "cats": [
+     "Cultura"
+    ],
+    "price": 900,
+    "price_max": 1100,
+    "time": "11:00",
+    "ticketUrl": "https://ticketmax.org/evento/900610/",
+    "srcName": "Ticketmax",
+    "srcUrl": "https://ticketmax.org/evento/900610/",
+    "sources": [
+     {
+      "srcName": "Ticketmax",
+      "srcUrl": "https://ticketmax.org/evento/900610/"
+     }
+    ]
+   }
+  },
+  "andres-obregon-en-concierto-2026-12-05": {
+   "ids": [
+    "cf31168b2d24e6c2"
+   ],
+   "datos": {
+    "id": "cf31168b2d24e6c2",
+    "date": "2026-12-05",
+    "title": "Andrés Obregón en Concierto",
+    "venue": "The Green Room",
+    "zone": "Piantini",
+    "venueId": "the-green-room",
+    "cat": "Música",
+    "cats": [
+     "Música"
+    ],
+    "time": "20:00",
+    "description": "Después de recorrer escenarios en México, Latinoamérica, Estados Unidos y Europa con su gira Todo Pasa, Andrés Obregón llega por primera vez a República Dominicana. En este concierto especial, el cantautor mexicano presentará las canciones que han marcado su carrera y los temas…",
+    "ticketUrl": "https://tix.do/event/AndresObregonenConcierto-1",
+    "srcName": "TIX",
+    "srcUrl": "https://tix.do/event/AndresObregonenConcierto-1",
+    "sources": [
+     {
+      "srcName": "TIX",
+      "srcUrl": "https://tix.do/event/AndresObregonenConcierto-1"
+     }
+    ]
+   }
+  },
+  "andres-rubio-y-sus-amigos-2026-12-18": {
+   "ids": [
+    "caeae21559164576"
+   ],
+   "datos": {
+    "id": "caeae21559164576",
+    "date": "2026-12-18",
+    "end": "2026-12-19",
+    "title": "Andres Rubio y sus amigos",
+    "venue": "Casa de Teatro",
+    "zone": "Ciudad Colonial",
+    "address": "Calle Arzobispo Meriño, Ciudad Colonial",
+    "venueId": "casa-de-teatro",
+    "cat": "Música",
+    "cats": [
+     "Música"
+    ],
+    "description": "¡Hola amig@! Espero te encuentres muy bien. Aprovecho para invitarte a mi próximo concierto acustico. Será en mi casa @Casadeteatro en la ciudad colonial. ¡Te espero para que cantemos juntos puro rock en español y algo mas!😎🤠🎸🎶",
+    "ticketUrl": "https://tix.do/event/AndresRubioysusamigos-5",
+    "srcName": "TIX",
+    "srcUrl": "https://tix.do/event/AndresRubioysusamigos-5",
+    "sources": [
+     {
+      "srcName": "TIX",
+      "srcUrl": "https://tix.do/event/AndresRubioysusamigos-5"
+     }
+    ]
+   }
+  },
+  "arbol-de-los-deseos-4-de-diciembre-2026-12-04": {
+   "ids": [
+    "95faef8c9cd69e09"
+   ],
+   "datos": {
+    "id": "95faef8c9cd69e09",
+    "date": "2026-12-04",
+    "title": "ÁRBOL DE LOS DESEOS · 4 DE DICIEMBRE",
+    "venue": "Explanada del Convento de los Dominicos, Ciudad Colonial",
+    "zone": "Ciudad Colonial",
+    "cat": "Cultura",
+    "cats": [
+     "Cultura"
+    ],
+    "price": 0,
+    "srcName": "Zona Colonial",
+    "srcUrl": "https://zonacolonial.do/actividad/arbol-de-los-deseos-4-de-diciembre/",
+    "sources": [
+     {
+      "srcName": "Zona Colonial",
+      "srcUrl": "https://zonacolonial.do/actividad/arbol-de-los-deseos-4-de-diciembre/"
+     }
+    ]
+   }
+  },
+  "blipi-santo-domingo-2027-02-06": {
+   "ids": [
+    "cfa587443ea3ea25"
+   ],
+   "datos": {
+    "id": "cfa587443ea3ea25",
+    "date": "2027-02-06",
+    "title": "BLIPI | SANTO DOMINGO",
+    "venue": "Auditorio Casa San Pablo",
+    "venueId": "auditorio-casa-san-pablo",
+    "cat": "Cultura",
+    "cats": [
+     "Cultura"
+    ],
+    "price": 1800,
+    "price_max": 3000,
+    "time": "14:00",
+    "description": "💙🧡 ¡BLIPPI LLEGA A SANTO DOMINGO! 😍 Prepárate para cantar, bailar, explorar y vivir una aventura increíble junto a Blippi, Meekah y todo su elenco oficial en SER COMO BLIPPI TOUR, el nuevo espectáculo infantil internacional que está arrasando en todo el mundo! 🌎✨ Este sabado 6 d…",
+    "ticketUrl": "https://ticketmax.org/evento/900788/",
+    "srcName": "Ticketmax",
+    "srcUrl": "https://ticketmax.org/evento/900788/",
+    "sources": [
+     {
+      "srcName": "Ticketmax",
+      "srcUrl": "https://ticketmax.org/evento/900788/"
+     }
+    ]
+   }
+  },
+  "bodas-de-sangre-en-casa-de-teatro-4-de-diciembre-2026-12-04": {
+   "ids": [
+    "ddd3990fe7a23c43"
+   ],
+   "datos": {
+    "id": "ddd3990fe7a23c43",
+    "date": "2026-12-04",
+    "title": "Bodas de Sangre en Casa de Teatro · 4 de diciembre",
+    "venue": "Casa de Teatro",
+    "zone": "Ciudad Colonial",
+    "address": "Calle Arzobispo Meriño, Ciudad Colonial",
+    "venueId": "casa-de-teatro",
+    "cat": "Teatro",
+    "cats": [
+     "Teatro"
+    ],
+    "price": 0,
+    "time": "20:30",
+    "srcName": "Zona Colonial",
+    "srcUrl": "https://zonacolonial.do/actividad/bodas-de-sangre-en-casa-de-teatro-%c2%b7-4-de-diciembre/",
+    "sources": [
+     {
+      "srcName": "Zona Colonial",
+      "srcUrl": "https://zonacolonial.do/actividad/bodas-de-sangre-en-casa-de-teatro-%c2%b7-4-de-diciembre/"
+     }
+    ]
+   }
+  },
+  "brito-2026-12-04": {
+   "ids": [
+    "7621121fef173804"
+   ],
+   "datos": {
+    "id": "7621121fef173804",
+    "date": "2026-12-04",
+    "end": "2026-12-06",
+    "title": "Brito",
+    "venue": "Sala José de Jesus Ravelo, Teatro Nacional",
+    "zone": "Plaza de la Cultura",
+    "address": "Plaza de la Cultura Juan Pablo Duarte",
+    "venueId": "teatro-nacional",
+    "cat": "Teatro",
+    "cats": [
+     "Teatro"
+    ],
+    "price": 1500,
+    "price_max": 1500,
+    "description": "Llega a nuestras tablas \"BRITO\", un biopic teatral que honra la vida, la voz y el legado del insigne barítono dominicano Eduardo Brito.",
+    "ticketUrl": "https://boleteria.com.do/",
+    "srcName": "Teatro Nacional",
+    "srcUrl": "https://teatronacional.gob.do/events/brito-2/",
+    "sources": [
+     {
+      "srcName": "Teatro Nacional",
+      "srcUrl": "https://teatronacional.gob.do/events/brito-2/"
+     }
+    ]
+   }
+  },
+  "carlos-sanchez-en-the-green-room-2026-12-23": {
+   "ids": [
+    "1d4be3cbb01c1b07"
+   ],
+   "datos": {
+    "id": "1d4be3cbb01c1b07",
+    "date": "2026-12-23",
+    "title": "Carlos Sánchez en The Green Room",
+    "venue": "The Green Room",
+    "zone": "Piantini",
+    "venueId": "the-green-room",
+    "cat": "Teatro",
+    "cats": [
+     "Teatro"
+    ],
+    "time": "20:30",
+    "description": "Carlos está armando este nuevo concepto. Carlos les cuenta sus últimos anécdotas y chismes, el público le cuenta a Carlos sus chismes. Quien sabe si hasta terminamos cantando todos al final. Es decir: una cura. Para reservaciones de mesas llamar al 809 -740-4601 La compra de bol…",
+    "ticketUrl": "https://tix.do/event/CarlosSanchezenTheGreenRoom-6",
+    "srcName": "TIX",
+    "srcUrl": "https://tix.do/event/CarlosSanchezenTheGreenRoom-6",
+    "sources": [
+     {
+      "srcName": "TIX",
+      "srcUrl": "https://tix.do/event/CarlosSanchezenTheGreenRoom-6"
+     }
+    ]
+   }
+  },
+  "comedia-navidena-jochy-jochy-daniel-colon-randy-medina-2026-12-05": {
+   "ids": [
+    "d8b050ee9717dbd6"
+   ],
+   "datos": {
+    "id": "d8b050ee9717dbd6",
+    "date": "2026-12-05",
+    "title": "Comedia Navideña: Jochy Jochy | Daniel Colón | Randy Medina",
+    "venue": "Velvet Room",
+    "venueId": "velvet-room",
+    "cat": "Teatro",
+    "cats": [
+     "Teatro"
+    ],
+    "price": 799,
+    "time": "20:00",
+    "description": "¡Este año el coro navideño se arma en Velvet Room! Jochy Jochy, Daniel Colón y Randy Medina se juntan en Comedia Navideña, una noche de stand-up para arrancar diciembre entre risas. Si en el chat llevan semanas diciendo «tenemos que juntarnos», ya tienen fecha y lugar. Sábado 5…",
+    "ticketUrl": "https://ticketmax.org/evento/900898/",
+    "srcName": "Ticketmax",
+    "srcUrl": "https://ticketmax.org/evento/900898/",
+    "sources": [
+     {
+      "srcName": "Ticketmax",
+      "srcUrl": "https://ticketmax.org/evento/900898/"
+     }
+    ]
+   }
+  },
+  "comedy-coro-2027-01-12": {
+   "ids": [
+    "b867046060968580"
+   ],
+   "datos": {
+    "id": "b867046060968580",
+    "date": "2027-01-12",
+    "title": "Comedy Coro",
+    "venue": "Velvet Room",
+    "venueId": "velvet-room",
+    "cat": "Teatro",
+    "cats": [
+     "Teatro"
+    ],
+    "price": 600,
+    "time": "20:00",
+    "description": "Ahora los martes son de Comedy Coro. Show de stand up. Jinita y Yabra con un/a invitado/a.",
+    "ticketUrl": "https://ticketmax.org/evento/900810/",
+    "srcName": "Ticketmax",
+    "srcUrl": "https://ticketmax.org/evento/900810/",
+    "sources": [
+     {
+      "srcName": "Ticketmax",
+      "srcUrl": "https://ticketmax.org/evento/900810/"
+     }
+    ]
+   }
+  },
+  "concierto-blanco-a-la-madre-inmaculada-2026-12-08": {
+   "ids": [
+    "01716ac3ec335d3b"
+   ],
+   "datos": {
+    "id": "01716ac3ec335d3b",
+    "date": "2026-12-08",
+    "title": "Concierto Blanco a la Madre Inmaculada",
+    "venue": "Museo de la Catedral de Santo Domingo",
+    "zone": "Ciudad Colonial",
+    "address": "Calle Isabel la Católica 103, Ciudad Colonial",
+    "venueId": "museo-de-la-catedral",
+    "cat": "Música",
+    "cats": [
+     "Música"
+    ],
+    "price": 2000,
+    "price_max": 2000,
+    "time": "20:00",
+    "description": "Concierto a cargo de la soprano Nathalie Peña-Comas en el Museo de la Catedral de Santo Domingo.",
+    "srcName": "Red Nacional de Museos",
+    "srcUrl": "https://museosrd.gob.do/evento/concierto-blanco-a-la-madre-inmaculada/",
+    "sources": [
+     {
+      "srcName": "Red Nacional de Museos",
+      "srcUrl": "https://museosrd.gob.do/evento/concierto-blanco-a-la-madre-inmaculada/"
+     }
+    ]
+   }
+  },
+  "consumiendo-rap-con-banda-vol-2-2026-12-05": {
+   "ids": [
+    "cddfba792d5fa390"
+   ],
+   "datos": {
+    "id": "cddfba792d5fa390",
+    "date": "2026-12-05",
+    "title": "CONSUMIENDO RAP CON BANDA VOL. 2",
+    "venue": "Mercedes 313",
+    "zone": "Ciudad Colonial",
+    "cat": "Música",
+    "cats": [
+     "Música"
+    ],
+    "price": 700,
+    "price_max": 700,
+    "time": "18:00",
+    "srcName": "Zona Colonial",
+    "srcUrl": "https://zonacolonial.do/actividad/consumiendo-rap-con-banda-vol-2/",
+    "sources": [
+     {
+      "srcName": "Zona Colonial",
+      "srcUrl": "https://zonacolonial.do/actividad/consumiendo-rap-con-banda-vol-2/"
+     }
+    ]
+   }
+  },
+  "corito-en-la-zona-en-musica-en-el-parque-2026-12-05": {
+   "ids": [
+    "8baf6da2a51c034f"
+   ],
+   "datos": {
+    "id": "8baf6da2a51c034f",
+    "date": "2026-12-05",
+    "title": "Corito en la Zona en Música en el Parque",
+    "venue": "Parque Duarte, Ciudad Colonial",
+    "zone": "Ciudad Colonial",
+    "cat": "Música",
+    "cats": [
+     "Música"
+    ],
+    "price": 0,
+    "time": "19:00",
+    "srcName": "Zona Colonial",
+    "srcUrl": "https://zonacolonial.do/actividad/corito-en-la-zona-musica-en-el-parque/",
+    "sources": [
+     {
+      "srcName": "Zona Colonial",
+      "srcUrl": "https://zonacolonial.do/actividad/corito-en-la-zona-musica-en-el-parque/"
+     }
+    ]
+   }
+  },
+  "cuando-el-amor-sonaba-asi-una-noche-romantica-santo-domingo-2027-02-14": {
+   "ids": [
+    "7ab67affbb41ff21"
+   ],
+   "datos": {
+    "id": "7ab67affbb41ff21",
+    "date": "2027-02-14",
+    "title": "Cuando el amor sonaba así... Una noche romántica (Santo Domingo)",
+    "venue": "Hard Rock Cafe Santo Domingo",
+    "venueId": "hard-rock-cafe",
+    "cat": "Música",
+    "cats": [
+     "Música"
+    ],
+    "price": 1600,
+    "price_max": 2900,
+    "time": "20:00",
+    "description": "🟣 PREVENTA EXCLUSIVA: 20% OFF en las primeras 100 entradas (aplicado automáticamente al momento de pagar). CONCIERTO CONCEPTUAL: “CUANDO EL AMOR SONABA ASÍ…” La banda sonora de toda una generación, reunida en un solo escenario. Este domingo 14 de febrero, Día de los Enamorados,…",
+    "ticketUrl": "https://ticketmax.org/evento/900098/",
+    "srcName": "Ticketmax",
+    "srcUrl": "https://ticketmax.org/evento/900098/",
+    "sources": [
+     {
+      "srcName": "Ticketmax",
+      "srcUrl": "https://ticketmax.org/evento/900098/"
+     }
+    ]
+   }
+  },
+  "cuentacuentos-2026-12-05": {
+   "ids": [
+    "ba4f39a7c6f2e1a1"
+   ],
+   "datos": {
+    "id": "ba4f39a7c6f2e1a1",
+    "date": "2026-12-05",
+    "title": "Cuentacuentos",
+    "venue": "Centro Cultural de España",
+    "zone": "Ciudad Colonial",
+    "address": "Calle Arzobispo Meriño 2, Ciudad Colonial",
+    "venueId": "centro-cultural-de-espana",
+    "cat": "Cultura",
+    "cats": [
+     "Cultura"
+    ],
+    "price": 0,
+    "time": "16:00",
+    "description": "Imparte Estefany VásquezEntrada libre hasta completar aforoPrograma Construcción y Ciudadanía",
+    "srcName": "Centro Cultural de España",
+    "srcUrl": "https://ccesd.aecid.es/w/cuentacuentos",
+    "sources": [
+     {
+      "srcName": "Centro Cultural de España",
+      "srcUrl": "https://ccesd.aecid.es/w/cuentacuentos"
+     }
+    ]
+   }
+  },
+  "cupido-esta-borracho-show-de-stand-up-comedy-improv-krystal-2027-02-05": {
+   "ids": [
+    "a5d42225c8395274"
+   ],
+   "datos": {
+    "id": "a5d42225c8395274",
+    "date": "2027-02-05",
+    "title": "Cupido está borracho - Show de stand up comedy / improv - Krystal Taveras",
+    "venue": "Velvet Room",
+    "venueId": "velvet-room",
+    "cat": "Teatro",
+    "cats": [
+     "Teatro"
+    ],
+    "price": 700,
+    "time": "19:00",
+    "description": "💘 CUPIDO ESTÁ BORRACHO 💘 ¿Alguna vez te has preguntado si encontrar pareja hoy en día es realmente tan difícil… o si simplemente Cupido está demasiado tomado para apuntar bien? En este show, Krystal Taveras mezcla stand up comedy e improvisación teatral para hablar de esas citas…",
+    "ticketUrl": "https://ticketmax.org/evento/900463/",
+    "srcName": "Ticketmax",
+    "srcUrl": "https://ticketmax.org/evento/900463/",
+    "sources": [
+     {
+      "srcName": "Ticketmax",
+      "srcUrl": "https://ticketmax.org/evento/900463/"
+     }
+    ]
+   }
+  },
+  "cusiteo-cuidao-si-te-ofendes-vol-4-2026-12-16": {
+   "ids": [
+    "571b3769eab9a2d3"
+   ],
+   "datos": {
+    "id": "571b3769eab9a2d3",
+    "date": "2026-12-16",
+    "title": "CUSITEO: CUIDAO SI TE OFENDES VOL. 4",
+    "venue": "The Green Room",
+    "zone": "Piantini",
+    "venueId": "the-green-room",
+    "cat": "Cultura",
+    "cats": [
+     "Cultura"
+    ],
+    "time": "21:30",
+    "description": "¿Aguantas la presión o te vas a ofender? 🎤🔥 Este MIÉRCOLES 16 de DICIEMBRE regresa, en edición navideña, el gameshow más atrevido de la zona: \"Cusiteo: Cuidao si te ofendes\". Prepárate para una noche de dinámicas en vivo, humor negro y respuestas que te pondrán a prueba. Aquí la…",
+    "ticketUrl": "https://tix.do/event/CUSITEOCUIDAOSITEOFENDESVOL4-1",
+    "srcName": "TIX",
+    "srcUrl": "https://tix.do/event/CUSITEOCUIDAOSITEOFENDESVOL4-1",
+    "sources": [
+     {
+      "srcName": "TIX",
+      "srcUrl": "https://tix.do/event/CUSITEOCUIDAOSITEOFENDESVOL4-1"
+     }
+    ]
+   }
+  },
+  "dalia-gutmann-no-me-calmo-nada-2027-03-10": {
+   "ids": [
+    "cfb6cd196872aecd"
+   ],
+   "datos": {
+    "id": "cfb6cd196872aecd",
+    "date": "2027-03-10",
+    "title": "DALIA GUTMANN. NO ME CALMO NADA",
+    "venue": "Auditorio Pabellón de la Fama",
+    "venueId": "pabellon-fama-deporte",
+    "cat": "Teatro",
+    "cats": [
+     "Teatro"
+    ],
+    "price": 3365,
+    "price_max": 5047,
+    "time": "20:00",
+    "ticketUrl": "https://ticketmax.org/evento/900065/",
+    "srcName": "Ticketmax",
+    "srcUrl": "https://ticketmax.org/evento/900065/",
+    "sources": [
+     {
+      "srcName": "Ticketmax",
+      "srcUrl": "https://ticketmax.org/evento/900065/"
+     }
+    ]
+   }
+  },
+  "diana-gabriela-canciones-de-los-80-s-2026-12-08": {
+   "ids": [
+    "f816ee686fa22f03"
+   ],
+   "datos": {
+    "id": "f816ee686fa22f03",
+    "date": "2026-12-08",
+    "title": "Diana Gabriela : Canciones de los 80's",
+    "venue": "Velvet Room",
+    "venueId": "velvet-room",
+    "cat": "Música",
+    "cats": [
+     "Música"
+    ],
+    "price": 1000,
+    "time": "20:00",
+    "description": "Diana Gabriela en vivo | Canciones de los 80's Este martes 8 de diciembre, Diana Gabriela te espera en Velvet Room para una noche de música en vivo dedicada a los 80's. Ven con tu gente a disfrutar de su voz y a cantar desde tu mesa esos coros que todavía te sabes de memoria.",
+    "ticketUrl": "https://ticketmax.org/evento/900896/",
+    "srcName": "Ticketmax",
+    "srcUrl": "https://ticketmax.org/evento/900896/",
+    "sources": [
+     {
+      "srcName": "Ticketmax",
+      "srcUrl": "https://ticketmax.org/evento/900896/"
+     }
+    ]
+   }
+  },
+  "diego-franco-tributo-a-silvio-sabina-y-serrat-2026-12-04": {
+   "ids": [
+    "ca7a3a9a7b079dfb"
+   ],
+   "datos": {
+    "id": "ca7a3a9a7b079dfb",
+    "date": "2026-12-04",
+    "title": "DIEGO FRANCO: TRIBUTO A SILVIO, SABINA Y SERRAT",
+    "venue": "Casa de Teatro",
+    "zone": "Ciudad Colonial",
+    "address": "Calle Arzobispo Meriño, Ciudad Colonial",
+    "venueId": "casa-de-teatro",
+    "cat": "Música",
+    "cats": [
+     "Música"
+    ],
+    "price": 1000,
+    "price_max": 1000,
+    "time": "21:00",
+    "srcName": "Zona Colonial",
+    "srcUrl": "https://zonacolonial.do/actividad/diego-franco-tributo-a-silvio-sabina-y-serrat/",
+    "sources": [
+     {
+      "srcName": "Zona Colonial",
+      "srcUrl": "https://zonacolonial.do/actividad/diego-franco-tributo-a-silvio-sabina-y-serrat/"
+     }
+    ]
+   }
+  },
+  "el-grinch-desde-la-montana-2026-12-13": {
+   "ids": [
+    "d9502c7909c91214"
+   ],
+   "datos": {
+    "id": "d9502c7909c91214",
+    "date": "2026-12-13",
+    "title": "𝐄𝐋 𝐆𝐑𝐈𝐍𝐂𝐇: 𝐃𝐄𝐒𝐃𝐄 𝐋𝐀 𝐌𝐎𝐍𝐓𝐀Ñ𝐀",
+    "venue": "Sala Manuel Rueda",
+    "address": "Palacio de Bellas Artes, Av. Máximo Gómez esq. Av. Independencia",
+    "venueId": "sala-manuel-rueda",
+    "cat": "Cultura",
+    "cats": [
+     "Cultura"
+    ],
+    "time": "16:00",
+    "description": "𝐄𝐋 𝐆𝐑𝐈𝐍𝐂𝐇: 𝐃𝐄𝐒𝐃𝐄 𝐋𝐀 𝐌𝐎𝐍𝐓𝐀Ñ𝐀 𝐓𝐨𝐝𝐨𝐬 𝐜𝐨𝐧𝐨𝐜𝐞𝐧 𝐚𝐥 𝐆𝐫𝐢𝐧𝐜𝐡. 𝐓𝐨𝐝𝐨𝐬 𝐬𝐚𝐛𝐞𝐧 𝐪𝐮𝐞 𝐨𝐝𝐢𝐚 𝐥𝐚 𝐍𝐚𝐯𝐢𝐝𝐚𝐝. 𝐓𝐨𝐝𝐨𝐬 𝐬𝐚𝐛𝐞𝐧 𝐪𝐮𝐞 𝐞𝐬 𝐞𝐥 𝐯𝐢𝐥𝐥𝐚𝐧𝐨… ¿𝐨 𝐞𝐬𝐨 𝐟𝐮𝐞 𝐬𝐢𝐦𝐩𝐥𝐞𝐦𝐞𝐧𝐭𝐞 𝐥𝐨 𝐪𝐮𝐞 𝐧𝐨𝐬 𝐜𝐨𝐧𝐭𝐚𝐫𝐨𝐧?𝐌𝐢𝐞𝐧𝐭𝐫𝐚𝐬 𝐕𝐢𝐥𝐥𝐚𝐪𝐮𝐢é𝐧 𝐬𝐞 𝐩𝐫𝐞𝐩𝐚𝐫𝐚 𝐩𝐚𝐫𝐚 𝐜𝐞𝐥𝐞𝐛𝐫𝐚𝐫 𝐥𝐚 𝐍𝐚𝐯𝐢𝐝𝐚𝐝 𝐦á𝐬 𝐞𝐬𝐩𝐞𝐜𝐭𝐚𝐜𝐮𝐥𝐚𝐫 𝐝𝐞 𝐭𝐨𝐝𝐚𝐬, 𝐝𝐞𝐬𝐝𝐞 𝐥𝐨 𝐚𝐥𝐭𝐨 𝐝𝐞 𝐥𝐚 𝐦𝐨𝐧𝐭𝐚ñ𝐚 𝐞𝐥 𝐆𝐫𝐢𝐧𝐜…",
+    "ticketUrl": "https://tix.do/event/N-4138",
+    "srcName": "TIX",
+    "srcUrl": "https://tix.do/event/N-4138",
+    "sources": [
+     {
+      "srcName": "TIX",
+      "srcUrl": "https://tix.do/event/N-4138"
+     }
+    ]
+   }
+  },
+  "el-hijo-del-pollero-en-local-3-2026-12-08": {
+   "ids": [
+    "897280ad63aead25"
+   ],
+   "datos": {
+    "id": "897280ad63aead25",
+    "date": "2026-12-08",
+    "title": "El Hijo del Pollero en Local 3",
+    "venue": "Local 3",
+    "cat": "Teatro",
+    "cats": [
+     "Teatro"
+    ],
+    "price": 1000,
+    "time": "20:30",
+    "description": "El Hijo del Pollero es mi show que celebra un poco de dónde vengo y el esfuerzo de mi familia. Denle para allá, pasémosla lindo. Y vemos si sale algún cuento de su familia.",
+    "ticketUrl": "https://ticketmax.org/evento/900732/",
+    "srcName": "Ticketmax",
+    "srcUrl": "https://ticketmax.org/evento/900732/",
+    "sources": [
+     {
+      "srcName": "Ticketmax",
+      "srcUrl": "https://ticketmax.org/evento/900732/"
+     }
+    ]
+   }
+  },
+  "el-party-la-ultima-cena-2027-03-06": {
+   "ids": [
+    "1df72c1f36956bf2"
+   ],
+   "datos": {
+    "id": "1df72c1f36956bf2",
+    "date": "2027-03-06",
+    "title": "EL PARTY - LA ÚLTIMA CENA",
+    "venue": "Auditorio Casa San Pablo",
+    "venueId": "auditorio-casa-san-pablo",
+    "cat": "Música",
+    "cats": [
+     "Música"
+    ],
+    "price": 1000,
+    "price_max": 3500,
+    "time": "18:00",
+    "ticketUrl": "https://ticketmax.org/evento/900499/",
+    "srcName": "Ticketmax",
+    "srcUrl": "https://ticketmax.org/evento/900499/",
+    "sources": [
+     {
+      "srcName": "Ticketmax",
+      "srcUrl": "https://ticketmax.org/evento/900499/"
+     }
+    ]
+   }
+  },
+  "el-party-la-ultima-cena-6-00-pm-12-00-am-2026-12-26": {
+   "ids": [
+    "d4d552df80f7da9d"
+   ],
+   "datos": {
+    "id": "d4d552df80f7da9d",
+    "date": "2026-12-26",
+    "title": "EL PARTY - LA ÚLTIMA CENA | 6:00 PM - 12:00 AM",
+    "venue": "Auditorio Casa San Pablo",
+    "venueId": "auditorio-casa-san-pablo",
+    "cat": "Música",
+    "cats": [
+     "Música"
+    ],
+    "price": 1500,
+    "time": "18:00",
+    "ticketUrl": "https://ticketmax.org/evento/900518/",
+    "srcName": "Ticketmax",
+    "srcUrl": "https://ticketmax.org/evento/900518/",
+    "sources": [
+     {
+      "srcName": "Ticketmax",
+      "srcUrl": "https://ticketmax.org/evento/900518/"
+     }
+    ]
+   }
+  },
+  "el-pio-rd-lmdlp-santo-domingo-2026-12-19": {
+   "ids": [
+    "0a77b0c5ff7cef25"
+   ],
+   "datos": {
+    "id": "0a77b0c5ff7cef25",
+    "date": "2026-12-19",
+    "title": "EL PIO RD : LMDLP SANTO DOMINGO",
+    "venue": "Velvet Room",
+    "venueId": "velvet-room",
+    "cat": "Teatro",
+    "cats": [
+     "Teatro"
+    ],
+    "price": 2000,
+    "time": "21:30",
+    "ticketUrl": "https://ticketmax.org/evento/900840/",
+    "srcName": "Ticketmax",
+    "srcUrl": "https://ticketmax.org/evento/900840/",
+    "sources": [
+     {
+      "srcName": "Ticketmax",
+      "srcUrl": "https://ticketmax.org/evento/900840/"
+     }
+    ]
+   }
+  },
+  "el-rey-latino-show-by-carlos-moore-2026-12-05": {
+   "ids": [
+    "2fd79917e6539551"
+   ],
+   "datos": {
+    "id": "2fd79917e6539551",
+    "date": "2026-12-05",
+    "title": "El Rey Latino Show by Carlos Moore",
+    "venue": "Seven Lounge",
+    "venueId": "seven-lounge",
+    "cat": "Música",
+    "cats": [
+     "Música"
+    ],
+    "price": 1000,
+    "time": "20:00",
+    "description": "El Rey Latino de Carlos Moore es un show retro-moderno, contando con canciones y clásicos nunca antes grabadas en las versiones POP-URBANAS. Por eso llevamos el slogan de \"los clásicos nunca pasan de moda\" esta vez con el estilo auténtico de Carlos Moore",
+    "ticketUrl": "https://ticketmax.org/evento/264599/",
+    "srcName": "Ticketmax",
+    "srcUrl": "https://ticketmax.org/evento/264599/",
+    "sources": [
+     {
+      "srcName": "Ticketmax",
+      "srcUrl": "https://ticketmax.org/evento/264599/"
+     }
+    ]
+   }
+  },
+  "el-ultimo-del-ano-2026-12-18": {
+   "ids": [
+    "456d85060c231ac6"
+   ],
+   "datos": {
+    "id": "456d85060c231ac6",
+    "date": "2026-12-18",
+    "title": "El Último del Año. 🎄🎄🎄",
+    "venue": "Scissors Bar & Lounge",
+    "cat": "Arte",
+    "cats": [
+     "Arte"
+    ],
+    "price": 750,
+    "time": "19:30",
+    "description": "Espectáculo de Humor picante y de doble sentido con el comediante Alexander Corleone que cuenta con Rutinas de Stand-Up Comedy, Parodias, Cuentos e Invitados Especiales en Scissors Bar and Lounge. Un compendio de sus principales shows de humor donde el público será el gran prota…",
+    "ticketUrl": "https://ticketmax.org/evento/900849/",
+    "srcName": "Ticketmax",
+    "srcUrl": "https://ticketmax.org/evento/900849/",
+    "sources": [
+     {
+      "srcName": "Ticketmax",
+      "srcUrl": "https://ticketmax.org/evento/900849/"
+     }
+    ]
+   }
+  },
+  "emilio-y-laureano-tierra-de-gracia-2026-12-10": {
+   "ids": [
+    "32b49125b586579e"
+   ],
+   "datos": {
+    "id": "32b49125b586579e",
+    "date": "2026-12-10",
+    "title": "Emilio y Laureano: Tierra de Gracia",
+    "venue": "Hard Rock Cafe Santo Domingo",
+    "venueId": "hard-rock-cafe",
+    "cat": "Teatro",
+    "cats": [
+     "Teatro"
+    ],
+    "price": 1000,
+    "price_max": 2000,
+    "time": "20:00",
+    "ticketUrl": "https://ticketmax.org/evento/245257/",
+    "srcName": "Ticketmax",
+    "srcUrl": "https://ticketmax.org/evento/245257/",
+    "sources": [
+     {
+      "srcName": "Ticketmax",
+      "srcUrl": "https://ticketmax.org/evento/245257/"
+     }
+    ]
+   }
+  },
+  "entrepatio-navideno-tardeo-cultural-2026-12-05": {
+   "ids": [
+    "5217e4b0f26186a0"
+   ],
+   "datos": {
+    "id": "5217e4b0f26186a0",
+    "date": "2026-12-05",
+    "title": "ENTREPATIO NAVIDEÑO · TARDEO CULTURAL",
+    "venue": "Quinta Dominica y Museo del Ron Dominicano",
+    "zone": "Ciudad Colonial",
+    "address": "Calle Padre Billini 202, Ciudad Colonial",
+    "venueId": "quinta-dominica",
+    "cat": "Cultura",
+    "cats": [
+     "Cultura"
+    ],
+    "price": 0,
+    "time": "17:00",
+    "srcName": "Zona Colonial",
+    "srcUrl": "https://zonacolonial.do/actividad/entrepatio-navideno-%c2%b7-tardeo-cultural/",
+    "sources": [
+     {
+      "srcName": "Zona Colonial",
+      "srcUrl": "https://zonacolonial.do/actividad/entrepatio-navideno-%c2%b7-tardeo-cultural/"
+     }
+    ]
+   }
+  },
+  "exposicion-arqueologia-del-conectar-de-carmen-talavera-4-de-2026-12-04": {
+   "ids": [
+    "67a7d81f528d937e"
+   ],
+   "datos": {
+    "id": "67a7d81f528d937e",
+    "date": "2026-12-04",
+    "title": "EXPOSICIÓN: «ARQUEOLOGÍA DEL CONECTAR» DE CARMEN TALAVERA · 4 DE DICIEMBRE",
+    "venue": "Centro Cultural de España en Santo Domingo",
+    "zone": "Ciudad Colonial",
+    "address": "Calle Arzobispo Meriño 2, Ciudad Colonial",
+    "venueId": "centro-cultural-de-espana",
+    "cat": "Arte",
+    "cats": [
+     "Arte"
+    ],
+    "price": 0,
+    "srcName": "Zona Colonial",
+    "srcUrl": "https://zonacolonial.do/actividad/exposicion-arqueologia-del-conectar-de-carmen-talavera-%c2%b7-4-de-diciembre/",
+    "sources": [
+     {
+      "srcName": "Zona Colonial",
+      "srcUrl": "https://zonacolonial.do/actividad/exposicion-arqueologia-del-conectar-de-carmen-talavera-%c2%b7-4-de-diciembre/"
+     }
+    ]
+   }
+  },
+  "fdt-10x10-75-punaladas-2026-12-05": {
+   "ids": [
+    "8f179ea8ff689fbb"
+   ],
+   "datos": {
+    "id": "8f179ea8ff689fbb",
+    "date": "2026-12-05",
+    "title": "FDT 10X10 | 75 PUÑALADAS",
+    "venue": "Casa de Teatro",
+    "zone": "Ciudad Colonial",
+    "address": "Calle Arzobispo Meriño, Ciudad Colonial",
+    "venueId": "casa-de-teatro",
+    "cat": "Teatro",
+    "cats": [
+     "Teatro"
+    ],
+    "price": 800,
+    "time": "20:30",
+    "description": "Mr. Stagertton ha sido encontrado muerto en su estudio, aparentemente asesinado de 75 puñaladas. Lo extraño es que las puertas y ventanas estaban cerradas por dentro, no hay rastros del asesino y, sobre todo, no existe una sola gota de sangre en la escena del crimen. Para resolv…",
+    "ticketUrl": "https://ticketmax.org/evento/255179/",
+    "srcName": "Ticketmax",
+    "srcUrl": "https://ticketmax.org/evento/255179/",
+    "sources": [
+     {
+      "srcName": "Ticketmax",
+      "srcUrl": "https://ticketmax.org/evento/255179/"
+     }
+    ]
+   }
+  },
+  "fdt-10x10-75-punaladas-2026-12-06": {
+   "ids": [
+    "1c256d19fa6745c0"
+   ],
+   "datos": {
+    "id": "1c256d19fa6745c0",
+    "date": "2026-12-06",
+    "title": "FDT 10X10 | 75 PUÑALADAS",
+    "venue": "Casa de Teatro",
+    "zone": "Ciudad Colonial",
+    "address": "Calle Arzobispo Meriño, Ciudad Colonial",
+    "venueId": "casa-de-teatro",
+    "cat": "Teatro",
+    "cats": [
+     "Teatro"
+    ],
+    "price": 800,
+    "time": "19:30",
+    "description": "Mr. Stagertton ha sido encontrado muerto en su estudio, aparentemente asesinado de 75 puñaladas. Lo extraño es que las puertas y ventanas estaban cerradas por dentro, no hay rastros del asesino y, sobre todo, no existe una sola gota de sangre en la escena del crimen. Para resolv…",
+    "ticketUrl": "https://ticketmax.org/evento/255189/",
+    "srcName": "Ticketmax",
+    "srcUrl": "https://ticketmax.org/evento/255189/",
+    "sources": [
+     {
+      "srcName": "Ticketmax",
+      "srcUrl": "https://ticketmax.org/evento/255189/"
+     }
+    ]
+   }
+  },
+  "fdt-10x10-bodas-de-sangre-2026-12-04": {
+   "ids": [
+    "fdf0637cd75c74a6"
+   ],
+   "datos": {
+    "id": "fdf0637cd75c74a6",
+    "date": "2026-12-04",
+    "title": "FDT 10x10 | BODAS DE SANGRE",
+    "venue": "Casa de Teatro",
+    "zone": "Ciudad Colonial",
+    "address": "Calle Arzobispo Meriño, Ciudad Colonial",
+    "venueId": "casa-de-teatro",
+    "cat": "Teatro",
+    "cats": [
+     "Teatro"
+    ],
+    "price": 800,
+    "time": "20:30",
+    "description": "Una boda. Un deseo prohibido. Un destino que ya está escrito. La Novia y Leonardo arrastran un amor imposible que irrumpe en medio de un matrimonio marcado por la sangre y la tradición. Cuando deciden huir, desatan una fuerza inevitable donde la pasión, la honra y la muerte se e…",
+    "ticketUrl": "https://ticketmax.org/evento/255088/",
+    "srcName": "Ticketmax",
+    "srcUrl": "https://ticketmax.org/evento/255088/",
+    "sources": [
+     {
+      "srcName": "Ticketmax",
+      "srcUrl": "https://ticketmax.org/evento/255088/"
+     }
+    ]
+   }
+  },
+  "fenart-2026-feria-nacional-de-artesania-2026-12-04": {
+   "ids": [
+    "ab3ca710f2cb3360"
+   ],
+   "datos": {
+    "id": "ab3ca710f2cb3360",
+    "date": "2026-12-04",
+    "title": "FENART 2026 · FERIA NACIONAL DE ARTESANÍA",
+    "venue": "Plaza España",
+    "zone": "Ciudad Colonial",
+    "cat": "Arte",
+    "cats": [
+     "Arte"
+    ],
+    "price": 0,
+    "srcName": "Zona Colonial",
+    "srcUrl": "https://zonacolonial.do/actividad/fenart-2026-%c2%b7-feria-nacional-de-artesania/",
+    "sources": [
+     {
+      "srcName": "Zona Colonial",
+      "srcUrl": "https://zonacolonial.do/actividad/fenart-2026-%c2%b7-feria-nacional-de-artesania/"
+     }
+    ]
+   }
+  },
+  "fiesta-sunset-jazz-presenta-eric-litman-el-jazz-2026-12-04": {
+   "ids": [
+    "fdcfe018e67d4baf"
+   ],
+   "datos": {
+    "id": "fdcfe018e67d4baf",
+    "date": "2026-12-04",
+    "title": "Fiesta Sunset Jazz presenta - Eric Litman - El Jazz",
+    "venue": "Dominican Fiesta Hotel & Casino",
+    "zone": "Mirador Sur",
+    "venueId": "dominican-fiesta",
+    "cat": "Música",
+    "cats": [
+     "Música"
+    ],
+    "price": 0,
+    "time": "20:00",
+    "description": "Arranca el último mes del 2026, diciembre, el más bello y colorido del año y el viernes 4 el Fiesta Sunset Jazz presentará el concierto ¨Eric Litman – El Jazz en la Temporada Navideña¨. Como regalo del reconocido espacio y saxofonista, una noche en la que los más afamados estánda",
+    "srcName": "Jazz en Dominicana",
+    "srcUrl": "https://www.jazzendominicana.com/2026/11/jazz-en-vivo-en-rd-del-29-de-noviembre.html#2026-12-04-fiesta-sunset-jazz-presenta-eric-litman-el-jazz",
+    "sources": [
+     {
+      "srcName": "Jazz en Dominicana",
+      "srcUrl": "https://www.jazzendominicana.com/2026/11/jazz-en-vivo-en-rd-del-29-de-noviembre.html#2026-12-04-fiesta-sunset-jazz-presenta-eric-litman-el-jazz"
+     }
+    ]
+   }
+  },
+  "frublazita-navideno-2026-12-13": {
+   "ids": [
+    "57cabc7fdbcec953"
+   ],
+   "datos": {
+    "id": "57cabc7fdbcec953",
+    "date": "2026-12-13",
+    "title": "FRUBLAZITA Navideño",
+    "venue": "Velvet Room",
+    "venueId": "velvet-room",
+    "cat": "Teatro",
+    "cats": [
+     "Teatro"
+    ],
+    "price": 800,
+    "time": "19:30",
+    "description": "Un FRUBLAZITA para arrancar las fiestas. Frooby, Blaz y Jinita. Mucha comedia. Allá nos vemos!",
+    "ticketUrl": "https://ticketmax.org/evento/900768/",
+    "srcName": "Ticketmax",
+    "srcUrl": "https://ticketmax.org/evento/900768/",
+    "sources": [
+     {
+      "srcName": "Ticketmax",
+      "srcUrl": "https://ticketmax.org/evento/900768/"
+     }
+    ]
+   }
+  },
+  "fuerza-visual-unidad-en-la-mirada-2026-12-18": {
+   "ids": [
+    "2fd5bd040b334f00"
+   ],
+   "datos": {
+    "id": "2fd5bd040b334f00",
+    "date": "2026-12-18",
+    "title": "Fuerza visual: Unidad en la mirada",
+    "venue": "Galeria de arte de Funglode",
+    "cat": "Arte",
+    "cats": [
+     "Arte"
+    ],
+    "time": "19:00",
+    "description": "Fecha: jueves 5 de noviembre al 18 de diciembre del 2026 Organizado por el Centro de Estudios de la Cultura de Funglode Artistas invitados: Claudio Espejo, José Ramón Medina, Clinton López, Dioniscio de la Paz, Reyes Ocre, Alejandro Asencio, Roque Gómez, Genraro Phillips, Josefi…",
+    "srcName": "Funglode",
+    "srcUrl": "https://funglode.org/agenda/fuerza-visual-unidad-en-la-mirada/",
+    "sources": [
+     {
+      "srcName": "Funglode",
+      "srcUrl": "https://funglode.org/agenda/fuerza-visual-unidad-en-la-mirada/"
+     }
+    ]
+   }
+  },
+  "gian-marco-bajo-la-manga-tour-2027-01-30": {
+   "ids": [
+    "0884ce0254451012"
+   ],
+   "datos": {
+    "id": "0884ce0254451012",
+    "date": "2027-01-30",
+    "title": "Gian Marco, Bajo La Manga Tour",
+    "venue": "Sala Carlos Piantini, Teatro Nacional",
+    "zone": "Plaza de la Cultura",
+    "address": "Plaza de la Cultura Juan Pablo Duarte",
+    "venueId": "teatro-nacional",
+    "cat": "Música",
+    "cats": [
+     "Música"
+    ],
+    "price": 5100,
+    "price_max": 10200,
+    "description": "Por primera vez en el Teatro Nacional el cantautor peruano mas reconocido internacionalmente, Gian Marco. Ganador de 3 Latin Grammy y autor de grandes éxitos interpretados por artistas como Marc Anthony, Gloria Estefan, Alejandro Fernández, Emmanuel, Mijares, entre otros.",
+    "ticketUrl": "https://boleteria.com.do/",
+    "srcName": "Teatro Nacional",
+    "srcUrl": "https://teatronacional.gob.do/events/gian-marco-bajo-la-manga-tour/",
+    "sources": [
+     {
+      "srcName": "Teatro Nacional",
+      "srcUrl": "https://teatronacional.gob.do/events/gian-marco-bajo-la-manga-tour/"
+     }
+    ]
+   }
+  },
+  "giorgio-siladi-en-los-reales-colonial-2026-12-17": {
+   "ids": [
+    "16a909a97c4cc4d5"
+   ],
+   "datos": {
+    "id": "16a909a97c4cc4d5",
+    "date": "2026-12-17",
+    "title": "Giorgio Siladi en Los Reales Colonial",
+    "venue": "Los Reales Colonial",
+    "venueId": "los-reales-colonial",
+    "cat": "Música",
+    "cats": [
+     "Música"
+    ],
+    "time": "20:00",
+    "description": "Giorgio Siladi presenta en vivo Así Inventamos el Fuego, su tercer álbum de estudio y el cierre de una trilogía iniciada en 2020 con Todo Se Mueve y continuada con Quemar La Casa. El concierto reunirá canciones de las tres producciones en un recorrido por la evolución artística…",
+    "ticketUrl": "https://tix.do/event/GiorgioSiladienLosRealesColonial-1",
+    "srcName": "TIX",
+    "srcUrl": "https://tix.do/event/GiorgioSiladienLosRealesColonial-1",
+    "sources": [
+     {
+      "srcName": "TIX",
+      "srcUrl": "https://tix.do/event/GiorgioSiladienLosRealesColonial-1"
+     }
+    ]
+   }
+  },
+  "haina-de-jazz-2026-12a-version-2026-12-05": {
+   "ids": [
+    "6c575200b88a8e15"
+   ],
+   "datos": {
+    "id": "6c575200b88a8e15",
+    "date": "2026-12-05",
+    "title": "Haina de Jazz 2026 - 12ª Versión",
+    "venue": "Centro Educativo Profesor Manuel Feliz Peña, Municipio Bajos de Haina",
+    "cat": "Música",
+    "cats": [
+     "Música"
+    ],
+    "time": "19:00",
+    "srcName": "Jazz en Dominicana",
+    "srcUrl": "https://www.jazzendominicana.com/2026/11/haina-de-jazz-arriba-sus-12-anos-y-es.html",
+    "sources": [
+     {
+      "srcName": "Jazz en Dominicana",
+      "srcUrl": "https://www.jazzendominicana.com/2026/11/haina-de-jazz-arriba-sus-12-anos-y-es.html"
+     }
+    ]
+   }
+  },
+  "hay-palabras-que-no-se-escriben-arden-evento-gratuito-4-00-2026-12-12": {
+   "ids": [
+    "31daa9527c09a737"
+   ],
+   "datos": {
+    "id": "31daa9527c09a737",
+    "date": "2026-12-12",
+    "title": "🔥 HAY PALABRAS QUE NO SE ESCRIBEN… ¡ARDEN! EVENTO GRATUITO | 4:00 PM - 6:00 PM",
+    "venue": "Centro Cultural Casa Libros",
+    "cat": "Arte",
+    "cats": [
+     "Arte"
+    ],
+    "price": 0,
+    "time": "16:00",
+    "description": "🔥 HAY PALABRAS QUE NO SE ESCRIBEN… ¡ARDEN! ¿Qué sucede cuando la tinta se convierte en fuego y las palabras adquieren el filo de un machete? Descúbrelo en el lanzamiento de «Machete, tinta y fuego», del escritor José Antonio de Jesús Reinoso. Una invitación a despertar la curios…",
+    "ticketUrl": "https://ticketmax.org/evento/900857/",
+    "srcName": "Ticketmax",
+    "srcUrl": "https://ticketmax.org/evento/900857/",
+    "sources": [
+     {
+      "srcName": "Ticketmax",
+      "srcUrl": "https://ticketmax.org/evento/900857/"
+     }
+    ]
+   }
+  },
+  "historia-habitada-la-ciudad-colonial-sale-a-la-calle-2026-12-05": {
+   "ids": [
+    "f056da48463230ac"
+   ],
+   "datos": {
+    "id": "f056da48463230ac",
+    "date": "2026-12-05",
+    "title": "Historia Habitada: la Ciudad Colonial sale a la calle",
+    "venue": "Calle El Conde esq. Arzobispo Meriño",
+    "cat": "Cultura",
+    "cats": [
+     "Cultura"
+    ],
+    "price": 0,
+    "time": "10:30",
+    "srcName": "Zona Colonial",
+    "srcUrl": "https://zonacolonial.do/actividad/historia-habitada-la-ciudad-colonial-sale-a-la-calle/",
+    "sources": [
+     {
+      "srcName": "Zona Colonial",
+      "srcUrl": "https://zonacolonial.do/actividad/historia-habitada-la-ciudad-colonial-sale-a-la-calle/"
+     }
+    ]
+   }
+  },
+  "how-high-the-moon-a-naughty-christmas-by-pirou-2026-12-18": {
+   "ids": [
+    "d2c43b15a1e7b514"
+   ],
+   "datos": {
+    "id": "d2c43b15a1e7b514",
+    "date": "2026-12-18",
+    "title": "How High the Moon: A Naughty Christmas by Pirou",
+    "venue": "Velvet Room",
+    "venueId": "velvet-room",
+    "cat": "Música",
+    "cats": [
+     "Música"
+    ],
+    "price": 1500,
+    "time": "20:00",
+    "description": "Esta Navidad tiene un lado travieso… How High the Moon: A Naughty Christmas by Pirou es una experiencia musical que reinterpreta el espíritu navideño con arreglos inesperados, armonías atrevidas y ese toque de irreverencia que hace del jazz y el blues géneros tan fascinantes. En…",
+    "ticketUrl": "https://ticketmax.org/evento/900475/",
+    "srcName": "Ticketmax",
+    "srcUrl": "https://ticketmax.org/evento/900475/",
+    "sources": [
+     {
+      "srcName": "Ticketmax",
+      "srcUrl": "https://ticketmax.org/evento/900475/"
+     }
+    ]
+   }
+  },
+  "izquierdo-y-derecho-2026-12-09": {
+   "ids": [
+    "a9c7f30f52b94ba4"
+   ],
+   "datos": {
+    "id": "a9c7f30f52b94ba4",
+    "date": "2026-12-09",
+    "title": "Izquierdo y Derecho.",
+    "venue": "Teatro Guloya",
+    "address": "Arzobispo Portes 205, Ciudad Colonial",
+    "venueId": "teatro-guloya",
+    "cat": "Arte",
+    "cats": [
+     "Arte"
+    ],
+    "price": 400,
+    "time": "20:00",
+    "description": "IZQUIERDO Y DERECHO. Escrita por Shanisse Rojas ¿Qué sucede cuando tu peor enemigo y tu mejor consejero viven dentro de ti? Juan ha llegado a un punto en el que siente que lo ha perdido todo: el trabajo, el amor, sus sueños y, sobre todo, las ganas de seguir adelante. Sin embarg…",
+    "ticketUrl": "https://ticketmax.org/evento/900558/",
+    "srcName": "Ticketmax",
+    "srcUrl": "https://ticketmax.org/evento/900558/",
+    "sources": [
+     {
+      "srcName": "Ticketmax",
+      "srcUrl": "https://ticketmax.org/evento/900558/"
+     }
+    ]
+   }
+  },
+  "j-rod-sullivan-the-green-room-2027-01-14": {
+   "ids": [
+    "576ac6bfe3d44821"
+   ],
+   "datos": {
+    "id": "576ac6bfe3d44821",
+    "date": "2027-01-14",
+    "title": "J-ROD SULLIVAN - THE GREEN ROOM",
+    "venue": "The Green Room",
+    "zone": "Piantini",
+    "venueId": "the-green-room",
+    "cat": "Música",
+    "cats": [
+     "Música"
+    ],
+    "time": "21:30",
+    "description": "El jueves 3 de diciembre, The Green Room se viste de gala para recibir a Jerrod \"J-Rod\" Sullivan en nuestra Jazz Night. Baterista actual de Janet Jackson y Jeffrey Osborne, J-Rod es un referente mundial de la percusión, reconocido por su técnica impecable, su versatilidad y su c…",
+    "ticketUrl": "https://tix.do/event/JRODSULLIVANTHEGREENROOM-1",
+    "srcName": "TIX",
+    "srcUrl": "https://tix.do/event/JRODSULLIVANTHEGREENROOM-1",
+    "sources": [
+     {
+      "srcName": "TIX",
+      "srcUrl": "https://tix.do/event/JRODSULLIVANTHEGREENROOM-1"
+     }
+    ]
+   }
+  },
+  "jazz-a-duo-manuel-tejada-diego-payan-2026-12-23": {
+   "ids": [
+    "20ed32f923a3e2d8"
+   ],
+   "datos": {
+    "id": "20ed32f923a3e2d8",
+    "date": "2026-12-23",
+    "title": "JAZZ A DÚO: MANUEL TEJADA & DIEGO PAYAN",
+    "venue": "Velvet Room",
+    "venueId": "velvet-room",
+    "cat": "Música",
+    "cats": [
+     "Música"
+    ],
+    "price": 2000,
+    "time": "20:00",
+    "description": "Jazz a Dúo con Manuel Tejada y Diego Payan Este 23 de diciembre, Manuel Tejada al piano y Diego Payan al contrabajo se reúnen en Velvet Room para una noche de jazz en vivo. Desde tu mesa podrás escuchar de cerca cómo el piano propone una melodía, el contrabajo le responde y la m…",
+    "ticketUrl": "https://ticketmax.org/evento/900837/",
+    "srcName": "Ticketmax",
+    "srcUrl": "https://ticketmax.org/evento/900837/",
+    "sources": [
+     {
+      "srcName": "Ticketmax",
+      "srcUrl": "https://ticketmax.org/evento/900837/"
+     }
+    ]
+   }
+  },
+  "jochy-melo-en-musica-en-el-parque-2026-12-05": {
+   "ids": [
+    "ef9a80d1b4c18440"
+   ],
+   "datos": {
+    "id": "ef9a80d1b4c18440",
+    "date": "2026-12-05",
+    "title": "Jochy Melo en Música en el Parque",
+    "venue": "Parque Duarte, Ciudad Colonial",
+    "zone": "Ciudad Colonial",
+    "cat": "Música",
+    "cats": [
+     "Música"
+    ],
+    "price": 0,
+    "time": "21:00",
+    "srcName": "Zona Colonial",
+    "srcUrl": "https://zonacolonial.do/actividad/jochy-melo-musica-en-el-parque/",
+    "sources": [
+     {
+      "srcName": "Zona Colonial",
+      "srcUrl": "https://zonacolonial.do/actividad/jochy-melo-musica-en-el-parque/"
+     }
+    ]
+   }
+  },
+  "jorge-drexler-gira-taraca-2027-02-14": {
+   "ids": [
+    "3f2ee6ab2c9344d4"
+   ],
+   "datos": {
+    "id": "3f2ee6ab2c9344d4",
+    "date": "2027-02-14",
+    "end": "2027-02-15",
+    "title": "Jorge Drexler \"Gira Taracá\"",
+    "venue": "Sala Carlos Piantini, Teatro Nacional",
+    "zone": "Plaza de la Cultura",
+    "address": "Plaza de la Cultura Juan Pablo Duarte",
+    "venueId": "teatro-nacional",
+    "cat": "Música",
+    "cats": [
+     "Música"
+    ],
+    "price": 6200,
+    "price_max": 11800,
+    "description": "En febrero de 2027, Santo Domingo recibirá dos funciones del nuevo concierto en vivo de Jorge Drexler, una de las voces más influyentes de la música iberoamericana contemporánea.",
+    "ticketUrl": "https://boleteria.com.do/",
+    "srcName": "Teatro Nacional",
+    "srcUrl": "https://teatronacional.gob.do/events/jorge-drexler-gira-taraca/",
+    "sources": [
+     {
+      "srcName": "Teatro Nacional",
+      "srcUrl": "https://teatronacional.gob.do/events/jorge-drexler-gira-taraca/"
+     }
+    ]
+   }
+  },
+  "katseye-the-tribute-experience-2027-01-24": {
+   "ids": [
+    "7bd974c97f55eac5"
+   ],
+   "datos": {
+    "id": "7bd974c97f55eac5",
+    "date": "2027-01-24",
+    "title": "KATSEYE | THE TRIBUTE EXPERIENCE",
+    "venue": "Auditorio Casa San Pablo",
+    "venueId": "auditorio-casa-san-pablo",
+    "cat": "Música",
+    "cats": [
+     "Música"
+    ],
+    "price": 1700,
+    "price_max": 3000,
+    "time": "16:30",
+    "ticketUrl": "https://ticketmax.org/evento/900487/",
+    "srcName": "Ticketmax",
+    "srcUrl": "https://ticketmax.org/evento/900487/",
+    "sources": [
+     {
+      "srcName": "Ticketmax",
+      "srcUrl": "https://ticketmax.org/evento/900487/"
+     }
+    ]
+   }
+  },
+  "legado-campamento-de-varones-viernes-8-al-domingo-10-enero-2027-01-08": {
+   "ids": [
+    "71676bac0d4fd3a9"
+   ],
+   "datos": {
+    "id": "71676bac0d4fd3a9",
+    "date": "2027-01-08",
+    "end": "2027-01-10",
+    "title": "LEGADO - Campamento de varones | Viernes 8 al Domingo 10 Enero 2027",
+    "venue": "Campamento Los Nazarenos, SDO",
+    "cat": "Cultura",
+    "cats": [
+     "Cultura"
+    ],
+    "price": 3200,
+    "time": "13:00",
+    "description": "¡Se busca a la próxima generación de hombres! El campamento Legado tiene 80 cupos disponibles para jóvenes de 10 años en adelante. ¡Aprovecha la gran oportunidad de aprender habilidades prácticas de la vida. Nos esperan deportes, competencias y muchísimo aprendizaje. ¡Asegura tu…",
+    "ticketUrl": "https://ticketmax.org/evento/259081/",
+    "srcName": "Ticketmax",
+    "srcUrl": "https://ticketmax.org/evento/259081/",
+    "sources": [
+     {
+      "srcName": "Ticketmax",
+      "srcUrl": "https://ticketmax.org/evento/259081/"
+     }
+    ]
+   }
+  },
+  "lo-que-la-cama-sabe-y-la-boca-calla-elaine-feliz-2026-12-17": {
+   "ids": [
+    "8d6e3c07ecbfc317"
+   ],
+   "datos": {
+    "id": "8d6e3c07ecbfc317",
+    "date": "2026-12-17",
+    "title": "LO QUE LA CAMA SABE Y LA BOCA CALLA | ELAINE FELIZ",
+    "venue": "Velvet Room",
+    "venueId": "velvet-room",
+    "cat": "Teatro",
+    "cats": [
+     "Teatro"
+    ],
+    "price": 1500,
+    "time": "20:00",
+    "description": "Lo que la cama sabe y la boca calla es un show de Elaine Féliz para reírnos de la sexualidad real: la del deseo, la culpa, el cuerpo, los silencios, los límites y todas esas ideas mal aprendidas que también se meten en la cama. Una noche con humor, verdad y cero anestesia para h…",
+    "ticketUrl": "https://ticketmax.org/evento/900519/",
+    "srcName": "Ticketmax",
+    "srcUrl": "https://ticketmax.org/evento/900519/",
+    "sources": [
+     {
+      "srcName": "Ticketmax",
+      "srcUrl": "https://ticketmax.org/evento/900519/"
+     }
+    ]
+   }
+  },
+  "los-monologos-de-la-vagina-hony-estrella-yorlla-castillo-2026-12-10": {
+   "ids": [
+    "987a57b4ccb0b8fc"
+   ],
+   "datos": {
+    "id": "987a57b4ccb0b8fc",
+    "date": "2026-12-10",
+    "title": "Los Monólogos De La Vagina : Hony Estrella | Yorlla Castillo | Johanna González",
+    "venue": "Velvet Room",
+    "venueId": "velvet-room",
+    "cat": "Teatro",
+    "cats": [
+     "Teatro"
+    ],
+    "price": 1800,
+    "price_max": 3000,
+    "time": "20:00",
+    "description": "LOS MONÓLOGOS DE LA VAGINA Tres mujeres. Tres voces. Una noche sin tabúes. Yorlla Castillo, Hony Estrella y Johanna González se reúnen en el escenario de Velvet Room para dar vida a una de las obras teatrales más emblemáticas y atrevidas de las últimas décadas. Basada en la reco…",
+    "ticketUrl": "https://ticketmax.org/evento/900844/",
+    "srcName": "Ticketmax",
+    "srcUrl": "https://ticketmax.org/evento/900844/",
+    "sources": [
+     {
+      "srcName": "Ticketmax",
+      "srcUrl": "https://ticketmax.org/evento/900844/"
+     }
+    ]
+   }
+  },
+  "medea-2027-02-18": {
+   "ids": [
+    "e526aa31f7b2dd23"
+   ],
+   "datos": {
+    "id": "e526aa31f7b2dd23",
+    "date": "2027-02-18",
+    "end": "2027-02-21",
+    "title": "Medea",
+    "venue": "Sala José de Jesus Ravelo, Teatro Nacional",
+    "zone": "Plaza de la Cultura",
+    "address": "Plaza de la Cultura Juan Pablo Duarte",
+    "venueId": "teatro-nacional",
+    "cat": "Teatro",
+    "cats": [
+     "Teatro"
+    ],
+    "price": 1575,
+    "price_max": 1575,
+    "description": "Esta adaptación que parte de la tragedia original de Eurípides nos presenta una Medea contemporánea y caribeña, en un contexto donde la búsqueda de identidad, la traición y los límites de la condición humana se combinan en un poderoso texto para confirmar que son temas todavía vi",
+    "ticketUrl": "https://boleteria.com.do/",
+    "srcName": "Teatro Nacional",
+    "srcUrl": "https://teatronacional.gob.do/events/medea/",
+    "sources": [
+     {
+      "srcName": "Teatro Nacional",
+      "srcUrl": "https://teatronacional.gob.do/events/medea/"
+     }
+    ]
+   }
+  },
+  "mercedes-en-vivo-turizoneando-navidad-2026-12-05": {
+   "ids": [
+    "5dd635ec4c58bbe7"
+   ],
+   "datos": {
+    "id": "5dd635ec4c58bbe7",
+    "date": "2026-12-05",
+    "title": "Mercedes en Vivo · Turizoneando Navidad",
+    "venue": "Plaza Tirso de Molina, Ciudad Colonial",
+    "zone": "Ciudad Colonial",
+    "cat": "Cultura",
+    "cats": [
+     "Cultura"
+    ],
+    "price": 0,
+    "time": "22:00",
+    "srcName": "Zona Colonial",
+    "srcUrl": "https://zonacolonial.do/actividad/mercedes-en-vivo-turizoneando-navidad/",
+    "sources": [
+     {
+      "srcName": "Zona Colonial",
+      "srcUrl": "https://zonacolonial.do/actividad/mercedes-en-vivo-turizoneando-navidad/"
+     }
+    ]
+   }
+  },
+  "metastasis-2027-01-14": {
+   "ids": [
+    "d1748f7cfdf64126"
+   ],
+   "datos": {
+    "id": "d1748f7cfdf64126",
+    "date": "2027-01-14",
+    "end": "2027-01-17",
+    "title": "Metástasis",
+    "venue": "Sala José de Jesus Ravelo, Teatro Nacional",
+    "zone": "Plaza de la Cultura",
+    "address": "Plaza de la Cultura Juan Pablo Duarte",
+    "venueId": "teatro-nacional",
+    "cat": "Teatro",
+    "cats": [
+     "Teatro"
+    ],
+    "price": 1500,
+    "price_max": 1500,
+    "description": "Metástasis busca sensibilizar y mostrar al espectador el paisaje cambiante que nos ofrece la vida y la lucha de todos, por vivirla a plenitud y respirarla hasta su final. Por medio a una enfermedad terminal conocemos las mil maneras de enfrentar, vencer, continuar y hacernos resi",
+    "ticketUrl": "https://boleteria.com.do/",
+    "srcName": "Teatro Nacional",
+    "srcUrl": "https://teatronacional.gob.do/events/metastasis/",
+    "sources": [
+     {
+      "srcName": "Teatro Nacional",
+      "srcUrl": "https://teatronacional.gob.do/events/metastasis/"
+     }
+    ]
+   }
+  },
+  "mi-hija-es-astronauta-del-libro-al-escenario-de-claudia-2027-03-06": {
+   "ids": [
+    "9ada2b558527cfde"
+   ],
+   "datos": {
+    "id": "9ada2b558527cfde",
+    "date": "2027-03-06",
+    "title": "MI HIJA ES ASTRONAUTA. DEL LIBRO AL ESCENARIO DE CLAUDIA VALDES",
+    "venue": "Escenario 360",
+    "venueId": "escenario-360",
+    "cat": "Teatro",
+    "cats": [
+     "Teatro"
+    ],
+    "price": 2100,
+    "price_max": 2900,
+    "time": "20:30",
+    "description": "🚀✨ MI HIJA ES ASTRONAUTA: DEL LIBRO AL ESCENARIO 🌌 No es solo la historia de una madre y su hija. Es la historia de todos los que, alguna vez, hemos tenido que enfrentarnos a lo inesperado y encontrar fuerza donde creíamos que no la había. ❤️ En este espectáculo inspirado en su…",
+    "ticketUrl": "https://ticketmax.org/evento/900092/",
+    "srcName": "Ticketmax",
+    "srcUrl": "https://ticketmax.org/evento/900092/",
+    "sources": [
+     {
+      "srcName": "Ticketmax",
+      "srcUrl": "https://ticketmax.org/evento/900092/"
+     }
+    ]
+   }
+  },
+  "microrrelato-en-casa-8-30-pm-12-00-am-2026-12-06": {
+   "ids": [
+    "5b1008df4d9bba22"
+   ],
+   "datos": {
+    "id": "5b1008df4d9bba22",
+    "date": "2026-12-06",
+    "title": "Microrrelato en Casa | 8:30 PM - 12:00 AM",
+    "venue": "Centro Cultural Casa Libros",
+    "cat": "Arte",
+    "cats": [
+     "Arte"
+    ],
+    "price": 300,
+    "time": "20:30",
+    "description": "El Centro Cultural Casa Libros presenta Norman, una propuesta teatral de suspenso en un ambiente íntimo, bajo la dirección de Pilar Pineda, con actuación de David Melo y dramaturgia de Ariel Feliciano. Funciones: 5, 6, 12, 19, 20, 26, 27 y 28 de diciembre de 2026. Horario: 8:30…",
+    "ticketUrl": "https://ticketmax.org/evento/900753/",
+    "srcName": "Ticketmax",
+    "srcUrl": "https://ticketmax.org/evento/900753/",
+    "sources": [
+     {
+      "srcName": "Ticketmax",
+      "srcUrl": "https://ticketmax.org/evento/900753/"
+     }
+    ]
+   }
+  },
+  "microrrelato-en-casa-sabado-5-al-lunes-28-diciembre-2026-2026-12-05": {
+   "ids": [
+    "b6aea8882f385f54"
+   ],
+   "datos": {
+    "id": "b6aea8882f385f54",
+    "date": "2026-12-05",
+    "end": "2026-12-28",
+    "title": "Microrrelato en Casa | Sábado 5 al Lunes 28 Diciembre 2026",
+    "venue": "Centro Cultural Casa Libros",
+    "cat": "Arte",
+    "cats": [
+     "Arte"
+    ],
+    "price": 300,
+    "time": "20:30",
+    "description": "El Centro Cultural Casa Libros presenta Norman, una propuesta teatral de suspenso en un ambiente íntimo, bajo la dirección de Pilar Pineda, con actuación de David Melo y dramaturgia de Ariel Feliciano. Funciones: 5, 6, 12, 19, 20, 26, 27 y 28 de diciembre de 2026. Horario: 8:30…",
+    "ticketUrl": "https://ticketmax.org/evento/900749/",
+    "srcName": "Ticketmax",
+    "srcUrl": "https://ticketmax.org/evento/900749/",
+    "sources": [
+     {
+      "srcName": "Ticketmax",
+      "srcUrl": "https://ticketmax.org/evento/900749/"
+     }
+    ]
+   }
+  },
+  "miguel-inzunza-2026-12-12": {
+   "ids": [
+    "4ad63f98d694fd56"
+   ],
+   "datos": {
+    "id": "4ad63f98d694fd56",
+    "date": "2026-12-12",
+    "title": "Miguel Inzunza",
+    "venue": "The Green Room",
+    "zone": "Piantini",
+    "venueId": "the-green-room",
+    "cat": "Música",
+    "cats": [
+     "Música"
+    ],
+    "time": "21:00",
+    "description": "Vuelve a estar entre nosotros uno de los cantautores mexicanos más importantes de su generación: Miguel Inzunza. Este próximo 12 de diciembre en The Green Room, la canción, la poesía y el encuentro con los trova-adictos será inevitable. Ven a presenciar la integridad de la canci…",
+    "ticketUrl": "https://tix.do/event/MiguelInzunza-1",
+    "srcName": "TIX",
+    "srcUrl": "https://tix.do/event/MiguelInzunza-1",
+    "sources": [
+     {
+      "srcName": "TIX",
+      "srcUrl": "https://tix.do/event/MiguelInzunza-1"
+     }
+    ]
+   }
+  },
+  "miradas-desde-espana-2026-12-05": {
+   "ids": [
+    "049aba1f436200ef"
+   ],
+   "datos": {
+    "id": "049aba1f436200ef",
+    "date": "2026-12-05",
+    "title": "Miradas desde España",
+    "venue": "En la Cinemateca Dominicana.",
+    "zone": "Ciudad Colonial",
+    "venueId": "cinemateca-dominicana",
+    "cat": "Cultura",
+    "cats": [
+     "Cultura"
+    ],
+    "price": 0,
+    "time": "16:00",
+    "description": "Entrada libre hasta completar aforoPrograma Promoción y Difusión Cultural en el ExteriorLa Asociación Dominicana de Prensa y Crítica Cinematográfica (ADOPRESCI) propone el ciclo “Miradas de España” como una ventana sostenida al cine español, integrando obras contemporáneas y un c",
+    "srcName": "Centro Cultural de España",
+    "srcUrl": "https://ccesd.aecid.es/w/miradas-desde-espa%C3%B1a%C2%A0-2",
+    "sources": [
+     {
+      "srcName": "Centro Cultural de España",
+      "srcUrl": "https://ccesd.aecid.es/w/miradas-desde-espa%C3%B1a%C2%A0-2"
+     }
+    ]
+   }
+  },
+  "mohikaa-friends-2026-12-05": {
+   "ids": [
+    "37be24b203cc76df"
+   ],
+   "datos": {
+    "id": "37be24b203cc76df",
+    "date": "2026-12-05",
+    "end": "2026-12-06",
+    "title": "Mohikaa & Friends",
+    "venue": "Cielo SDQ",
+    "cat": "Música",
+    "cats": [
+     "Música"
+    ],
+    "description": "Party oficial para recibir la época navideña! Mohikaa & Friends powered by Caribbean Cure 🌀 Headliner: Mohikaa 🕺🏽 Opening DJ: Sussette Marie ✨ Location📍: Cielo Room",
+    "ticketUrl": "https://tix.do/event/MohikaaandFriends-6",
+    "srcName": "TIX",
+    "srcUrl": "https://tix.do/event/MohikaaandFriends-6",
+    "sources": [
+     {
+      "srcName": "TIX",
+      "srcUrl": "https://tix.do/event/MohikaaandFriends-6"
+     }
+    ]
+   }
+  },
+  "musical-infantil-tunicas-de-colores-2027-01-09": {
+   "ids": [
+    "786e3a4c632c6a65"
+   ],
+   "datos": {
+    "id": "786e3a4c632c6a65",
+    "date": "2027-01-09",
+    "title": "Musical infantil Túnicas de colores",
+    "venue": "Auditorio Pabellón de la Fama",
+    "venueId": "pabellon-fama-deporte",
+    "cat": "Música",
+    "cats": [
+     "Música"
+    ],
+    "price": 600,
+    "price_max": 1000,
+    "time": "17:30",
+    "description": "TÚNICA DE COLORES: Musical infantil es el evento para niños más grande de la comunidad cristiana. Dirigido a toda la familia. Un recorrido por la historia bíblica de José recreado en un ambiente realista y divertido. Colores, música, teatro, premios y un divertido tiempo para lo…",
+    "ticketUrl": "https://ticketmax.org/evento/900090/",
+    "srcName": "Ticketmax",
+    "srcUrl": "https://ticketmax.org/evento/900090/",
+    "sources": [
+     {
+      "srcName": "Ticketmax",
+      "srcUrl": "https://ticketmax.org/evento/900090/"
+     }
+    ]
+   }
+  },
+  "navidad-bajo-el-mar-2026-12-06": {
+   "ids": [
+    "7a0fd753b1bd9876"
+   ],
+   "datos": {
+    "id": "7a0fd753b1bd9876",
+    "date": "2026-12-06",
+    "title": "Navidad bajo el Mar",
+    "venue": "Museo Nacional de Historia Natural «Prof. Eugenio de Jesús Marcano»",
+    "zone": "Plaza de la Cultura",
+    "venueId": "museo-historia-natural",
+    "cat": "Cultura",
+    "cats": [
+     "Cultura"
+    ],
+    "price": 0,
+    "description": "Una celebración navideña llena de actividades familiares en el Museo Nacional de Historia Natural.",
+    "srcName": "Red Nacional de Museos",
+    "srcUrl": "https://museosrd.gob.do/evento/navidad-bajo-el-mar/",
+    "sources": [
+     {
+      "srcName": "Red Nacional de Museos",
+      "srcUrl": "https://museosrd.gob.do/evento/navidad-bajo-el-mar/"
+     }
+    ]
+   }
+  },
+  "navidad-venezolana-2026-2026-12-18": {
+   "ids": [
+    "8369de0d42a7b897"
+   ],
+   "datos": {
+    "id": "8369de0d42a7b897",
+    "date": "2026-12-18",
+    "title": "NAVIDAD VENEZOLANA 2026",
+    "venue": "Izbira Centro de Eventos",
+    "venueId": "izbira",
+    "cat": "Música",
+    "cats": [
+     "Música"
+    ],
+    "price": 1500,
+    "price_max": 2000,
+    "time": "20:00",
+    "description": "A PETICIÓN DEL PÚBLICO y para cerrar este 2026 como se debe... RORAIMA PRODUCCIONES Y SON GAITERO PRESENTAN: NAVIDAD VENEZOLANA 2026 🎤 Éxitos bailables de La Billo's y Los Melódicos 🥁 Merengues de los 80 🎧 Show del DJ Gustavo Ramírez y el gran cierre con más horas de gaitas",
+    "ticketUrl": "https://ticketmax.org/evento/900720/",
+    "srcName": "Ticketmax",
+    "srcUrl": "https://ticketmax.org/evento/900720/",
+    "sources": [
+     {
+      "srcName": "Ticketmax",
+      "srcUrl": "https://ticketmax.org/evento/900720/"
+     }
+    ]
+   }
+  },
+  "negociantes-rd-summit-2027-2027-01-17": {
+   "ids": [
+    "8893b0a95e233726"
+   ],
+   "datos": {
+    "id": "8893b0a95e233726",
+    "date": "2027-01-17",
+    "title": "NEGOCIANTES RD SUMMIT 2027",
+    "venue": "Pabellon de la Fama del Deporte Dominicano",
+    "venueId": "pabellon-fama-deporte",
+    "cat": "Cultura",
+    "cats": [
+     "Cultura"
+    ],
+    "time": "10:00",
+    "ticketUrl": "https://tix.do/event/NEGOCIANTESRDSUMMIT2027-1",
+    "srcName": "TIX",
+    "srcUrl": "https://tix.do/event/NEGOCIANTESRDSUMMIT2027-1",
+    "sources": [
+     {
+      "srcName": "TIX",
+      "srcUrl": "https://tix.do/event/NEGOCIANTESRDSUMMIT2027-1"
+     }
+    ]
+   }
+  },
+  "next-gen-run-5k-run-connect-wellness-2027-01-16": {
+   "ids": [
+    "c52bd05d25504279"
+   ],
+   "datos": {
+    "id": "c52bd05d25504279",
+    "date": "2027-01-16",
+    "title": "Next Gen Run 5k run • connect • wellness",
+    "venue": "Jardin Botanico",
+    "address": "Av. República de Colombia esq. Av. Los Próceres, Los Altos de Galá",
+    "venueId": "jardin-botanico",
+    "cat": "Cultura",
+    "cats": [
+     "Cultura"
+    ],
+    "time": "06:30",
+    "ticketUrl": "https://tix.do/event/NextGenRun5krunconnectwellness-1",
+    "srcName": "TIX",
+    "srcUrl": "https://tix.do/event/NextGenRun5krunconnectwellness-1",
+    "sources": [
+     {
+      "srcName": "TIX",
+      "srcUrl": "https://tix.do/event/NextGenRun5krunconnectwellness-1"
+     }
+    ]
+   }
+  },
+  "noche-larga-de-museos-version-navidad-2026-12-04": {
+   "ids": [
+    "6a537cefc1af3cee"
+   ],
+   "datos": {
+    "id": "6a537cefc1af3cee",
+    "date": "2026-12-04",
+    "title": "NOCHE LARGA DE MUSEOS · VERSIÓN NAVIDAD",
+    "venue": "Palacio Virreinal Museo Diego Colón",
+    "cat": "Cultura",
+    "cats": [
+     "Cultura"
+    ],
+    "price": 0,
+    "time": "10:00",
+    "srcName": "Zona Colonial",
+    "srcUrl": "https://zonacolonial.do/actividad/noche-larga-de-museos-version-navidad/",
+    "sources": [
+     {
+      "srcName": "Zona Colonial",
+      "srcUrl": "https://zonacolonial.do/actividad/noche-larga-de-museos-version-navidad/"
+     }
+    ]
+   }
+  },
+  "noches-de-arte-y-tradicion-edicion-navidad-en-el-marco-de-2026-12-05": {
+   "ids": [
+    "cbd31aefd78c9e9a"
+   ],
+   "datos": {
+    "id": "cbd31aefd78c9e9a",
+    "date": "2026-12-05",
+    "title": "Noches de Arte y Tradición (Edición Navidad) — En el marco de la Noche Larga de Museos",
+    "venue": "Academia de Ciencias",
+    "zone": "Ciudad Colonial",
+    "cat": "Arte",
+    "cats": [
+     "Arte"
+    ],
+    "price": 0,
+    "time": "15:00",
+    "srcName": "Zona Colonial",
+    "srcUrl": "https://zonacolonial.do/actividad/noches-de-arte-y-tradicion-edicion-navidad-en-el-marco-de-la-noche-larga-de-museos/",
+    "sources": [
+     {
+      "srcName": "Zona Colonial",
+      "srcUrl": "https://zonacolonial.do/actividad/noches-de-arte-y-tradicion-edicion-navidad-en-el-marco-de-la-noche-larga-de-museos/"
+     }
+    ]
+   }
+  },
+  "noti-antano-2026-12-20": {
+   "ids": [
+    "32746b5d510d22c3"
+   ],
+   "datos": {
+    "id": "32746b5d510d22c3",
+    "date": "2026-12-20",
+    "title": "Noti-Antaño",
+    "venue": "Iglesia Metodista Libre",
+    "venueId": "iglesia-metodista-libre",
+    "cat": "Teatro",
+    "cats": [
+     "Teatro"
+    ],
+    "price": 500,
+    "time": "17:30",
+    "description": "NOTI-ANTAÑO Nuestros corresponsales están listos para compartir la mejor noticia de hace 2mil años. Un elenco integrado por cantores, actores y reporteros te hará vivir la Navidad otra vez. Obra de Navidad. Los fondos serán usados para la construcción de un aula para los niños d…",
+    "ticketUrl": "https://ticketmax.org/evento/259078/",
+    "srcName": "Ticketmax",
+    "srcUrl": "https://ticketmax.org/evento/259078/",
+    "sources": [
+     {
+      "srcName": "Ticketmax",
+      "srcUrl": "https://ticketmax.org/evento/259078/"
+     }
+    ]
+   }
+  },
+  "pasadia-familiar-2026-parroquia-san-francisco-de-asis-2026-12-06": {
+   "ids": [
+    "d76a9daac79f0a3b"
+   ],
+   "datos": {
+    "id": "d76a9daac79f0a3b",
+    "date": "2026-12-06",
+    "title": "PASADÍA FAMILIAR 2026, PARROQUIA SAN FRANCISCO DE ASÍS",
+    "venue": "Colegio San Francisco de Asis",
+    "cat": "Cultura",
+    "cats": [
+     "Cultura"
+    ],
+    "price": 1000,
+    "time": "12:00",
+    "ticketUrl": "https://ticketmax.org/evento/900568/",
+    "srcName": "Ticketmax",
+    "srcUrl": "https://ticketmax.org/evento/900568/",
+    "sources": [
+     {
+      "srcName": "Ticketmax",
+      "srcUrl": "https://ticketmax.org/evento/900568/"
+     }
+    ]
+   }
+  },
+  "pavel-nunez-tu-en-mi-vida-sessions-2026-12-09": {
+   "ids": [
+    "0addca6c0292ae72"
+   ],
+   "datos": {
+    "id": "0addca6c0292ae72",
+    "date": "2026-12-09",
+    "end": "2026-12-23",
+    "title": "Pavel Núñez: Tú en mi vida Sessions",
+    "venue": "Casa de Teatro",
+    "zone": "Ciudad Colonial",
+    "address": "Calle Arzobispo Meriño, Ciudad Colonial",
+    "venueId": "casa-de-teatro",
+    "cat": "Música",
+    "cats": [
+     "Música"
+    ],
+    "description": "Luego de su paso por Estados Unidos con su “Tu en vida Tour “, Pavel y el Corredor de la 27 regresan a RD con “Tu en mi vida SESSIONS” para una hermosa residencia melódica en Casa De teatro, los primeros 4 miércoles de diciembre. Hasta entonces la canción queda pausa, suspendida…",
+    "ticketUrl": "https://tix.do/event/Pavel-19",
+    "srcName": "TIX",
+    "srcUrl": "https://tix.do/event/Pavel-19",
+    "sources": [
+     {
+      "srcName": "TIX",
+      "srcUrl": "https://tix.do/event/Pavel-19"
+     }
+    ]
+   }
+  },
+  "playa-ermitano-2027-01-03": {
+   "ids": [
+    "809fb615a79c191e"
+   ],
+   "datos": {
+    "id": "809fb615a79c191e",
+    "date": "2027-01-03",
+    "title": "PLAYA ERMITAÑO",
+    "venue": "Mcdonalds Nuñez de Caceres",
+    "cat": "Cultura",
+    "cats": [
+     "Cultura"
+    ],
+    "price": 3950,
+    "time": "05:00",
+    "description": "Por Vivirlo: Traslado ida y vuelta Refrigerio en el bus Pulsera de Indentificacion Desayuno; - Mcmufing+Jugo Almuerzo Buffet Disfrute Playa Ermitaño 1 Disfrute Playa Ermitaño 2 Disfrute Playa Honda Degustación de Agua de Coco Traslado Maritimo Cobertura de Fotos Visita Rio San J…",
+    "ticketUrl": "https://ticketmax.org/evento/900711/",
+    "srcName": "Ticketmax",
+    "srcUrl": "https://ticketmax.org/evento/900711/",
+    "sources": [
+     {
+      "srcName": "Ticketmax",
+      "srcUrl": "https://ticketmax.org/evento/900711/"
+     }
+    ]
+   }
+  },
+  "poly-diaz-santo-domingo-2027-02-19": {
+   "ids": [
+    "ddbe6b17a3945f85"
+   ],
+   "datos": {
+    "id": "ddbe6b17a3945f85",
+    "date": "2027-02-19",
+    "title": "POLY DÍAZ | SANTO DOMINGO",
+    "venue": "Velvet Room",
+    "venueId": "velvet-room",
+    "cat": "Teatro",
+    "cats": [
+     "Teatro"
+    ],
+    "price": 1800,
+    "price_max": 3000,
+    "time": "19:30",
+    "description": "Poly Díaz, comediante y actriz venezolana radicada entre México y Estados Unidos, llega a República Dominicana con su nuevo show de stand-up. Después del éxito de su gira Romántica y de su especial Lo Necesario, que supera las 375 mil reproducciones y ha generado más de 22 millo…",
+    "ticketUrl": "https://ticketmax.org/evento/900512/",
+    "srcName": "Ticketmax",
+    "srcUrl": "https://ticketmax.org/evento/900512/",
+    "sources": [
+     {
+      "srcName": "Ticketmax",
+      "srcUrl": "https://ticketmax.org/evento/900512/"
+     }
+    ]
+   }
+  },
+  "recital-de-fin-de-ano-2026-12-19": {
+   "ids": [
+    "036552aa045b929b"
+   ],
+   "datos": {
+    "id": "036552aa045b929b",
+    "date": "2026-12-19",
+    "title": "Recital de Fin de Año",
+    "venue": "Sala Aida Bonnelly de Díaz, Teatro Nacional",
+    "zone": "Plaza de la Cultura",
+    "address": "Plaza de la Cultura Juan Pablo Duarte",
+    "venueId": "teatro-nacional",
+    "cat": "Música",
+    "cats": [
+     "Música"
+    ],
+    "price": 2000,
+    "price_max": 2500,
+    "ticketUrl": "https://boleteria.com.do/",
+    "srcName": "Teatro Nacional",
+    "srcUrl": "https://teatronacional.gob.do/events/recital-de-fin-de-ano/",
+    "sources": [
+     {
+      "srcName": "Teatro Nacional",
+      "srcUrl": "https://teatronacional.gob.do/events/recital-de-fin-de-ano/"
+     }
+    ]
+   }
+  },
+  "recital-de-navidad-2026-12-06": {
+   "ids": [
+    "7168276957b9a139"
+   ],
+   "datos": {
+    "id": "7168276957b9a139",
+    "date": "2026-12-06",
+    "title": "Recital de Navidad",
+    "venue": "Sala Aida Bonnelly de Díaz, Teatro Nacional",
+    "zone": "Plaza de la Cultura",
+    "address": "Plaza de la Cultura Juan Pablo Duarte",
+    "venueId": "teatro-nacional",
+    "cat": "Música",
+    "cats": [
+     "Música"
+    ],
+    "price": 1050,
+    "price_max": 1050,
+    "description": "Un espectáculo donde los estudiantes de Allegro estarán interpretando un amplio repertorio de villancicos y melodías navideñas.",
+    "ticketUrl": "https://boleteria.com.do/",
+    "srcName": "Teatro Nacional",
+    "srcUrl": "https://teatronacional.gob.do/events/recital-de-navidad/",
+    "sources": [
+     {
+      "srcName": "Teatro Nacional",
+      "srcUrl": "https://teatronacional.gob.do/events/recital-de-navidad/"
+     }
+    ]
+   }
+  },
+  "retro-jazz-the-velvet-sessions-martes-29-al-miercoles-30-2026-12-29": {
+   "ids": [
+    "942f744fe0686eda"
+   ],
+   "datos": {
+    "id": "942f744fe0686eda",
+    "date": "2026-12-29",
+    "end": "2026-12-30",
+    "title": "Retro Jazz: The Velvet Sessions | Martes 29 al Miércoles 30 Diciembre 2026",
+    "venue": "Velvet Room",
+    "venueId": "velvet-room",
+    "cat": "Música",
+    "cats": [
+     "Música"
+    ],
+    "price": 2800,
+    "time": "20:30",
+    "ticketUrl": "https://ticketmax.org/evento/900565/",
+    "srcName": "Ticketmax",
+    "srcUrl": "https://ticketmax.org/evento/900565/",
+    "sources": [
+     {
+      "srcName": "Ticketmax",
+      "srcUrl": "https://ticketmax.org/evento/900565/"
+     }
+    ]
+   }
+  },
+  "rinconcito-timbalero-turizoneando-navidad-2026-12-05": {
+   "ids": [
+    "82dddca8d3cdc333"
+   ],
+   "datos": {
+    "id": "82dddca8d3cdc333",
+    "date": "2026-12-05",
+    "title": "RINCONCITO TIMBALERO · TURIZONEANDO NAVIDAD",
+    "venue": "Ruinas de San Francisco",
+    "zone": "Ciudad Colonial",
+    "address": "Calle Hostos, Zona Colonial",
+    "venueId": "ruinas-san-francisco",
+    "cat": "Música",
+    "cats": [
+     "Música"
+    ],
+    "price": 0,
+    "time": "21:00",
+    "srcName": "Zona Colonial",
+    "srcUrl": "https://zonacolonial.do/actividad/rinconcito-timbalero-%c2%b7-turizoneando-navidad/",
+    "sources": [
+     {
+      "srcName": "Zona Colonial",
+      "srcUrl": "https://zonacolonial.do/actividad/rinconcito-timbalero-%c2%b7-turizoneando-navidad/"
+     }
+    ]
+   }
+  },
+  "romeo-y-julieta-teatro-guloya-sabado-5-de-diciembre-2026-12-05": {
+   "ids": [
+    "bf27cce757fa45e7"
+   ],
+   "datos": {
+    "id": "bf27cce757fa45e7",
+    "date": "2026-12-05",
+    "title": "ROMEO Y JULIETA · TEATRO GULOYA (SÁBADO 5 DE DICIEMBRE)",
+    "venue": "Sala Otto Coro, Teatro Guloya",
+    "zone": "Ciudad Colonial",
+    "address": "Arzobispo Portes 205, Ciudad Colonial",
+    "venueId": "teatro-guloya",
+    "cat": "Teatro",
+    "cats": [
+     "Teatro"
+    ],
+    "price": 700,
+    "price_max": 700,
+    "time": "20:30",
+    "srcName": "Zona Colonial",
+    "srcUrl": "https://zonacolonial.do/actividad/romeo-y-julieta-%c2%b7-teatro-guloya-sabado-5-de-diciembre/",
+    "sources": [
+     {
+      "srcName": "Zona Colonial",
+      "srcUrl": "https://zonacolonial.do/actividad/romeo-y-julieta-%c2%b7-teatro-guloya-sabado-5-de-diciembre/"
+     }
+    ]
+   }
+  },
+  "shalim-y-dos-veintiseis-tributo-a-mana-2026-12-05": {
+   "ids": [
+    "1c9142c2ebea655c"
+   ],
+   "datos": {
+    "id": "1c9142c2ebea655c",
+    "date": "2026-12-05",
+    "title": "SHALIM Y DOS/VEINTISÉIS: TRIBUTO A MANÁ",
+    "venue": "Casa de Teatro",
+    "zone": "Ciudad Colonial",
+    "address": "Calle Arzobispo Meriño, Ciudad Colonial",
+    "venueId": "casa-de-teatro",
+    "cat": "Música",
+    "cats": [
+     "Música"
+    ],
+    "price": 500,
+    "price_max": 500,
+    "time": "21:00",
+    "srcName": "Zona Colonial",
+    "srcUrl": "https://zonacolonial.do/actividad/shalim-y-dos-veintiseis-tributo-a-mana/",
+    "sources": [
+     {
+      "srcName": "Zona Colonial",
+      "srcUrl": "https://zonacolonial.do/actividad/shalim-y-dos-veintiseis-tributo-a-mana/"
+     }
+    ]
+   }
+  },
+  "social-brunch-party-hennesy-bloom-sabado-19-diciembre-2026-12-19": {
+   "ids": [
+    "eecd35a3d2b08a0e"
+   ],
+   "datos": {
+    "id": "eecd35a3d2b08a0e",
+    "date": "2026-12-19",
+    "title": "Social Brunch Party | Hennesy @Bloom 🌼 Sábado 19 Diciembre",
+    "venue": "Bloom SDQ",
+    "venueId": "bloom-sdq",
+    "cat": "Música",
+    "cats": [
+     "Música",
+     "Gastronomía"
+    ],
+    "price": 2500,
+    "description": "SOCIAL BRUNCH PARTY ☀️🥂 | 19 de diciembre Early Bird RD$2,500 Válido hasta agotar existencias o hasta el 18 de diciembre, lo que ocurra primero. Entrada general: RD$3,000 Tu entrada incluye 4 horas de Open Bar de 11:00 a.m. a 3:00p.m. con: 🍾 Mimosas 🍹 Palomas 🍷 Bandarra Spritz 🍺…",
+    "ticketUrl": "https://ticketmax.org/evento/900822/",
+    "srcName": "Ticketmax",
+    "srcUrl": "https://ticketmax.org/evento/900822/",
+    "sources": [
+     {
+      "srcName": "Ticketmax",
+      "srcUrl": "https://ticketmax.org/evento/900822/"
+     }
+    ]
+   }
+  },
+  "sordera-selectiva-2026-12-21": {
+   "ids": [
+    "45ce26c73ace1ea5"
+   ],
+   "datos": {
+    "id": "45ce26c73ace1ea5",
+    "date": "2026-12-21",
+    "title": "Sordera Selectiva",
+    "venue": "Velvet Room",
+    "venueId": "velvet-room",
+    "cat": "Teatro",
+    "cats": [
+     "Teatro"
+    ],
+    "price": 1000,
+    "time": "19:30",
+    "description": "85% de pérdida auditiva en el oído derecho. 100% de historias graciosas que contar. 🎤 Estrené esta rutina que tenía un año escribiendo SORDERA SELECTIVA, donde la discapacidad se convierte en el chiste más fino de la noche y transformo mi pérdida auditiva en un monólogo honesto…",
+    "ticketUrl": "https://ticketmax.org/evento/900891/",
+    "srcName": "Ticketmax",
+    "srcUrl": "https://ticketmax.org/evento/900891/",
+    "sources": [
+     {
+      "srcName": "Ticketmax",
+      "srcUrl": "https://ticketmax.org/evento/900891/"
+     }
+    ]
+   }
+  },
+  "suns-en-el-centro-2026-12-04": {
+   "ids": [
+    "15170ae4e0edb16d"
+   ],
+   "datos": {
+    "id": "15170ae4e0edb16d",
+    "date": "2026-12-04",
+    "title": "Suns en el Centro",
+    "venue": "Centro Cultural de España",
+    "zone": "Ciudad Colonial",
+    "address": "Calle Arzobispo Meriño 2, Ciudad Colonial",
+    "venueId": "centro-cultural-de-espana",
+    "cat": "Música",
+    "cats": [
+     "Música"
+    ],
+    "price": 0,
+    "time": "20:00",
+    "description": "Entrada libre hasta completar aforoPrograma Fortalecimiento del espacio cultural IberoamericanoSUNS es el nuevo proyecto del guitarrista y productor Surya Cabral, una propuesta que combina la intensidad del rock con la libertad y sofisticación del jazz a través de la improvisació",
+    "srcName": "Centro Cultural de España",
+    "srcUrl": "https://ccesd.aecid.es/w/suns-en-el-centro",
+    "sources": [
+     {
+      "srcName": "Centro Cultural de España",
+      "srcUrl": "https://ccesd.aecid.es/w/suns-en-el-centro"
+     }
+    ]
+   }
+  },
+  "suns-en-vivo-en-el-ciclo-escucha-2026-12-04": {
+   "ids": [
+    "8e3d444e3af99d6c"
+   ],
+   "datos": {
+    "id": "8e3d444e3af99d6c",
+    "date": "2026-12-04",
+    "title": "SUNS en vivo en el ciclo Escucha",
+    "venue": "Centro Cultural de España, Arzobispo Meriño esq. Arzobispo Portes",
+    "zone": "Ciudad Colonial",
+    "address": "Calle Arzobispo Meriño 2, Ciudad Colonial",
+    "venueId": "centro-cultural-de-espana",
+    "cat": "Cultura",
+    "cats": [
+     "Cultura"
+    ],
+    "price": 0,
+    "time": "20:00",
+    "srcName": "Zona Colonial",
+    "srcUrl": "https://zonacolonial.do/actividad/suns-en-vivo-ciclo-escucha/",
+    "sources": [
+     {
+      "srcName": "Zona Colonial",
+      "srcUrl": "https://zonacolonial.do/actividad/suns-en-vivo-ciclo-escucha/"
+     }
+    ]
+   }
+  },
+  "taller-curaduria-y-practicas-expositivas-desde-una-mirada-2026-12-04": {
+   "ids": [
+    "71290cc0e1500fc0"
+   ],
+   "datos": {
+    "id": "71290cc0e1500fc0",
+    "date": "2026-12-04",
+    "title": "TALLER: «CURADURÍA Y PRÁCTICAS EXPOSITIVAS DESDE UNA MIRADA REGIONAL»",
+    "venue": "Centro Cultural Banreservas",
+    "zone": "Ciudad Colonial",
+    "venueId": "centro-cultural-banreservas",
+    "cat": "Arte",
+    "cats": [
+     "Arte"
+    ],
+    "price": 0,
+    "time": "18:00",
+    "srcName": "Zona Colonial",
+    "srcUrl": "https://zonacolonial.do/actividad/taller-curaduria-y-practicas-expositivas-desde-una-mirada-regional/",
+    "sources": [
+     {
+      "srcName": "Zona Colonial",
+      "srcUrl": "https://zonacolonial.do/actividad/taller-curaduria-y-practicas-expositivas-desde-una-mirada-regional/"
+     }
+    ]
+   }
+  },
+  "taller-de-ceramica-con-carmen-talavera-2026-12-01": {
+   "ids": [
+    "06b6dbcdbb792e0b"
+   ],
+   "datos": {
+    "id": "06b6dbcdbb792e0b",
+    "date": "2026-12-01",
+    "end": "2026-12-10",
+    "sessions": [
+     "2026-12-01",
+     "2026-12-03",
+     "2026-12-10"
+    ],
+    "title": "Taller de cerámica con Carmen Talavera",
+    "venue": "Centro Cultural de España en Santo Domingo",
+    "zone": "Ciudad Colonial",
+    "address": "Calle Arzobispo Meriño 2, Ciudad Colonial",
+    "venueId": "centro-cultural-de-espana",
+    "cat": "Cultura",
+    "cats": [
+     "Cultura"
+    ],
+    "price": 0,
+    "time": "21:00",
+    "description": "Fragmentos que conectan: Relieves, pátinas e hilos de conexiónImpartido por Carmen TalaveraInscripción antes del 27 de noviembrerellenando este formulario con tus datosPrograma Fortalecimiento del Espacio Iberoamericano",
+    "srcName": "Centro Cultural de España",
+    "srcUrl": "https://ccesd.aecid.es/w/taller-de-cer%C3%A1mica-con-carmen-talavera",
+    "sources": [
+     {
+      "srcName": "Centro Cultural de España",
+      "srcUrl": "https://ccesd.aecid.es/w/taller-de-cer%C3%A1mica-con-carmen-talavera"
+     }
+    ]
+   }
+  },
+  "taller-de-voz-con-pedro-pablo-reyes-2026-12-11": {
+   "ids": [
+    "28ca9de1800e6a97"
+   ],
+   "datos": {
+    "id": "28ca9de1800e6a97",
+    "date": "2026-12-11",
+    "title": "Taller de Voz con Pedro Pablo Reyes",
+    "venue": "Museo de las Atarazanas Reales (MAR)",
+    "zone": "Ciudad Colonial",
+    "cat": "Cultura",
+    "cats": [
+     "Cultura"
+    ],
+    "description": "Taller de voz abierto a todo público, impartido por Pedro Pablo Reyes en el Museo de las Atarazanas Reales.",
+    "srcName": "Red Nacional de Museos",
+    "srcUrl": "https://museosrd.gob.do/evento/taller-de-voz-con-pedro-pablo-reyes/",
+    "sources": [
+     {
+      "srcName": "Red Nacional de Museos",
+      "srcUrl": "https://museosrd.gob.do/evento/taller-de-voz-con-pedro-pablo-reyes/"
+     }
+    ]
+   }
+  },
+  "terapia-intensiva-2026-12-10": {
+   "ids": [
+    "004e56ab7bc00356"
+   ],
+   "datos": {
+    "id": "004e56ab7bc00356",
+    "date": "2026-12-10",
+    "end": "2026-12-11",
+    "title": "Terapia Intensiva",
+    "venue": "Local 3 : Calle Max. Herriquez Ureña 33",
+    "address": "Local 3: Calle Max. Henríquez Ureña 33",
+    "venueId": "max-henriquez-urena-33",
+    "cat": "Teatro",
+    "cats": [
+     "Teatro"
+    ],
+    "description": "RESEÑA – Terapia Intensiva Néstor Mora llega con Terapia Intensiva, un show de stand-up comedy donde las situaciones absurdas, las experiencias de la vida y esas pequeñas locuras que todos llevamos dentro se convierten en material para reír. Con su humor ácido, sus personajes y…",
+    "ticketUrl": "https://tix.do/event/TerapiaIntensiva-1",
+    "srcName": "TIX",
+    "srcUrl": "https://tix.do/event/TerapiaIntensiva-1",
+    "sources": [
+     {
+      "srcName": "TIX",
+      "srcUrl": "https://tix.do/event/TerapiaIntensiva-1"
+     }
+    ]
+   }
+  },
+  "todo-estara-bien-2026-12-10": {
+   "ids": [
+    "d20294df6b1a9ec3"
+   ],
+   "datos": {
+    "id": "d20294df6b1a9ec3",
+    "date": "2026-12-10",
+    "title": "TODO ESTARÁ BIEN",
+    "venue": "Casa de Teatro",
+    "zone": "Ciudad Colonial",
+    "address": "Calle Arzobispo Meriño, Ciudad Colonial",
+    "venueId": "casa-de-teatro",
+    "cat": "Teatro",
+    "cats": [
+     "Teatro"
+    ],
+    "price": 1600,
+    "time": "20:30",
+    "ticketUrl": "https://ticketmax.org/evento/900151/",
+    "srcName": "Ticketmax",
+    "srcUrl": "https://ticketmax.org/evento/900151/",
+    "sources": [
+     {
+      "srcName": "Ticketmax",
+      "srcUrl": "https://ticketmax.org/evento/900151/"
+     }
+    ]
+   }
+  },
+  "todo-estara-bien-2026-12-11": {
+   "ids": [
+    "37ba4c4208431e92"
+   ],
+   "datos": {
+    "id": "37ba4c4208431e92",
+    "date": "2026-12-11",
+    "title": "TODO ESTARÁ BIEN",
+    "venue": "Casa de Teatro",
+    "zone": "Ciudad Colonial",
+    "address": "Calle Arzobispo Meriño, Ciudad Colonial",
+    "venueId": "casa-de-teatro",
+    "cat": "Teatro",
+    "cats": [
+     "Teatro"
+    ],
+    "price": 1600,
+    "time": "20:30",
+    "ticketUrl": "https://ticketmax.org/evento/900153/",
+    "srcName": "Ticketmax",
+    "srcUrl": "https://ticketmax.org/evento/900153/",
+    "sources": [
+     {
+      "srcName": "Ticketmax",
+      "srcUrl": "https://ticketmax.org/evento/900153/"
+     }
+    ]
+   }
+  },
+  "traslado-a-alex-zurdo-2026-12-16": {
+   "ids": [
+    "18b32beaac34b3b3"
+   ],
+   "datos": {
+    "id": "18b32beaac34b3b3",
+    "date": "2026-12-16",
+    "title": "TRASLADO A ALEX ZURDO",
+    "venue": "Mcdonalds Nuñez de Caceres",
+    "cat": "Cultura",
+    "cats": [
+     "Cultura"
+    ],
+    "price": 2150,
+    "time": "17:00",
+    "description": "Experiencia Incluye: * Traslado Ida y Vuelta * Hidratación * Refrigerio * Asistencia de nuestros #4RutasStaff * Botiquín de Primeros Auxilios. * Seguro de Viaje. * Seguridad abordo",
+    "ticketUrl": "https://ticketmax.org/evento/900889/",
+    "srcName": "Ticketmax",
+    "srcUrl": "https://ticketmax.org/evento/900889/",
+    "sources": [
+     {
+      "srcName": "Ticketmax",
+      "srcUrl": "https://ticketmax.org/evento/900889/"
+     }
+    ]
+   }
+  },
+  "traslado-a-romeo-prince-royce-2027-02-13": {
+   "ids": [
+    "c1ef0a4ea164ac25"
+   ],
+   "datos": {
+    "id": "c1ef0a4ea164ac25",
+    "date": "2027-02-13",
+    "title": "TRASLADO A ROMEO & PRINCE ROYCE",
+    "venue": "Mcdonalds Nuñez de Caceres",
+    "cat": "Cultura",
+    "cats": [
+     "Cultura"
+    ],
+    "price": 2300,
+    "time": "14:30",
+    "description": "Experiencia Incluye: * Traslado Ida y Vuelta * Open Bar * Refrigerio * Asistencia de nuestros #4RutasStaff * Botiquín de Primeros Auxilios. * Seguro de Viaje. * Seguridad abordo",
+    "ticketUrl": "https://ticketmax.org/evento/900820/",
+    "srcName": "Ticketmax",
+    "srcUrl": "https://ticketmax.org/evento/900820/",
+    "sources": [
+     {
+      "srcName": "Ticketmax",
+      "srcUrl": "https://ticketmax.org/evento/900820/"
+     }
+    ]
+   }
+  },
+  "traslado-a-romeo-prince-royce-2027-02-14": {
+   "ids": [
+    "2161fa4754fda14a"
+   ],
+   "datos": {
+    "id": "2161fa4754fda14a",
+    "date": "2027-02-14",
+    "title": "TRASLADO A ROMEO & PRINCE ROYCE",
+    "venue": "Mcdonalds Nuñez de Caceres",
+    "cat": "Cultura",
+    "cats": [
+     "Cultura"
+    ],
+    "price": 2300,
+    "time": "14:30",
+    "description": "Experiencia Incluye: * Traslado Ida y Vuelta * Open Bar * Refrigerio * Asistencia de nuestros #4RutasStaff * Botiquín de Primeros Auxilios. * Seguro de Viaje. * Seguridad abordo",
+    "ticketUrl": "https://ticketmax.org/evento/900821/",
+    "srcName": "Ticketmax",
+    "srcUrl": "https://ticketmax.org/evento/900821/",
+    "sources": [
+     {
+      "srcName": "Ticketmax",
+      "srcUrl": "https://ticketmax.org/evento/900821/"
+     }
+    ]
+   }
+  },
+  "traslado-al-concierto-de-yailin-la-mas-viral-en-el-coliseo-2026-12-05": {
+   "ids": [
+    "0db389c920351b88"
+   ],
+   "datos": {
+    "id": "0db389c920351b88",
+    "date": "2026-12-05",
+    "title": "TRASLADO AL CONCIERTO DE YAILIN LA MÁS VIRAL EN EL COLISEO TEO CRUZ",
+    "venue": "Coliseo Teo Cruz",
+    "cat": "Música",
+    "cats": [
+     "Música"
+    ],
+    "price": 1350,
+    "price_max": 3100,
+    "time": "13:00",
+    "description": "TOUR PÁRA EL COLISEO TEO CRUZ A VER A LA ARTISTA URBANA YAILIN LA MÁS VIRAL INTÉRPRETE DE LAS CANCIONES BING BON, SILLA, CHAPA, NARCISISTA. ESTE 05 DE DICIEMBRE LLEGA YAILIN AL COLISEO TEO CRUZ A HACER HISTORIA TOUR DIAPONIBLE DESDE LA CIUDAD CORAZÓN (SANTIAGO) HACIA EL COLISEO…",
+    "ticketUrl": "https://ticketmax.org/evento/900761/",
+    "srcName": "Ticketmax",
+    "srcUrl": "https://ticketmax.org/evento/900761/",
+    "sources": [
+     {
+      "srcName": "Ticketmax",
+      "srcUrl": "https://ticketmax.org/evento/900761/"
+     }
+    ]
+   }
+  },
+  "traslado-al-festival-presidente-2026-12-11": {
+   "ids": [
+    "616a915e6c94108f"
+   ],
+   "datos": {
+    "id": "616a915e6c94108f",
+    "date": "2026-12-11",
+    "title": "TRASLADO AL FESTIVAL PRESIDENTE",
+    "venue": "Estadio Olímpico Félix Sánchez",
+    "venueId": "estadio-olimpico",
+    "cat": "Cultura",
+    "cats": [
+     "Cultura"
+    ],
+    "price": 1650,
+    "price_max": 2950,
+    "time": "13:00",
+    "description": "Experiencia Incluye: * Traslado Ida y Vuelta * Open Bar * Refrigerio * Asistencia de nuestros #4RutasStaff * Cobertura Memovid * Botiquín de Primeros Auxilios. * Seguro de Viaje. * Seguridad abordo Salida: Punta Cana : Downton La Romana: Jumbo San Pedro de Macoris: Mcdonalds",
+    "ticketUrl": "https://ticketmax.org/evento/254996/",
+    "srcName": "Ticketmax",
+    "srcUrl": "https://ticketmax.org/evento/254996/",
+    "sources": [
+     {
+      "srcName": "Ticketmax",
+      "srcUrl": "https://ticketmax.org/evento/254996/"
+     }
+    ]
+   }
+  },
+  "traslado-al-festival-presidente-2026-12-12": {
+   "ids": [
+    "56d9b753bff50ba1"
+   ],
+   "datos": {
+    "id": "56d9b753bff50ba1",
+    "date": "2026-12-12",
+    "title": "TRASLADO AL FESTIVAL PRESIDENTE",
+    "venue": "Estadio Olímpico Félix Sánchez",
+    "venueId": "estadio-olimpico",
+    "cat": "Cultura",
+    "cats": [
+     "Cultura"
+    ],
+    "price": 1650,
+    "price_max": 2950,
+    "time": "13:00",
+    "description": "Experiencia Incluye: * Traslado Ida y Vuelta * Open Bar * Refrigerio * Asistencia de nuestros #4RutasStaff * Cobertura Memovid * Botiquín de Primeros Auxilios. * Seguro de Viaje. * Seguridad abordo Salida: Punta Cana : Downton La Romana: Jumbo San Pedro de Macoris: Mcdonalds",
+    "ticketUrl": "https://ticketmax.org/evento/255031/",
+    "srcName": "Ticketmax",
+    "srcUrl": "https://ticketmax.org/evento/255031/",
+    "sources": [
+     {
+      "srcName": "Ticketmax",
+      "srcUrl": "https://ticketmax.org/evento/255031/"
+     }
+    ]
+   }
+  },
+  "turizoneando-2026-en-la-ciudad-colonial-2026-12-04": {
+   "ids": [
+    "56378731d31079ff"
+   ],
+   "datos": {
+    "id": "56378731d31079ff",
+    "date": "2026-12-04",
+    "title": "TURIZONEANDO 2026 EN LA CIUDAD COLONIAL",
+    "venue": "Ciudad Colonial",
+    "zone": "Ciudad Colonial",
+    "cat": "Cultura",
+    "cats": [
+     "Cultura"
+    ],
+    "srcName": "Zona Colonial",
+    "srcUrl": "https://zonacolonial.do/actividad/turizoneando-2026-en-la-ciudad-colonial/",
+    "sources": [
+     {
+      "srcName": "Zona Colonial",
+      "srcUrl": "https://zonacolonial.do/actividad/turizoneando-2026-en-la-ciudad-colonial/"
+     }
+    ]
+   }
+  },
+  "un-violin-en-navidad-con-pedro-ubiera-2026-12-04": {
+   "ids": [
+    "c25f740e9cb90f12"
+   ],
+   "datos": {
+    "id": "c25f740e9cb90f12",
+    "date": "2026-12-04",
+    "title": "Un Violín en Navidad con Pedro Ubiera",
+    "venue": "Terraza del Mediterráneo, Casa de España, Autopista 30 de Mayo km 10½",
+    "cat": "Cultura",
+    "cats": [
+     "Cultura"
+    ],
+    "price": 0,
+    "time": "21:00",
+    "srcName": "Zona Colonial",
+    "srcUrl": "https://zonacolonial.do/actividad/un-violin-en-navidad-pedro-ubiera/",
+    "sources": [
+     {
+      "srcName": "Zona Colonial",
+      "srcUrl": "https://zonacolonial.do/actividad/un-violin-en-navidad-pedro-ubiera/"
+     }
+    ]
+   }
+  },
+  "valerie-morales-del-mil-maneras-2026-12-12": {
+   "ids": [
+    "65a85341b5f63ebd"
+   ],
+   "datos": {
+    "id": "65a85341b5f63ebd",
+    "date": "2026-12-12",
+    "title": "VALERIE MORALES, DEL MIL MANERAS",
+    "venue": "Velvet Room",
+    "venueId": "velvet-room",
+    "cat": "Música",
+    "cats": [
+     "Música"
+    ],
+    "price": 1000,
+    "time": "21:30",
+    "ticketUrl": "https://ticketmax.org/evento/900706/",
+    "srcName": "Ticketmax",
+    "srcUrl": "https://ticketmax.org/evento/900706/",
+    "sources": [
+     {
+      "srcName": "Ticketmax",
+      "srcUrl": "https://ticketmax.org/evento/900706/"
+     }
+    ]
+   }
+  },
+  "vicente-garcia-sinfonico-2026-12-18": {
+   "ids": [
+    "5fa51b21920761db"
+   ],
+   "datos": {
+    "id": "5fa51b21920761db",
+    "date": "2026-12-18",
+    "end": "2026-12-19",
+    "title": "Vicente García Sinfónico",
+    "venue": "Sala Carlos Piantini, Teatro Nacional",
+    "zone": "Plaza de la Cultura",
+    "address": "Plaza de la Cultura Juan Pablo Duarte",
+    "venueId": "teatro-nacional",
+    "cat": "Música",
+    "cats": [
+     "Música"
+    ],
+    "price": 3405,
+    "price_max": 6760,
+    "description": "Un concierto sinfónico con el artista Vicente García y la Orquesta Filarmónica de Santo Domingo, bajo la producción y dirección de Amaury Sánchez.",
+    "ticketUrl": "https://boleteria.com.do/",
+    "srcName": "Teatro Nacional",
+    "srcUrl": "https://teatronacional.gob.do/events/vicente-garcia-sinfonico/",
+    "sources": [
+     {
+      "srcName": "Teatro Nacional",
+      "srcUrl": "https://teatronacional.gob.do/events/vicente-garcia-sinfonico/"
+     }
+    ]
+   }
+  },
+  "vino-tinta-04-12-26-6-00-pm-8-00-pm-2026-12-04": {
+   "ids": [
+    "eead5bfede1f5fc0"
+   ],
+   "datos": {
+    "id": "eead5bfede1f5fc0",
+    "date": "2026-12-04",
+    "title": "Vino & Tinta 04.12.26 | 6:00 PM - 8:00 PM",
+    "venue": "Centro Cultural Casa Libros",
+    "cat": "Gastronomía",
+    "cats": [
+     "Gastronomía"
+    ],
+    "price": 300,
+    "time": "18:00",
+    "description": "🍷 Hay ciudades que se recorren y otras que se leen. Descubre junto al poeta y arquitecto José Enrique Delmonte Soñé, Alberto Garrido y Edwin Disla, cómo la poesía transforma nuestra manera de mirar la ciudad, la memoria y la vida. 📅 Viernes 4 de diciembre | 6:00 p. m. 📍 Casa Lib…",
+    "ticketUrl": "https://ticketmax.org/evento/900870/",
+    "srcName": "Ticketmax",
+    "srcUrl": "https://ticketmax.org/evento/900870/",
+    "sources": [
+     {
+      "srcName": "Ticketmax",
+      "srcUrl": "https://ticketmax.org/evento/900870/"
+     }
+    ]
+   }
+  },
+  "vino-tinta-09-12-26-6-00-pm-8-00-pm-2026-12-09": {
+   "ids": [
+    "3b88a9490c0305f8"
+   ],
+   "datos": {
+    "id": "3b88a9490c0305f8",
+    "date": "2026-12-09",
+    "title": "Vino & Tinta 09.12.26 | 6:00 PM - 8:00 PM",
+    "venue": "Centro Cultural Casa Libros",
+    "cat": "Arte",
+    "cats": [
+     "Arte",
+     "Gastronomía"
+    ],
+    "price": 300,
+    "time": "18:00",
+    "description": "🍷 Las palabras también pueden transformar el mundo. Una conversación con Rita Evelin Díaz Blanco sobre literatura, educación y el extraordinario poder de las historias para formar nuevas generaciones. 📅 Miércoles 9 de diciembre | 6:00 p. m. 📍 Casa Libros, Gazcue. 📲 Asegura tu as…",
+    "ticketUrl": "https://ticketmax.org/evento/900867/",
+    "srcName": "Ticketmax",
+    "srcUrl": "https://ticketmax.org/evento/900867/",
+    "sources": [
+     {
+      "srcName": "Ticketmax",
+      "srcUrl": "https://ticketmax.org/evento/900867/"
+     }
+    ]
+   }
+  },
+  "vino-tinta-11-12-26-6-00-pm-8-00-pm-2026-12-11": {
+   "ids": [
+    "5bc17c53f617828b"
+   ],
+   "datos": {
+    "id": "5bc17c53f617828b",
+    "date": "2026-12-11",
+    "title": "Vino & Tinta 11.12.26 | 6:00 PM - 8:00 PM",
+    "venue": "Centro Cultural Casa Libros",
+    "cat": "Arte",
+    "cats": [
+     "Arte",
+     "Gastronomía"
+    ],
+    "price": 300,
+    "time": "18:00",
+    "description": "📖 ¡Hay historias que merecen escucharse en vivo! Vive una noche de poesía y literatura con Randolfo Ariostto Jiménez. 📅11 de Diciembre | Casa Libros, Gazcue. 📲 ¡Reserva hoy! wa.me/18292648185 #VinoYTinta #CasaLibrosRD #PoesíaDominicana #TertuliaLiteraria #LiteraturaDominicana",
+    "ticketUrl": "https://ticketmax.org/evento/900662/",
+    "srcName": "Ticketmax",
+    "srcUrl": "https://ticketmax.org/evento/900662/",
+    "sources": [
+     {
+      "srcName": "Ticketmax",
+      "srcUrl": "https://ticketmax.org/evento/900662/"
+     }
+    ]
+   }
+  },
+  "vino-tinta-18-12-26-6-00-pm-8-00-pm-2026-12-18": {
+   "ids": [
+    "788fd8173510ef46"
+   ],
+   "datos": {
+    "id": "788fd8173510ef46",
+    "date": "2026-12-18",
+    "title": "Vino & Tinta 18.12.26 | 6:00 PM - 8:00 PM",
+    "venue": "Centro Cultural Casa Libros",
+    "cat": "Arte",
+    "cats": [
+     "Arte",
+     "Gastronomía"
+    ],
+    "price": 300,
+    "time": "18:00",
+    "description": "🍷 ¿Y si una conversación pudiera cambiar tu manera de pensar? Comparte con Alejandro Arvelo Polanco una noche de filosofía, literatura y reflexión. Una invitación a cuestionar certezas y descubrir nuevas perspectivas. 📅 Viernes 18 de diciembre | 6:00 p. m. 📍 Casa Libros, Gazcue.…",
+    "ticketUrl": "https://ticketmax.org/evento/900860/",
+    "srcName": "Ticketmax",
+    "srcUrl": "https://ticketmax.org/evento/900860/",
+    "sources": [
+     {
+      "srcName": "Ticketmax",
+      "srcUrl": "https://ticketmax.org/evento/900860/"
+     }
+    ]
+   }
+  },
+  "vino-tinta-miercoles-18-noviembre-al-viernes-11-diciembre-2026-11-18": {
+   "ids": [
+    "1918bc91dc820b07"
+   ],
+   "datos": {
+    "id": "1918bc91dc820b07",
+    "date": "2026-11-18",
+    "end": "2026-12-11",
+    "title": "Vino & Tinta | Miércoles 18 Noviembre al Viernes 11 Diciembre 2026",
+    "venue": "Centro Cultural Casa Libros",
+    "cat": "Arte",
+    "cats": [
+     "Arte",
+     "Gastronomía"
+    ],
+    "price": 300,
+    "time": "18:00",
+    "ticketUrl": "https://ticketmax.org/evento/900717/",
+    "srcName": "Ticketmax",
+    "srcUrl": "https://ticketmax.org/evento/900717/",
+    "sources": [
+     {
+      "srcName": "Ticketmax",
+      "srcUrl": "https://ticketmax.org/evento/900717/"
+     }
+    ]
+   }
+  },
+  "xix-festival-de-cine-global-santo-domingo-2027-01-28": {
+   "ids": [
+    "df4e7b5ebe1aeb4f",
+    "e52e09f5648631e4"
+   ],
+   "datos": {
+    "id": "df4e7b5ebe1aeb4f",
+    "date": "2027-01-28",
+    "end": "2027-02-03",
+    "title": "XIX Festival de Cine Global Santo Domingo",
+    "venue": "Caribbean Cinemas Galería 360",
+    "venueId": "galeria-360",
+    "cat": "Cine",
+    "cats": [
+     "Cine"
+    ],
+    "time": "19:00",
+    "description": "«XIX Festival de Cine Global Santo Domingo» Organizado por la Fundación Global Democracia y Desarrollo (Funglode) El evento cinematográfico más importante del Caribe Información : https://tamoencine.org/",
+    "srcName": "Funglode, agenda (página del evento)",
+    "srcUrl": "https://funglode.org/agenda/xix-festival-de-cine-global-santo-domingo/#festival-cine-global-sd-2027-hasta-2027-02-03",
+    "sources": [
+     {
+      "srcName": "Funglode, agenda (página del evento)",
+      "srcUrl": "https://funglode.org/agenda/xix-festival-de-cine-global-santo-domingo/#festival-cine-global-sd-2027-hasta-2027-02-03"
+     },
+     {
+      "srcName": "Funglode",
+      "srcUrl": "https://funglode.org/agenda/xix-festival-de-cine-global-santo-domingo/"
+     }
+    ]
+   }
+  },
+  "y-si-lo-magico-no-fuera-ficcion-sino-parte-de-nuestra-2026-12-05": {
+   "ids": [
+    "8b1bf46ba3bb5177"
+   ],
+   "datos": {
+    "id": "8b1bf46ba3bb5177",
+    "date": "2026-12-05",
+    "title": "¿Y si lo mágico no fuera ficción, sino parte de nuestra identidad? | 10:00 AM - 12:00 PM",
+    "venue": "Centro Cultural Casa Libros",
+    "cat": "Arte",
+    "cats": [
+     "Arte"
+    ],
+    "price": 0,
+    "time": "10:00",
+    "description": "¿Y si lo mágico no fuera ficción, sino parte de nuestra identidad? Del misterio ancestral del cemí a las historias cotidianas del concho, descubre cómo el realismo mágico dominicano conecta nuestras raíces, tradiciones y memoria caribeña. Acompáñanos en la conferencia «Del cemí…",
+    "ticketUrl": "https://ticketmax.org/evento/900854/",
+    "srcName": "Ticketmax",
+    "srcUrl": "https://ticketmax.org/evento/900854/",
+    "sources": [
+     {
+      "srcName": "Ticketmax",
+      "srcUrl": "https://ticketmax.org/evento/900854/"
+     }
+    ]
+   }
+  }
+ },
+ "series": {
+  "domingos-de-bonye": {
+   "sid": "bonye-domingos",
+   "datos": {
+    "id": "2db66bde32773881",
+    "date": "2026-12-06",
+    "title": "Domingos de Bonyé",
+    "venue": "Ruinas de San Francisco, calle Hostos, Zona Colonial",
+    "zone": "Ciudad Colonial",
+    "address": "Calle Hostos, Zona Colonial",
+    "venueId": "ruinas-san-francisco",
+    "cat": "Música",
+    "cats": [
+     "Música",
+     "Cultura"
+    ],
+    "price": 0,
+    "time": "18:00",
+    "description": "Música en vivo al aire libre con el grupo Bonyé: tambora, son, salsa y merengue.",
+    "srcName": "SalsaVida",
+    "srcUrl": "https://www.salsavida.com/event/dominican-republic/santo-domingo/bonye-at-the-ruins-of-san-francisco/#bonye-domingos-2026-12-06",
+    "sources": [
+     {
+      "srcName": "SalsaVida",
+      "srcUrl": "https://www.salsavida.com/event/dominican-republic/santo-domingo/bonye-at-the-ruins-of-san-francisco/#bonye-domingos-2026-12-06"
+     }
+    ]
+   },
+   "ultima": "2026-12-27"
+  }
+ }
+}

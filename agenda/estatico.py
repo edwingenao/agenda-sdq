@@ -25,6 +25,21 @@ MESES = ["enero", "febrero", "marzo", "abril", "mayo", "junio", "julio", "agosto
 DIAS = ["lunes", "martes", "miércoles", "jueves", "viernes", "sábado", "domingo"]  # date.weekday()
 
 
+# Correo de contacto del sitio (Edwin, 4 dic 2026: «por ahora»). Va en el pie de todas las páginas y en /privacidad/;
+# en la app está repetido en CONTACTO de docs/app.js.
+CONTACTO = "edwingenao@gmail.com"
+
+
+def pie_legal(anio: int | None = None) -> str:
+    """Pie de todas las páginas: derechos, contacto, de dónde salen los datos y enlaces (igual que LEGAL en docs/app.js)."""
+    anio = anio or date.today().year
+    return (f'<p class="legal">© {anio} Agenda SDQ · Contacto: <a href="mailto:{CONTACTO}">{CONTACTO}</a><br>'
+            "Los datos de cada evento vienen de su fuente (el lugar, el organizador o la boletería): confirma fecha, hora "
+            "y precio ahí antes de ir.<br>"
+            '<a href="/acerca/">Acerca de</a> · <a href="/privacidad/">Privacidad</a> · '
+            '<a href="/publica/">Publica tu evento</a></p>')
+
+
 def _e(texto) -> str:
     return html.escape(str(texto or ""), quote=True)
 
@@ -138,6 +153,7 @@ def html_lista(eventos: list[dict], hoy: date) -> str:
     trozos += bloque_dias(occ)
     trozos.append(f"<p>Actualizado el {hoy.day} de {MESES[hoy.month - 1]} de {hoy.year}. Los datos vienen de cada "
                   "fuente: confirma fecha, hora y precio en la fuente original antes de ir.</p>")
+    trozos.append(pie_legal(hoy.year))
     trozos.append("</div>")
     return "\n".join(trozos)
 

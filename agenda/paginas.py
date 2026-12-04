@@ -7,6 +7,7 @@ Cada exportación escribe en docs/:
 - /hoy/, /fin-de-semana/, /gratis/ y una por chip (/musica/, /teatro-y-danza/, /arte/, /gastronomia/, /cultura/).
 - /lugares/<id>/                  una por lugar de agenda/venues.json.
 - /acerca/                        qué es la agenda, de dónde salen los datos y sus reglas.
+- /privacidad/                    qué datos se usan (sin rastreo; el correo del formulario no se publica).
 - /publica/                       «Publica tu evento»: el criterio de la agenda y el enlace al formulario (FORMULARIO_URL).
 
 Las URLs, una vez publicadas, no cambian (decisión de Edwin, 3 dic 2026: «título + fecha»). El slug se calcula la
@@ -33,7 +34,7 @@ from hashlib import sha1
 from pathlib import Path
 
 from agenda import estatico
-from agenda.estatico import MESES, SITIO, _e, nombre_dia, texto_hora, texto_precio
+from agenda.estatico import CONTACTO, MESES, SITIO, _e, nombre_dia, pie_legal, texto_hora, texto_precio
 
 REGISTRO = "paginas.json"
 DIAS_LISTA = 60  # ventana de las páginas de gratis y de cada chip
@@ -239,10 +240,9 @@ def plantilla(ruta: str, titulo: str, descripcion: str, cuerpo: str, *, data_rut
     attrs = f' data-ruta="{_e(data_ruta)}"' + (f' data-id="{_e(data_id)}"' if data_id else "")
     actual = ' aria-current="page"'
     nav = "".join(f'<a href="{r}"{actual if r == ruta else ""}>{_e(t)}</a>' for r, t in NAV)
-    pie = ('<p class="pie">Los datos salen de cada fuente: confirma fecha, hora y precio en la fuente original antes de ir. '
-           '<a href="/acerca/">Acerca de Agenda SDQ</a> · <a href="/publica/">Publica tu evento</a></p>')
+    pie = pie_legal()
     cuerpo_html = (f'<div class="wrap" id="app"{attrs}><div class="estatico pagina">'
-                   f'<div class="cab"><a class="top" href="/" aria-label="Ir a la agenda">{LOGO}<b>Agenda SDQ</b></a>'
+                   f'<div class="cabeza"><a class="top" href="/" aria-label="Ir a la agenda">{LOGO}<b>Agenda SDQ</b></a>'
                    f'<a class="publica" href="/publica/"{actual if ruta == "/publica/" else ""}>Publica tu evento</a></div>'
                    f'<nav class="pg-nav" aria-label="Secciones">{nav}</nav>\n{cuerpo}\n{pie}</div></div>')
     return "\n".join(cabeza) + "\n" + cuerpo_html + '\n<script src="/app.js"></script>\n</body>\n</html>\n'
@@ -537,13 +537,38 @@ def pagina_publica(formulario: str = "") -> tuple[str, bool]:
         "<li>Publicar es gratis. No hay cuentas, pagos ni anuncios destacados.</li></ul>",
         "<h2>Qué datos piden</h2>",
         "<p>Título, fecha y hora, lugar, precio, un enlace oficial y, si lo tienes, el enlace del flyer. El correo de "
-        "contacto es opcional y no se publica: solo lo usamos si falta algo.</p>",
+        "contacto es opcional y no se publica: solo lo usamos si falta algo (ver "
+        '<a href="/privacidad/">Privacidad</a>).</p>',
         '<p>¿Dudas sobre cómo funciona la agenda? Lee <a href="/acerca/">Acerca de Agenda SDQ</a>.</p>',
     ])
     html = plantilla("/publica/", "Publica tu evento en la agenda cultural de Santo Domingo · Agenda SDQ",
                      "Envía tu evento cultural en Santo Domingo a Agenda SDQ. Es gratis y sin cuenta; cada envío se "
                      "revisa antes de publicarse.", cuerpo, noindex=not formulario)
     return html, bool(formulario)
+
+
+def pagina_privacidad() -> str:
+    cuerpo = "\n".join([
+        "<h1>Privacidad</h1>",
+        "<p>Agenda SDQ no tiene cuentas ni pide datos para ver la agenda.</p>",
+        "<h2>Al usar el sitio</h2>",
+        "<ul><li>No usamos cookies de seguimiento, publicidad ni herramientas de analítica.</li>"
+        "<li>Los eventos que guardas en «Guardados» se quedan en tu teléfono o computadora (almacenamiento del "
+        "navegador). No nos llegan.</li>"
+        "<li>Las letras del sitio se cargan desde Google Fonts, y los enlaces «Ver en Google Maps» y «Compartir por "
+        "WhatsApp» te llevan a esos servicios, que tienen sus propias reglas de privacidad.</li></ul>",
+        "<h2>Si envías un evento</h2>",
+        '<ul><li>El formulario de <a href="/publica/">Publica tu evento</a> es de Google Forms. Lo que escribes llega '
+        "a una hoja de cálculo privada que solo revisa el equipo de Agenda SDQ.</li>"
+        "<li>El correo de contacto es opcional. Solo lo usamos para preguntarte por tu evento: no se publica, no se "
+        "comparte y no se usa para enviar publicidad.</li>"
+        "<li>Del evento publicamos solo los datos del evento (título, fecha, hora, lugar, precio, enlace y una "
+        "descripción breve), nunca quién lo envió.</li></ul>",
+        f'<p>Para pedir que borremos lo que enviaste, o para cualquier duda, escribe a '
+        f'<a href="mailto:{CONTACTO}">{CONTACTO}</a>.</p>',
+    ])
+    return plantilla("/privacidad/", "Privacidad · Agenda SDQ",
+                     "Qué datos usa Agenda SDQ: sin cuentas ni rastreo; el correo del formulario no se publica.", cuerpo)
 
 
 # --------------------------------------------------------------- escribir ---
@@ -621,6 +646,8 @@ def generar(docs: Path, eventos: list[dict], registro: Registro, hoy: date, book
         _limpiar(docs, "lugares", {v.id for v in book.venues}, log)
     _escribir(docs, "/acerca/", pagina_acerca(eventos))
     urls.append(_abs("/acerca/"))
+    _escribir(docs, "/privacidad/", pagina_privacidad())
+    urls.append(_abs("/privacidad/"))
     html, indexable = pagina_publica(FORMULARIO_URL)
     _escribir(docs, "/publica/", html)
     if indexable:

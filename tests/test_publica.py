@@ -39,7 +39,7 @@ def test_formulario_url_es_de_google_forms():
 def test_la_app_enlaza_publica():
     from pathlib import Path
     js = (Path(__file__).parent.parent / "docs" / "app.js").read_text(encoding="utf-8")
-    assert js.count('href="/publica/"') == 3  # botón de la cabecera y pie del celular y del escritorio
+    assert js.count('href="/publica/"') == 2  # botón de la cabecera y pie legal (LEGAL)
     assert "${PUB}</header>" in js and js.count("${CAB}") >= 3
 
 
@@ -101,5 +101,25 @@ def test_boton_publica_en_la_cabecera_de_las_paginas(tmp_path, monkeypatch):
     sitio(tmp_path)
     exportar(tmp_path, evento())
     hoy = leer(tmp_path, "/hoy/")
-    assert '<div class="cab">' in hoy and '<a class="publica" href="/publica/">' in hoy
+    assert '<div class="cabeza">' in hoy and '<a class="publica" href="/publica/">' in hoy
     assert '<a class="publica" href="/publica/" aria-current="page">' in leer(tmp_path, "/publica/")
+
+
+def test_pie_legal_y_privacidad_en_las_paginas(tmp_path):
+    sitio(tmp_path)
+    exportar(tmp_path, evento())
+    for ruta in ("/hoy/", "/acerca/", "/publica/", "/evento/recital-de-piano-2026-12-05/"):
+        html = leer(tmp_path, ruta)
+        assert "© " in html and "Agenda SDQ · Contacto" in html and f"mailto:{paginas.CONTACTO}" in html
+        assert 'href="/privacidad/"' in html
+    priv = leer(tmp_path, "/privacidad/")
+    assert "no se publica" in priv and "noindex" not in priv
+    assert "https://agendasdq.com/privacidad/" in (tmp_path / "sitemap.xml").read_text()
+    assert "Agenda SDQ · Contacto" in (tmp_path / "index.html").read_text()  # lista estática de la portada
+
+
+def test_la_app_lleva_el_pie_legal_en_cada_pantalla():
+    from pathlib import Path
+    js = (Path(__file__).parent.parent / "docs" / "app.js").read_text(encoding="utf-8")
+    assert f'const CONTACTO="{paginas.CONTACTO}"' in js  # mismo correo en la app y en las páginas
+    assert js.count("${LEGAL}") == 6  # Hoy y Calendario y Guardados, en celular y en escritorio

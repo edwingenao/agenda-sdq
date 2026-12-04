@@ -60,7 +60,7 @@ Si un documento y el código no coinciden, manda el código; actualiza el docume
    (`/evento/<titulo>-<aaaa-mm-dd>/`, decisión de Edwin del 3 dic: título + fecha de la primera función), una por serie curada que se
    repite (`/serie/<titulo>/`, por ejemplo Domingos de Bonyé, en vez de una por domingo), `/hoy/`, `/fin-de-semana/`, `/gratis/`, una por
    chip (`/musica/`, `/teatro-y-danza/`, `/arte/`, `/gastronomia/`, `/cultura/`), una por lugar de `venues.json` (`/lugares/<id>/`) y
-   `/acerca/` y `/publica/` («Publica tu evento», ver abajo). Cada evento de `events.json` trae su `url`. **Las URLs no cambian:** `docs/paginas.json` guarda el slug de cada página con
+   `/acerca/`, `/privacidad/` y `/publica/` («Publica tu evento», ver abajo). Cada evento de `events.json` trae su `url`. **Las URLs no cambian:** `docs/paginas.json` guarda el slug de cada página con
    las claves de todas las fuentes del evento, así que si la fuente corrige el título o el evento se une con otra fuente, sigue en la misma
    URL (no se edita a mano). Cada página de evento lleva datos estructurados `Event` (uno por función; `startDate` solo con fecha si no hay
    hora; `offers` solo con precio conocido; `isAccessibleForFree` solo si la fuente dice gratis; `geo` solo con precisión `edificio`) y su
@@ -71,6 +71,10 @@ Si un documento y el código no coinciden, manda el código; actualiza el docume
    lo cierra) y «Compartir por WhatsApp» manda la URL del evento, que trae su propia vista previa. El sitemap lleva todas las páginas indexables.
    **Freno:** si una corrida trae menos de la mitad de los eventos ya publicados (con 20 o más publicados), no publica nada y la corrida
    termina en rojo (correo de GitHub). Si la baja es real, correr el workflow a mano marcando «forzar» (`AGENDA_FORZAR_PUBLICACION=1`).
+   **Pie y cabecera (4 dic 2026):** todas las pantallas y páginas llevan el botón «Publica tu evento» arriba a la derecha y un pie
+   legal: «© <año> Agenda SDQ», el correo de contacto (`CONTACTO` en `agenda/estatico.py` y en `docs/app.js`; por ahora el de Edwin),
+   el aviso de que los datos vienen de cada fuente y enlaces a Acerca de, Privacidad y Publica tu evento. `/privacidad/` dice que no
+   hay cuentas, cookies de rastreo ni analítica, que Guardados vive en el navegador y que el correo del formulario no se publica.
    Archivos fijos en `docs/`: `robots.txt`, `404.html`, `favicon.svg`, `apple-touch-icon.png`, `og/` y `CNAME` (nunca se borra).
    Search Console (propiedad de dominio, verificada por DNS) tiene enviado `https://agendasdq.com/sitemap.xml`; Bing Webmaster Tools
    se importó desde Search Console el 3 dic 2026. Cuando una corrida publica cambios, el workflow avisa por **IndexNow**

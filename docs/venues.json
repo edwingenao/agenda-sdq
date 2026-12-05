@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T19:21:32+00:00",
+  "generated_at": "2026-12-05T18:55:27+00:00",
   "count": 27,
   "venues": [
     {
@@ -24,15 +24,6 @@
       "id": "casa-de-teatro",
       "name": "Casa de Teatro",
       "address": "Calle Arzobispo Meriño, Ciudad Colonial",
-      "zone": "Ciudad Colonial",
-      "lat": null,
-      "lng": null,
-      "precision": null
-    },
-    {
-      "id": "centro-cultural-banreservas",
-      "name": "Centro Cultural Banreservas",
-      "address": null,
       "zone": "Ciudad Colonial",
       "lat": null,
       "lng": null,
@@ -169,6 +160,15 @@
       "name": "Pabellón de la Fama del Deporte Dominicano",
       "address": null,
       "zone": "",
+      "lat": null,
+      "lng": null,
+      "precision": null
+    },
+    {
+      "id": "parque-pellerano-castro",
+      "name": "Parque Pellerano Castro",
+      "address": null,
+      "zone": "Ciudad Colonial",
       "lat": null,
       "lng": null,
       "precision": null

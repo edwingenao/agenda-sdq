@@ -29,6 +29,31 @@
     ]
    }
   },
+  "aguinaldo-navideno-navidad-centro-leon-2026-2026-12-05": {
+   "ids": [
+    "588b7ef95f47aa6e"
+   ],
+   "datos": {
+    "id": "588b7ef95f47aa6e",
+    "date": "2026-12-05",
+    "title": "Aguinaldo Navideño — Navidad Centro León 2026",
+    "venue": "Patio Caribeño, Centro León",
+    "cat": "Música",
+    "cats": [
+     "Música"
+    ],
+    "time": "18:00",
+    "description": "Presentación musical de la agrupación ATRÉVETE y degustación navideña en el Patio Caribeño del Centro León.",
+    "srcName": "Red Nacional de Museos",
+    "srcUrl": "https://museosrd.gob.do/evento/aguinaldo-navideno-navidad-centro-leon-2026/",
+    "sources": [
+     {
+      "srcName": "Red Nacional de Museos",
+      "srcUrl": "https://museosrd.gob.do/evento/aguinaldo-navideno-navidad-centro-leon-2026/"
+     }
+    ]
+   }
+  },
   "andres-obregon-en-concierto-2026-12-05": {
    "ids": [
     "cf31168b2d24e6c2"
@@ -227,6 +252,59 @@
     ]
    }
   },
+  "cerdita-en-el-ciclo-miradas-desde-espana-2026-12-05": {
+   "ids": [
+    "14c5ebe4773109dd"
+   ],
+   "datos": {
+    "id": "14c5ebe4773109dd",
+    "date": "2026-12-05",
+    "title": "Cerdita en el ciclo Miradas desde España",
+    "venue": "Cinemateca Dominicana, Plaza de la Cultura",
+    "zone": "Plaza de la Cultura",
+    "venueId": "cinemateca-dominicana",
+    "cat": "Cultura",
+    "cats": [
+     "Cultura"
+    ],
+    "price": 0,
+    "time": "16:00",
+    "srcName": "Zona Colonial",
+    "srcUrl": "https://zonacolonial.do/actividad/cerdita-ciclo-miradas-desde-espana/",
+    "sources": [
+     {
+      "srcName": "Zona Colonial",
+      "srcUrl": "https://zonacolonial.do/actividad/cerdita-ciclo-miradas-desde-espana/"
+     }
+    ]
+   }
+  },
+  "colonial-beats-turizoneando-2026-12-05": {
+   "ids": [
+    "95b5ab58392960d5"
+   ],
+   "datos": {
+    "id": "95b5ab58392960d5",
+    "date": "2026-12-05",
+    "title": "COLONIAL BEATS · TURIZONEANDO",
+    "venue": "Parque Duarte, Ciudad Colonial",
+    "zone": "Ciudad Colonial",
+    "cat": "Cultura",
+    "cats": [
+     "Cultura"
+    ],
+    "price": 0,
+    "time": "17:00",
+    "srcName": "Zona Colonial",
+    "srcUrl": "https://zonacolonial.do/actividad/colonial-beats-turizoneando/",
+    "sources": [
+     {
+      "srcName": "Zona Colonial",
+      "srcUrl": "https://zonacolonial.do/actividad/colonial-beats-turizoneando/"
+     }
+    ]
+   }
+  },
   "comedia-navidena-jochy-jochy-daniel-colon-randy-medina-2026-12-05": {
    "ids": [
     "d8b050ee9717dbd6"
@@ -395,15 +473,42 @@
     ]
    }
   },
-  "cuentacuentos-2026-12-05": {
+  "cuenta-cuentos-con-evelyn-caceres-turizoneando-2026-12-05": {
    "ids": [
-    "ba4f39a7c6f2e1a1"
+    "87c4c5320eaab62e"
    ],
    "datos": {
-    "id": "ba4f39a7c6f2e1a1",
+    "id": "87c4c5320eaab62e",
     "date": "2026-12-05",
-    "title": "Cuentacuentos",
-    "venue": "Centro Cultural de España",
+    "title": "CUENTA CUENTOS CON EVELYN CÁCERES · TURIZONEANDO",
+    "venue": "Parque Duarte, Ciudad Colonial",
+    "zone": "Ciudad Colonial",
+    "cat": "Cultura",
+    "cats": [
+     "Cultura"
+    ],
+    "price": 0,
+    "time": "16:00",
+    "srcName": "Zona Colonial",
+    "srcUrl": "https://zonacolonial.do/actividad/cuenta-cuentos-evelyn-caceres-turizoneando/",
+    "sources": [
+     {
+      "srcName": "Zona Colonial",
+      "srcUrl": "https://zonacolonial.do/actividad/cuenta-cuentos-evelyn-caceres-turizoneando/"
+     }
+    ]
+   }
+  },
+  "cuentacuentos-2026-12-05": {
+   "ids": [
+    "ba4f39a7c6f2e1a1",
+    "e0fab1bd2fb3c143"
+   ],
+   "datos": {
+    "id": "e0fab1bd2fb3c143",
+    "date": "2026-12-05",
+    "title": "CUENTA CUENTOS: AYO Y EL TAMBOR",
+    "venue": "Centro Cultural de España, C. Arzobispo Meriño, Ciudad Colonial",
     "zone": "Ciudad Colonial",
     "address": "Calle Arzobispo Meriño 2, Ciudad Colonial",
     "venueId": "centro-cultural-de-espana",
@@ -414,9 +519,13 @@
     "price": 0,
     "time": "16:00",
     "description": "Imparte Estefany VásquezEntrada libre hasta completar aforoPrograma Construcción y Ciudadanía",
-    "srcName": "Centro Cultural de España",
-    "srcUrl": "https://ccesd.aecid.es/w/cuentacuentos",
+    "srcName": "Zona Colonial",
+    "srcUrl": "https://zonacolonial.do/actividad/cuenta-cuentos-ayo-y-el-tambor/",
     "sources": [
+     {
+      "srcName": "Zona Colonial",
+      "srcUrl": "https://zonacolonial.do/actividad/cuenta-cuentos-ayo-y-el-tambor/"
+     },
      {
       "srcName": "Centro Cultural de España",
       "srcUrl": "https://ccesd.aecid.es/w/cuentacuentos"
@@ -840,6 +949,33 @@
     ]
    }
   },
+  "exposicion-arqueologia-del-conectar-de-carmen-talavera-5-de-2026-12-05": {
+   "ids": [
+    "3c4250dc97de2661"
+   ],
+   "datos": {
+    "id": "3c4250dc97de2661",
+    "date": "2026-12-05",
+    "title": "EXPOSICIÓN: «ARQUEOLOGÍA DEL CONECTAR» DE CARMEN TALAVERA · 5 DE DICIEMBRE",
+    "venue": "Centro Cultural de España en Santo Domingo",
+    "zone": "Ciudad Colonial",
+    "address": "Calle Arzobispo Meriño 2, Ciudad Colonial",
+    "venueId": "centro-cultural-de-espana",
+    "cat": "Arte",
+    "cats": [
+     "Arte"
+    ],
+    "price": 0,
+    "srcName": "Zona Colonial",
+    "srcUrl": "https://zonacolonial.do/actividad/exposicion-arqueologia-del-conectar-de-carmen-talavera-%c2%b7-5-de-diciembre/",
+    "sources": [
+     {
+      "srcName": "Zona Colonial",
+      "srcUrl": "https://zonacolonial.do/actividad/exposicion-arqueologia-del-conectar-de-carmen-talavera-%c2%b7-5-de-diciembre/"
+     }
+    ]
+   }
+  },
   "fdt-10x10-75-punaladas-2026-12-05": {
    "ids": [
     "8f179ea8ff689fbb"
@@ -951,6 +1087,88 @@
      {
       "srcName": "Zona Colonial",
       "srcUrl": "https://zonacolonial.do/actividad/fenart-2026-%c2%b7-feria-nacional-de-artesania/"
+     }
+    ]
+   }
+  },
+  "fenart-2026-feria-nacional-de-artesania-5-de-diciembre-2026-12-05": {
+   "ids": [
+    "341bb8eb01291923"
+   ],
+   "datos": {
+    "id": "341bb8eb01291923",
+    "date": "2026-12-05",
+    "title": "FENART 2026 · FERIA NACIONAL DE ARTESANÍA · 5 DE DICIEMBRE",
+    "venue": "Plaza España",
+    "zone": "Ciudad Colonial",
+    "cat": "Arte",
+    "cats": [
+     "Arte"
+    ],
+    "price": 0,
+    "srcName": "Zona Colonial",
+    "srcUrl": "https://zonacolonial.do/actividad/fenart-2026-%c2%b7-feria-nacional-de-artesania-%c2%b7-5-de-diciembre/",
+    "sources": [
+     {
+      "srcName": "Zona Colonial",
+      "srcUrl": "https://zonacolonial.do/actividad/fenart-2026-%c2%b7-feria-nacional-de-artesania-%c2%b7-5-de-diciembre/"
+     }
+    ]
+   }
+  },
+  "fiesta-del-libro-y-la-lectura-lunes-7-al-domingo-13-2026-12-07": {
+   "ids": [
+    "698066528d4ee520"
+   ],
+   "datos": {
+    "id": "698066528d4ee520",
+    "date": "2026-12-07",
+    "end": "2026-12-13",
+    "title": "Fiesta Del Libro y la Lectura | Lunes 7 al Domingo 13 Diciembre 2026",
+    "venue": "Centro Cultural Casa Libros",
+    "cat": "Arte",
+    "cats": [
+     "Arte"
+    ],
+    "price": 1000,
+    "price_max": 2000,
+    "time": "10:00",
+    "description": "🎁 ¡HAY TESOROS QUE SOLO SE DESCUBREN POR SORPRESA! Imagina abrir tu caja y encontrar esa joya literaria que jamás imaginaste tener. El misterio es parte de la magia. Desde RD$1,000. Solo 20 cajas en preventa hasta el 13 de diciembre. ¿Y si el tesoro más increíble le toca a algui…",
+    "ticketUrl": "https://ticketmax.org/evento/900905/",
+    "srcName": "Ticketmax",
+    "srcUrl": "https://ticketmax.org/evento/900905/",
+    "sources": [
+     {
+      "srcName": "Ticketmax",
+      "srcUrl": "https://ticketmax.org/evento/900905/"
+     }
+    ]
+   }
+  },
+  "fiesta-sunset-jazz-concierto-de-intercambio-cultural-unphu-2026-12-11": {
+   "ids": [
+    "b46344e4821b95bb"
+   ],
+   "datos": {
+    "id": "b46344e4821b95bb",
+    "date": "2026-12-11",
+    "title": "Fiesta Sunset Jazz - Concierto de intercambio Cultural UNPHU Music & HFMT - Invierno 2026",
+    "venue": "Dominican Fiesta Hotel & Casino",
+    "zone": "Mirador Sur",
+    "venueId": "dominican-fiesta",
+    "cat": "Música",
+    "cats": [
+     "Música"
+    ],
+    "price": 0,
+    "time": "20:00",
+    "description": "Desde que en el 2016 fue inaugurada la Escuela Internacional de Música Contemporánea de la UNPHU, el Dominican Fiesta Hotel y Jazz en Dominicana a través de su reconocido espacio Fiesta Sunset Jazz, ha venido haciendo variadas presentaciones de sus profesores y estudiantes. Sea l",
+    "srcName": "Jazz en Dominicana",
+    "srcUrl": "https://www.jazzendominicana.com/2026/12/jazz-en-vivo-en-rd-del-6-al-12-de.html#2026-12-11-fiesta-sunset-jazz-concierto-de-intercambio-cultur",
+    "sources": [
+     {
+      "srcName": "Jazz en Dominicana",
+      "srcUrl": "https://www.jazzendominicana.com/2026/12/jazz-en-vivo-en-rd-del-6-al-12-de.html#2026-12-11-fiesta-sunset-jazz-concierto-de-intercambio-cultur"
      }
     ]
    }
@@ -1100,8 +1318,8 @@
    "datos": {
     "id": "6c575200b88a8e15",
     "date": "2026-12-05",
-    "title": "Haina de Jazz 2026 - 12ª Versión",
-    "venue": "Centro Educativo Profesor Manuel Feliz Peña, Municipio Bajos de Haina",
+    "title": "Haina de Jazz 2026 - 12ª versión",
+    "venue": "Centro Educativo profesor Manuel Feliz Peña, Municipio Bajos de Haina",
     "cat": "Música",
     "cats": [
      "Música"
@@ -1278,6 +1496,34 @@
      {
       "srcName": "Ticketmax",
       "srcUrl": "https://ticketmax.org/evento/900837/"
+     }
+    ]
+   }
+  },
+  "jazz-night-2026-12-10": {
+   "ids": [
+    "10a5a879e8df1486"
+   ],
+   "datos": {
+    "id": "10a5a879e8df1486",
+    "date": "2026-12-10",
+    "title": "Jazz Night",
+    "venue": "The Green Room",
+    "zone": "Piantini",
+    "venueId": "the-green-room",
+    "cat": "Música",
+    "cats": [
+     "Música"
+    ],
+    "price": 0,
+    "time": "21:30",
+    "description": "El jazz vuelve a encender, cada jueves, la noche de Jazz que ofrece The Green Room. Este jueves 10 con The Green Room Band. Jazz Night at The Green Room, cada jueves a partir de las 9:30PM en The Green Room en la Calle Andrés Julio Aybar 17 segundo piso, del Ensanche Piantini. No",
+    "srcName": "Jazz en Dominicana",
+    "srcUrl": "https://www.jazzendominicana.com/2026/12/jazz-en-vivo-en-rd-del-6-al-12-de.html#2026-12-10-jazz-night",
+    "sources": [
+     {
+      "srcName": "Jazz en Dominicana",
+      "srcUrl": "https://www.jazzendominicana.com/2026/12/jazz-en-vivo-en-rd-del-6-al-12-de.html#2026-12-10-jazz-night"
      }
     ]
    }
@@ -2093,6 +2339,32 @@
     ]
    }
   },
+  "recreo-colonial-turizoneando-2026-12-05": {
+   "ids": [
+    "c8bc94d1ab7d1459"
+   ],
+   "datos": {
+    "id": "c8bc94d1ab7d1459",
+    "date": "2026-12-05",
+    "title": "RECREO COLONIAL · TURIZONEANDO",
+    "venue": "Parque Duarte, Ciudad Colonial",
+    "zone": "Ciudad Colonial",
+    "cat": "Cultura",
+    "cats": [
+     "Cultura"
+    ],
+    "price": 0,
+    "time": "16:00",
+    "srcName": "Zona Colonial",
+    "srcUrl": "https://zonacolonial.do/actividad/recreo-colonial-turizoneando/",
+    "sources": [
+     {
+      "srcName": "Zona Colonial",
+      "srcUrl": "https://zonacolonial.do/actividad/recreo-colonial-turizoneando/"
+     }
+    ]
+   }
+  },
   "retro-jazz-the-velvet-sessions-martes-29-al-miercoles-30-2026-12-29": {
    "ids": [
     "942f744fe0686eda"
@@ -2174,6 +2446,31 @@
      {
       "srcName": "Zona Colonial",
       "srcUrl": "https://zonacolonial.do/actividad/romeo-y-julieta-%c2%b7-teatro-guloya-sabado-5-de-diciembre/"
+     }
+    ]
+   }
+  },
+  "sabado-con-los-ninos-taller-la-ciencia-de-la-navidad-2026-12-05": {
+   "ids": [
+    "35308c2e126011b0"
+   ],
+   "datos": {
+    "id": "35308c2e126011b0",
+    "date": "2026-12-05",
+    "title": "Sábado con los Niños: taller La Ciencia de la Navidad",
+    "venue": "Museo Memorial de la Resistencia Dominicana, Arzobispo Nouel 210",
+    "cat": "Cultura",
+    "cats": [
+     "Cultura"
+    ],
+    "price": 0,
+    "time": "16:00",
+    "srcName": "Zona Colonial",
+    "srcUrl": "https://zonacolonial.do/actividad/sabado-con-los-ninos-la-ciencia-de-la-navidad/",
+    "sources": [
+     {
+      "srcName": "Zona Colonial",
+      "srcUrl": "https://zonacolonial.do/actividad/sabado-con-los-ninos-la-ciencia-de-la-navidad/"
      }
     ]
    }
@@ -2407,6 +2704,33 @@
     ]
    }
   },
+  "tarde-de-parque-conjunto-santo-domingo-2026-12-05": {
+   "ids": [
+    "0212595601da26d5"
+   ],
+   "datos": {
+    "id": "0212595601da26d5",
+    "date": "2026-12-05",
+    "title": "TARDE DE PARQUE · CONJUNTO SANTO DOMINGO",
+    "venue": "Parque Pellerano Castro",
+    "zone": "Ciudad Colonial",
+    "venueId": "parque-pellerano-castro",
+    "cat": "Cultura",
+    "cats": [
+     "Cultura"
+    ],
+    "price": 0,
+    "time": "18:00",
+    "srcName": "Zona Colonial",
+    "srcUrl": "https://zonacolonial.do/actividad/tarde-de-parque-conjunto-santo-domingo/",
+    "sources": [
+     {
+      "srcName": "Zona Colonial",
+      "srcUrl": "https://zonacolonial.do/actividad/tarde-de-parque-conjunto-santo-domingo/"
+     }
+    ]
+   }
+  },
   "terapia-intensiva-2026-12-10": {
    "ids": [
     "004e56ab7bc00356"
@@ -2431,6 +2755,33 @@
      {
       "srcName": "TIX",
       "srcUrl": "https://tix.do/event/TerapiaIntensiva-1"
+     }
+    ]
+   }
+  },
+  "the-jazz-room-2026-12-11": {
+   "ids": [
+    "45502103718b1c42"
+   ],
+   "datos": {
+    "id": "45502103718b1c42",
+    "date": "2026-12-11",
+    "title": "The Jazz Room",
+    "venue": "The Green Room",
+    "zone": "Piantini",
+    "venueId": "the-green-room",
+    "cat": "Música",
+    "cats": [
+     "Música"
+    ],
+    "price": 900,
+    "description": "The Jazz Room by Fever en The Green Room. Vive una noche que trae de vuelta el ritmo del jazz de las calles de Nueva Orleans de los años 20: cálida, vibrante e imposible de resistir. The Jazz Room at The Green Room, en la Calle Andrés Julio Aybar 17 segundo piso, del Ensanche Pia",
+    "srcName": "Jazz en Dominicana",
+    "srcUrl": "https://www.jazzendominicana.com/2026/12/jazz-en-vivo-en-rd-del-6-al-12-de.html#2026-12-11-the-jazz-room",
+    "sources": [
+     {
+      "srcName": "Jazz en Dominicana",
+      "srcUrl": "https://www.jazzendominicana.com/2026/12/jazz-en-vivo-en-rd-del-6-al-12-de.html#2026-12-11-the-jazz-room"
      }
     ]
    }
@@ -2680,6 +3031,30 @@
      {
       "srcName": "Zona Colonial",
       "srcUrl": "https://zonacolonial.do/actividad/turizoneando-2026-en-la-ciudad-colonial/"
+     }
+    ]
+   }
+  },
+  "turizoneando-2026-en-la-ciudad-colonial-5-de-diciembre-2026-12-05": {
+   "ids": [
+    "03a31529d1a8ce3e"
+   ],
+   "datos": {
+    "id": "03a31529d1a8ce3e",
+    "date": "2026-12-05",
+    "title": "TURIZONEANDO 2026 EN LA CIUDAD COLONIAL · 5 DE DICIEMBRE",
+    "venue": "Ciudad Colonial",
+    "zone": "Ciudad Colonial",
+    "cat": "Cultura",
+    "cats": [
+     "Cultura"
+    ],
+    "srcName": "Zona Colonial",
+    "srcUrl": "https://zonacolonial.do/actividad/turizoneando-2026-en-la-ciudad-colonial-%c2%b7-5-de-diciembre/",
+    "sources": [
+     {
+      "srcName": "Zona Colonial",
+      "srcUrl": "https://zonacolonial.do/actividad/turizoneando-2026-en-la-ciudad-colonial-%c2%b7-5-de-diciembre/"
      }
     ]
    }

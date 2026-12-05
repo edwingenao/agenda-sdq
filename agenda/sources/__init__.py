@@ -6,6 +6,7 @@ from agenda.sources.funglode import Funglode
 from agenda.sources.jazz_en_dominicana import JazzEnDominicana
 from agenda.sources.museosrd import MuseosRD
 from agenda.sources.recurring import SeriesRecurrentes
+from agenda.sources.revista_mercado import RevistaMercado
 from agenda.sources.sic import MinisterioCulturaSIC
 from agenda.sources.teatro_las_mascaras import TeatroLasMascaras
 from agenda.sources.teatro_nacional import TeatroNacional
@@ -13,4 +14,4 @@ from agenda.sources.ticketmax import Ticketmax
 from agenda.sources.tix import Tix
 from agenda.sources.zona_colonial import ZonaColonial
 
-SOURCES = {cls.id: cls for cls in (TeatroNacional, ZonaColonial, CentroCulturalEspana, CasaDeTeatro, JazzEnDominicana, MinisterioCulturaSIC, CentroLeon, SeriesRecurrentes, TeatroLasMascaras, FundacionSinfonia, Ticketmax, Tix, MuseosRD, Funglode)}
+SOURCES = {cls.id: cls for cls in (TeatroNacional, ZonaColonial, CentroCulturalEspana, CasaDeTeatro, JazzEnDominicana, MinisterioCulturaSIC, CentroLeon, SeriesRecurrentes, TeatroLasMascaras, FundacionSinfonia, Ticketmax, Tix, MuseosRD, Funglode, RevistaMercado)}

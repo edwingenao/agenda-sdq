@@ -29,6 +29,34 @@
     ]
    }
   },
+  "ada-balcacer-trazo-indeleble-inauguracion-2026-12-09": {
+   "ids": [
+    "5c1b04ba0e182712"
+   ],
+   "datos": {
+    "id": "5c1b04ba0e182712",
+    "date": "2026-12-09",
+    "title": "ADA BALCÁCER: TRAZO INDELEBLE · INAUGURACIÓN",
+    "venue": "Quinta Dominica, calle Padre Billini #202, Ciudad Colonial",
+    "zone": "Ciudad Colonial",
+    "address": "Calle Padre Billini 202, Ciudad Colonial",
+    "venueId": "quinta-dominica",
+    "cat": "Arte",
+    "cats": [
+     "Arte"
+    ],
+    "price": 0,
+    "time": "19:00",
+    "srcName": "Zona Colonial",
+    "srcUrl": "https://zonacolonial.do/actividad/ada-balcacer-trazo-indeleble-inauguracion/",
+    "sources": [
+     {
+      "srcName": "Zona Colonial",
+      "srcUrl": "https://zonacolonial.do/actividad/ada-balcacer-trazo-indeleble-inauguracion/"
+     }
+    ]
+   }
+  },
   "aguinaldo-navideno-navidad-centro-leon-2026-2026-12-05": {
    "ids": [
     "588b7ef95f47aa6e"
@@ -111,6 +139,33 @@
     ]
    }
   },
+  "apertura-nadie-es-uno-plural-es-cotidiano-2026-12-09": {
+   "ids": [
+    "0e603e60761a20be"
+   ],
+   "datos": {
+    "id": "0e603e60761a20be",
+    "date": "2026-12-09",
+    "title": "APERTURA: «NADIE ES UNO: PLURAL ES COTIDIANO»",
+    "venue": "Casa de Teatro",
+    "zone": "Ciudad Colonial",
+    "address": "Calle Arzobispo Meriño, Ciudad Colonial",
+    "venueId": "casa-de-teatro",
+    "cat": "Arte",
+    "cats": [
+     "Arte"
+    ],
+    "time": "19:00",
+    "srcName": "Zona Colonial",
+    "srcUrl": "https://zonacolonial.do/actividad/apertura-nadie-es-uno-plural-es-cotidiano/",
+    "sources": [
+     {
+      "srcName": "Zona Colonial",
+      "srcUrl": "https://zonacolonial.do/actividad/apertura-nadie-es-uno-plural-es-cotidiano/"
+     }
+    ]
+   }
+  },
   "arbol-de-los-deseos-4-de-diciembre-2026-12-04": {
    "ids": [
     "95faef8c9cd69e09"
@@ -132,6 +187,31 @@
      {
       "srcName": "Zona Colonial",
       "srcUrl": "https://zonacolonial.do/actividad/arbol-de-los-deseos-4-de-diciembre/"
+     }
+    ]
+   }
+  },
+  "arbol-de-los-deseos-6-de-diciembre-2026-12-06": {
+   "ids": [
+    "7380edd2ab5bb509"
+   ],
+   "datos": {
+    "id": "7380edd2ab5bb509",
+    "date": "2026-12-06",
+    "title": "ÁRBOL DE LOS DESEOS · 6 DE DICIEMBRE",
+    "venue": "Explanada del Convento de los Dominicos, Ciudad Colonial",
+    "zone": "Ciudad Colonial",
+    "cat": "Cultura",
+    "cats": [
+     "Cultura"
+    ],
+    "price": 0,
+    "srcName": "Zona Colonial",
+    "srcUrl": "https://zonacolonial.do/actividad/arbol-de-los-deseos-6-de-diciembre/",
+    "sources": [
+     {
+      "srcName": "Zona Colonial",
+      "srcUrl": "https://zonacolonial.do/actividad/arbol-de-los-deseos-6-de-diciembre/"
      }
     ]
    }
@@ -305,6 +385,32 @@
     ]
    }
   },
+  "colonial-beats-turizoneando-6-de-diciembre-2026-12-06": {
+   "ids": [
+    "8752e445c51fbf06"
+   ],
+   "datos": {
+    "id": "8752e445c51fbf06",
+    "date": "2026-12-06",
+    "title": "COLONIAL BEATS · TURIZONEANDO · 6 DE DICIEMBRE",
+    "venue": "Parque Duarte, Ciudad Colonial",
+    "zone": "Ciudad Colonial",
+    "cat": "Cultura",
+    "cats": [
+     "Cultura"
+    ],
+    "price": 0,
+    "time": "17:00",
+    "srcName": "Zona Colonial",
+    "srcUrl": "https://zonacolonial.do/actividad/colonial-beats-turizoneando-6-de-diciembre/",
+    "sources": [
+     {
+      "srcName": "Zona Colonial",
+      "srcUrl": "https://zonacolonial.do/actividad/colonial-beats-turizoneando-6-de-diciembre/"
+     }
+    ]
+   }
+  },
   "comedia-navidena-jochy-jochy-daniel-colon-randy-medina-2026-12-05": {
    "ids": [
     "d8b050ee9717dbd6"
@@ -363,13 +469,14 @@
   },
   "concierto-blanco-a-la-madre-inmaculada-2026-12-08": {
    "ids": [
-    "01716ac3ec335d3b"
+    "01716ac3ec335d3b",
+    "8bf4ab5890c6392d"
    ],
    "datos": {
-    "id": "01716ac3ec335d3b",
+    "id": "8bf4ab5890c6392d",
     "date": "2026-12-08",
-    "title": "Concierto Blanco a la Madre Inmaculada",
-    "venue": "Museo de la Catedral de Santo Domingo",
+    "title": "CONCIERTO BLANCO A LA MADRE INMACULADA",
+    "venue": "Museo de la Catedral",
     "zone": "Ciudad Colonial",
     "address": "Calle Isabel la Católica 103, Ciudad Colonial",
     "venueId": "museo-de-la-catedral",
@@ -381,9 +488,13 @@
     "price_max": 2000,
     "time": "20:00",
     "description": "Concierto a cargo de la soprano Nathalie Peña-Comas en el Museo de la Catedral de Santo Domingo.",
-    "srcName": "Red Nacional de Museos",
-    "srcUrl": "https://museosrd.gob.do/evento/concierto-blanco-a-la-madre-inmaculada/",
+    "srcName": "Zona Colonial",
+    "srcUrl": "https://zonacolonial.do/actividad/concierto-blanco-a-la-madre-inmaculada/",
     "sources": [
+     {
+      "srcName": "Zona Colonial",
+      "srcUrl": "https://zonacolonial.do/actividad/concierto-blanco-a-la-madre-inmaculada/"
+     },
      {
       "srcName": "Red Nacional de Museos",
       "srcUrl": "https://museosrd.gob.do/evento/concierto-blanco-a-la-madre-inmaculada/"
@@ -418,6 +529,34 @@
     ]
    }
   },
+  "conversatorio-el-paisaje-natural-y-cultural-en-la-musica-2026-12-08": {
+   "ids": [
+    "8353ef3554a52819"
+   ],
+   "datos": {
+    "id": "8353ef3554a52819",
+    "date": "2026-12-08",
+    "title": "Conversatorio: El paisaje natural y cultural en la música dominicana",
+    "venue": "Casa del Cordón, Ciudad Colonial",
+    "zone": "Ciudad Colonial",
+    "address": "Calle Isabel la Católica, Ciudad Colonial",
+    "venueId": "casa-del-cordon",
+    "cat": "Música",
+    "cats": [
+     "Música"
+    ],
+    "price": 0,
+    "time": "19:00",
+    "srcName": "Zona Colonial",
+    "srcUrl": "https://zonacolonial.do/actividad/conversatorio-el-paisaje-natural-y-cultural-en-la-musica-dominicana/",
+    "sources": [
+     {
+      "srcName": "Zona Colonial",
+      "srcUrl": "https://zonacolonial.do/actividad/conversatorio-el-paisaje-natural-y-cultural-en-la-musica-dominicana/"
+     }
+    ]
+   }
+  },
   "corito-en-la-zona-en-musica-en-el-parque-2026-12-05": {
    "ids": [
     "8baf6da2a51c034f"
@@ -440,6 +579,32 @@
      {
       "srcName": "Zona Colonial",
       "srcUrl": "https://zonacolonial.do/actividad/corito-en-la-zona-musica-en-el-parque/"
+     }
+    ]
+   }
+  },
+  "coro-armonia-en-musica-en-el-parque-2026-12-06": {
+   "ids": [
+    "39a9f4582607bebc"
+   ],
+   "datos": {
+    "id": "39a9f4582607bebc",
+    "date": "2026-12-06",
+    "title": "Coro Armonía en Música en el Parque",
+    "venue": "Parque Duarte, Ciudad Colonial",
+    "zone": "Ciudad Colonial",
+    "cat": "Música",
+    "cats": [
+     "Música"
+    ],
+    "price": 0,
+    "time": "19:00",
+    "srcName": "Zona Colonial",
+    "srcUrl": "https://zonacolonial.do/actividad/coro-armonia-musica-en-el-parque/",
+    "sources": [
+     {
+      "srcName": "Zona Colonial",
+      "srcUrl": "https://zonacolonial.do/actividad/coro-armonia-musica-en-el-parque/"
      }
     ]
    }
@@ -976,6 +1141,33 @@
     ]
    }
   },
+  "exposicion-arqueologia-del-conectar-de-carmen-talavera-6-de-2026-12-06": {
+   "ids": [
+    "095060d066937cff"
+   ],
+   "datos": {
+    "id": "095060d066937cff",
+    "date": "2026-12-06",
+    "title": "EXPOSICIÓN: «ARQUEOLOGÍA DEL CONECTAR» DE CARMEN TALAVERA · 6 DE DICIEMBRE",
+    "venue": "Centro Cultural de España en Santo Domingo",
+    "zone": "Ciudad Colonial",
+    "address": "Calle Arzobispo Meriño 2, Ciudad Colonial",
+    "venueId": "centro-cultural-de-espana",
+    "cat": "Arte",
+    "cats": [
+     "Arte"
+    ],
+    "price": 0,
+    "srcName": "Zona Colonial",
+    "srcUrl": "https://zonacolonial.do/actividad/exposicion-arqueologia-del-conectar-de-carmen-talavera-%c2%b7-6-de-diciembre/",
+    "sources": [
+     {
+      "srcName": "Zona Colonial",
+      "srcUrl": "https://zonacolonial.do/actividad/exposicion-arqueologia-del-conectar-de-carmen-talavera-%c2%b7-6-de-diciembre/"
+     }
+    ]
+   }
+  },
   "fdt-10x10-75-punaladas-2026-12-05": {
    "ids": [
     "8f179ea8ff689fbb"
@@ -1112,6 +1304,31 @@
      {
       "srcName": "Zona Colonial",
       "srcUrl": "https://zonacolonial.do/actividad/fenart-2026-%c2%b7-feria-nacional-de-artesania-%c2%b7-5-de-diciembre/"
+     }
+    ]
+   }
+  },
+  "fenart-2026-feria-nacional-de-artesania-6-de-diciembre-2026-12-06": {
+   "ids": [
+    "578fb64bb34eed80"
+   ],
+   "datos": {
+    "id": "578fb64bb34eed80",
+    "date": "2026-12-06",
+    "title": "FENART 2026 · FERIA NACIONAL DE ARTESANÍA · 6 DE DICIEMBRE",
+    "venue": "Plaza España",
+    "zone": "Ciudad Colonial",
+    "cat": "Arte",
+    "cats": [
+     "Arte"
+    ],
+    "price": 0,
+    "srcName": "Zona Colonial",
+    "srcUrl": "https://zonacolonial.do/actividad/fenart-2026-%c2%b7-feria-nacional-de-artesania-%c2%b7-6-de-diciembre/",
+    "sources": [
+     {
+      "srcName": "Zona Colonial",
+      "srcUrl": "https://zonacolonial.do/actividad/fenart-2026-%c2%b7-feria-nacional-de-artesania-%c2%b7-6-de-diciembre/"
      }
     ]
    }
@@ -1358,6 +1575,31 @@
      {
       "srcName": "Ticketmax",
       "srcUrl": "https://ticketmax.org/evento/900857/"
+     }
+    ]
+   }
+  },
+  "historia-del-primer-cementerio-municipal-de-santo-domingo-2026-12-08": {
+   "ids": [
+    "0b24e1ea4e1ed226"
+   ],
+   "datos": {
+    "id": "0b24e1ea4e1ed226",
+    "date": "2026-12-08",
+    "title": "Historia del Primer Cementerio Municipal de Santo Domingo · Conferencia",
+    "venue": "Sala de Conferencias Vetilio Alfau, Museo Nacional de Historia y Geografía",
+    "cat": "Cultura",
+    "cats": [
+     "Cultura"
+    ],
+    "price": 0,
+    "time": "11:00",
+    "srcName": "Zona Colonial",
+    "srcUrl": "https://zonacolonial.do/actividad/historia-del-primer-cementerio-municipal-de-santo-domingo-conferencia/",
+    "sources": [
+     {
+      "srcName": "Zona Colonial",
+      "srcUrl": "https://zonacolonial.do/actividad/historia-del-primer-cementerio-municipal-de-santo-domingo-conferencia/"
      }
     ]
    }
@@ -2115,6 +2357,31 @@
     ]
    }
   },
+  "noche-larga-de-museos-version-navidad-6-de-diciembre-2026-12-06": {
+   "ids": [
+    "f51114fcbd71760c"
+   ],
+   "datos": {
+    "id": "f51114fcbd71760c",
+    "date": "2026-12-06",
+    "title": "NOCHE LARGA DE MUSEOS · VERSIÓN NAVIDAD · 6 DE DICIEMBRE",
+    "venue": "Palacio Virreinal Museo Diego Colón",
+    "cat": "Cultura",
+    "cats": [
+     "Cultura"
+    ],
+    "price": 0,
+    "time": "10:00",
+    "srcName": "Zona Colonial",
+    "srcUrl": "https://zonacolonial.do/actividad/noche-larga-de-museos-version-navidad-6-de-diciembre/",
+    "sources": [
+     {
+      "srcName": "Zona Colonial",
+      "srcUrl": "https://zonacolonial.do/actividad/noche-larga-de-museos-version-navidad-6-de-diciembre/"
+     }
+    ]
+   }
+  },
   "noches-de-arte-y-tradicion-edicion-navidad-en-el-marco-de-2026-12-05": {
    "ids": [
     "cbd31aefd78c9e9a"
@@ -2197,13 +2464,13 @@
   },
   "pavel-nunez-tu-en-mi-vida-sessions-2026-12-09": {
    "ids": [
+    "0a2ef37789b5b024",
     "0addca6c0292ae72"
    ],
    "datos": {
-    "id": "0addca6c0292ae72",
+    "id": "0a2ef37789b5b024",
     "date": "2026-12-09",
-    "end": "2026-12-23",
-    "title": "Pavel Núñez: Tú en mi vida Sessions",
+    "title": "PAVEL NÚÑEZ & EL CORREDOR DE LA 27: «TÚ EN MI VIDA SESSIONS» · 9 DE DICIEMBRE",
     "venue": "Casa de Teatro",
     "zone": "Ciudad Colonial",
     "address": "Calle Arzobispo Meriño, Ciudad Colonial",
@@ -2212,11 +2479,18 @@
     "cats": [
      "Música"
     ],
+    "price": 2000,
+    "price_max": 2000,
+    "time": "21:00",
     "description": "Luego de su paso por Estados Unidos con su “Tu en vida Tour “, Pavel y el Corredor de la 27 regresan a RD con “Tu en mi vida SESSIONS” para una hermosa residencia melódica en Casa De teatro, los primeros 4 miércoles de diciembre. Hasta entonces la canción queda pausa, suspendida…",
     "ticketUrl": "https://tix.do/event/Pavel-19",
-    "srcName": "TIX",
-    "srcUrl": "https://tix.do/event/Pavel-19",
+    "srcName": "Zona Colonial",
+    "srcUrl": "https://zonacolonial.do/actividad/pavel-nunez-el-corredor-de-la-27-tu-en-mi-vida-sessions-%c2%b7-9-de-diciembre/",
     "sources": [
+     {
+      "srcName": "Zona Colonial",
+      "srcUrl": "https://zonacolonial.do/actividad/pavel-nunez-el-corredor-de-la-27-tu-en-mi-vida-sessions-%c2%b7-9-de-diciembre/"
+     },
      {
       "srcName": "TIX",
       "srcUrl": "https://tix.do/event/Pavel-19"
@@ -2276,6 +2550,34 @@
      {
       "srcName": "Ticketmax",
       "srcUrl": "https://ticketmax.org/evento/900512/"
+     }
+    ]
+   }
+  },
+  "presentacion-de-libro-enriquillo-2026-12-10": {
+   "ids": [
+    "587de8870d878932"
+   ],
+   "datos": {
+    "id": "587de8870d878932",
+    "date": "2026-12-10",
+    "title": "PRESENTACIÓN DE LIBRO: “ENRIQUILLO”",
+    "venue": "Quinta Dominica",
+    "zone": "Ciudad Colonial",
+    "address": "Calle Padre Billini 202, Ciudad Colonial",
+    "venueId": "quinta-dominica",
+    "cat": "Cultura",
+    "cats": [
+     "Cultura"
+    ],
+    "price": 0,
+    "time": "19:00",
+    "srcName": "Zona Colonial",
+    "srcUrl": "https://zonacolonial.do/actividad/presentacion-de-libro-enriquillo/",
+    "sources": [
+     {
+      "srcName": "Zona Colonial",
+      "srcUrl": "https://zonacolonial.do/actividad/presentacion-de-libro-enriquillo/"
      }
     ]
    }
@@ -2365,6 +2667,32 @@
     ]
    }
   },
+  "recreo-colonial-turizoneando-6-de-diciembre-2026-12-06": {
+   "ids": [
+    "3e7aee07fe19e52c"
+   ],
+   "datos": {
+    "id": "3e7aee07fe19e52c",
+    "date": "2026-12-06",
+    "title": "RECREO COLONIAL · TURIZONEANDO · 6 DE DICIEMBRE",
+    "venue": "Parque Duarte, Ciudad Colonial",
+    "zone": "Ciudad Colonial",
+    "cat": "Cultura",
+    "cats": [
+     "Cultura"
+    ],
+    "price": 0,
+    "time": "16:00",
+    "srcName": "Zona Colonial",
+    "srcUrl": "https://zonacolonial.do/actividad/recreo-colonial-turizoneando-6-de-diciembre/",
+    "sources": [
+     {
+      "srcName": "Zona Colonial",
+      "srcUrl": "https://zonacolonial.do/actividad/recreo-colonial-turizoneando-6-de-diciembre/"
+     }
+    ]
+   }
+  },
   "retro-jazz-the-velvet-sessions-martes-29-al-miercoles-30-2026-12-29": {
    "ids": [
     "942f744fe0686eda"
@@ -2417,6 +2745,35 @@
      {
       "srcName": "Zona Colonial",
       "srcUrl": "https://zonacolonial.do/actividad/rinconcito-timbalero-%c2%b7-turizoneando-navidad/"
+     }
+    ]
+   }
+  },
+  "romeo-y-julieta-teatro-guloya-domingo-6-de-diciembre-2026-12-06": {
+   "ids": [
+    "a4d075cb34bb9ca3"
+   ],
+   "datos": {
+    "id": "a4d075cb34bb9ca3",
+    "date": "2026-12-06",
+    "title": "ROMEO Y JULIETA · TEATRO GULOYA (DOMINGO 6 DE DICIEMBRE)",
+    "venue": "Sala Otto Coro, Teatro Guloya",
+    "zone": "Ciudad Colonial",
+    "address": "Arzobispo Portes 205, Ciudad Colonial",
+    "venueId": "teatro-guloya",
+    "cat": "Teatro",
+    "cats": [
+     "Teatro"
+    ],
+    "price": 700,
+    "price_max": 700,
+    "time": "18:30",
+    "srcName": "Zona Colonial",
+    "srcUrl": "https://zonacolonial.do/actividad/romeo-y-julieta-%c2%b7-teatro-guloya-domingo-6-de-diciembre/",
+    "sources": [
+     {
+      "srcName": "Zona Colonial",
+      "srcUrl": "https://zonacolonial.do/actividad/romeo-y-julieta-%c2%b7-teatro-guloya-domingo-6-de-diciembre/"
      }
     ]
    }
@@ -2617,6 +2974,32 @@
     ]
    }
   },
+  "suspiritos-de-la-fortuna-2026-12-06": {
+   "ids": [
+    "1a86ea402b11c687"
+   ],
+   "datos": {
+    "id": "1a86ea402b11c687",
+    "date": "2026-12-06",
+    "title": "SUSPIRITOS DE LA FORTUNA",
+    "venue": "Convento de los Dominicos, Ciudad Colonial",
+    "zone": "Ciudad Colonial",
+    "cat": "Cultura",
+    "cats": [
+     "Cultura"
+    ],
+    "price": 0,
+    "time": "18:00",
+    "srcName": "Zona Colonial",
+    "srcUrl": "https://zonacolonial.do/actividad/suspiritos-de-la-fortuna/",
+    "sources": [
+     {
+      "srcName": "Zona Colonial",
+      "srcUrl": "https://zonacolonial.do/actividad/suspiritos-de-la-fortuna/"
+     }
+    ]
+   }
+  },
   "taller-curaduria-y-practicas-expositivas-desde-una-mirada-2026-12-04": {
    "ids": [
     "71290cc0e1500fc0"
@@ -2731,6 +3114,32 @@
     ]
    }
   },
+  "tarde-magica-mago-almanak-2026-12-06": {
+   "ids": [
+    "11c25e127c2ffc1c"
+   ],
+   "datos": {
+    "id": "11c25e127c2ffc1c",
+    "date": "2026-12-06",
+    "title": "TARDE MÁGICA · MAGO ALMANAK",
+    "venue": "Parque Duarte, Ciudad Colonial",
+    "zone": "Ciudad Colonial",
+    "cat": "Cultura",
+    "cats": [
+     "Cultura"
+    ],
+    "price": 0,
+    "time": "16:00",
+    "srcName": "Zona Colonial",
+    "srcUrl": "https://zonacolonial.do/actividad/tarde-magica-mago-almanak/",
+    "sources": [
+     {
+      "srcName": "Zona Colonial",
+      "srcUrl": "https://zonacolonial.do/actividad/tarde-magica-mago-almanak/"
+     }
+    ]
+   }
+  },
   "terapia-intensiva-2026-12-10": {
    "ids": [
     "004e56ab7bc00356"
@@ -2788,7 +3197,8 @@
   },
   "todo-estara-bien-2026-12-10": {
    "ids": [
-    "d20294df6b1a9ec3"
+    "d20294df6b1a9ec3",
+    "d92f9198fc24e245"
    ],
    "datos": {
     "id": "d20294df6b1a9ec3",
@@ -2811,6 +3221,10 @@
      {
       "srcName": "Ticketmax",
       "srcUrl": "https://ticketmax.org/evento/900151/"
+     },
+     {
+      "srcName": "Zona Colonial",
+      "srcUrl": "https://zonacolonial.do/actividad/obra-teatral-y-musical-todo-estara-bien/"
      }
     ]
    }
@@ -3059,6 +3473,30 @@
     ]
    }
   },
+  "turizoneando-2026-en-la-ciudad-colonial-6-de-diciembre-2026-12-06": {
+   "ids": [
+    "cc7937067e9d76dd"
+   ],
+   "datos": {
+    "id": "cc7937067e9d76dd",
+    "date": "2026-12-06",
+    "title": "TURIZONEANDO 2026 EN LA CIUDAD COLONIAL · 6 DE DICIEMBRE",
+    "venue": "Ciudad Colonial",
+    "zone": "Ciudad Colonial",
+    "cat": "Cultura",
+    "cats": [
+     "Cultura"
+    ],
+    "srcName": "Zona Colonial",
+    "srcUrl": "https://zonacolonial.do/actividad/turizoneando-2026-en-la-ciudad-colonial-%c2%b7-6-de-diciembre/",
+    "sources": [
+     {
+      "srcName": "Zona Colonial",
+      "srcUrl": "https://zonacolonial.do/actividad/turizoneando-2026-en-la-ciudad-colonial-%c2%b7-6-de-diciembre/"
+     }
+    ]
+   }
+  },
   "un-violin-en-navidad-con-pedro-ubiera-2026-12-04": {
    "ids": [
     "c25f740e9cb90f12"
@@ -3080,6 +3518,35 @@
      {
       "srcName": "Zona Colonial",
       "srcUrl": "https://zonacolonial.do/actividad/un-violin-en-navidad-pedro-ubiera/"
+     }
+    ]
+   }
+  },
+  "valerie-morales-de-mil-maneras-2026-12-07": {
+   "ids": [
+    "a8250a5dacd14191"
+   ],
+   "datos": {
+    "id": "a8250a5dacd14191",
+    "date": "2026-12-07",
+    "title": "VALERIE MORALES: DE MIL MANERAS",
+    "venue": "Casa de Teatro",
+    "zone": "Ciudad Colonial",
+    "address": "Calle Arzobispo Meriño, Ciudad Colonial",
+    "venueId": "casa-de-teatro",
+    "cat": "Música",
+    "cats": [
+     "Música"
+    ],
+    "price": 1000,
+    "price_max": 1000,
+    "time": "21:00",
+    "srcName": "Zona Colonial",
+    "srcUrl": "https://zonacolonial.do/actividad/valerie-morales-de-mil-maneras/",
+    "sources": [
+     {
+      "srcName": "Zona Colonial",
+      "srcUrl": "https://zonacolonial.do/actividad/valerie-morales-de-mil-maneras/"
      }
     ]
    }
@@ -3221,6 +3688,34 @@
      {
       "srcName": "Ticketmax",
       "srcUrl": "https://ticketmax.org/evento/900662/"
+     }
+    ]
+   }
+  },
+  "vino-tinta-16-12-26-6-00-pm-8-00-pm-2026-12-16": {
+   "ids": [
+    "3ab3fe3388d26927"
+   ],
+   "datos": {
+    "id": "3ab3fe3388d26927",
+    "date": "2026-12-16",
+    "title": "Vino & Tinta 16.12.26 | 6:00 PM - 8:00 PM",
+    "venue": "Centro Cultural Casa Libros",
+    "cat": "Arte",
+    "cats": [
+     "Arte",
+     "Gastronomía"
+    ],
+    "price": 300,
+    "time": "18:00",
+    "description": "Hay soledades que se convierten en poesía. 🍷📚 Conoce a Carlos Ramón Salcedo Camacho, jurista, escritor y poeta, en Vino &amp; Tinta. Un encuentro alrededor de La soledad habitada. Expediente sin foliar, para compartir palabras, pensamiento y nuevas lecturas. Acompaña a Luis Robe…",
+    "ticketUrl": "https://ticketmax.org/evento/900928/",
+    "srcName": "Ticketmax",
+    "srcUrl": "https://ticketmax.org/evento/900928/",
+    "sources": [
+     {
+      "srcName": "Ticketmax",
+      "srcUrl": "https://ticketmax.org/evento/900928/"
      }
     ]
    }
@@ -3369,7 +3864,7 @@
      }
     ]
    },
-   "ultima": "2026-12-27"
+   "ultima": "2027-01-03"
   }
  }
 }

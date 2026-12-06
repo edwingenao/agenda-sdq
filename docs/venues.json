@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-05T18:55:27+00:00",
-  "count": 27,
+  "generated_at": "2026-12-06T18:51:56+00:00",
+  "count": 25,
   "venues": [
     {
       "id": "auditorio-casa-san-pablo",
@@ -30,6 +30,15 @@
       "precision": null
     },
     {
+      "id": "casa-del-cordon",
+      "name": "Casa del Cordón",
+      "address": "Calle Isabel la Católica, Ciudad Colonial",
+      "zone": "Ciudad Colonial",
+      "lat": null,
+      "lng": null,
+      "precision": null
+    },
+    {
       "id": "centro-cultural-de-espana",
       "name": "Centro Cultural de España (CCE)",
       "address": "Calle Arzobispo Meriño 2, Ciudad Colonial",
@@ -37,15 +46,6 @@
       "lat": null,
       "lng": null,
       "precision": null
-    },
-    {
-      "id": "cinemateca-dominicana",
-      "name": "Cinemateca Dominicana",
-      "address": null,
-      "zone": "Plaza de la Cultura",
-      "lat": 18.47056,
-      "lng": -69.91083,
-      "precision": "sector"
     },
     {
       "id": "dominican-fiesta",
@@ -165,15 +165,6 @@
       "precision": null
     },
     {
-      "id": "parque-pellerano-castro",
-      "name": "Parque Pellerano Castro",
-      "address": null,
-      "zone": "Ciudad Colonial",
-      "lat": null,
-      "lng": null,
-      "precision": null
-    },
-    {
       "id": "quinta-dominica",
       "name": "Quinta Dominica",
       "address": "Calle Padre Billini 202, Ciudad Colonial",
@@ -195,15 +186,6 @@
       "id": "sala-manuel-rueda",
       "name": "Sala Manuel Rueda (Bellas Artes)",
       "address": "Palacio de Bellas Artes, Av. Máximo Gómez esq. Av. Independencia",
-      "zone": "",
-      "lat": null,
-      "lng": null,
-      "precision": null
-    },
-    {
-      "id": "seven-lounge",
-      "name": "Seven Lounge",
-      "address": null,
       "zone": "",
       "lat": null,
       "lng": null,

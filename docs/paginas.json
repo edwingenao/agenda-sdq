@@ -216,6 +216,31 @@
     ]
    }
   },
+  "arbol-de-los-deseos-7-de-diciembre-2026-12-07": {
+   "ids": [
+    "c976dca58768e4af"
+   ],
+   "datos": {
+    "id": "c976dca58768e4af",
+    "date": "2026-12-07",
+    "title": "ÁRBOL DE LOS DESEOS · 7 DE DICIEMBRE",
+    "venue": "Explanada del Convento de los Dominicos, Ciudad Colonial",
+    "zone": "Ciudad Colonial",
+    "cat": "Cultura",
+    "cats": [
+     "Cultura"
+    ],
+    "price": 0,
+    "srcName": "Zona Colonial",
+    "srcUrl": "https://zonacolonial.do/actividad/arbol-de-los-deseos-7-de-diciembre/",
+    "sources": [
+     {
+      "srcName": "Zona Colonial",
+      "srcUrl": "https://zonacolonial.do/actividad/arbol-de-los-deseos-7-de-diciembre/"
+     }
+    ]
+   }
+  },
   "blipi-santo-domingo-2027-02-06": {
    "ids": [
     "cfa587443ea3ea25"
@@ -359,6 +384,34 @@
     ]
    }
   },
+  "cine-clasico-musica-y-lagrimas-2026-12-08": {
+   "ids": [
+    "92ae186cf035b659"
+   ],
+   "datos": {
+    "id": "92ae186cf035b659",
+    "date": "2026-12-08",
+    "title": "CINE CLÁSICO: “MÚSICA Y LÁGRIMAS”",
+    "venue": "Centro Cultural Banreservas",
+    "zone": "Ciudad Colonial",
+    "venueId": "centro-cultural-banreservas",
+    "cat": "Cine",
+    "cats": [
+     "Cine",
+     "Música"
+    ],
+    "price": 0,
+    "time": "19:00",
+    "srcName": "Zona Colonial",
+    "srcUrl": "https://zonacolonial.do/actividad/cine-clasico-musica-y-lagrimas/",
+    "sources": [
+     {
+      "srcName": "Zona Colonial",
+      "srcUrl": "https://zonacolonial.do/actividad/cine-clasico-musica-y-lagrimas/"
+     }
+    ]
+   }
+  },
   "colonial-beats-turizoneando-2026-12-05": {
    "ids": [
     "95b5ab58392960d5"
@@ -498,6 +551,32 @@
      {
       "srcName": "Red Nacional de Museos",
       "srcUrl": "https://museosrd.gob.do/evento/concierto-blanco-a-la-madre-inmaculada/"
+     }
+    ]
+   }
+  },
+  "concierto-de-navidad-coro-nacional-2026-12-10": {
+   "ids": [
+    "23e80706a7363826"
+   ],
+   "datos": {
+    "id": "23e80706a7363826",
+    "date": "2026-12-10",
+    "title": "CONCIERTO DE NAVIDAD · CORO NACIONAL",
+    "venue": "Convento de los Dominicos, Calle Padre Billini esq. Hostos, Zona Colonial",
+    "zone": "Ciudad Colonial",
+    "cat": "Música",
+    "cats": [
+     "Música"
+    ],
+    "price": 0,
+    "time": "19:30",
+    "srcName": "Zona Colonial",
+    "srcUrl": "https://zonacolonial.do/actividad/concierto-de-navidad-coro-nacional/",
+    "sources": [
+     {
+      "srcName": "Zona Colonial",
+      "srcUrl": "https://zonacolonial.do/actividad/concierto-de-navidad-coro-nacional/"
      }
     ]
    }
@@ -1168,6 +1247,33 @@
     ]
    }
   },
+  "exposicion-arqueologia-del-conectar-de-carmen-talavera-7-de-2026-12-07": {
+   "ids": [
+    "ec696c58f11151ef"
+   ],
+   "datos": {
+    "id": "ec696c58f11151ef",
+    "date": "2026-12-07",
+    "title": "EXPOSICIÓN: «ARQUEOLOGÍA DEL CONECTAR» DE CARMEN TALAVERA · 7 DE DICIEMBRE",
+    "venue": "Centro Cultural de España en Santo Domingo",
+    "zone": "Ciudad Colonial",
+    "address": "Calle Arzobispo Meriño 2, Ciudad Colonial",
+    "venueId": "centro-cultural-de-espana",
+    "cat": "Arte",
+    "cats": [
+     "Arte"
+    ],
+    "price": 0,
+    "srcName": "Zona Colonial",
+    "srcUrl": "https://zonacolonial.do/actividad/exposicion-arqueologia-del-conectar-de-carmen-talavera-%c2%b7-7-de-diciembre/",
+    "sources": [
+     {
+      "srcName": "Zona Colonial",
+      "srcUrl": "https://zonacolonial.do/actividad/exposicion-arqueologia-del-conectar-de-carmen-talavera-%c2%b7-7-de-diciembre/"
+     }
+    ]
+   }
+  },
   "fdt-10x10-75-punaladas-2026-12-05": {
    "ids": [
     "8f179ea8ff689fbb"
@@ -1358,6 +1464,31 @@
      {
       "srcName": "Ticketmax",
       "srcUrl": "https://ticketmax.org/evento/900905/"
+     }
+    ]
+   }
+  },
+  "fiesta-sunset-jazz-17-anos-y-evento-750-2026-12-18": {
+   "ids": [
+    "6edb46004b2e6508"
+   ],
+   "datos": {
+    "id": "6edb46004b2e6508",
+    "date": "2026-12-18",
+    "title": "Fiesta Sunset Jazz - 17 años y evento 750",
+    "venue": "Dominican Fiesta Hotel",
+    "zone": "Mirador Sur",
+    "venueId": "dominican-fiesta",
+    "cat": "Música",
+    "cats": [
+     "Música"
+    ],
+    "srcName": "Jazz en Dominicana",
+    "srcUrl": "https://www.jazzendominicana.com/2026/12/fiesta-sunset-jazz-al-cumplir-17-anos-y.html",
+    "sources": [
+     {
+      "srcName": "Jazz en Dominicana",
+      "srcUrl": "https://www.jazzendominicana.com/2026/12/fiesta-sunset-jazz-al-cumplir-17-anos-y.html"
      }
     ]
    }
@@ -1855,6 +1986,34 @@
     ]
    }
   },
+  "las-grandes-del-bolero-2026-12-12": {
+   "ids": [
+    "45f2a0b545d8d787"
+   ],
+   "datos": {
+    "id": "45f2a0b545d8d787",
+    "date": "2026-12-12",
+    "title": "Las Grandes del Bolero",
+    "venue": "Avenida John F. Kennedy esquina Bienvenido García Gautier, segundo nivel de Galería 360, Santo Domingo, República Dominicana",
+    "zone": "Ciudad Colonial",
+    "venueId": "galeria-360",
+    "cat": "Música",
+    "cats": [
+     "Música"
+    ],
+    "price": 2010,
+    "price_max": 2010,
+    "time": "20:30",
+    "srcName": "Zona Colonial",
+    "srcUrl": "https://zonacolonial.do/actividad/las-grandes-del-bolero/",
+    "sources": [
+     {
+      "srcName": "Zona Colonial",
+      "srcUrl": "https://zonacolonial.do/actividad/las-grandes-del-bolero/"
+     }
+    ]
+   }
+  },
   "legado-campamento-de-varones-viernes-8-al-domingo-10-enero-2027-01-08": {
    "ids": [
     "71676bac0d4fd3a9"
@@ -1993,6 +2152,32 @@
      {
       "srcName": "Zona Colonial",
       "srcUrl": "https://zonacolonial.do/actividad/mercedes-en-vivo-turizoneando-navidad/"
+     }
+    ]
+   }
+  },
+  "merengue-en-san-anton-con-subanda-turizoneando-navidad-2026-12-11": {
+   "ids": [
+    "1e2c1a7099d2c592"
+   ],
+   "datos": {
+    "id": "1e2c1a7099d2c592",
+    "date": "2026-12-11",
+    "title": "Merengue en San Antón con Subanda · Turizoneando Navidad",
+    "venue": "Plaza San Antón",
+    "zone": "Ciudad Colonial",
+    "cat": "Cultura",
+    "cats": [
+     "Cultura"
+    ],
+    "price": 0,
+    "time": "21:00",
+    "srcName": "Zona Colonial",
+    "srcUrl": "https://zonacolonial.do/actividad/merengue-en-san-anton-con-subanda-turizoneando-navidad/",
+    "sources": [
+     {
+      "srcName": "Zona Colonial",
+      "srcUrl": "https://zonacolonial.do/actividad/merengue-en-san-anton-con-subanda-turizoneando-navidad/"
      }
     ]
    }
@@ -2423,7 +2608,7 @@
      "Teatro"
     ],
     "price": 500,
-    "time": "17:30",
+    "time": "18:00",
     "description": "NOTI-ANTAÑO Nuestros corresponsales están listos para compartir la mejor noticia de hace 2mil años. Un elenco integrado por cantores, actores y reporteros te hará vivir la Navidad otra vez. Obra de Navidad. Los fondos serán usados para la construcción de un aula para los niños d…",
     "ticketUrl": "https://ticketmax.org/evento/259078/",
     "srcName": "Ticketmax",
@@ -2432,6 +2617,35 @@
      {
       "srcName": "Ticketmax",
       "srcUrl": "https://ticketmax.org/evento/259078/"
+     }
+    ]
+   }
+  },
+  "nueva-trova-con-pp-bernal-desde-cuba-10-de-diciembre-2026-12-10": {
+   "ids": [
+    "2a42e74bb7c7286a"
+   ],
+   "datos": {
+    "id": "2a42e74bb7c7286a",
+    "date": "2026-12-10",
+    "title": "Nueva Trova con PP Bernal: Desde Cuba · 10 de diciembre",
+    "venue": "Casa de Teatro",
+    "zone": "Ciudad Colonial",
+    "address": "Calle Arzobispo Meriño, Ciudad Colonial",
+    "venueId": "casa-de-teatro",
+    "cat": "Música",
+    "cats": [
+     "Música"
+    ],
+    "price": 1000,
+    "price_max": 1000,
+    "time": "22:00",
+    "srcName": "Zona Colonial",
+    "srcUrl": "https://zonacolonial.do/actividad/nueva-trova-con-pp-bernal-desde-cuba-10-de-diciembre/",
+    "sources": [
+     {
+      "srcName": "Zona Colonial",
+      "srcUrl": "https://zonacolonial.do/actividad/nueva-trova-con-pp-bernal-desde-cuba-10-de-diciembre/"
      }
     ]
    }
@@ -2578,6 +2792,34 @@
      {
       "srcName": "Zona Colonial",
       "srcUrl": "https://zonacolonial.do/actividad/presentacion-de-libro-enriquillo/"
+     }
+    ]
+   }
+  },
+  "quien-se-come-al-pavo-2026-12-10": {
+   "ids": [
+    "c3d16a5ada67bd1d"
+   ],
+   "datos": {
+    "id": "c3d16a5ada67bd1d",
+    "date": "2026-12-10",
+    "title": "¿Quién se come al pavo?",
+    "venue": "Centro Cultural de España",
+    "zone": "Ciudad Colonial",
+    "address": "Calle Arzobispo Meriño 2, Ciudad Colonial",
+    "venueId": "centro-cultural-de-espana",
+    "cat": "Teatro",
+    "cats": [
+     "Teatro"
+    ],
+    "price": 0,
+    "time": "19:00",
+    "srcName": "Zona Colonial",
+    "srcUrl": "https://zonacolonial.do/actividad/quien-se-come-al-pavo/",
+    "sources": [
+     {
+      "srcName": "Zona Colonial",
+      "srcUrl": "https://zonacolonial.do/actividad/quien-se-come-al-pavo/"
      }
     ]
    }
@@ -3064,22 +3306,29 @@
   },
   "taller-de-voz-con-pedro-pablo-reyes-2026-12-11": {
    "ids": [
-    "28ca9de1800e6a97"
+    "28ca9de1800e6a97",
+    "8d53973198625238"
    ],
    "datos": {
-    "id": "28ca9de1800e6a97",
+    "id": "8d53973198625238",
     "date": "2026-12-11",
     "title": "Taller de Voz con Pedro Pablo Reyes",
-    "venue": "Museo de las Atarazanas Reales (MAR)",
+    "venue": "Museo de las Atarazanas Reales",
     "zone": "Ciudad Colonial",
     "cat": "Cultura",
     "cats": [
      "Cultura"
     ],
+    "price": 0,
+    "time": "15:00",
     "description": "Taller de voz abierto a todo público, impartido por Pedro Pablo Reyes en el Museo de las Atarazanas Reales.",
-    "srcName": "Red Nacional de Museos",
-    "srcUrl": "https://museosrd.gob.do/evento/taller-de-voz-con-pedro-pablo-reyes/",
+    "srcName": "Zona Colonial",
+    "srcUrl": "https://zonacolonial.do/actividad/taller-de-voz-con-pedro-pablo-reyes/",
     "sources": [
+     {
+      "srcName": "Zona Colonial",
+      "srcUrl": "https://zonacolonial.do/actividad/taller-de-voz-con-pedro-pablo-reyes/"
+     },
      {
       "srcName": "Red Nacional de Museos",
       "srcUrl": "https://museosrd.gob.do/evento/taller-de-voz-con-pedro-pablo-reyes/"
@@ -3497,6 +3746,30 @@
     ]
    }
   },
+  "turizoneando-2026-en-la-ciudad-colonial-7-de-diciembre-2026-12-07": {
+   "ids": [
+    "b2a3c3484ce02461"
+   ],
+   "datos": {
+    "id": "b2a3c3484ce02461",
+    "date": "2026-12-07",
+    "title": "TURIZONEANDO 2026 EN LA CIUDAD COLONIAL · 7 DE DICIEMBRE",
+    "venue": "Ciudad Colonial",
+    "zone": "Ciudad Colonial",
+    "cat": "Cultura",
+    "cats": [
+     "Cultura"
+    ],
+    "srcName": "Zona Colonial",
+    "srcUrl": "https://zonacolonial.do/actividad/turizoneando-2026-en-la-ciudad-colonial-%c2%b7-7-de-diciembre/",
+    "sources": [
+     {
+      "srcName": "Zona Colonial",
+      "srcUrl": "https://zonacolonial.do/actividad/turizoneando-2026-en-la-ciudad-colonial-%c2%b7-7-de-diciembre/"
+     }
+    ]
+   }
+  },
   "un-violin-en-navidad-con-pedro-ubiera-2026-12-04": {
    "ids": [
     "c25f740e9cb90f12"
@@ -3574,6 +3847,32 @@
      {
       "srcName": "Ticketmax",
       "srcUrl": "https://ticketmax.org/evento/900706/"
+     }
+    ]
+   }
+  },
+  "velada-conmemorativa-natalicio-de-carlos-gardel-2026-12-11": {
+   "ids": [
+    "189ca9428998c0d2"
+   ],
+   "datos": {
+    "id": "189ca9428998c0d2",
+    "date": "2026-12-11",
+    "title": "VELADA CONMEMORATIVA · NATALICIO DE CARLOS GARDEL",
+    "venue": "Parque Carlos Gardel, calle Espaillat esq. José Gabriel García, Zona Colonial",
+    "zone": "Ciudad Colonial",
+    "cat": "Música",
+    "cats": [
+     "Música"
+    ],
+    "price": 0,
+    "time": "18:00",
+    "srcName": "Zona Colonial",
+    "srcUrl": "https://zonacolonial.do/actividad/velada-conmemorativa-natalicio-carlos-gardel/",
+    "sources": [
+     {
+      "srcName": "Zona Colonial",
+      "srcUrl": "https://zonacolonial.do/actividad/velada-conmemorativa-natalicio-carlos-gardel/"
      }
     ]
    }
@@ -3840,8 +4139,8 @@
   "domingos-de-bonye": {
    "sid": "bonye-domingos",
    "datos": {
-    "id": "2db66bde32773881",
-    "date": "2026-12-06",
+    "id": "824479ba7666adca",
+    "date": "2026-12-13",
     "title": "Domingos de Bonyé",
     "venue": "Ruinas de San Francisco, calle Hostos, Zona Colonial",
     "zone": "Ciudad Colonial",
@@ -3856,11 +4155,11 @@
     "time": "18:00",
     "description": "Música en vivo al aire libre con el grupo Bonyé: tambora, son, salsa y merengue.",
     "srcName": "SalsaVida",
-    "srcUrl": "https://www.salsavida.com/event/dominican-republic/santo-domingo/bonye-at-the-ruins-of-san-francisco/#bonye-domingos-2026-12-06",
+    "srcUrl": "https://www.salsavida.com/event/dominican-republic/santo-domingo/bonye-at-the-ruins-of-san-francisco/#bonye-domingos-2026-12-13",
     "sources": [
      {
       "srcName": "SalsaVida",
-      "srcUrl": "https://www.salsavida.com/event/dominican-republic/santo-domingo/bonye-at-the-ruins-of-san-francisco/#bonye-domingos-2026-12-06"
+      "srcUrl": "https://www.salsavida.com/event/dominican-republic/santo-domingo/bonye-at-the-ruins-of-san-francisco/#bonye-domingos-2026-12-13"
      }
     ]
    },

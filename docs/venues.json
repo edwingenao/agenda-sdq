@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T18:51:56+00:00",
+  "generated_at": "2026-12-07T23:57:17+00:00",
   "count": 25,
   "venues": [
     {
@@ -33,6 +33,15 @@
       "id": "casa-del-cordon",
       "name": "Casa del Cordón",
       "address": "Calle Isabel la Católica, Ciudad Colonial",
+      "zone": "Ciudad Colonial",
+      "lat": null,
+      "lng": null,
+      "precision": null
+    },
+    {
+      "id": "centro-cultural-banreservas",
+      "name": "Centro Cultural Banreservas",
+      "address": null,
       "zone": "Ciudad Colonial",
       "lat": null,
       "lng": null,
@@ -145,15 +154,6 @@
       "lat": null,
       "lng": null,
       "precision": null
-    },
-    {
-      "id": "museo-historia-natural",
-      "name": "Museo Nacional de Historia Natural",
-      "address": null,
-      "zone": "Plaza de la Cultura",
-      "lat": 18.47056,
-      "lng": -69.91083,
-      "precision": "sector"
     },
     {
       "id": "pabellon-fama-deporte",

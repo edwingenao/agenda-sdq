@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-06T18:51:56+00:00",
-  "today": "2026-12-06",
-  "count": 100,
+  "generated_at": "2026-12-07T23:57:17+00:00",
+  "today": "2026-12-07",
+  "count": 92,
   "events": [
     {
       "id": "1918bc91dc820b07",
@@ -73,71 +73,6 @@
       "url": "/evento/taller-de-ceramica-con-carmen-talavera-2026-12-01/"
     },
     {
-      "id": "7621121fef173804",
-      "source": "teatro_nacional",
-      "date": "2026-12-04",
-      "end": "2026-12-06",
-      "sessions": null,
-      "title": "Brito",
-      "venue": "Sala José de Jesus Ravelo, Teatro Nacional",
-      "zone": "Plaza de la Cultura",
-      "cat": "Teatro",
-      "cats": [
-        "Teatro"
-      ],
-      "price": 1500,
-      "price_max": 1500,
-      "time": "",
-      "kids": false,
-      "tags": [],
-      "description": "Llega a nuestras tablas \"BRITO\", un biopic teatral que honra la vida, la voz y el legado del insigne barítono dominicano Eduardo Brito.",
-      "ticketUrl": "https://boleteria.com.do/",
-      "srcName": "Teatro Nacional",
-      "srcUrl": "https://teatronacional.gob.do/events/brito-2/",
-      "sources": [
-        {
-          "srcName": "Teatro Nacional",
-          "srcUrl": "https://teatronacional.gob.do/events/brito-2/"
-        }
-      ],
-      "venueId": "teatro-nacional",
-      "address": "Plaza de la Cultura Juan Pablo Duarte",
-      "lat": 18.47056,
-      "lng": -69.91083,
-      "geoPrecision": "edificio",
-      "url": "/evento/brito-2026-12-04/"
-    },
-    {
-      "id": "37be24b203cc76df",
-      "source": "tix",
-      "date": "2026-12-05",
-      "end": "2026-12-06",
-      "sessions": null,
-      "title": "Mohikaa & Friends",
-      "venue": "Cielo SDQ",
-      "zone": "",
-      "cat": "Música",
-      "cats": [
-        "Música"
-      ],
-      "price": null,
-      "price_max": null,
-      "time": "",
-      "kids": false,
-      "tags": [],
-      "description": "Party oficial para recibir la época navideña! Mohikaa & Friends powered by Caribbean Cure 🌀 Headliner: Mohikaa 🕺🏽 Opening DJ: Sussette Marie ✨ Location📍: Cielo Room",
-      "ticketUrl": "https://tix.do/event/MohikaaandFriends-6",
-      "srcName": "TIX",
-      "srcUrl": "https://tix.do/event/MohikaaandFriends-6",
-      "sources": [
-        {
-          "srcName": "TIX",
-          "srcUrl": "https://tix.do/event/MohikaaandFriends-6"
-        }
-      ],
-      "url": "/evento/mohikaa-friends-2026-12-05/"
-    },
-    {
       "id": "b6aea8882f385f54",
       "source": "ticketmax",
       "date": "2026-12-05",
@@ -168,12 +103,12 @@
       "url": "/evento/microrrelato-en-casa-sabado-5-al-lunes-28-diciembre-2026-2026-12-05/"
     },
     {
-      "id": "7380edd2ab5bb509",
+      "id": "c976dca58768e4af",
       "source": "zona_colonial",
-      "date": "2026-12-06",
+      "date": "2026-12-07",
       "end": null,
       "sessions": null,
-      "title": "ÁRBOL DE LOS DESEOS · 6 DE DICIEMBRE",
+      "title": "ÁRBOL DE LOS DESEOS · 7 DE DICIEMBRE",
       "venue": "Explanada del Convento de los Dominicos, Ciudad Colonial",
       "zone": "Ciudad Colonial",
       "cat": "Cultura",
@@ -188,22 +123,22 @@
       "description": "",
       "ticketUrl": "",
       "srcName": "Zona Colonial",
-      "srcUrl": "https://zonacolonial.do/actividad/arbol-de-los-deseos-6-de-diciembre/",
+      "srcUrl": "https://zonacolonial.do/actividad/arbol-de-los-deseos-7-de-diciembre/",
       "sources": [
         {
           "srcName": "Zona Colonial",
-          "srcUrl": "https://zonacolonial.do/actividad/arbol-de-los-deseos-6-de-diciembre/"
+          "srcUrl": "https://zonacolonial.do/actividad/arbol-de-los-deseos-7-de-diciembre/"
         }
       ],
-      "url": "/evento/arbol-de-los-deseos-6-de-diciembre-2026-12-06/"
+      "url": "/evento/arbol-de-los-deseos-7-de-diciembre-2026-12-07/"
     },
     {
-      "id": "095060d066937cff",
+      "id": "ec696c58f11151ef",
       "source": "zona_colonial",
-      "date": "2026-12-06",
+      "date": "2026-12-07",
       "end": null,
       "sessions": null,
-      "title": "EXPOSICIÓN: «ARQUEOLOGÍA DEL CONECTAR» DE CARMEN TALAVERA · 6 DE DICIEMBRE",
+      "title": "EXPOSICIÓN: «ARQUEOLOGÍA DEL CONECTAR» DE CARMEN TALAVERA · 7 DE DICIEMBRE",
       "venue": "Centro Cultural de España en Santo Domingo",
       "zone": "Ciudad Colonial",
       "cat": "Arte",
@@ -218,123 +153,24 @@
       "description": "",
       "ticketUrl": "",
       "srcName": "Zona Colonial",
-      "srcUrl": "https://zonacolonial.do/actividad/exposicion-arqueologia-del-conectar-de-carmen-talavera-%c2%b7-6-de-diciembre/",
+      "srcUrl": "https://zonacolonial.do/actividad/exposicion-arqueologia-del-conectar-de-carmen-talavera-%c2%b7-7-de-diciembre/",
       "sources": [
         {
           "srcName": "Zona Colonial",
-          "srcUrl": "https://zonacolonial.do/actividad/exposicion-arqueologia-del-conectar-de-carmen-talavera-%c2%b7-6-de-diciembre/"
+          "srcUrl": "https://zonacolonial.do/actividad/exposicion-arqueologia-del-conectar-de-carmen-talavera-%c2%b7-7-de-diciembre/"
         }
       ],
       "venueId": "centro-cultural-de-espana",
       "address": "Calle Arzobispo Meriño 2, Ciudad Colonial",
-      "url": "/evento/exposicion-arqueologia-del-conectar-de-carmen-talavera-6-de-2026-12-06/"
+      "url": "/evento/exposicion-arqueologia-del-conectar-de-carmen-talavera-7-de-2026-12-07/"
     },
     {
-      "id": "578fb64bb34eed80",
+      "id": "b2a3c3484ce02461",
       "source": "zona_colonial",
-      "date": "2026-12-06",
+      "date": "2026-12-07",
       "end": null,
       "sessions": null,
-      "title": "FENART 2026 · FERIA NACIONAL DE ARTESANÍA · 6 DE DICIEMBRE",
-      "venue": "Plaza España",
-      "zone": "Ciudad Colonial",
-      "cat": "Arte",
-      "cats": [
-        "Arte"
-      ],
-      "price": 0,
-      "price_max": null,
-      "time": "",
-      "kids": false,
-      "tags": [],
-      "description": "",
-      "ticketUrl": "",
-      "srcName": "Zona Colonial",
-      "srcUrl": "https://zonacolonial.do/actividad/fenart-2026-%c2%b7-feria-nacional-de-artesania-%c2%b7-6-de-diciembre/",
-      "sources": [
-        {
-          "srcName": "Zona Colonial",
-          "srcUrl": "https://zonacolonial.do/actividad/fenart-2026-%c2%b7-feria-nacional-de-artesania-%c2%b7-6-de-diciembre/"
-        }
-      ],
-      "url": "/evento/fenart-2026-feria-nacional-de-artesania-6-de-diciembre-2026-12-06/"
-    },
-    {
-      "id": "7a0fd753b1bd9876",
-      "source": "museosrd",
-      "date": "2026-12-06",
-      "end": null,
-      "sessions": null,
-      "title": "Navidad bajo el Mar",
-      "venue": "Museo Nacional de Historia Natural «Prof. Eugenio de Jesús Marcano»",
-      "zone": "Plaza de la Cultura",
-      "cat": "Cultura",
-      "cats": [
-        "Cultura"
-      ],
-      "price": 0,
-      "price_max": null,
-      "time": "",
-      "kids": true,
-      "tags": [],
-      "description": "Una celebración navideña llena de actividades familiares en el Museo Nacional de Historia Natural.",
-      "ticketUrl": "",
-      "srcName": "Red Nacional de Museos",
-      "srcUrl": "https://museosrd.gob.do/evento/navidad-bajo-el-mar/",
-      "sources": [
-        {
-          "srcName": "Red Nacional de Museos",
-          "srcUrl": "https://museosrd.gob.do/evento/navidad-bajo-el-mar/"
-        }
-      ],
-      "venueId": "museo-historia-natural",
-      "lat": 18.47056,
-      "lng": -69.91083,
-      "geoPrecision": "sector",
-      "url": "/evento/navidad-bajo-el-mar-2026-12-06/"
-    },
-    {
-      "id": "7168276957b9a139",
-      "source": "teatro_nacional",
-      "date": "2026-12-06",
-      "end": null,
-      "sessions": null,
-      "title": "Recital de Navidad",
-      "venue": "Sala Aida Bonnelly de Díaz, Teatro Nacional",
-      "zone": "Plaza de la Cultura",
-      "cat": "Música",
-      "cats": [
-        "Música"
-      ],
-      "price": 1050,
-      "price_max": 1050,
-      "time": "",
-      "kids": false,
-      "tags": [],
-      "description": "Un espectáculo donde los estudiantes de Allegro estarán interpretando un amplio repertorio de villancicos y melodías navideñas.",
-      "ticketUrl": "https://boleteria.com.do/",
-      "srcName": "Teatro Nacional",
-      "srcUrl": "https://teatronacional.gob.do/events/recital-de-navidad/",
-      "sources": [
-        {
-          "srcName": "Teatro Nacional",
-          "srcUrl": "https://teatronacional.gob.do/events/recital-de-navidad/"
-        }
-      ],
-      "venueId": "teatro-nacional",
-      "address": "Plaza de la Cultura Juan Pablo Duarte",
-      "lat": 18.47056,
-      "lng": -69.91083,
-      "geoPrecision": "edificio",
-      "url": "/evento/recital-de-navidad-2026-12-06/"
-    },
-    {
-      "id": "cc7937067e9d76dd",
-      "source": "zona_colonial",
-      "date": "2026-12-06",
-      "end": null,
-      "sessions": null,
-      "title": "TURIZONEANDO 2026 EN LA CIUDAD COLONIAL · 6 DE DICIEMBRE",
+      "title": "TURIZONEANDO 2026 EN LA CIUDAD COLONIAL · 7 DE DICIEMBRE",
       "venue": "Ciudad Colonial",
       "zone": "Ciudad Colonial",
       "cat": "Cultura",
@@ -349,357 +185,14 @@
       "description": "",
       "ticketUrl": "",
       "srcName": "Zona Colonial",
-      "srcUrl": "https://zonacolonial.do/actividad/turizoneando-2026-en-la-ciudad-colonial-%c2%b7-6-de-diciembre/",
+      "srcUrl": "https://zonacolonial.do/actividad/turizoneando-2026-en-la-ciudad-colonial-%c2%b7-7-de-diciembre/",
       "sources": [
         {
           "srcName": "Zona Colonial",
-          "srcUrl": "https://zonacolonial.do/actividad/turizoneando-2026-en-la-ciudad-colonial-%c2%b7-6-de-diciembre/"
+          "srcUrl": "https://zonacolonial.do/actividad/turizoneando-2026-en-la-ciudad-colonial-%c2%b7-7-de-diciembre/"
         }
       ],
-      "url": "/evento/turizoneando-2026-en-la-ciudad-colonial-6-de-diciembre-2026-12-06/"
-    },
-    {
-      "id": "f51114fcbd71760c",
-      "source": "zona_colonial",
-      "date": "2026-12-06",
-      "end": null,
-      "sessions": null,
-      "title": "NOCHE LARGA DE MUSEOS · VERSIÓN NAVIDAD · 6 DE DICIEMBRE",
-      "venue": "Palacio Virreinal Museo Diego Colón",
-      "zone": "",
-      "cat": "Cultura",
-      "cats": [
-        "Cultura"
-      ],
-      "price": 0,
-      "price_max": null,
-      "time": "10:00",
-      "kids": false,
-      "tags": [],
-      "description": "",
-      "ticketUrl": "",
-      "srcName": "Zona Colonial",
-      "srcUrl": "https://zonacolonial.do/actividad/noche-larga-de-museos-version-navidad-6-de-diciembre/",
-      "sources": [
-        {
-          "srcName": "Zona Colonial",
-          "srcUrl": "https://zonacolonial.do/actividad/noche-larga-de-museos-version-navidad-6-de-diciembre/"
-        }
-      ],
-      "url": "/evento/noche-larga-de-museos-version-navidad-6-de-diciembre-2026-12-06/"
-    },
-    {
-      "id": "d76a9daac79f0a3b",
-      "source": "ticketmax",
-      "date": "2026-12-06",
-      "end": null,
-      "sessions": null,
-      "title": "PASADÍA FAMILIAR 2026, PARROQUIA SAN FRANCISCO DE ASÍS",
-      "venue": "Colegio San Francisco de Asis",
-      "zone": "",
-      "cat": "Cultura",
-      "cats": [
-        "Cultura"
-      ],
-      "price": 1000,
-      "price_max": null,
-      "time": "12:00",
-      "kids": true,
-      "tags": [],
-      "description": "",
-      "ticketUrl": "https://ticketmax.org/evento/900568/",
-      "srcName": "Ticketmax",
-      "srcUrl": "https://ticketmax.org/evento/900568/",
-      "sources": [
-        {
-          "srcName": "Ticketmax",
-          "srcUrl": "https://ticketmax.org/evento/900568/"
-        }
-      ],
-      "url": "/evento/pasadia-familiar-2026-parroquia-san-francisco-de-asis-2026-12-06/"
-    },
-    {
-      "id": "3e7aee07fe19e52c",
-      "source": "zona_colonial",
-      "date": "2026-12-06",
-      "end": null,
-      "sessions": null,
-      "title": "RECREO COLONIAL · TURIZONEANDO · 6 DE DICIEMBRE",
-      "venue": "Parque Duarte, Ciudad Colonial",
-      "zone": "Ciudad Colonial",
-      "cat": "Cultura",
-      "cats": [
-        "Cultura"
-      ],
-      "price": 0,
-      "price_max": null,
-      "time": "16:00",
-      "kids": false,
-      "tags": [],
-      "description": "",
-      "ticketUrl": "",
-      "srcName": "Zona Colonial",
-      "srcUrl": "https://zonacolonial.do/actividad/recreo-colonial-turizoneando-6-de-diciembre/",
-      "sources": [
-        {
-          "srcName": "Zona Colonial",
-          "srcUrl": "https://zonacolonial.do/actividad/recreo-colonial-turizoneando-6-de-diciembre/"
-        }
-      ],
-      "url": "/evento/recreo-colonial-turizoneando-6-de-diciembre-2026-12-06/"
-    },
-    {
-      "id": "11c25e127c2ffc1c",
-      "source": "zona_colonial",
-      "date": "2026-12-06",
-      "end": null,
-      "sessions": null,
-      "title": "TARDE MÁGICA · MAGO ALMANAK",
-      "venue": "Parque Duarte, Ciudad Colonial",
-      "zone": "Ciudad Colonial",
-      "cat": "Cultura",
-      "cats": [
-        "Cultura"
-      ],
-      "price": 0,
-      "price_max": null,
-      "time": "16:00",
-      "kids": false,
-      "tags": [],
-      "description": "",
-      "ticketUrl": "",
-      "srcName": "Zona Colonial",
-      "srcUrl": "https://zonacolonial.do/actividad/tarde-magica-mago-almanak/",
-      "sources": [
-        {
-          "srcName": "Zona Colonial",
-          "srcUrl": "https://zonacolonial.do/actividad/tarde-magica-mago-almanak/"
-        }
-      ],
-      "url": "/evento/tarde-magica-mago-almanak-2026-12-06/"
-    },
-    {
-      "id": "8752e445c51fbf06",
-      "source": "zona_colonial",
-      "date": "2026-12-06",
-      "end": null,
-      "sessions": null,
-      "title": "COLONIAL BEATS · TURIZONEANDO · 6 DE DICIEMBRE",
-      "venue": "Parque Duarte, Ciudad Colonial",
-      "zone": "Ciudad Colonial",
-      "cat": "Cultura",
-      "cats": [
-        "Cultura"
-      ],
-      "price": 0,
-      "price_max": null,
-      "time": "17:00",
-      "kids": false,
-      "tags": [],
-      "description": "",
-      "ticketUrl": "",
-      "srcName": "Zona Colonial",
-      "srcUrl": "https://zonacolonial.do/actividad/colonial-beats-turizoneando-6-de-diciembre/",
-      "sources": [
-        {
-          "srcName": "Zona Colonial",
-          "srcUrl": "https://zonacolonial.do/actividad/colonial-beats-turizoneando-6-de-diciembre/"
-        }
-      ],
-      "url": "/evento/colonial-beats-turizoneando-6-de-diciembre-2026-12-06/"
-    },
-    {
-      "id": "2db66bde32773881",
-      "source": "recurring",
-      "date": "2026-12-06",
-      "end": null,
-      "sessions": null,
-      "title": "Domingos de Bonyé",
-      "venue": "Ruinas de San Francisco, calle Hostos, Zona Colonial",
-      "zone": "Ciudad Colonial",
-      "cat": "Música",
-      "cats": [
-        "Música",
-        "Cultura"
-      ],
-      "price": 0,
-      "price_max": null,
-      "time": "18:00",
-      "kids": false,
-      "tags": [
-        "cultura",
-        "serie"
-      ],
-      "description": "Música en vivo al aire libre con el grupo Bonyé: tambora, son, salsa y merengue.",
-      "ticketUrl": "",
-      "srcName": "SalsaVida",
-      "srcUrl": "https://www.salsavida.com/event/dominican-republic/santo-domingo/bonye-at-the-ruins-of-san-francisco/#bonye-domingos-2026-12-06",
-      "sources": [
-        {
-          "srcName": "SalsaVida",
-          "srcUrl": "https://www.salsavida.com/event/dominican-republic/santo-domingo/bonye-at-the-ruins-of-san-francisco/#bonye-domingos-2026-12-06"
-        }
-      ],
-      "venueId": "ruinas-san-francisco",
-      "address": "Calle Hostos, Zona Colonial",
-      "lat": 18.47694,
-      "lng": -69.88567,
-      "geoPrecision": "edificio",
-      "url": "/serie/domingos-de-bonye/"
-    },
-    {
-      "id": "1a86ea402b11c687",
-      "source": "zona_colonial",
-      "date": "2026-12-06",
-      "end": null,
-      "sessions": null,
-      "title": "SUSPIRITOS DE LA FORTUNA",
-      "venue": "Convento de los Dominicos, Ciudad Colonial",
-      "zone": "Ciudad Colonial",
-      "cat": "Cultura",
-      "cats": [
-        "Cultura"
-      ],
-      "price": 0,
-      "price_max": null,
-      "time": "18:00",
-      "kids": false,
-      "tags": [],
-      "description": "",
-      "ticketUrl": "",
-      "srcName": "Zona Colonial",
-      "srcUrl": "https://zonacolonial.do/actividad/suspiritos-de-la-fortuna/",
-      "sources": [
-        {
-          "srcName": "Zona Colonial",
-          "srcUrl": "https://zonacolonial.do/actividad/suspiritos-de-la-fortuna/"
-        }
-      ],
-      "url": "/evento/suspiritos-de-la-fortuna-2026-12-06/"
-    },
-    {
-      "id": "a4d075cb34bb9ca3",
-      "source": "zona_colonial",
-      "date": "2026-12-06",
-      "end": null,
-      "sessions": null,
-      "title": "ROMEO Y JULIETA · TEATRO GULOYA (DOMINGO 6 DE DICIEMBRE)",
-      "venue": "Sala Otto Coro, Teatro Guloya",
-      "zone": "Ciudad Colonial",
-      "cat": "Teatro",
-      "cats": [
-        "Teatro"
-      ],
-      "price": 700,
-      "price_max": 700,
-      "time": "18:30",
-      "kids": false,
-      "tags": [],
-      "description": "",
-      "ticketUrl": "",
-      "srcName": "Zona Colonial",
-      "srcUrl": "https://zonacolonial.do/actividad/romeo-y-julieta-%c2%b7-teatro-guloya-domingo-6-de-diciembre/",
-      "sources": [
-        {
-          "srcName": "Zona Colonial",
-          "srcUrl": "https://zonacolonial.do/actividad/romeo-y-julieta-%c2%b7-teatro-guloya-domingo-6-de-diciembre/"
-        }
-      ],
-      "venueId": "teatro-guloya",
-      "address": "Arzobispo Portes 205, Ciudad Colonial",
-      "url": "/evento/romeo-y-julieta-teatro-guloya-domingo-6-de-diciembre-2026-12-06/"
-    },
-    {
-      "id": "39a9f4582607bebc",
-      "source": "zona_colonial",
-      "date": "2026-12-06",
-      "end": null,
-      "sessions": null,
-      "title": "Coro Armonía en Música en el Parque",
-      "venue": "Parque Duarte, Ciudad Colonial",
-      "zone": "Ciudad Colonial",
-      "cat": "Música",
-      "cats": [
-        "Música"
-      ],
-      "price": 0,
-      "price_max": null,
-      "time": "19:00",
-      "kids": false,
-      "tags": [],
-      "description": "",
-      "ticketUrl": "",
-      "srcName": "Zona Colonial",
-      "srcUrl": "https://zonacolonial.do/actividad/coro-armonia-musica-en-el-parque/",
-      "sources": [
-        {
-          "srcName": "Zona Colonial",
-          "srcUrl": "https://zonacolonial.do/actividad/coro-armonia-musica-en-el-parque/"
-        }
-      ],
-      "url": "/evento/coro-armonia-en-musica-en-el-parque-2026-12-06/"
-    },
-    {
-      "id": "1c256d19fa6745c0",
-      "source": "ticketmax",
-      "date": "2026-12-06",
-      "end": null,
-      "sessions": null,
-      "title": "FDT 10X10 | 75 PUÑALADAS",
-      "venue": "Casa de Teatro",
-      "zone": "Ciudad Colonial",
-      "cat": "Teatro",
-      "cats": [
-        "Teatro"
-      ],
-      "price": 800,
-      "price_max": null,
-      "time": "19:30",
-      "kids": false,
-      "tags": [],
-      "description": "Mr. Stagertton ha sido encontrado muerto en su estudio, aparentemente asesinado de 75 puñaladas. Lo extraño es que las puertas y ventanas estaban cerradas por dentro, no hay rastros del asesino y, sobre todo, no existe una sola gota de sangre en la escena del crimen. Para resolv…",
-      "ticketUrl": "https://ticketmax.org/evento/255189/",
-      "srcName": "Ticketmax",
-      "srcUrl": "https://ticketmax.org/evento/255189/",
-      "sources": [
-        {
-          "srcName": "Ticketmax",
-          "srcUrl": "https://ticketmax.org/evento/255189/"
-        }
-      ],
-      "venueId": "casa-de-teatro",
-      "address": "Calle Arzobispo Meriño, Ciudad Colonial",
-      "url": "/evento/fdt-10x10-75-punaladas-2026-12-06/"
-    },
-    {
-      "id": "5b1008df4d9bba22",
-      "source": "ticketmax",
-      "date": "2026-12-06",
-      "end": null,
-      "sessions": null,
-      "title": "Microrrelato en Casa | 8:30 PM - 12:00 AM",
-      "venue": "Centro Cultural Casa Libros",
-      "zone": "",
-      "cat": "Arte",
-      "cats": [
-        "Arte"
-      ],
-      "price": 300,
-      "price_max": null,
-      "time": "20:30",
-      "kids": true,
-      "tags": [],
-      "description": "El Centro Cultural Casa Libros presenta Norman, una propuesta teatral de suspenso en un ambiente íntimo, bajo la dirección de Pilar Pineda, con actuación de David Melo y dramaturgia de Ariel Feliciano. Funciones: 5, 6, 12, 19, 20, 26, 27 y 28 de diciembre de 2026. Horario: 8:30…",
-      "ticketUrl": "https://ticketmax.org/evento/900753/",
-      "srcName": "Ticketmax",
-      "srcUrl": "https://ticketmax.org/evento/900753/",
-      "sources": [
-        {
-          "srcName": "Ticketmax",
-          "srcUrl": "https://ticketmax.org/evento/900753/"
-        }
-      ],
-      "url": "/evento/microrrelato-en-casa-8-30-pm-12-00-am-2026-12-06/"
+      "url": "/evento/turizoneando-2026-en-la-ciudad-colonial-7-de-diciembre-2026-12-07/"
     },
     {
       "id": "698066528d4ee520",
@@ -792,6 +285,38 @@
         }
       ],
       "url": "/evento/historia-del-primer-cementerio-municipal-de-santo-domingo-2026-12-08/"
+    },
+    {
+      "id": "92ae186cf035b659",
+      "source": "zona_colonial",
+      "date": "2026-12-08",
+      "end": null,
+      "sessions": null,
+      "title": "CINE CLÁSICO: “MÚSICA Y LÁGRIMAS”",
+      "venue": "Centro Cultural Banreservas",
+      "zone": "Ciudad Colonial",
+      "cat": "Cine",
+      "cats": [
+        "Cine",
+        "Música"
+      ],
+      "price": 0,
+      "price_max": null,
+      "time": "19:00",
+      "kids": false,
+      "tags": [],
+      "description": "",
+      "ticketUrl": "",
+      "srcName": "Zona Colonial",
+      "srcUrl": "https://zonacolonial.do/actividad/cine-clasico-musica-y-lagrimas/",
+      "sources": [
+        {
+          "srcName": "Zona Colonial",
+          "srcUrl": "https://zonacolonial.do/actividad/cine-clasico-musica-y-lagrimas/"
+        }
+      ],
+      "venueId": "centro-cultural-banreservas",
+      "url": "/evento/cine-clasico-musica-y-lagrimas-2026-12-08/"
     },
     {
       "id": "8353ef3554a52819",
@@ -1181,6 +706,68 @@
       "url": "/evento/presentacion-de-libro-enriquillo-2026-12-10/"
     },
     {
+      "id": "c3d16a5ada67bd1d",
+      "source": "zona_colonial",
+      "date": "2026-12-10",
+      "end": null,
+      "sessions": null,
+      "title": "¿Quién se come al pavo?",
+      "venue": "Centro Cultural de España",
+      "zone": "Ciudad Colonial",
+      "cat": "Teatro",
+      "cats": [
+        "Teatro"
+      ],
+      "price": 0,
+      "price_max": null,
+      "time": "19:00",
+      "kids": false,
+      "tags": [],
+      "description": "",
+      "ticketUrl": "",
+      "srcName": "Zona Colonial",
+      "srcUrl": "https://zonacolonial.do/actividad/quien-se-come-al-pavo/",
+      "sources": [
+        {
+          "srcName": "Zona Colonial",
+          "srcUrl": "https://zonacolonial.do/actividad/quien-se-come-al-pavo/"
+        }
+      ],
+      "venueId": "centro-cultural-de-espana",
+      "address": "Calle Arzobispo Meriño 2, Ciudad Colonial",
+      "url": "/evento/quien-se-come-al-pavo-2026-12-10/"
+    },
+    {
+      "id": "23e80706a7363826",
+      "source": "zona_colonial",
+      "date": "2026-12-10",
+      "end": null,
+      "sessions": null,
+      "title": "CONCIERTO DE NAVIDAD · CORO NACIONAL",
+      "venue": "Convento de los Dominicos, Calle Padre Billini esq. Hostos, Zona Colonial",
+      "zone": "Ciudad Colonial",
+      "cat": "Música",
+      "cats": [
+        "Música"
+      ],
+      "price": 0,
+      "price_max": null,
+      "time": "19:30",
+      "kids": false,
+      "tags": [],
+      "description": "",
+      "ticketUrl": "",
+      "srcName": "Zona Colonial",
+      "srcUrl": "https://zonacolonial.do/actividad/concierto-de-navidad-coro-nacional/",
+      "sources": [
+        {
+          "srcName": "Zona Colonial",
+          "srcUrl": "https://zonacolonial.do/actividad/concierto-de-navidad-coro-nacional/"
+        }
+      ],
+      "url": "/evento/concierto-de-navidad-coro-nacional-2026-12-10/"
+    },
+    {
       "id": "32b49125b586579e",
       "source": "ticketmax",
       "date": "2026-12-10",
@@ -1312,34 +899,36 @@
       "url": "/evento/jazz-night-2026-12-10/"
     },
     {
-      "id": "28ca9de1800e6a97",
-      "source": "museosrd",
-      "date": "2026-12-11",
+      "id": "2a42e74bb7c7286a",
+      "source": "zona_colonial",
+      "date": "2026-12-10",
       "end": null,
       "sessions": null,
-      "title": "Taller de Voz con Pedro Pablo Reyes",
-      "venue": "Museo de las Atarazanas Reales (MAR)",
+      "title": "Nueva Trova con PP Bernal: Desde Cuba · 10 de diciembre",
+      "venue": "Casa de Teatro",
       "zone": "Ciudad Colonial",
-      "cat": "Cultura",
+      "cat": "Música",
       "cats": [
-        "Cultura"
+        "Música"
       ],
-      "price": null,
-      "price_max": null,
-      "time": "",
+      "price": 1000,
+      "price_max": 1000,
+      "time": "22:00",
       "kids": false,
       "tags": [],
-      "description": "Taller de voz abierto a todo público, impartido por Pedro Pablo Reyes en el Museo de las Atarazanas Reales.",
+      "description": "",
       "ticketUrl": "",
-      "srcName": "Red Nacional de Museos",
-      "srcUrl": "https://museosrd.gob.do/evento/taller-de-voz-con-pedro-pablo-reyes/",
+      "srcName": "Zona Colonial",
+      "srcUrl": "https://zonacolonial.do/actividad/nueva-trova-con-pp-bernal-desde-cuba-10-de-diciembre/",
       "sources": [
         {
-          "srcName": "Red Nacional de Museos",
-          "srcUrl": "https://museosrd.gob.do/evento/taller-de-voz-con-pedro-pablo-reyes/"
+          "srcName": "Zona Colonial",
+          "srcUrl": "https://zonacolonial.do/actividad/nueva-trova-con-pp-bernal-desde-cuba-10-de-diciembre/"
         }
       ],
-      "url": "/evento/taller-de-voz-con-pedro-pablo-reyes-2026-12-11/"
+      "venueId": "casa-de-teatro",
+      "address": "Calle Arzobispo Meriño, Ciudad Colonial",
+      "url": "/evento/nueva-trova-con-pp-bernal-desde-cuba-10-de-diciembre-2026-12-10/"
     },
     {
       "id": "45502103718b1c42",
@@ -1404,6 +993,70 @@
       ],
       "venueId": "estadio-olimpico",
       "url": "/evento/traslado-al-festival-presidente-2026-12-11/"
+    },
+    {
+      "id": "8d53973198625238",
+      "source": "zona_colonial",
+      "date": "2026-12-11",
+      "end": null,
+      "sessions": null,
+      "title": "Taller de Voz con Pedro Pablo Reyes",
+      "venue": "Museo de las Atarazanas Reales",
+      "zone": "Ciudad Colonial",
+      "cat": "Cultura",
+      "cats": [
+        "Cultura"
+      ],
+      "price": 0,
+      "price_max": null,
+      "time": "15:00",
+      "kids": false,
+      "tags": [],
+      "description": "Taller de voz abierto a todo público, impartido por Pedro Pablo Reyes en el Museo de las Atarazanas Reales.",
+      "ticketUrl": "",
+      "srcName": "Zona Colonial",
+      "srcUrl": "https://zonacolonial.do/actividad/taller-de-voz-con-pedro-pablo-reyes/",
+      "sources": [
+        {
+          "srcName": "Zona Colonial",
+          "srcUrl": "https://zonacolonial.do/actividad/taller-de-voz-con-pedro-pablo-reyes/"
+        },
+        {
+          "srcName": "Red Nacional de Museos",
+          "srcUrl": "https://museosrd.gob.do/evento/taller-de-voz-con-pedro-pablo-reyes/"
+        }
+      ],
+      "url": "/evento/taller-de-voz-con-pedro-pablo-reyes-2026-12-11/"
+    },
+    {
+      "id": "189ca9428998c0d2",
+      "source": "zona_colonial",
+      "date": "2026-12-11",
+      "end": null,
+      "sessions": null,
+      "title": "VELADA CONMEMORATIVA · NATALICIO DE CARLOS GARDEL",
+      "venue": "Parque Carlos Gardel, calle Espaillat esq. José Gabriel García, Zona Colonial",
+      "zone": "Ciudad Colonial",
+      "cat": "Música",
+      "cats": [
+        "Música"
+      ],
+      "price": 0,
+      "price_max": null,
+      "time": "18:00",
+      "kids": false,
+      "tags": [],
+      "description": "",
+      "ticketUrl": "",
+      "srcName": "Zona Colonial",
+      "srcUrl": "https://zonacolonial.do/actividad/velada-conmemorativa-natalicio-carlos-gardel/",
+      "sources": [
+        {
+          "srcName": "Zona Colonial",
+          "srcUrl": "https://zonacolonial.do/actividad/velada-conmemorativa-natalicio-carlos-gardel/"
+        }
+      ],
+      "url": "/evento/velada-conmemorativa-natalicio-de-carlos-gardel-2026-12-11/"
     },
     {
       "id": "5bc17c53f617828b",
@@ -1502,6 +1155,36 @@
       "url": "/evento/todo-estara-bien-2026-12-11/"
     },
     {
+      "id": "1e2c1a7099d2c592",
+      "source": "zona_colonial",
+      "date": "2026-12-11",
+      "end": null,
+      "sessions": null,
+      "title": "Merengue en San Antón con Subanda · Turizoneando Navidad",
+      "venue": "Plaza San Antón",
+      "zone": "Ciudad Colonial",
+      "cat": "Cultura",
+      "cats": [
+        "Cultura"
+      ],
+      "price": 0,
+      "price_max": null,
+      "time": "21:00",
+      "kids": false,
+      "tags": [],
+      "description": "",
+      "ticketUrl": "",
+      "srcName": "Zona Colonial",
+      "srcUrl": "https://zonacolonial.do/actividad/merengue-en-san-anton-con-subanda-turizoneando-navidad/",
+      "sources": [
+        {
+          "srcName": "Zona Colonial",
+          "srcUrl": "https://zonacolonial.do/actividad/merengue-en-san-anton-con-subanda-turizoneando-navidad/"
+        }
+      ],
+      "url": "/evento/merengue-en-san-anton-con-subanda-turizoneando-navidad-2026-12-11/"
+    },
+    {
       "id": "56d9b753bff50ba1",
       "source": "ticketmax",
       "date": "2026-12-12",
@@ -1561,6 +1244,37 @@
         }
       ],
       "url": "/evento/hay-palabras-que-no-se-escriben-arden-evento-gratuito-4-00-2026-12-12/"
+    },
+    {
+      "id": "45f2a0b545d8d787",
+      "source": "zona_colonial",
+      "date": "2026-12-12",
+      "end": null,
+      "sessions": null,
+      "title": "Las Grandes del Bolero",
+      "venue": "Avenida John F. Kennedy esquina Bienvenido García Gautier, segundo nivel de Galería 360, Santo Domingo, República Dominicana",
+      "zone": "Ciudad Colonial",
+      "cat": "Música",
+      "cats": [
+        "Música"
+      ],
+      "price": 2010,
+      "price_max": 2010,
+      "time": "20:30",
+      "kids": false,
+      "tags": [],
+      "description": "",
+      "ticketUrl": "",
+      "srcName": "Zona Colonial",
+      "srcUrl": "https://zonacolonial.do/actividad/las-grandes-del-bolero/",
+      "sources": [
+        {
+          "srcName": "Zona Colonial",
+          "srcUrl": "https://zonacolonial.do/actividad/las-grandes-del-bolero/"
+        }
+      ],
+      "venueId": "galeria-360",
+      "url": "/evento/las-grandes-del-bolero-2026-12-12/"
     },
     {
       "id": "4ad63f98d694fd56",
@@ -1913,6 +1627,39 @@
       "url": "/evento/andres-rubio-y-sus-amigos-2026-12-18/"
     },
     {
+      "id": "6edb46004b2e6508",
+      "source": "jazz_en_dominicana",
+      "date": "2026-12-18",
+      "end": null,
+      "sessions": null,
+      "title": "Fiesta Sunset Jazz - 17 años y evento 750",
+      "venue": "Dominican Fiesta Hotel",
+      "zone": "Mirador Sur",
+      "cat": "Música",
+      "cats": [
+        "Música"
+      ],
+      "price": null,
+      "price_max": null,
+      "time": "",
+      "kids": false,
+      "tags": [
+        "jazz"
+      ],
+      "description": "",
+      "ticketUrl": "",
+      "srcName": "Jazz en Dominicana",
+      "srcUrl": "https://www.jazzendominicana.com/2026/12/fiesta-sunset-jazz-al-cumplir-17-anos-y.html",
+      "sources": [
+        {
+          "srcName": "Jazz en Dominicana",
+          "srcUrl": "https://www.jazzendominicana.com/2026/12/fiesta-sunset-jazz-al-cumplir-17-anos-y.html"
+        }
+      ],
+      "venueId": "dominican-fiesta",
+      "url": "/evento/fiesta-sunset-jazz-17-anos-y-evento-750-2026-12-18/"
+    },
+    {
       "id": "5fa51b21920761db",
       "source": "teatro_nacional",
       "date": "2026-12-18",
@@ -2199,37 +1946,6 @@
       "url": "/evento/el-pio-rd-lmdlp-santo-domingo-2026-12-19/"
     },
     {
-      "id": "32746b5d510d22c3",
-      "source": "ticketmax",
-      "date": "2026-12-20",
-      "end": null,
-      "sessions": null,
-      "title": "Noti-Antaño",
-      "venue": "Iglesia Metodista Libre",
-      "zone": "",
-      "cat": "Teatro",
-      "cats": [
-        "Teatro"
-      ],
-      "price": 500,
-      "price_max": null,
-      "time": "17:30",
-      "kids": true,
-      "tags": [],
-      "description": "NOTI-ANTAÑO Nuestros corresponsales están listos para compartir la mejor noticia de hace 2mil años. Un elenco integrado por cantores, actores y reporteros te hará vivir la Navidad otra vez. Obra de Navidad. Los fondos serán usados para la construcción de un aula para los niños d…",
-      "ticketUrl": "https://ticketmax.org/evento/259078/",
-      "srcName": "Ticketmax",
-      "srcUrl": "https://ticketmax.org/evento/259078/",
-      "sources": [
-        {
-          "srcName": "Ticketmax",
-          "srcUrl": "https://ticketmax.org/evento/259078/"
-        }
-      ],
-      "venueId": "iglesia-metodista-libre",
-      "url": "/evento/noti-antano-2026-12-20/"
-    },
-    {
       "id": "7261dc8955011635",
       "source": "recurring",
       "date": "2026-12-20",
@@ -2267,6 +1983,37 @@
       "lng": -69.88567,
       "geoPrecision": "edificio",
       "url": "/serie/domingos-de-bonye/"
+    },
+    {
+      "id": "32746b5d510d22c3",
+      "source": "ticketmax",
+      "date": "2026-12-20",
+      "end": null,
+      "sessions": null,
+      "title": "Noti-Antaño",
+      "venue": "Iglesia Metodista Libre",
+      "zone": "",
+      "cat": "Teatro",
+      "cats": [
+        "Teatro"
+      ],
+      "price": 500,
+      "price_max": null,
+      "time": "18:00",
+      "kids": true,
+      "tags": [],
+      "description": "NOTI-ANTAÑO Nuestros corresponsales están listos para compartir la mejor noticia de hace 2mil años. Un elenco integrado por cantores, actores y reporteros te hará vivir la Navidad otra vez. Obra de Navidad. Los fondos serán usados para la construcción de un aula para los niños d…",
+      "ticketUrl": "https://ticketmax.org/evento/259078/",
+      "srcName": "Ticketmax",
+      "srcUrl": "https://ticketmax.org/evento/259078/",
+      "sources": [
+        {
+          "srcName": "Ticketmax",
+          "srcUrl": "https://ticketmax.org/evento/259078/"
+        }
+      ],
+      "venueId": "iglesia-metodista-libre",
+      "url": "/evento/noti-antano-2026-12-20/"
     },
     {
       "id": "45ce26c73ace1ea5",

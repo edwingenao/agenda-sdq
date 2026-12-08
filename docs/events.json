@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-07T23:57:17+00:00",
-  "today": "2026-12-07",
-  "count": 92,
+  "generated_at": "2026-12-08T22:03:06+00:00",
+  "today": "2026-12-08",
+  "count": 94,
   "events": [
     {
       "id": "1918bc91dc820b07",
@@ -103,12 +103,12 @@
       "url": "/evento/microrrelato-en-casa-sabado-5-al-lunes-28-diciembre-2026-2026-12-05/"
     },
     {
-      "id": "c976dca58768e4af",
+      "id": "602297eef238969c",
       "source": "zona_colonial",
-      "date": "2026-12-07",
+      "date": "2026-12-08",
       "end": null,
       "sessions": null,
-      "title": "ÁRBOL DE LOS DESEOS · 7 DE DICIEMBRE",
+      "title": "ÁRBOL DE LOS DESEOS · 8 DE DICIEMBRE",
       "venue": "Explanada del Convento de los Dominicos, Ciudad Colonial",
       "zone": "Ciudad Colonial",
       "cat": "Cultura",
@@ -123,22 +123,22 @@
       "description": "",
       "ticketUrl": "",
       "srcName": "Zona Colonial",
-      "srcUrl": "https://zonacolonial.do/actividad/arbol-de-los-deseos-7-de-diciembre/",
+      "srcUrl": "https://zonacolonial.do/actividad/arbol-de-los-deseos-8-de-diciembre/",
       "sources": [
         {
           "srcName": "Zona Colonial",
-          "srcUrl": "https://zonacolonial.do/actividad/arbol-de-los-deseos-7-de-diciembre/"
+          "srcUrl": "https://zonacolonial.do/actividad/arbol-de-los-deseos-8-de-diciembre/"
         }
       ],
-      "url": "/evento/arbol-de-los-deseos-7-de-diciembre-2026-12-07/"
+      "url": "/evento/arbol-de-los-deseos-8-de-diciembre-2026-12-08/"
     },
     {
-      "id": "ec696c58f11151ef",
+      "id": "fc2e3d9fff4e7684",
       "source": "zona_colonial",
-      "date": "2026-12-07",
+      "date": "2026-12-08",
       "end": null,
       "sessions": null,
-      "title": "EXPOSICIÓN: «ARQUEOLOGÍA DEL CONECTAR» DE CARMEN TALAVERA · 7 DE DICIEMBRE",
+      "title": "EXPOSICIÓN: «ARQUEOLOGÍA DEL CONECTAR» DE CARMEN TALAVERA · 8 DE DICIEMBRE",
       "venue": "Centro Cultural de España en Santo Domingo",
       "zone": "Ciudad Colonial",
       "cat": "Arte",
@@ -153,24 +153,24 @@
       "description": "",
       "ticketUrl": "",
       "srcName": "Zona Colonial",
-      "srcUrl": "https://zonacolonial.do/actividad/exposicion-arqueologia-del-conectar-de-carmen-talavera-%c2%b7-7-de-diciembre/",
+      "srcUrl": "https://zonacolonial.do/actividad/exposicion-arqueologia-del-conectar-de-carmen-talavera-%c2%b7-8-de-diciembre/",
       "sources": [
         {
           "srcName": "Zona Colonial",
-          "srcUrl": "https://zonacolonial.do/actividad/exposicion-arqueologia-del-conectar-de-carmen-talavera-%c2%b7-7-de-diciembre/"
+          "srcUrl": "https://zonacolonial.do/actividad/exposicion-arqueologia-del-conectar-de-carmen-talavera-%c2%b7-8-de-diciembre/"
         }
       ],
       "venueId": "centro-cultural-de-espana",
       "address": "Calle Arzobispo Meriño 2, Ciudad Colonial",
-      "url": "/evento/exposicion-arqueologia-del-conectar-de-carmen-talavera-7-de-2026-12-07/"
+      "url": "/evento/exposicion-arqueologia-del-conectar-de-carmen-talavera-8-de-2026-12-08/"
     },
     {
-      "id": "b2a3c3484ce02461",
+      "id": "e1775426d7d4e884",
       "source": "zona_colonial",
-      "date": "2026-12-07",
+      "date": "2026-12-08",
       "end": null,
       "sessions": null,
-      "title": "TURIZONEANDO 2026 EN LA CIUDAD COLONIAL · 7 DE DICIEMBRE",
+      "title": "TURIZONEANDO 2026 EN LA CIUDAD COLONIAL · 8 DE DICIEMBRE",
       "venue": "Ciudad Colonial",
       "zone": "Ciudad Colonial",
       "cat": "Cultura",
@@ -185,76 +185,14 @@
       "description": "",
       "ticketUrl": "",
       "srcName": "Zona Colonial",
-      "srcUrl": "https://zonacolonial.do/actividad/turizoneando-2026-en-la-ciudad-colonial-%c2%b7-7-de-diciembre/",
+      "srcUrl": "https://zonacolonial.do/actividad/turizoneando-2026-en-la-ciudad-colonial-%c2%b7-8-de-diciembre/",
       "sources": [
         {
           "srcName": "Zona Colonial",
-          "srcUrl": "https://zonacolonial.do/actividad/turizoneando-2026-en-la-ciudad-colonial-%c2%b7-7-de-diciembre/"
+          "srcUrl": "https://zonacolonial.do/actividad/turizoneando-2026-en-la-ciudad-colonial-%c2%b7-8-de-diciembre/"
         }
       ],
-      "url": "/evento/turizoneando-2026-en-la-ciudad-colonial-7-de-diciembre-2026-12-07/"
-    },
-    {
-      "id": "698066528d4ee520",
-      "source": "ticketmax",
-      "date": "2026-12-07",
-      "end": "2026-12-13",
-      "sessions": null,
-      "title": "Fiesta Del Libro y la Lectura | Lunes 7 al Domingo 13 Diciembre 2026",
-      "venue": "Centro Cultural Casa Libros",
-      "zone": "",
-      "cat": "Arte",
-      "cats": [
-        "Arte"
-      ],
-      "price": 1000,
-      "price_max": 2000,
-      "time": "10:00",
-      "kids": true,
-      "tags": [],
-      "description": "🎁 ¡HAY TESOROS QUE SOLO SE DESCUBREN POR SORPRESA! Imagina abrir tu caja y encontrar esa joya literaria que jamás imaginaste tener. El misterio es parte de la magia. Desde RD$1,000. Solo 20 cajas en preventa hasta el 13 de diciembre. ¿Y si el tesoro más increíble le toca a algui…",
-      "ticketUrl": "https://ticketmax.org/evento/900905/",
-      "srcName": "Ticketmax",
-      "srcUrl": "https://ticketmax.org/evento/900905/",
-      "sources": [
-        {
-          "srcName": "Ticketmax",
-          "srcUrl": "https://ticketmax.org/evento/900905/"
-        }
-      ],
-      "url": "/evento/fiesta-del-libro-y-la-lectura-lunes-7-al-domingo-13-2026-12-07/"
-    },
-    {
-      "id": "a8250a5dacd14191",
-      "source": "zona_colonial",
-      "date": "2026-12-07",
-      "end": null,
-      "sessions": null,
-      "title": "VALERIE MORALES: DE MIL MANERAS",
-      "venue": "Casa de Teatro",
-      "zone": "Ciudad Colonial",
-      "cat": "Música",
-      "cats": [
-        "Música"
-      ],
-      "price": 1000,
-      "price_max": 1000,
-      "time": "21:00",
-      "kids": false,
-      "tags": [],
-      "description": "",
-      "ticketUrl": "",
-      "srcName": "Zona Colonial",
-      "srcUrl": "https://zonacolonial.do/actividad/valerie-morales-de-mil-maneras/",
-      "sources": [
-        {
-          "srcName": "Zona Colonial",
-          "srcUrl": "https://zonacolonial.do/actividad/valerie-morales-de-mil-maneras/"
-        }
-      ],
-      "venueId": "casa-de-teatro",
-      "address": "Calle Arzobispo Meriño, Ciudad Colonial",
-      "url": "/evento/valerie-morales-de-mil-maneras-2026-12-07/"
+      "url": "/evento/turizoneando-2026-en-la-ciudad-colonial-8-de-diciembre-2026-12-08/"
     },
     {
       "id": "0b24e1ea4e1ed226",
@@ -964,6 +902,36 @@
       "url": "/evento/the-jazz-room-2026-12-11/"
     },
     {
+      "id": "61007b6887088742",
+      "source": "zona_colonial",
+      "date": "2026-12-11",
+      "end": null,
+      "sessions": null,
+      "title": "EXPOSICIÓN TEMPORAL DE VESTUARIOS: «HILOS DE PODER»",
+      "venue": "Palacio Virreinal Museo Diego Colón, Zona Colonial",
+      "zone": "Ciudad Colonial",
+      "cat": "Arte",
+      "cats": [
+        "Arte"
+      ],
+      "price": 300,
+      "price_max": 300,
+      "time": "10:00",
+      "kids": false,
+      "tags": [],
+      "description": "",
+      "ticketUrl": "",
+      "srcName": "Zona Colonial",
+      "srcUrl": "https://zonacolonial.do/actividad/exposicion-temporal-de-vestuarios-hilos-de-poder/",
+      "sources": [
+        {
+          "srcName": "Zona Colonial",
+          "srcUrl": "https://zonacolonial.do/actividad/exposicion-temporal-de-vestuarios-hilos-de-poder/"
+        }
+      ],
+      "url": "/evento/exposicion-temporal-de-vestuarios-hilos-de-poder-2026-12-11/"
+    },
+    {
       "id": "616a915e6c94108f",
       "source": "ticketmax",
       "date": "2026-12-11",
@@ -1090,6 +1058,36 @@
       "url": "/evento/vino-tinta-11-12-26-6-00-pm-8-00-pm-2026-12-11/"
     },
     {
+      "id": "4227d7e6e655a4c5",
+      "source": "zona_colonial",
+      "date": "2026-12-11",
+      "end": null,
+      "sessions": null,
+      "title": "CONCIERTO NAVIDEÑO — FUNDACIÓN FIESTA CLÁSICA",
+      "venue": "Auditorio Fiesta Clásica, calle 19 de Marzo esquina Portes, Zona Colonial",
+      "zone": "Ciudad Colonial",
+      "cat": "Música",
+      "cats": [
+        "Música"
+      ],
+      "price": 0,
+      "price_max": null,
+      "time": "19:30",
+      "kids": false,
+      "tags": [],
+      "description": "",
+      "ticketUrl": "",
+      "srcName": "Zona Colonial",
+      "srcUrl": "https://zonacolonial.do/actividad/concierto-navideno-fundacion-fiesta-clasica/",
+      "sources": [
+        {
+          "srcName": "Zona Colonial",
+          "srcUrl": "https://zonacolonial.do/actividad/concierto-navideno-fundacion-fiesta-clasica/"
+        }
+      ],
+      "url": "/evento/concierto-navideno-fundacion-fiesta-clasica-2026-12-11/"
+    },
+    {
       "id": "b46344e4821b95bb",
       "source": "jazz_en_dominicana",
       "date": "2026-12-11",
@@ -1185,6 +1183,37 @@
       "url": "/evento/merengue-en-san-anton-con-subanda-turizoneando-navidad-2026-12-11/"
     },
     {
+      "id": "0d17eba69121c132",
+      "source": "ticketmax",
+      "date": "2026-12-11",
+      "end": null,
+      "sessions": null,
+      "title": "Sí y… Nights! Improv Show",
+      "venue": "Velvet Room",
+      "zone": "",
+      "cat": "Teatro",
+      "cats": [
+        "Teatro"
+      ],
+      "price": 700,
+      "price_max": null,
+      "time": "21:30",
+      "kids": false,
+      "tags": [],
+      "description": "Sí y Nights: Improv Show Una noche de pura improvisación. Cinco actores en escena, sin guion ni dirección: lo que pase dependerá del momento… y del público. ¡Entretenimiento fuera de lo común y risas garantizadas! ⭐️ Host: Suzette Reyes 📍 Velvet Room, Bloom, Av. Enriquillo 28 🍹🍔…",
+      "ticketUrl": "https://ticketmax.org/evento/900828/",
+      "srcName": "Ticketmax",
+      "srcUrl": "https://ticketmax.org/evento/900828/",
+      "sources": [
+        {
+          "srcName": "Ticketmax",
+          "srcUrl": "https://ticketmax.org/evento/900828/"
+        }
+      ],
+      "venueId": "velvet-room",
+      "url": "/evento/si-y-nights-improv-show-2026-12-11/"
+    },
+    {
       "id": "56d9b753bff50ba1",
       "source": "ticketmax",
       "date": "2026-12-12",
@@ -1244,37 +1273,6 @@
         }
       ],
       "url": "/evento/hay-palabras-que-no-se-escriben-arden-evento-gratuito-4-00-2026-12-12/"
-    },
-    {
-      "id": "45f2a0b545d8d787",
-      "source": "zona_colonial",
-      "date": "2026-12-12",
-      "end": null,
-      "sessions": null,
-      "title": "Las Grandes del Bolero",
-      "venue": "Avenida John F. Kennedy esquina Bienvenido García Gautier, segundo nivel de Galería 360, Santo Domingo, República Dominicana",
-      "zone": "Ciudad Colonial",
-      "cat": "Música",
-      "cats": [
-        "Música"
-      ],
-      "price": 2010,
-      "price_max": 2010,
-      "time": "20:30",
-      "kids": false,
-      "tags": [],
-      "description": "",
-      "ticketUrl": "",
-      "srcName": "Zona Colonial",
-      "srcUrl": "https://zonacolonial.do/actividad/las-grandes-del-bolero/",
-      "sources": [
-        {
-          "srcName": "Zona Colonial",
-          "srcUrl": "https://zonacolonial.do/actividad/las-grandes-del-bolero/"
-        }
-      ],
-      "venueId": "galeria-360",
-      "url": "/evento/las-grandes-del-bolero-2026-12-12/"
     },
     {
       "id": "4ad63f98d694fd56",
@@ -1595,6 +1593,38 @@
       "url": "/evento/lo-que-la-cama-sabe-y-la-boca-calla-elaine-feliz-2026-12-17/"
     },
     {
+      "id": "065181274eb41d26",
+      "source": "jazz_en_dominicana",
+      "date": "2026-12-17",
+      "end": null,
+      "sessions": null,
+      "title": "Concierto NaviJazz 2026",
+      "venue": "Teatro de PUCMM, Santiago",
+      "zone": "",
+      "cat": "Música",
+      "cats": [
+        "Música"
+      ],
+      "price": 800,
+      "price_max": 1000,
+      "time": "20:30",
+      "kids": false,
+      "tags": [
+        "jazz"
+      ],
+      "description": "",
+      "ticketUrl": "",
+      "srcName": "Jazz en Dominicana",
+      "srcUrl": "https://www.jazzendominicana.com/2026/12/concierto-navijazz-2026.html",
+      "sources": [
+        {
+          "srcName": "Jazz en Dominicana",
+          "srcUrl": "https://www.jazzendominicana.com/2026/12/concierto-navijazz-2026.html"
+        }
+      ],
+      "url": "/evento/concierto-navijazz-2026-2026-12-17/"
+    },
+    {
       "id": "caeae21559164576",
       "source": "tix",
       "date": "2026-12-18",
@@ -1632,8 +1662,8 @@
       "date": "2026-12-18",
       "end": null,
       "sessions": null,
-      "title": "Fiesta Sunset Jazz - 17 años y evento 750",
-      "venue": "Dominican Fiesta Hotel",
+      "title": "Fiesta Sunset Jazz - 17 años y evento no. 750 con Edwin Benzo Jazz Quartet",
+      "venue": "Dominican Fiesta Hotel - Fiesta Sunset Jazz",
       "zone": "Mirador Sur",
       "cat": "Música",
       "cats": [
@@ -1913,6 +1943,36 @@
       ],
       "venueId": "bloom-sdq",
       "url": "/evento/social-brunch-party-hennesy-bloom-sabado-19-diciembre-2026-12-19/"
+    },
+    {
+      "id": "5f7a9275373f8332",
+      "source": "ticketmax",
+      "date": "2026-12-19",
+      "end": "2026-12-20",
+      "sessions": null,
+      "title": "Feria del Libro Zona Colonial | Sábado 19 al Domingo 20 Diciembre 2026",
+      "venue": "Calle El Conde esq. Duarte",
+      "zone": "",
+      "cat": "Arte",
+      "cats": [
+        "Arte"
+      ],
+      "price": 0,
+      "price_max": null,
+      "time": "10:00",
+      "kids": true,
+      "tags": [],
+      "description": "🎄 ¡SOLO DOS DÍAS PARA VIVIR LA MAGIA NAVIDEÑA EN FAMILIA! ¡No se lo pierdan! Libros gratis, pintacaritas, rifas, concursos, autores, citas a ciegas con libros y muchas sorpresas. 📅 19 y 20 de diciembre. 📍 El Conde esquina Duarte. 📲 829-264-8185. ¡Agenda la fecha hoy y sorprende…",
+      "ticketUrl": "https://ticketmax.org/evento/900923/",
+      "srcName": "Ticketmax",
+      "srcUrl": "https://ticketmax.org/evento/900923/",
+      "sources": [
+        {
+          "srcName": "Ticketmax",
+          "srcUrl": "https://ticketmax.org/evento/900923/"
+        }
+      ],
+      "url": "/evento/feria-del-libro-zona-colonial-sabado-19-al-domingo-20-2026-12-19/"
     },
     {
       "id": "0a77b0c5ff7cef25",
@@ -2195,7 +2255,9 @@
       "price_max": null,
       "time": "20:30",
       "kids": false,
-      "tags": [],
+      "tags": [
+        "jazz"
+      ],
       "description": "",
       "ticketUrl": "https://ticketmax.org/evento/900565/",
       "srcName": "Ticketmax",
@@ -2204,6 +2266,10 @@
         {
           "srcName": "Ticketmax",
           "srcUrl": "https://ticketmax.org/evento/900565/"
+        },
+        {
+          "srcName": "Jazz en Dominicana",
+          "srcUrl": "https://www.jazzendominicana.com/2026/12/retro-jazz-anuncia-velvet-sessions.html"
         }
       ],
       "venueId": "velvet-room",

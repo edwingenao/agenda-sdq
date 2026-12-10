@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-08T22:03:06+00:00",
-  "today": "2026-12-08",
+  "generated_at": "2026-12-10T01:04:47+00:00",
+  "today": "2026-12-09",
   "count": 94,
   "events": [
     {
@@ -103,12 +103,12 @@
       "url": "/evento/microrrelato-en-casa-sabado-5-al-lunes-28-diciembre-2026-2026-12-05/"
     },
     {
-      "id": "602297eef238969c",
+      "id": "8cda2659017cffd1",
       "source": "zona_colonial",
-      "date": "2026-12-08",
+      "date": "2026-12-09",
       "end": null,
       "sessions": null,
-      "title": "ÁRBOL DE LOS DESEOS · 8 DE DICIEMBRE",
+      "title": "ÁRBOL DE LOS DESEOS · 9 DE DICIEMBRE",
       "venue": "Explanada del Convento de los Dominicos, Ciudad Colonial",
       "zone": "Ciudad Colonial",
       "cat": "Cultura",
@@ -123,22 +123,22 @@
       "description": "",
       "ticketUrl": "",
       "srcName": "Zona Colonial",
-      "srcUrl": "https://zonacolonial.do/actividad/arbol-de-los-deseos-8-de-diciembre/",
+      "srcUrl": "https://zonacolonial.do/actividad/arbol-de-los-deseos-9-de-diciembre/",
       "sources": [
         {
           "srcName": "Zona Colonial",
-          "srcUrl": "https://zonacolonial.do/actividad/arbol-de-los-deseos-8-de-diciembre/"
+          "srcUrl": "https://zonacolonial.do/actividad/arbol-de-los-deseos-9-de-diciembre/"
         }
       ],
-      "url": "/evento/arbol-de-los-deseos-8-de-diciembre-2026-12-08/"
+      "url": "/evento/arbol-de-los-deseos-9-de-diciembre-2026-12-09/"
     },
     {
-      "id": "fc2e3d9fff4e7684",
+      "id": "c4ae34e791ec22a2",
       "source": "zona_colonial",
-      "date": "2026-12-08",
+      "date": "2026-12-09",
       "end": null,
       "sessions": null,
-      "title": "EXPOSICIÓN: «ARQUEOLOGÍA DEL CONECTAR» DE CARMEN TALAVERA · 8 DE DICIEMBRE",
+      "title": "EXPOSICIÓN: «ARQUEOLOGÍA DEL CONECTAR» DE CARMEN TALAVERA · 9 DE DICIEMBRE",
       "venue": "Centro Cultural de España en Santo Domingo",
       "zone": "Ciudad Colonial",
       "cat": "Arte",
@@ -153,24 +153,24 @@
       "description": "",
       "ticketUrl": "",
       "srcName": "Zona Colonial",
-      "srcUrl": "https://zonacolonial.do/actividad/exposicion-arqueologia-del-conectar-de-carmen-talavera-%c2%b7-8-de-diciembre/",
+      "srcUrl": "https://zonacolonial.do/actividad/exposicion-arqueologia-del-conectar-de-carmen-talavera-%c2%b7-9-de-diciembre/",
       "sources": [
         {
           "srcName": "Zona Colonial",
-          "srcUrl": "https://zonacolonial.do/actividad/exposicion-arqueologia-del-conectar-de-carmen-talavera-%c2%b7-8-de-diciembre/"
+          "srcUrl": "https://zonacolonial.do/actividad/exposicion-arqueologia-del-conectar-de-carmen-talavera-%c2%b7-9-de-diciembre/"
         }
       ],
       "venueId": "centro-cultural-de-espana",
       "address": "Calle Arzobispo Meriño 2, Ciudad Colonial",
-      "url": "/evento/exposicion-arqueologia-del-conectar-de-carmen-talavera-8-de-2026-12-08/"
+      "url": "/evento/exposicion-arqueologia-del-conectar-de-carmen-talavera-9-de-2026-12-09/"
     },
     {
-      "id": "e1775426d7d4e884",
+      "id": "463a3fc04f0eecdf",
       "source": "zona_colonial",
-      "date": "2026-12-08",
+      "date": "2026-12-09",
       "end": null,
       "sessions": null,
-      "title": "TURIZONEANDO 2026 EN LA CIUDAD COLONIAL · 8 DE DICIEMBRE",
+      "title": "TURIZONEANDO 2026 EN LA CIUDAD COLONIAL · 9 DE DICIEMBRE",
       "venue": "Ciudad Colonial",
       "zone": "Ciudad Colonial",
       "cat": "Cultura",
@@ -185,205 +185,14 @@
       "description": "",
       "ticketUrl": "",
       "srcName": "Zona Colonial",
-      "srcUrl": "https://zonacolonial.do/actividad/turizoneando-2026-en-la-ciudad-colonial-%c2%b7-8-de-diciembre/",
+      "srcUrl": "https://zonacolonial.do/actividad/turizoneando-2026-en-la-ciudad-colonial-%c2%b7-9-de-diciembre/",
       "sources": [
         {
           "srcName": "Zona Colonial",
-          "srcUrl": "https://zonacolonial.do/actividad/turizoneando-2026-en-la-ciudad-colonial-%c2%b7-8-de-diciembre/"
+          "srcUrl": "https://zonacolonial.do/actividad/turizoneando-2026-en-la-ciudad-colonial-%c2%b7-9-de-diciembre/"
         }
       ],
-      "url": "/evento/turizoneando-2026-en-la-ciudad-colonial-8-de-diciembre-2026-12-08/"
-    },
-    {
-      "id": "0b24e1ea4e1ed226",
-      "source": "zona_colonial",
-      "date": "2026-12-08",
-      "end": null,
-      "sessions": null,
-      "title": "Historia del Primer Cementerio Municipal de Santo Domingo · Conferencia",
-      "venue": "Sala de Conferencias Vetilio Alfau, Museo Nacional de Historia y Geografía",
-      "zone": "",
-      "cat": "Cultura",
-      "cats": [
-        "Cultura"
-      ],
-      "price": 0,
-      "price_max": null,
-      "time": "11:00",
-      "kids": false,
-      "tags": [],
-      "description": "",
-      "ticketUrl": "",
-      "srcName": "Zona Colonial",
-      "srcUrl": "https://zonacolonial.do/actividad/historia-del-primer-cementerio-municipal-de-santo-domingo-conferencia/",
-      "sources": [
-        {
-          "srcName": "Zona Colonial",
-          "srcUrl": "https://zonacolonial.do/actividad/historia-del-primer-cementerio-municipal-de-santo-domingo-conferencia/"
-        }
-      ],
-      "url": "/evento/historia-del-primer-cementerio-municipal-de-santo-domingo-2026-12-08/"
-    },
-    {
-      "id": "92ae186cf035b659",
-      "source": "zona_colonial",
-      "date": "2026-12-08",
-      "end": null,
-      "sessions": null,
-      "title": "CINE CLÁSICO: “MÚSICA Y LÁGRIMAS”",
-      "venue": "Centro Cultural Banreservas",
-      "zone": "Ciudad Colonial",
-      "cat": "Cine",
-      "cats": [
-        "Cine",
-        "Música"
-      ],
-      "price": 0,
-      "price_max": null,
-      "time": "19:00",
-      "kids": false,
-      "tags": [],
-      "description": "",
-      "ticketUrl": "",
-      "srcName": "Zona Colonial",
-      "srcUrl": "https://zonacolonial.do/actividad/cine-clasico-musica-y-lagrimas/",
-      "sources": [
-        {
-          "srcName": "Zona Colonial",
-          "srcUrl": "https://zonacolonial.do/actividad/cine-clasico-musica-y-lagrimas/"
-        }
-      ],
-      "venueId": "centro-cultural-banreservas",
-      "url": "/evento/cine-clasico-musica-y-lagrimas-2026-12-08/"
-    },
-    {
-      "id": "8353ef3554a52819",
-      "source": "zona_colonial",
-      "date": "2026-12-08",
-      "end": null,
-      "sessions": null,
-      "title": "Conversatorio: El paisaje natural y cultural en la música dominicana",
-      "venue": "Casa del Cordón, Ciudad Colonial",
-      "zone": "Ciudad Colonial",
-      "cat": "Música",
-      "cats": [
-        "Música"
-      ],
-      "price": 0,
-      "price_max": null,
-      "time": "19:00",
-      "kids": false,
-      "tags": [],
-      "description": "",
-      "ticketUrl": "",
-      "srcName": "Zona Colonial",
-      "srcUrl": "https://zonacolonial.do/actividad/conversatorio-el-paisaje-natural-y-cultural-en-la-musica-dominicana/",
-      "sources": [
-        {
-          "srcName": "Zona Colonial",
-          "srcUrl": "https://zonacolonial.do/actividad/conversatorio-el-paisaje-natural-y-cultural-en-la-musica-dominicana/"
-        }
-      ],
-      "venueId": "casa-del-cordon",
-      "address": "Calle Isabel la Católica, Ciudad Colonial",
-      "url": "/evento/conversatorio-el-paisaje-natural-y-cultural-en-la-musica-2026-12-08/"
-    },
-    {
-      "id": "8bf4ab5890c6392d",
-      "source": "zona_colonial",
-      "date": "2026-12-08",
-      "end": null,
-      "sessions": null,
-      "title": "CONCIERTO BLANCO A LA MADRE INMACULADA",
-      "venue": "Museo de la Catedral",
-      "zone": "Ciudad Colonial",
-      "cat": "Música",
-      "cats": [
-        "Música"
-      ],
-      "price": 2000,
-      "price_max": 2000,
-      "time": "20:00",
-      "kids": false,
-      "tags": [],
-      "description": "Concierto a cargo de la soprano Nathalie Peña-Comas en el Museo de la Catedral de Santo Domingo.",
-      "ticketUrl": "",
-      "srcName": "Zona Colonial",
-      "srcUrl": "https://zonacolonial.do/actividad/concierto-blanco-a-la-madre-inmaculada/",
-      "sources": [
-        {
-          "srcName": "Zona Colonial",
-          "srcUrl": "https://zonacolonial.do/actividad/concierto-blanco-a-la-madre-inmaculada/"
-        },
-        {
-          "srcName": "Red Nacional de Museos",
-          "srcUrl": "https://museosrd.gob.do/evento/concierto-blanco-a-la-madre-inmaculada/"
-        }
-      ],
-      "venueId": "museo-de-la-catedral",
-      "address": "Calle Isabel la Católica 103, Ciudad Colonial",
-      "url": "/evento/concierto-blanco-a-la-madre-inmaculada-2026-12-08/"
-    },
-    {
-      "id": "f816ee686fa22f03",
-      "source": "ticketmax",
-      "date": "2026-12-08",
-      "end": null,
-      "sessions": null,
-      "title": "Diana Gabriela : Canciones de los 80's",
-      "venue": "Velvet Room",
-      "zone": "",
-      "cat": "Música",
-      "cats": [
-        "Música"
-      ],
-      "price": 1000,
-      "price_max": null,
-      "time": "20:00",
-      "kids": false,
-      "tags": [],
-      "description": "Diana Gabriela en vivo | Canciones de los 80's Este martes 8 de diciembre, Diana Gabriela te espera en Velvet Room para una noche de música en vivo dedicada a los 80's. Ven con tu gente a disfrutar de su voz y a cantar desde tu mesa esos coros que todavía te sabes de memoria.",
-      "ticketUrl": "https://ticketmax.org/evento/900896/",
-      "srcName": "Ticketmax",
-      "srcUrl": "https://ticketmax.org/evento/900896/",
-      "sources": [
-        {
-          "srcName": "Ticketmax",
-          "srcUrl": "https://ticketmax.org/evento/900896/"
-        }
-      ],
-      "venueId": "velvet-room",
-      "url": "/evento/diana-gabriela-canciones-de-los-80-s-2026-12-08/"
-    },
-    {
-      "id": "897280ad63aead25",
-      "source": "ticketmax",
-      "date": "2026-12-08",
-      "end": null,
-      "sessions": null,
-      "title": "El Hijo del Pollero en Local 3",
-      "venue": "Local 3",
-      "zone": "",
-      "cat": "Teatro",
-      "cats": [
-        "Teatro"
-      ],
-      "price": 1000,
-      "price_max": null,
-      "time": "20:30",
-      "kids": true,
-      "tags": [],
-      "description": "El Hijo del Pollero es mi show que celebra un poco de dónde vengo y el esfuerzo de mi familia. Denle para allá, pasémosla lindo. Y vemos si sale algún cuento de su familia.",
-      "ticketUrl": "https://ticketmax.org/evento/900732/",
-      "srcName": "Ticketmax",
-      "srcUrl": "https://ticketmax.org/evento/900732/",
-      "sources": [
-        {
-          "srcName": "Ticketmax",
-          "srcUrl": "https://ticketmax.org/evento/900732/"
-        }
-      ],
-      "url": "/evento/el-hijo-del-pollero-en-local-3-2026-12-08/"
+      "url": "/evento/turizoneando-2026-en-la-ciudad-colonial-9-de-diciembre-2026-12-09/"
     },
     {
       "id": "3b88a9490c0305f8",
@@ -612,6 +421,36 @@
       "url": "/evento/10-days-to-christmas-the-toy-factory-2026-12-10/"
     },
     {
+      "id": "e4ce76875177174c",
+      "source": "zona_colonial",
+      "date": "2026-12-10",
+      "end": null,
+      "sessions": null,
+      "title": "CINEFÓRUM MMRD: «EL BLANCO»",
+      "venue": "Auditorio Alma y Juan Vicini, Museo Memorial de la Resistencia Dominicana, C/ Arzobispo Nouel #210, Ciudad Colonial",
+      "zone": "Ciudad Colonial",
+      "cat": "Cine",
+      "cats": [
+        "Cine"
+      ],
+      "price": 0,
+      "price_max": null,
+      "time": "18:00",
+      "kids": false,
+      "tags": [],
+      "description": "",
+      "ticketUrl": "",
+      "srcName": "Zona Colonial",
+      "srcUrl": "https://zonacolonial.do/actividad/cineforum-mmrd-el-blanco/",
+      "sources": [
+        {
+          "srcName": "Zona Colonial",
+          "srcUrl": "https://zonacolonial.do/actividad/cineforum-mmrd-el-blanco/"
+        }
+      ],
+      "url": "/evento/cineforum-mmrd-el-blanco-2026-12-10/"
+    },
+    {
       "id": "587de8870d878932",
       "source": "zona_colonial",
       "date": "2026-12-10",
@@ -661,7 +500,7 @@
       "time": "19:00",
       "kids": false,
       "tags": [],
-      "description": "",
+      "description": "Dirigido al público en generalEntrada libre hasta completar aforo",
       "ticketUrl": "",
       "srcName": "Zona Colonial",
       "srcUrl": "https://zonacolonial.do/actividad/quien-se-come-al-pavo/",
@@ -669,6 +508,10 @@
         {
           "srcName": "Zona Colonial",
           "srcUrl": "https://zonacolonial.do/actividad/quien-se-come-al-pavo/"
+        },
+        {
+          "srcName": "Centro Cultural de España",
+          "srcUrl": "https://ccesd.aecid.es/w/%C2%BFqui%C3%A9n-se-come-a-la-pava-"
         }
       ],
       "venueId": "centro-cultural-de-espana",
@@ -1058,6 +901,37 @@
       "url": "/evento/vino-tinta-11-12-26-6-00-pm-8-00-pm-2026-12-11/"
     },
     {
+      "id": "9df6279742cb24d8",
+      "source": "zona_colonial",
+      "date": "2026-12-11",
+      "end": null,
+      "sessions": null,
+      "title": "BACHATA VIVA · HOMENAJE A LEONARDO PANIAGUA",
+      "venue": "Centro Cultural Banreservas, calle Isabel la Católica #202, Ciudad Colonial",
+      "zone": "Ciudad Colonial",
+      "cat": "Cultura",
+      "cats": [
+        "Cultura"
+      ],
+      "price": 0,
+      "price_max": null,
+      "time": "18:30",
+      "kids": false,
+      "tags": [],
+      "description": "",
+      "ticketUrl": "",
+      "srcName": "Zona Colonial",
+      "srcUrl": "https://zonacolonial.do/actividad/bachata-viva-%c2%b7-homenaje-a-leonardo-paniagua/",
+      "sources": [
+        {
+          "srcName": "Zona Colonial",
+          "srcUrl": "https://zonacolonial.do/actividad/bachata-viva-%c2%b7-homenaje-a-leonardo-paniagua/"
+        }
+      ],
+      "venueId": "centro-cultural-banreservas",
+      "url": "/evento/bachata-viva-homenaje-a-leonardo-paniagua-2026-12-11/"
+    },
+    {
       "id": "4227d7e6e655a4c5",
       "source": "zona_colonial",
       "date": "2026-12-11",
@@ -1214,6 +1088,36 @@
       "url": "/evento/si-y-nights-improv-show-2026-12-11/"
     },
     {
+      "id": "35549aa3f79811ad",
+      "source": "cce",
+      "date": "2026-12-12",
+      "end": null,
+      "sessions": null,
+      "title": "Pase sin tocar",
+      "venue": "Espacios de los artistas en la Ciudad Colonial",
+      "zone": "Ciudad Colonial",
+      "cat": "Arte",
+      "cats": [
+        "Arte"
+      ],
+      "price": null,
+      "price_max": null,
+      "time": "10:00",
+      "kids": false,
+      "tags": [],
+      "description": "",
+      "ticketUrl": "",
+      "srcName": "Centro Cultural de España",
+      "srcUrl": "https://ccesd.aecid.es/w/pase-sin-tocar",
+      "sources": [
+        {
+          "srcName": "Centro Cultural de España",
+          "srcUrl": "https://ccesd.aecid.es/w/pase-sin-tocar"
+        }
+      ],
+      "url": "/evento/pase-sin-tocar-2026-12-12/"
+    },
+    {
       "id": "56d9b753bff50ba1",
       "source": "ticketmax",
       "date": "2026-12-12",
@@ -1275,6 +1179,69 @@
       "url": "/evento/hay-palabras-que-no-se-escriben-arden-evento-gratuito-4-00-2026-12-12/"
     },
     {
+      "id": "ca5fcb61b5e159b1",
+      "source": "cce",
+      "date": "2026-12-12",
+      "end": null,
+      "sessions": null,
+      "title": "Quisqueya pa' los niños - Concierto con Estefany Vásquez",
+      "venue": "Patio CCESD, Arzobispo Meriño #2, Ciudad Colonial, Santo Domingo",
+      "zone": "Ciudad Colonial",
+      "cat": "Música",
+      "cats": [
+        "Música"
+      ],
+      "price": 0,
+      "price_max": null,
+      "time": "17:00",
+      "kids": true,
+      "tags": [],
+      "description": "",
+      "ticketUrl": "",
+      "srcName": "Centro Cultural de España",
+      "srcUrl": "https://ccesd.aecid.es/w/quisqueya-pa-los-ni%C3%B1os",
+      "sources": [
+        {
+          "srcName": "Centro Cultural de España",
+          "srcUrl": "https://ccesd.aecid.es/w/quisqueya-pa-los-ni%C3%B1os"
+        }
+      ],
+      "venueId": "centro-cultural-de-espana",
+      "address": "Calle Arzobispo Meriño 2, Ciudad Colonial",
+      "url": "/evento/quisqueya-pa-los-ninos-concierto-con-estefany-vasquez-2026-12-12/"
+    },
+    {
+      "id": "45f2a0b545d8d787",
+      "source": "zona_colonial",
+      "date": "2026-12-12",
+      "end": null,
+      "sessions": null,
+      "title": "Las Grandes del Bolero",
+      "venue": "Avenida John F. Kennedy esquina Bienvenido García Gautier, segundo nivel de Galería 360, Santo Domingo, República Dominicana",
+      "zone": "Ciudad Colonial",
+      "cat": "Música",
+      "cats": [
+        "Música"
+      ],
+      "price": 2010,
+      "price_max": 2010,
+      "time": "20:30",
+      "kids": false,
+      "tags": [],
+      "description": "",
+      "ticketUrl": "",
+      "srcName": "Zona Colonial",
+      "srcUrl": "https://zonacolonial.do/actividad/las-grandes-del-bolero/",
+      "sources": [
+        {
+          "srcName": "Zona Colonial",
+          "srcUrl": "https://zonacolonial.do/actividad/las-grandes-del-bolero/"
+        }
+      ],
+      "venueId": "galeria-360",
+      "url": "/evento/las-grandes-del-bolero-2026-12-12/"
+    },
+    {
       "id": "4ad63f98d694fd56",
       "source": "tix",
       "date": "2026-12-12",
@@ -1304,6 +1271,41 @@
       ],
       "venueId": "the-green-room",
       "url": "/evento/miguel-inzunza-2026-12-12/"
+    },
+    {
+      "id": "bfa98272e9a8efcd",
+      "source": "zona_colonial",
+      "date": "2026-12-12",
+      "end": null,
+      "sessions": null,
+      "title": "RINCONCITO TIMBALERO · TURIZONEANDO NAVIDAD · 12 DE DICIEMBRE",
+      "venue": "Ruinas de San Francisco",
+      "zone": "Ciudad Colonial",
+      "cat": "Música",
+      "cats": [
+        "Música"
+      ],
+      "price": 0,
+      "price_max": null,
+      "time": "21:00",
+      "kids": false,
+      "tags": [],
+      "description": "",
+      "ticketUrl": "",
+      "srcName": "Zona Colonial",
+      "srcUrl": "https://zonacolonial.do/actividad/rinconcito-timbalero-%c2%b7-turizoneando-navidad-%c2%b7-12-de-diciembre/",
+      "sources": [
+        {
+          "srcName": "Zona Colonial",
+          "srcUrl": "https://zonacolonial.do/actividad/rinconcito-timbalero-%c2%b7-turizoneando-navidad-%c2%b7-12-de-diciembre/"
+        }
+      ],
+      "venueId": "ruinas-san-francisco",
+      "address": "Calle Hostos, Zona Colonial",
+      "lat": 18.47694,
+      "lng": -69.88567,
+      "geoPrecision": "edificio",
+      "url": "/evento/rinconcito-timbalero-turizoneando-navidad-12-de-diciembre-2026-12-12/"
     },
     {
       "id": "65a85341b5f63ebd",
@@ -1662,8 +1664,8 @@
       "date": "2026-12-18",
       "end": null,
       "sessions": null,
-      "title": "Fiesta Sunset Jazz - 17 años y evento no. 750 con Edwin Benzo Jazz Quartet",
-      "venue": "Dominican Fiesta Hotel - Fiesta Sunset Jazz",
+      "title": "Fiesta Sunset Jazz - 17 años y evento 750 con Edwin Benzo Jazz Quartet",
+      "venue": "Dominican Fiesta Hotel",
       "zone": "Mirador Sur",
       "cat": "Música",
       "cats": [

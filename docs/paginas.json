@@ -266,6 +266,58 @@
     ]
    }
   },
+  "arbol-de-los-deseos-9-de-diciembre-2026-12-09": {
+   "ids": [
+    "8cda2659017cffd1"
+   ],
+   "datos": {
+    "id": "8cda2659017cffd1",
+    "date": "2026-12-09",
+    "title": "ÁRBOL DE LOS DESEOS · 9 DE DICIEMBRE",
+    "venue": "Explanada del Convento de los Dominicos, Ciudad Colonial",
+    "zone": "Ciudad Colonial",
+    "cat": "Cultura",
+    "cats": [
+     "Cultura"
+    ],
+    "price": 0,
+    "srcName": "Zona Colonial",
+    "srcUrl": "https://zonacolonial.do/actividad/arbol-de-los-deseos-9-de-diciembre/",
+    "sources": [
+     {
+      "srcName": "Zona Colonial",
+      "srcUrl": "https://zonacolonial.do/actividad/arbol-de-los-deseos-9-de-diciembre/"
+     }
+    ]
+   }
+  },
+  "bachata-viva-homenaje-a-leonardo-paniagua-2026-12-11": {
+   "ids": [
+    "9df6279742cb24d8"
+   ],
+   "datos": {
+    "id": "9df6279742cb24d8",
+    "date": "2026-12-11",
+    "title": "BACHATA VIVA · HOMENAJE A LEONARDO PANIAGUA",
+    "venue": "Centro Cultural Banreservas, calle Isabel la Católica #202, Ciudad Colonial",
+    "zone": "Ciudad Colonial",
+    "venueId": "centro-cultural-banreservas",
+    "cat": "Cultura",
+    "cats": [
+     "Cultura"
+    ],
+    "price": 0,
+    "time": "18:30",
+    "srcName": "Zona Colonial",
+    "srcUrl": "https://zonacolonial.do/actividad/bachata-viva-%c2%b7-homenaje-a-leonardo-paniagua/",
+    "sources": [
+     {
+      "srcName": "Zona Colonial",
+      "srcUrl": "https://zonacolonial.do/actividad/bachata-viva-%c2%b7-homenaje-a-leonardo-paniagua/"
+     }
+    ]
+   }
+  },
   "blipi-santo-domingo-2027-02-06": {
    "ids": [
     "cfa587443ea3ea25"
@@ -433,6 +485,32 @@
      {
       "srcName": "Zona Colonial",
       "srcUrl": "https://zonacolonial.do/actividad/cine-clasico-musica-y-lagrimas/"
+     }
+    ]
+   }
+  },
+  "cineforum-mmrd-el-blanco-2026-12-10": {
+   "ids": [
+    "e4ce76875177174c"
+   ],
+   "datos": {
+    "id": "e4ce76875177174c",
+    "date": "2026-12-10",
+    "title": "CINEFÓRUM MMRD: «EL BLANCO»",
+    "venue": "Auditorio Alma y Juan Vicini, Museo Memorial de la Resistencia Dominicana, C/ Arzobispo Nouel #210, Ciudad Colonial",
+    "zone": "Ciudad Colonial",
+    "cat": "Cine",
+    "cats": [
+     "Cine"
+    ],
+    "price": 0,
+    "time": "18:00",
+    "srcName": "Zona Colonial",
+    "srcUrl": "https://zonacolonial.do/actividad/cineforum-mmrd-el-blanco/",
+    "sources": [
+     {
+      "srcName": "Zona Colonial",
+      "srcUrl": "https://zonacolonial.do/actividad/cineforum-mmrd-el-blanco/"
      }
     ]
    }
@@ -1378,6 +1456,33 @@
     ]
    }
   },
+  "exposicion-arqueologia-del-conectar-de-carmen-talavera-9-de-2026-12-09": {
+   "ids": [
+    "c4ae34e791ec22a2"
+   ],
+   "datos": {
+    "id": "c4ae34e791ec22a2",
+    "date": "2026-12-09",
+    "title": "EXPOSICIÓN: «ARQUEOLOGÍA DEL CONECTAR» DE CARMEN TALAVERA · 9 DE DICIEMBRE",
+    "venue": "Centro Cultural de España en Santo Domingo",
+    "zone": "Ciudad Colonial",
+    "address": "Calle Arzobispo Meriño 2, Ciudad Colonial",
+    "venueId": "centro-cultural-de-espana",
+    "cat": "Arte",
+    "cats": [
+     "Arte"
+    ],
+    "price": 0,
+    "srcName": "Zona Colonial",
+    "srcUrl": "https://zonacolonial.do/actividad/exposicion-arqueologia-del-conectar-de-carmen-talavera-%c2%b7-9-de-diciembre/",
+    "sources": [
+     {
+      "srcName": "Zona Colonial",
+      "srcUrl": "https://zonacolonial.do/actividad/exposicion-arqueologia-del-conectar-de-carmen-talavera-%c2%b7-9-de-diciembre/"
+     }
+    ]
+   }
+  },
   "exposicion-temporal-de-vestuarios-hilos-de-poder-2026-12-11": {
    "ids": [
     "61007b6887088742"
@@ -1634,8 +1739,8 @@
    "datos": {
     "id": "6edb46004b2e6508",
     "date": "2026-12-18",
-    "title": "Fiesta Sunset Jazz - 17 años y evento no. 750 con Edwin Benzo Jazz Quartet",
-    "venue": "Dominican Fiesta Hotel - Fiesta Sunset Jazz",
+    "title": "Fiesta Sunset Jazz - 17 años y evento 750 con Edwin Benzo Jazz Quartet",
+    "venue": "Dominican Fiesta Hotel",
     "zone": "Mirador Sur",
     "venueId": "dominican-fiesta",
     "cat": "Música",
@@ -2835,6 +2940,31 @@
     ]
    }
   },
+  "pase-sin-tocar-2026-12-12": {
+   "ids": [
+    "35549aa3f79811ad"
+   ],
+   "datos": {
+    "id": "35549aa3f79811ad",
+    "date": "2026-12-12",
+    "title": "Pase sin tocar",
+    "venue": "Espacios de los artistas en la Ciudad Colonial",
+    "zone": "Ciudad Colonial",
+    "cat": "Arte",
+    "cats": [
+     "Arte"
+    ],
+    "time": "10:00",
+    "srcName": "Centro Cultural de España",
+    "srcUrl": "https://ccesd.aecid.es/w/pase-sin-tocar",
+    "sources": [
+     {
+      "srcName": "Centro Cultural de España",
+      "srcUrl": "https://ccesd.aecid.es/w/pase-sin-tocar"
+     }
+    ]
+   }
+  },
   "pavel-nunez-tu-en-mi-vida-sessions-2026-12-09": {
    "ids": [
     "0a2ef37789b5b024",
@@ -2957,7 +3087,8 @@
   },
   "quien-se-come-al-pavo-2026-12-10": {
    "ids": [
-    "c3d16a5ada67bd1d"
+    "c3d16a5ada67bd1d",
+    "c4f5858e82a9c562"
    ],
    "datos": {
     "id": "c3d16a5ada67bd1d",
@@ -2973,12 +3104,45 @@
     ],
     "price": 0,
     "time": "19:00",
+    "description": "Dirigido al público en generalEntrada libre hasta completar aforo",
     "srcName": "Zona Colonial",
     "srcUrl": "https://zonacolonial.do/actividad/quien-se-come-al-pavo/",
     "sources": [
      {
       "srcName": "Zona Colonial",
       "srcUrl": "https://zonacolonial.do/actividad/quien-se-come-al-pavo/"
+     },
+     {
+      "srcName": "Centro Cultural de España",
+      "srcUrl": "https://ccesd.aecid.es/w/%C2%BFqui%C3%A9n-se-come-a-la-pava-"
+     }
+    ]
+   }
+  },
+  "quisqueya-pa-los-ninos-concierto-con-estefany-vasquez-2026-12-12": {
+   "ids": [
+    "ca5fcb61b5e159b1"
+   ],
+   "datos": {
+    "id": "ca5fcb61b5e159b1",
+    "date": "2026-12-12",
+    "title": "Quisqueya pa' los niños - Concierto con Estefany Vásquez",
+    "venue": "Patio CCESD, Arzobispo Meriño #2, Ciudad Colonial, Santo Domingo",
+    "zone": "Ciudad Colonial",
+    "address": "Calle Arzobispo Meriño 2, Ciudad Colonial",
+    "venueId": "centro-cultural-de-espana",
+    "cat": "Música",
+    "cats": [
+     "Música"
+    ],
+    "price": 0,
+    "time": "17:00",
+    "srcName": "Centro Cultural de España",
+    "srcUrl": "https://ccesd.aecid.es/w/quisqueya-pa-los-ni%C3%B1os",
+    "sources": [
+     {
+      "srcName": "Centro Cultural de España",
+      "srcUrl": "https://ccesd.aecid.es/w/quisqueya-pa-los-ni%C3%B1os"
      }
     ]
    }
@@ -3123,6 +3287,34 @@
      {
       "srcName": "Jazz en Dominicana",
       "srcUrl": "https://www.jazzendominicana.com/2026/12/retro-jazz-anuncia-velvet-sessions.html"
+     }
+    ]
+   }
+  },
+  "rinconcito-timbalero-turizoneando-navidad-12-de-diciembre-2026-12-12": {
+   "ids": [
+    "bfa98272e9a8efcd"
+   ],
+   "datos": {
+    "id": "bfa98272e9a8efcd",
+    "date": "2026-12-12",
+    "title": "RINCONCITO TIMBALERO · TURIZONEANDO NAVIDAD · 12 DE DICIEMBRE",
+    "venue": "Ruinas de San Francisco",
+    "zone": "Ciudad Colonial",
+    "address": "Calle Hostos, Zona Colonial",
+    "venueId": "ruinas-san-francisco",
+    "cat": "Música",
+    "cats": [
+     "Música"
+    ],
+    "price": 0,
+    "time": "21:00",
+    "srcName": "Zona Colonial",
+    "srcUrl": "https://zonacolonial.do/actividad/rinconcito-timbalero-%c2%b7-turizoneando-navidad-%c2%b7-12-de-diciembre/",
+    "sources": [
+     {
+      "srcName": "Zona Colonial",
+      "srcUrl": "https://zonacolonial.do/actividad/rinconcito-timbalero-%c2%b7-turizoneando-navidad-%c2%b7-12-de-diciembre/"
      }
     ]
    }
@@ -3982,6 +4174,30 @@
      {
       "srcName": "Zona Colonial",
       "srcUrl": "https://zonacolonial.do/actividad/turizoneando-2026-en-la-ciudad-colonial-%c2%b7-8-de-diciembre/"
+     }
+    ]
+   }
+  },
+  "turizoneando-2026-en-la-ciudad-colonial-9-de-diciembre-2026-12-09": {
+   "ids": [
+    "463a3fc04f0eecdf"
+   ],
+   "datos": {
+    "id": "463a3fc04f0eecdf",
+    "date": "2026-12-09",
+    "title": "TURIZONEANDO 2026 EN LA CIUDAD COLONIAL · 9 DE DICIEMBRE",
+    "venue": "Ciudad Colonial",
+    "zone": "Ciudad Colonial",
+    "cat": "Cultura",
+    "cats": [
+     "Cultura"
+    ],
+    "srcName": "Zona Colonial",
+    "srcUrl": "https://zonacolonial.do/actividad/turizoneando-2026-en-la-ciudad-colonial-%c2%b7-9-de-diciembre/",
+    "sources": [
+     {
+      "srcName": "Zona Colonial",
+      "srcUrl": "https://zonacolonial.do/actividad/turizoneando-2026-en-la-ciudad-colonial-%c2%b7-9-de-diciembre/"
      }
     ]
    }

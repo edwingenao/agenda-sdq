@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-10T01:04:47+00:00",
-  "today": "2026-12-09",
+  "generated_at": "2026-12-11T03:42:04+00:00",
+  "today": "2026-12-10",
   "count": 94,
   "events": [
     {
@@ -103,12 +103,12 @@
       "url": "/evento/microrrelato-en-casa-sabado-5-al-lunes-28-diciembre-2026-2026-12-05/"
     },
     {
-      "id": "8cda2659017cffd1",
+      "id": "84400dd894fac6f3",
       "source": "zona_colonial",
-      "date": "2026-12-09",
+      "date": "2026-12-10",
       "end": null,
       "sessions": null,
-      "title": "ÁRBOL DE LOS DESEOS · 9 DE DICIEMBRE",
+      "title": "ÁRBOL DE LOS DESEOS · 10 DE DICIEMBRE",
       "venue": "Explanada del Convento de los Dominicos, Ciudad Colonial",
       "zone": "Ciudad Colonial",
       "cat": "Cultura",
@@ -123,22 +123,22 @@
       "description": "",
       "ticketUrl": "",
       "srcName": "Zona Colonial",
-      "srcUrl": "https://zonacolonial.do/actividad/arbol-de-los-deseos-9-de-diciembre/",
+      "srcUrl": "https://zonacolonial.do/actividad/arbol-de-los-deseos-10-de-diciembre/",
       "sources": [
         {
           "srcName": "Zona Colonial",
-          "srcUrl": "https://zonacolonial.do/actividad/arbol-de-los-deseos-9-de-diciembre/"
+          "srcUrl": "https://zonacolonial.do/actividad/arbol-de-los-deseos-10-de-diciembre/"
         }
       ],
-      "url": "/evento/arbol-de-los-deseos-9-de-diciembre-2026-12-09/"
+      "url": "/evento/arbol-de-los-deseos-10-de-diciembre-2026-12-10/"
     },
     {
-      "id": "c4ae34e791ec22a2",
+      "id": "824b3566f44a6115",
       "source": "zona_colonial",
-      "date": "2026-12-09",
+      "date": "2026-12-10",
       "end": null,
       "sessions": null,
-      "title": "EXPOSICIÓN: «ARQUEOLOGÍA DEL CONECTAR» DE CARMEN TALAVERA · 9 DE DICIEMBRE",
+      "title": "EXPOSICIÓN: «ARQUEOLOGÍA DEL CONECTAR» DE CARMEN TALAVERA · 10 DE DICIEMBRE",
       "venue": "Centro Cultural de España en Santo Domingo",
       "zone": "Ciudad Colonial",
       "cat": "Arte",
@@ -153,201 +153,40 @@
       "description": "",
       "ticketUrl": "",
       "srcName": "Zona Colonial",
-      "srcUrl": "https://zonacolonial.do/actividad/exposicion-arqueologia-del-conectar-de-carmen-talavera-%c2%b7-9-de-diciembre/",
+      "srcUrl": "https://zonacolonial.do/actividad/exposicion-arqueologia-del-conectar-de-carmen-talavera-%c2%b7-10-de-diciembre/",
       "sources": [
         {
           "srcName": "Zona Colonial",
-          "srcUrl": "https://zonacolonial.do/actividad/exposicion-arqueologia-del-conectar-de-carmen-talavera-%c2%b7-9-de-diciembre/"
+          "srcUrl": "https://zonacolonial.do/actividad/exposicion-arqueologia-del-conectar-de-carmen-talavera-%c2%b7-10-de-diciembre/"
         }
       ],
       "venueId": "centro-cultural-de-espana",
       "address": "Calle Arzobispo Meriño 2, Ciudad Colonial",
-      "url": "/evento/exposicion-arqueologia-del-conectar-de-carmen-talavera-9-de-2026-12-09/"
+      "url": "/evento/exposicion-arqueologia-del-conectar-de-carmen-talavera-10-2026-12-10/"
     },
     {
-      "id": "463a3fc04f0eecdf",
-      "source": "zona_colonial",
-      "date": "2026-12-09",
-      "end": null,
+      "id": "0addca6c0292ae72",
+      "source": "tix",
+      "date": "2026-12-10",
+      "end": "2026-12-23",
       "sessions": null,
-      "title": "TURIZONEANDO 2026 EN LA CIUDAD COLONIAL · 9 DE DICIEMBRE",
-      "venue": "Ciudad Colonial",
-      "zone": "Ciudad Colonial",
-      "cat": "Cultura",
-      "cats": [
-        "Cultura"
-      ],
-      "price": null,
-      "price_max": null,
-      "time": "",
-      "kids": false,
-      "tags": [],
-      "description": "",
-      "ticketUrl": "",
-      "srcName": "Zona Colonial",
-      "srcUrl": "https://zonacolonial.do/actividad/turizoneando-2026-en-la-ciudad-colonial-%c2%b7-9-de-diciembre/",
-      "sources": [
-        {
-          "srcName": "Zona Colonial",
-          "srcUrl": "https://zonacolonial.do/actividad/turizoneando-2026-en-la-ciudad-colonial-%c2%b7-9-de-diciembre/"
-        }
-      ],
-      "url": "/evento/turizoneando-2026-en-la-ciudad-colonial-9-de-diciembre-2026-12-09/"
-    },
-    {
-      "id": "3b88a9490c0305f8",
-      "source": "ticketmax",
-      "date": "2026-12-09",
-      "end": null,
-      "sessions": null,
-      "title": "Vino & Tinta 09.12.26 | 6:00 PM - 8:00 PM",
-      "venue": "Centro Cultural Casa Libros",
-      "zone": "",
-      "cat": "Arte",
-      "cats": [
-        "Arte",
-        "Gastronomía"
-      ],
-      "price": 300,
-      "price_max": null,
-      "time": "18:00",
-      "kids": true,
-      "tags": [],
-      "description": "🍷 Las palabras también pueden transformar el mundo. Una conversación con Rita Evelin Díaz Blanco sobre literatura, educación y el extraordinario poder de las historias para formar nuevas generaciones. 📅 Miércoles 9 de diciembre | 6:00 p. m. 📍 Casa Libros, Gazcue. 📲 Asegura tu as…",
-      "ticketUrl": "https://ticketmax.org/evento/900867/",
-      "srcName": "Ticketmax",
-      "srcUrl": "https://ticketmax.org/evento/900867/",
-      "sources": [
-        {
-          "srcName": "Ticketmax",
-          "srcUrl": "https://ticketmax.org/evento/900867/"
-        }
-      ],
-      "url": "/evento/vino-tinta-09-12-26-6-00-pm-8-00-pm-2026-12-09/"
-    },
-    {
-      "id": "5c1b04ba0e182712",
-      "source": "zona_colonial",
-      "date": "2026-12-09",
-      "end": null,
-      "sessions": null,
-      "title": "ADA BALCÁCER: TRAZO INDELEBLE · INAUGURACIÓN",
-      "venue": "Quinta Dominica, calle Padre Billini #202, Ciudad Colonial",
-      "zone": "Ciudad Colonial",
-      "cat": "Arte",
-      "cats": [
-        "Arte"
-      ],
-      "price": 0,
-      "price_max": null,
-      "time": "19:00",
-      "kids": false,
-      "tags": [],
-      "description": "",
-      "ticketUrl": "",
-      "srcName": "Zona Colonial",
-      "srcUrl": "https://zonacolonial.do/actividad/ada-balcacer-trazo-indeleble-inauguracion/",
-      "sources": [
-        {
-          "srcName": "Zona Colonial",
-          "srcUrl": "https://zonacolonial.do/actividad/ada-balcacer-trazo-indeleble-inauguracion/"
-        }
-      ],
-      "venueId": "quinta-dominica",
-      "address": "Calle Padre Billini 202, Ciudad Colonial",
-      "url": "/evento/ada-balcacer-trazo-indeleble-inauguracion-2026-12-09/"
-    },
-    {
-      "id": "0e603e60761a20be",
-      "source": "zona_colonial",
-      "date": "2026-12-09",
-      "end": null,
-      "sessions": null,
-      "title": "APERTURA: «NADIE ES UNO: PLURAL ES COTIDIANO»",
-      "venue": "Casa de Teatro",
-      "zone": "Ciudad Colonial",
-      "cat": "Arte",
-      "cats": [
-        "Arte"
-      ],
-      "price": null,
-      "price_max": null,
-      "time": "19:00",
-      "kids": false,
-      "tags": [],
-      "description": "",
-      "ticketUrl": "",
-      "srcName": "Zona Colonial",
-      "srcUrl": "https://zonacolonial.do/actividad/apertura-nadie-es-uno-plural-es-cotidiano/",
-      "sources": [
-        {
-          "srcName": "Zona Colonial",
-          "srcUrl": "https://zonacolonial.do/actividad/apertura-nadie-es-uno-plural-es-cotidiano/"
-        }
-      ],
-      "venueId": "casa-de-teatro",
-      "address": "Calle Arzobispo Meriño, Ciudad Colonial",
-      "url": "/evento/apertura-nadie-es-uno-plural-es-cotidiano-2026-12-09/"
-    },
-    {
-      "id": "a9c7f30f52b94ba4",
-      "source": "ticketmax",
-      "date": "2026-12-09",
-      "end": null,
-      "sessions": null,
-      "title": "Izquierdo y Derecho.",
-      "venue": "Teatro Guloya",
-      "zone": "",
-      "cat": "Arte",
-      "cats": [
-        "Arte"
-      ],
-      "price": 400,
-      "price_max": null,
-      "time": "20:00",
-      "kids": false,
-      "tags": [],
-      "description": "IZQUIERDO Y DERECHO. Escrita por Shanisse Rojas ¿Qué sucede cuando tu peor enemigo y tu mejor consejero viven dentro de ti? Juan ha llegado a un punto en el que siente que lo ha perdido todo: el trabajo, el amor, sus sueños y, sobre todo, las ganas de seguir adelante. Sin embarg…",
-      "ticketUrl": "https://ticketmax.org/evento/900558/",
-      "srcName": "Ticketmax",
-      "srcUrl": "https://ticketmax.org/evento/900558/",
-      "sources": [
-        {
-          "srcName": "Ticketmax",
-          "srcUrl": "https://ticketmax.org/evento/900558/"
-        }
-      ],
-      "venueId": "teatro-guloya",
-      "address": "Arzobispo Portes 205, Ciudad Colonial",
-      "url": "/evento/izquierdo-y-derecho-2026-12-09/"
-    },
-    {
-      "id": "0a2ef37789b5b024",
-      "source": "zona_colonial",
-      "date": "2026-12-09",
-      "end": null,
-      "sessions": null,
-      "title": "PAVEL NÚÑEZ & EL CORREDOR DE LA 27: «TÚ EN MI VIDA SESSIONS» · 9 DE DICIEMBRE",
+      "title": "Pavel Núñez: Tú en mi vida Sessions",
       "venue": "Casa de Teatro",
       "zone": "Ciudad Colonial",
       "cat": "Música",
       "cats": [
         "Música"
       ],
-      "price": 2000,
-      "price_max": 2000,
-      "time": "21:00",
+      "price": null,
+      "price_max": null,
+      "time": "",
       "kids": false,
       "tags": [],
       "description": "Luego de su paso por Estados Unidos con su “Tu en vida Tour “, Pavel y el Corredor de la 27 regresan a RD con “Tu en mi vida SESSIONS” para una hermosa residencia melódica en Casa De teatro, los primeros 4 miércoles de diciembre. Hasta entonces la canción queda pausa, suspendida…",
       "ticketUrl": "https://tix.do/event/Pavel-19",
-      "srcName": "Zona Colonial",
-      "srcUrl": "https://zonacolonial.do/actividad/pavel-nunez-el-corredor-de-la-27-tu-en-mi-vida-sessions-%c2%b7-9-de-diciembre/",
+      "srcName": "TIX",
+      "srcUrl": "https://tix.do/event/Pavel-19",
       "sources": [
-        {
-          "srcName": "Zona Colonial",
-          "srcUrl": "https://zonacolonial.do/actividad/pavel-nunez-el-corredor-de-la-27-tu-en-mi-vida-sessions-%c2%b7-9-de-diciembre/"
-        },
         {
           "srcName": "TIX",
           "srcUrl": "https://tix.do/event/Pavel-19"
@@ -388,6 +227,36 @@
       "venueId": "max-henriquez-urena-33",
       "address": "Local 3: Calle Max. Henríquez Ureña 33",
       "url": "/evento/terapia-intensiva-2026-12-10/"
+    },
+    {
+      "id": "622031df12959e68",
+      "source": "zona_colonial",
+      "date": "2026-12-10",
+      "end": null,
+      "sessions": null,
+      "title": "TURIZONEANDO 2026 EN LA CIUDAD COLONIAL · 10 DE DICIEMBRE",
+      "venue": "Ciudad Colonial",
+      "zone": "Ciudad Colonial",
+      "cat": "Cultura",
+      "cats": [
+        "Cultura"
+      ],
+      "price": null,
+      "price_max": null,
+      "time": "",
+      "kids": false,
+      "tags": [],
+      "description": "",
+      "ticketUrl": "",
+      "srcName": "Zona Colonial",
+      "srcUrl": "https://zonacolonial.do/actividad/turizoneando-2026-en-la-ciudad-colonial-%c2%b7-10-de-diciembre/",
+      "sources": [
+        {
+          "srcName": "Zona Colonial",
+          "srcUrl": "https://zonacolonial.do/actividad/turizoneando-2026-en-la-ciudad-colonial-%c2%b7-10-de-diciembre/"
+        }
+      ],
+      "url": "/evento/turizoneando-2026-en-la-ciudad-colonial-10-de-diciembre-2026-12-10/"
     },
     {
       "id": "221ad20c185551ba",
@@ -1211,6 +1080,36 @@
       "url": "/evento/quisqueya-pa-los-ninos-concierto-con-estefany-vasquez-2026-12-12/"
     },
     {
+      "id": "099d2ae483761232",
+      "source": "zona_colonial",
+      "date": "2026-12-12",
+      "end": null,
+      "sessions": null,
+      "title": "Omar Quezada en Música en el Parque",
+      "venue": "Parque Duarte, Ciudad Colonial",
+      "zone": "Ciudad Colonial",
+      "cat": "Música",
+      "cats": [
+        "Música"
+      ],
+      "price": 0,
+      "price_max": null,
+      "time": "20:00",
+      "kids": false,
+      "tags": [],
+      "description": "",
+      "ticketUrl": "",
+      "srcName": "Zona Colonial",
+      "srcUrl": "https://zonacolonial.do/actividad/omar-quezada-musica-en-el-parque/",
+      "sources": [
+        {
+          "srcName": "Zona Colonial",
+          "srcUrl": "https://zonacolonial.do/actividad/omar-quezada-musica-en-el-parque/"
+        }
+      ],
+      "url": "/evento/omar-quezada-en-musica-en-el-parque-2026-12-12/"
+    },
+    {
       "id": "45f2a0b545d8d787",
       "source": "zona_colonial",
       "date": "2026-12-12",
@@ -1240,6 +1139,36 @@
       ],
       "venueId": "galeria-360",
       "url": "/evento/las-grandes-del-bolero-2026-12-12/"
+    },
+    {
+      "id": "03013ffe39dbcc64",
+      "source": "zona_colonial",
+      "date": "2026-12-12",
+      "end": null,
+      "sessions": null,
+      "title": "Dapatres en Música en el Parque",
+      "venue": "Parque Duarte, Ciudad Colonial",
+      "zone": "Ciudad Colonial",
+      "cat": "Música",
+      "cats": [
+        "Música"
+      ],
+      "price": 0,
+      "price_max": null,
+      "time": "21:00",
+      "kids": false,
+      "tags": [],
+      "description": "",
+      "ticketUrl": "",
+      "srcName": "Zona Colonial",
+      "srcUrl": "https://zonacolonial.do/actividad/dapatres-musica-en-el-parque/",
+      "sources": [
+        {
+          "srcName": "Zona Colonial",
+          "srcUrl": "https://zonacolonial.do/actividad/dapatres-musica-en-el-parque/"
+        }
+      ],
+      "url": "/evento/dapatres-en-musica-en-el-parque-2026-12-12/"
     },
     {
       "id": "4ad63f98d694fd56",
@@ -1337,6 +1266,36 @@
       ],
       "venueId": "velvet-room",
       "url": "/evento/valerie-morales-del-mil-maneras-2026-12-12/"
+    },
+    {
+      "id": "14c20378fc5d1754",
+      "source": "zona_colonial",
+      "date": "2026-12-12",
+      "end": null,
+      "sessions": null,
+      "title": "Mercedes en Vivo · Turizoneando Navidad · 12 de diciembre",
+      "venue": "Plaza Tirso de Molina, Ciudad Colonial",
+      "zone": "Ciudad Colonial",
+      "cat": "Cultura",
+      "cats": [
+        "Cultura"
+      ],
+      "price": 0,
+      "price_max": null,
+      "time": "22:00",
+      "kids": false,
+      "tags": [],
+      "description": "",
+      "ticketUrl": "",
+      "srcName": "Zona Colonial",
+      "srcUrl": "https://zonacolonial.do/actividad/mercedes-en-vivo-turizoneando-navidad-12-de-diciembre/",
+      "sources": [
+        {
+          "srcName": "Zona Colonial",
+          "srcUrl": "https://zonacolonial.do/actividad/mercedes-en-vivo-turizoneando-navidad-12-de-diciembre/"
+        }
+      ],
+      "url": "/evento/mercedes-en-vivo-turizoneando-navidad-12-de-diciembre-2026-12-12/"
     },
     {
       "id": "d9502c7909c91214",
@@ -1533,6 +1492,36 @@
       "url": "/evento/cusiteo-cuidao-si-te-ofendes-vol-4-2026-12-16/"
     },
     {
+      "id": "456d85060c231ac6",
+      "source": "ticketmax",
+      "date": "2026-12-17",
+      "end": null,
+      "sessions": null,
+      "title": "El Último del Año. 🎄🎄🎄",
+      "venue": "Scissors Bar & Lounge",
+      "zone": "",
+      "cat": "Arte",
+      "cats": [
+        "Arte"
+      ],
+      "price": 750,
+      "price_max": null,
+      "time": "19:30",
+      "kids": false,
+      "tags": [],
+      "description": "Espectáculo de Humor picante y de doble sentido con el comediante Alexander Corleone que cuenta con Rutinas de Stand-Up Comedy, Parodias, Cuentos e Invitados Especiales en Scissors Bar and Lounge. Un compendio de sus principales shows de humor donde el público será el gran prota…",
+      "ticketUrl": "https://ticketmax.org/evento/900849/",
+      "srcName": "Ticketmax",
+      "srcUrl": "https://ticketmax.org/evento/900849/",
+      "sources": [
+        {
+          "srcName": "Ticketmax",
+          "srcUrl": "https://ticketmax.org/evento/900849/"
+        }
+      ],
+      "url": "/evento/el-ultimo-del-ano-2026-12-18/"
+    },
+    {
       "id": "16a909a97c4cc4d5",
       "source": "tix",
       "date": "2026-12-17",
@@ -1664,7 +1653,7 @@
       "date": "2026-12-18",
       "end": null,
       "sessions": null,
-      "title": "Fiesta Sunset Jazz - 17 años y evento 750 con Edwin Benzo Jazz Quartet",
+      "title": "Fiesta Sunset Jazz - 17 años y evento no. 750 con Edwin Benzo Jazz Quartet",
       "venue": "Dominican Fiesta Hotel",
       "zone": "Mirador Sur",
       "cat": "Música",
@@ -1786,36 +1775,6 @@
         }
       ],
       "url": "/evento/fuerza-visual-unidad-en-la-mirada-2026-12-18/"
-    },
-    {
-      "id": "456d85060c231ac6",
-      "source": "ticketmax",
-      "date": "2026-12-18",
-      "end": null,
-      "sessions": null,
-      "title": "El Último del Año. 🎄🎄🎄",
-      "venue": "Scissors Bar & Lounge",
-      "zone": "",
-      "cat": "Arte",
-      "cats": [
-        "Arte"
-      ],
-      "price": 750,
-      "price_max": null,
-      "time": "19:30",
-      "kids": false,
-      "tags": [],
-      "description": "Espectáculo de Humor picante y de doble sentido con el comediante Alexander Corleone que cuenta con Rutinas de Stand-Up Comedy, Parodias, Cuentos e Invitados Especiales en Scissors Bar and Lounge. Un compendio de sus principales shows de humor donde el público será el gran prota…",
-      "ticketUrl": "https://ticketmax.org/evento/900849/",
-      "srcName": "Ticketmax",
-      "srcUrl": "https://ticketmax.org/evento/900849/",
-      "sources": [
-        {
-          "srcName": "Ticketmax",
-          "srcUrl": "https://ticketmax.org/evento/900849/"
-        }
-      ],
-      "url": "/evento/el-ultimo-del-ano-2026-12-18/"
     },
     {
       "id": "d2c43b15a1e7b514",
@@ -2045,6 +2004,37 @@
       "lng": -69.88567,
       "geoPrecision": "edificio",
       "url": "/serie/domingos-de-bonye/"
+    },
+    {
+      "id": "276818fdc3489351",
+      "source": "ticketmax",
+      "date": "2026-12-20",
+      "end": null,
+      "sessions": null,
+      "title": "Elías Serulle - Armando Vainas en Velvet Room",
+      "venue": "Velvet Room",
+      "zone": "",
+      "cat": "Teatro",
+      "cats": [
+        "Teatro"
+      ],
+      "price": 700,
+      "price_max": null,
+      "time": "18:00",
+      "kids": false,
+      "tags": [],
+      "description": "Este es un show de laboratorio donde vienen a escuchar ideas nuevas, algunas ideas un poco más bárbaras y las cosas que nazcan con el público. Elías y algunos de sus compañeros estarán el domingo 20 de diciembre las 6:00 PM en Velvet Room, como dice el nombre, Armando Vainas",
+      "ticketUrl": "https://ticketmax.org/evento/901791/",
+      "srcName": "Ticketmax",
+      "srcUrl": "https://ticketmax.org/evento/901791/",
+      "sources": [
+        {
+          "srcName": "Ticketmax",
+          "srcUrl": "https://ticketmax.org/evento/901791/"
+        }
+      ],
+      "venueId": "velvet-room",
+      "url": "/evento/elias-serulle-armando-vainas-en-velvet-room-2026-12-20/"
     },
     {
       "id": "32746b5d510d22c3",

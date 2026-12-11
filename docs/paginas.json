@@ -166,6 +166,31 @@
     ]
    }
   },
+  "arbol-de-los-deseos-10-de-diciembre-2026-12-10": {
+   "ids": [
+    "84400dd894fac6f3"
+   ],
+   "datos": {
+    "id": "84400dd894fac6f3",
+    "date": "2026-12-10",
+    "title": "ÁRBOL DE LOS DESEOS · 10 DE DICIEMBRE",
+    "venue": "Explanada del Convento de los Dominicos, Ciudad Colonial",
+    "zone": "Ciudad Colonial",
+    "cat": "Cultura",
+    "cats": [
+     "Cultura"
+    ],
+    "price": 0,
+    "srcName": "Zona Colonial",
+    "srcUrl": "https://zonacolonial.do/actividad/arbol-de-los-deseos-10-de-diciembre/",
+    "sources": [
+     {
+      "srcName": "Zona Colonial",
+      "srcUrl": "https://zonacolonial.do/actividad/arbol-de-los-deseos-10-de-diciembre/"
+     }
+    ]
+   }
+  },
   "arbol-de-los-deseos-4-de-diciembre-2026-12-04": {
    "ids": [
     "95faef8c9cd69e09"
@@ -1016,6 +1041,32 @@
     ]
    }
   },
+  "dapatres-en-musica-en-el-parque-2026-12-12": {
+   "ids": [
+    "03013ffe39dbcc64"
+   ],
+   "datos": {
+    "id": "03013ffe39dbcc64",
+    "date": "2026-12-12",
+    "title": "Dapatres en Música en el Parque",
+    "venue": "Parque Duarte, Ciudad Colonial",
+    "zone": "Ciudad Colonial",
+    "cat": "Música",
+    "cats": [
+     "Música"
+    ],
+    "price": 0,
+    "time": "21:00",
+    "srcName": "Zona Colonial",
+    "srcUrl": "https://zonacolonial.do/actividad/dapatres-musica-en-el-parque/",
+    "sources": [
+     {
+      "srcName": "Zona Colonial",
+      "srcUrl": "https://zonacolonial.do/actividad/dapatres-musica-en-el-parque/"
+     }
+    ]
+   }
+  },
   "diana-gabriela-canciones-de-los-80-s-2026-12-08": {
    "ids": [
     "f816ee686fa22f03"
@@ -1244,7 +1295,7 @@
    ],
    "datos": {
     "id": "456d85060c231ac6",
-    "date": "2026-12-18",
+    "date": "2026-12-17",
     "title": "El Último del Año. 🎄🎄🎄",
     "venue": "Scissors Bar & Lounge",
     "cat": "Arte",
@@ -1261,6 +1312,34 @@
      {
       "srcName": "Ticketmax",
       "srcUrl": "https://ticketmax.org/evento/900849/"
+     }
+    ]
+   }
+  },
+  "elias-serulle-armando-vainas-en-velvet-room-2026-12-20": {
+   "ids": [
+    "276818fdc3489351"
+   ],
+   "datos": {
+    "id": "276818fdc3489351",
+    "date": "2026-12-20",
+    "title": "Elías Serulle - Armando Vainas en Velvet Room",
+    "venue": "Velvet Room",
+    "venueId": "velvet-room",
+    "cat": "Teatro",
+    "cats": [
+     "Teatro"
+    ],
+    "price": 700,
+    "time": "18:00",
+    "description": "Este es un show de laboratorio donde vienen a escuchar ideas nuevas, algunas ideas un poco más bárbaras y las cosas que nazcan con el público. Elías y algunos de sus compañeros estarán el domingo 20 de diciembre las 6:00 PM en Velvet Room, como dice el nombre, Armando Vainas",
+    "ticketUrl": "https://ticketmax.org/evento/901791/",
+    "srcName": "Ticketmax",
+    "srcUrl": "https://ticketmax.org/evento/901791/",
+    "sources": [
+     {
+      "srcName": "Ticketmax",
+      "srcUrl": "https://ticketmax.org/evento/901791/"
      }
     ]
    }
@@ -1317,6 +1396,33 @@
      {
       "srcName": "Zona Colonial",
       "srcUrl": "https://zonacolonial.do/actividad/entrepatio-navideno-%c2%b7-tardeo-cultural/"
+     }
+    ]
+   }
+  },
+  "exposicion-arqueologia-del-conectar-de-carmen-talavera-10-2026-12-10": {
+   "ids": [
+    "824b3566f44a6115"
+   ],
+   "datos": {
+    "id": "824b3566f44a6115",
+    "date": "2026-12-10",
+    "title": "EXPOSICIÓN: «ARQUEOLOGÍA DEL CONECTAR» DE CARMEN TALAVERA · 10 DE DICIEMBRE",
+    "venue": "Centro Cultural de España en Santo Domingo",
+    "zone": "Ciudad Colonial",
+    "address": "Calle Arzobispo Meriño 2, Ciudad Colonial",
+    "venueId": "centro-cultural-de-espana",
+    "cat": "Arte",
+    "cats": [
+     "Arte"
+    ],
+    "price": 0,
+    "srcName": "Zona Colonial",
+    "srcUrl": "https://zonacolonial.do/actividad/exposicion-arqueologia-del-conectar-de-carmen-talavera-%c2%b7-10-de-diciembre/",
+    "sources": [
+     {
+      "srcName": "Zona Colonial",
+      "srcUrl": "https://zonacolonial.do/actividad/exposicion-arqueologia-del-conectar-de-carmen-talavera-%c2%b7-10-de-diciembre/"
      }
     ]
    }
@@ -1739,7 +1845,7 @@
    "datos": {
     "id": "6edb46004b2e6508",
     "date": "2026-12-18",
-    "title": "Fiesta Sunset Jazz - 17 años y evento 750 con Edwin Benzo Jazz Quartet",
+    "title": "Fiesta Sunset Jazz - 17 años y evento no. 750 con Edwin Benzo Jazz Quartet",
     "venue": "Dominican Fiesta Hotel",
     "zone": "Mirador Sur",
     "venueId": "dominican-fiesta",
@@ -2394,6 +2500,32 @@
     ]
    }
   },
+  "mercedes-en-vivo-turizoneando-navidad-12-de-diciembre-2026-12-12": {
+   "ids": [
+    "14c20378fc5d1754"
+   ],
+   "datos": {
+    "id": "14c20378fc5d1754",
+    "date": "2026-12-12",
+    "title": "Mercedes en Vivo · Turizoneando Navidad · 12 de diciembre",
+    "venue": "Plaza Tirso de Molina, Ciudad Colonial",
+    "zone": "Ciudad Colonial",
+    "cat": "Cultura",
+    "cats": [
+     "Cultura"
+    ],
+    "price": 0,
+    "time": "22:00",
+    "srcName": "Zona Colonial",
+    "srcUrl": "https://zonacolonial.do/actividad/mercedes-en-vivo-turizoneando-navidad-12-de-diciembre/",
+    "sources": [
+     {
+      "srcName": "Zona Colonial",
+      "srcUrl": "https://zonacolonial.do/actividad/mercedes-en-vivo-turizoneando-navidad-12-de-diciembre/"
+     }
+    ]
+   }
+  },
   "mercedes-en-vivo-turizoneando-navidad-2026-12-05": {
    "ids": [
     "5dd635ec4c58bbe7"
@@ -2914,6 +3046,32 @@
     ]
    }
   },
+  "omar-quezada-en-musica-en-el-parque-2026-12-12": {
+   "ids": [
+    "099d2ae483761232"
+   ],
+   "datos": {
+    "id": "099d2ae483761232",
+    "date": "2026-12-12",
+    "title": "Omar Quezada en Música en el Parque",
+    "venue": "Parque Duarte, Ciudad Colonial",
+    "zone": "Ciudad Colonial",
+    "cat": "Música",
+    "cats": [
+     "Música"
+    ],
+    "price": 0,
+    "time": "20:00",
+    "srcName": "Zona Colonial",
+    "srcUrl": "https://zonacolonial.do/actividad/omar-quezada-musica-en-el-parque/",
+    "sources": [
+     {
+      "srcName": "Zona Colonial",
+      "srcUrl": "https://zonacolonial.do/actividad/omar-quezada-musica-en-el-parque/"
+     }
+    ]
+   }
+  },
   "pasadia-familiar-2026-parroquia-san-francisco-de-asis-2026-12-06": {
    "ids": [
     "d76a9daac79f0a3b"
@@ -2971,9 +3129,10 @@
     "0addca6c0292ae72"
    ],
    "datos": {
-    "id": "0a2ef37789b5b024",
-    "date": "2026-12-09",
-    "title": "PAVEL NÚÑEZ & EL CORREDOR DE LA 27: «TÚ EN MI VIDA SESSIONS» · 9 DE DICIEMBRE",
+    "id": "0addca6c0292ae72",
+    "date": "2026-12-10",
+    "end": "2026-12-23",
+    "title": "Pavel Núñez: Tú en mi vida Sessions",
     "venue": "Casa de Teatro",
     "zone": "Ciudad Colonial",
     "address": "Calle Arzobispo Meriño, Ciudad Colonial",
@@ -2982,18 +3141,11 @@
     "cats": [
      "Música"
     ],
-    "price": 2000,
-    "price_max": 2000,
-    "time": "21:00",
     "description": "Luego de su paso por Estados Unidos con su “Tu en vida Tour “, Pavel y el Corredor de la 27 regresan a RD con “Tu en mi vida SESSIONS” para una hermosa residencia melódica en Casa De teatro, los primeros 4 miércoles de diciembre. Hasta entonces la canción queda pausa, suspendida…",
     "ticketUrl": "https://tix.do/event/Pavel-19",
-    "srcName": "Zona Colonial",
-    "srcUrl": "https://zonacolonial.do/actividad/pavel-nunez-el-corredor-de-la-27-tu-en-mi-vida-sessions-%c2%b7-9-de-diciembre/",
+    "srcName": "TIX",
+    "srcUrl": "https://tix.do/event/Pavel-19",
     "sources": [
-     {
-      "srcName": "Zona Colonial",
-      "srcUrl": "https://zonacolonial.do/actividad/pavel-nunez-el-corredor-de-la-27-tu-en-mi-vida-sessions-%c2%b7-9-de-diciembre/"
-     },
      {
       "srcName": "TIX",
       "srcUrl": "https://tix.do/event/Pavel-19"
@@ -4054,6 +4206,30 @@
      {
       "srcName": "Ticketmax",
       "srcUrl": "https://ticketmax.org/evento/255031/"
+     }
+    ]
+   }
+  },
+  "turizoneando-2026-en-la-ciudad-colonial-10-de-diciembre-2026-12-10": {
+   "ids": [
+    "622031df12959e68"
+   ],
+   "datos": {
+    "id": "622031df12959e68",
+    "date": "2026-12-10",
+    "title": "TURIZONEANDO 2026 EN LA CIUDAD COLONIAL · 10 DE DICIEMBRE",
+    "venue": "Ciudad Colonial",
+    "zone": "Ciudad Colonial",
+    "cat": "Cultura",
+    "cats": [
+     "Cultura"
+    ],
+    "srcName": "Zona Colonial",
+    "srcUrl": "https://zonacolonial.do/actividad/turizoneando-2026-en-la-ciudad-colonial-%c2%b7-10-de-diciembre/",
+    "sources": [
+     {
+      "srcName": "Zona Colonial",
+      "srcUrl": "https://zonacolonial.do/actividad/turizoneando-2026-en-la-ciudad-colonial-%c2%b7-10-de-diciembre/"
      }
     ]
    }

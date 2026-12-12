@@ -191,6 +191,31 @@
     ]
    }
   },
+  "arbol-de-los-deseos-11-de-diciembre-2026-12-11": {
+   "ids": [
+    "5b7db3ab0ef940eb"
+   ],
+   "datos": {
+    "id": "5b7db3ab0ef940eb",
+    "date": "2026-12-11",
+    "title": "ÁRBOL DE LOS DESEOS · 11 DE DICIEMBRE",
+    "venue": "Explanada del Convento de los Dominicos, Ciudad Colonial",
+    "zone": "Ciudad Colonial",
+    "cat": "Cultura",
+    "cats": [
+     "Cultura"
+    ],
+    "price": 0,
+    "srcName": "Zona Colonial",
+    "srcUrl": "https://zonacolonial.do/actividad/arbol-de-los-deseos-11-de-diciembre/",
+    "sources": [
+     {
+      "srcName": "Zona Colonial",
+      "srcUrl": "https://zonacolonial.do/actividad/arbol-de-los-deseos-11-de-diciembre/"
+     }
+    ]
+   }
+  },
   "arbol-de-los-deseos-4-de-diciembre-2026-12-04": {
    "ids": [
     "95faef8c9cd69e09"
@@ -761,6 +786,31 @@
     ]
    }
   },
+  "concierto-rock-rico-zapata-y-amigos-2026-12-12": {
+   "ids": [
+    "afe5fd30111ab60a"
+   ],
+   "datos": {
+    "id": "afe5fd30111ab60a",
+    "date": "2026-12-12",
+    "title": "CONCIERTO ROCK: RICO ZAPATA Y AMIGOS",
+    "venue": "Centro Dominico Alemán, calle Isabel La Católica 212, Zona Colonial",
+    "zone": "Ciudad Colonial",
+    "cat": "Música",
+    "cats": [
+     "Música"
+    ],
+    "time": "20:00",
+    "srcName": "Zona Colonial",
+    "srcUrl": "https://zonacolonial.do/actividad/concierto-rock-rico-zapata-y-amigos/",
+    "sources": [
+     {
+      "srcName": "Zona Colonial",
+      "srcUrl": "https://zonacolonial.do/actividad/concierto-rock-rico-zapata-y-amigos/"
+     }
+    ]
+   }
+  },
   "consumiendo-rap-con-banda-vol-2-2026-12-05": {
    "ids": [
     "cddfba792d5fa390"
@@ -1179,6 +1229,34 @@
     ]
    }
   },
+  "el-paisaje-dominicano-en-elsa-nunez-2026-12-12": {
+   "ids": [
+    "485659973a724543"
+   ],
+   "datos": {
+    "id": "485659973a724543",
+    "date": "2026-12-12",
+    "title": "EL PAISAJE DOMINICANO EN ELSA NÚÑEZ",
+    "venue": "Centro Cultural Taíno Casa del Cordón, calle Isabel la Católica esquina Emiliano Tejera, Ciudad Colonial",
+    "zone": "Ciudad Colonial",
+    "address": "Calle Isabel la Católica, Ciudad Colonial",
+    "venueId": "casa-del-cordon",
+    "cat": "Cultura",
+    "cats": [
+     "Cultura"
+    ],
+    "price": 0,
+    "time": "10:30",
+    "srcName": "Zona Colonial",
+    "srcUrl": "https://zonacolonial.do/actividad/el-paisaje-dominicano-en-elsa-nunez/",
+    "sources": [
+     {
+      "srcName": "Zona Colonial",
+      "srcUrl": "https://zonacolonial.do/actividad/el-paisaje-dominicano-en-elsa-nunez/"
+     }
+    ]
+   }
+  },
   "el-party-la-ultima-cena-2027-03-06": {
    "ids": [
     "1df72c1f36956bf2"
@@ -1423,6 +1501,33 @@
      {
       "srcName": "Zona Colonial",
       "srcUrl": "https://zonacolonial.do/actividad/exposicion-arqueologia-del-conectar-de-carmen-talavera-%c2%b7-10-de-diciembre/"
+     }
+    ]
+   }
+  },
+  "exposicion-arqueologia-del-conectar-de-carmen-talavera-11-2026-12-11": {
+   "ids": [
+    "083240d5b213b1fc"
+   ],
+   "datos": {
+    "id": "083240d5b213b1fc",
+    "date": "2026-12-11",
+    "title": "EXPOSICIÓN: «ARQUEOLOGÍA DEL CONECTAR» DE CARMEN TALAVERA · 11 DE DICIEMBRE",
+    "venue": "Centro Cultural de España en Santo Domingo",
+    "zone": "Ciudad Colonial",
+    "address": "Calle Arzobispo Meriño 2, Ciudad Colonial",
+    "venueId": "centro-cultural-de-espana",
+    "cat": "Arte",
+    "cats": [
+     "Arte"
+    ],
+    "price": 0,
+    "srcName": "Zona Colonial",
+    "srcUrl": "https://zonacolonial.do/actividad/exposicion-arqueologia-del-conectar-de-carmen-talavera-%c2%b7-11-de-diciembre/",
+    "sources": [
+     {
+      "srcName": "Zona Colonial",
+      "srcUrl": "https://zonacolonial.do/actividad/exposicion-arqueologia-del-conectar-de-carmen-talavera-%c2%b7-11-de-diciembre/"
      }
     ]
    }
@@ -2328,6 +2433,35 @@
     ]
    }
   },
+  "kaovanny-presenta-agua-en-vivo-en-casa-de-teatro-2026-12-12": {
+   "ids": [
+    "d30014c1f89c74e2"
+   ],
+   "datos": {
+    "id": "d30014c1f89c74e2",
+    "date": "2026-12-12",
+    "title": "Kaovanny presenta ‘Agua’ en vivo en Casa de Teatro",
+    "venue": "Casa de Teatro",
+    "zone": "Ciudad Colonial",
+    "address": "Calle Arzobispo Meriño, Ciudad Colonial",
+    "venueId": "casa-de-teatro",
+    "cat": "Teatro",
+    "cats": [
+     "Teatro"
+    ],
+    "price": 500,
+    "price_max": 500,
+    "time": "20:30",
+    "srcName": "Zona Colonial",
+    "srcUrl": "https://zonacolonial.do/actividad/kaovanny-agua-en-vivo-casa-de-teatro/",
+    "sources": [
+     {
+      "srcName": "Zona Colonial",
+      "srcUrl": "https://zonacolonial.do/actividad/kaovanny-agua-en-vivo-casa-de-teatro/"
+     }
+    ]
+   }
+  },
   "katseye-the-tribute-experience-2027-01-24": {
    "ids": [
     "7bd974c97f55eac5"
@@ -2496,6 +2630,32 @@
      {
       "srcName": "Teatro Nacional",
       "srcUrl": "https://teatronacional.gob.do/events/medea/"
+     }
+    ]
+   }
+  },
+  "mercadito-artesanal-turizoneando-navidad-12-de-diciembre-2026-12-12": {
+   "ids": [
+    "86148a08158270cd"
+   ],
+   "datos": {
+    "id": "86148a08158270cd",
+    "date": "2026-12-12",
+    "title": "MERCADITO ARTESANAL · TURIZONEANDO NAVIDAD · 12 DE DICIEMBRE",
+    "venue": "Parque Duarte, Ciudad Colonial",
+    "zone": "Ciudad Colonial",
+    "cat": "Cultura",
+    "cats": [
+     "Cultura"
+    ],
+    "price": 0,
+    "time": "10:00",
+    "srcName": "Zona Colonial",
+    "srcUrl": "https://zonacolonial.do/actividad/mercadito-artesanal-%c2%b7-turizoneando-navidad-%c2%b7-12-de-diciembre/",
+    "sources": [
+     {
+      "srcName": "Zona Colonial",
+      "srcUrl": "https://zonacolonial.do/actividad/mercadito-artesanal-%c2%b7-turizoneando-navidad-%c2%b7-12-de-diciembre/"
      }
     ]
    }
@@ -3130,7 +3290,7 @@
    ],
    "datos": {
     "id": "0addca6c0292ae72",
-    "date": "2026-12-10",
+    "date": "2026-12-11",
     "end": "2026-12-23",
     "title": "Pavel Núñez: Tú en mi vida Sessions",
     "venue": "Casa de Teatro",
@@ -3354,6 +3514,33 @@
      {
       "srcName": "Teatro Nacional",
       "srcUrl": "https://teatronacional.gob.do/events/recital-de-navidad/"
+     }
+    ]
+   }
+  },
+  "recorrido-pase-sin-tocar-2026-12-12": {
+   "ids": [
+    "4d02139a29b8f13b"
+   ],
+   "datos": {
+    "id": "4d02139a29b8f13b",
+    "date": "2026-12-12",
+    "title": "RECORRIDO «PASE SIN TOCAR»",
+    "venue": "Centro Cultural de España en Santo Domingo",
+    "zone": "Ciudad Colonial",
+    "address": "Calle Arzobispo Meriño 2, Ciudad Colonial",
+    "venueId": "centro-cultural-de-espana",
+    "cat": "Cultura",
+    "cats": [
+     "Cultura"
+    ],
+    "time": "10:00",
+    "srcName": "Zona Colonial",
+    "srcUrl": "https://zonacolonial.do/actividad/recorrido-pase-sin-tocar/",
+    "sources": [
+     {
+      "srcName": "Zona Colonial",
+      "srcUrl": "https://zonacolonial.do/actividad/recorrido-pase-sin-tocar/"
      }
     ]
    }
@@ -4016,7 +4203,8 @@
   },
   "todo-estara-bien-2026-12-11": {
    "ids": [
-    "37ba4c4208431e92"
+    "37ba4c4208431e92",
+    "72accbcedad722de"
    ],
    "datos": {
     "id": "37ba4c4208431e92",
@@ -4039,6 +4227,10 @@
      {
       "srcName": "Ticketmax",
       "srcUrl": "https://ticketmax.org/evento/900153/"
+     },
+     {
+      "srcName": "Zona Colonial",
+      "srcUrl": "https://zonacolonial.do/actividad/obra-teatral-y-musical-todo-estara-bien-%c2%b7-11-de-diciembre/"
      }
     ]
    }
@@ -4230,6 +4422,30 @@
      {
       "srcName": "Zona Colonial",
       "srcUrl": "https://zonacolonial.do/actividad/turizoneando-2026-en-la-ciudad-colonial-%c2%b7-10-de-diciembre/"
+     }
+    ]
+   }
+  },
+  "turizoneando-2026-en-la-ciudad-colonial-11-de-diciembre-2026-12-11": {
+   "ids": [
+    "0b1c41f90fb2bad8"
+   ],
+   "datos": {
+    "id": "0b1c41f90fb2bad8",
+    "date": "2026-12-11",
+    "title": "TURIZONEANDO 2026 EN LA CIUDAD COLONIAL · 11 DE DICIEMBRE",
+    "venue": "Ciudad Colonial",
+    "zone": "Ciudad Colonial",
+    "cat": "Cultura",
+    "cats": [
+     "Cultura"
+    ],
+    "srcName": "Zona Colonial",
+    "srcUrl": "https://zonacolonial.do/actividad/turizoneando-2026-en-la-ciudad-colonial-%c2%b7-11-de-diciembre/",
+    "sources": [
+     {
+      "srcName": "Zona Colonial",
+      "srcUrl": "https://zonacolonial.do/actividad/turizoneando-2026-en-la-ciudad-colonial-%c2%b7-11-de-diciembre/"
      }
     ]
    }

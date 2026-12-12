@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T03:42:04+00:00",
+  "generated_at": "2026-12-12T03:33:21+00:00",
   "count": 22,
   "venues": [
     {
@@ -24,6 +24,15 @@
       "id": "casa-de-teatro",
       "name": "Casa de Teatro",
       "address": "Calle Arzobispo Meriño, Ciudad Colonial",
+      "zone": "Ciudad Colonial",
+      "lat": null,
+      "lng": null,
+      "precision": null
+    },
+    {
+      "id": "casa-del-cordon",
+      "name": "Casa del Cordón",
+      "address": "Calle Isabel la Católica, Ciudad Colonial",
       "zone": "Ciudad Colonial",
       "lat": null,
       "lng": null,
@@ -142,15 +151,6 @@
       "name": "Pabellón de la Fama del Deporte Dominicano",
       "address": null,
       "zone": "",
-      "lat": null,
-      "lng": null,
-      "precision": null
-    },
-    {
-      "id": "quinta-dominica",
-      "name": "Quinta Dominica",
-      "address": "Calle Padre Billini 202, Ciudad Colonial",
-      "zone": "Ciudad Colonial",
       "lat": null,
       "lng": null,
       "precision": null

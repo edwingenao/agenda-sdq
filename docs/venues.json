@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-12T03:33:21+00:00",
-  "count": 22,
+  "generated_at": "2026-12-13T02:08:49+00:00",
+  "count": 21,
   "venues": [
     {
       "id": "auditorio-casa-san-pablo",
@@ -33,15 +33,6 @@
       "id": "casa-del-cordon",
       "name": "Casa del Cordón",
       "address": "Calle Isabel la Católica, Ciudad Colonial",
-      "zone": "Ciudad Colonial",
-      "lat": null,
-      "lng": null,
-      "precision": null
-    },
-    {
-      "id": "centro-cultural-banreservas",
-      "name": "Centro Cultural Banreservas",
-      "address": null,
       "zone": "Ciudad Colonial",
       "lat": null,
       "lng": null,
@@ -138,19 +129,19 @@
       "precision": null
     },
     {
-      "id": "max-henriquez-urena-33",
-      "name": "Local 3, Calle Max Henríquez Ureña 33",
-      "address": "Local 3: Calle Max. Henríquez Ureña 33",
+      "id": "pabellon-fama-deporte",
+      "name": "Pabellón de la Fama del Deporte Dominicano",
+      "address": null,
       "zone": "",
       "lat": null,
       "lng": null,
       "precision": null
     },
     {
-      "id": "pabellon-fama-deporte",
-      "name": "Pabellón de la Fama del Deporte Dominicano",
-      "address": null,
-      "zone": "",
+      "id": "quinta-dominica",
+      "name": "Quinta Dominica",
+      "address": "Calle Padre Billini 202, Ciudad Colonial",
+      "zone": "Ciudad Colonial",
       "lat": null,
       "lng": null,
       "precision": null

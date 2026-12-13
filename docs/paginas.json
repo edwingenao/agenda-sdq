@@ -216,6 +216,31 @@
     ]
    }
   },
+  "arbol-de-los-deseos-12-de-diciembre-2026-12-12": {
+   "ids": [
+    "afb688ded44448e7"
+   ],
+   "datos": {
+    "id": "afb688ded44448e7",
+    "date": "2026-12-12",
+    "title": "ÁRBOL DE LOS DESEOS · 12 DE DICIEMBRE",
+    "venue": "Explanada del Convento de los Dominicos, Ciudad Colonial",
+    "zone": "Ciudad Colonial",
+    "cat": "Cultura",
+    "cats": [
+     "Cultura"
+    ],
+    "price": 0,
+    "srcName": "Zona Colonial",
+    "srcUrl": "https://zonacolonial.do/actividad/arbol-de-los-deseos-12-de-diciembre/",
+    "sources": [
+     {
+      "srcName": "Zona Colonial",
+      "srcUrl": "https://zonacolonial.do/actividad/arbol-de-los-deseos-12-de-diciembre/"
+     }
+    ]
+   }
+  },
   "arbol-de-los-deseos-4-de-diciembre-2026-12-04": {
    "ids": [
     "95faef8c9cd69e09"
@@ -565,6 +590,33 @@
     ]
    }
   },
+  "clasicos-romanticos-de-san-valentin-carlos-moore-2027-02-13": {
+   "ids": [
+    "e86253b8647f6b1b"
+   ],
+   "datos": {
+    "id": "e86253b8647f6b1b",
+    "date": "2027-02-13",
+    "title": "Clásicos Románticos de San Valentín- Carlos Moore",
+    "venue": "Monte Cristo",
+    "cat": "Música",
+    "cats": [
+     "Música"
+    ],
+    "price": 1000,
+    "time": "20:00",
+    "description": "EL REY LATINO SHOW by Carlos Moore, ahora presenta los CLÁSICOS ROMÁNTICOS de San Valentín para disfrutar de una noche romántica en pareja o soltero/a. Los solteros se vestirán de verde y los enamorados de rojo. Hoy en día en ningún otro lugar o evento podrás sentir el ambiente…",
+    "ticketUrl": "https://ticketmax.org/evento/901804/",
+    "srcName": "Ticketmax",
+    "srcUrl": "https://ticketmax.org/evento/901804/",
+    "sources": [
+     {
+      "srcName": "Ticketmax",
+      "srcUrl": "https://ticketmax.org/evento/901804/"
+     }
+    ]
+   }
+  },
   "colonial-beats-turizoneando-2026-12-05": {
    "ids": [
     "95b5ab58392960d5"
@@ -866,6 +918,34 @@
     ]
    }
   },
+  "conversatorio-publico-index-miami-santo-domingo26-2026-12-12": {
+   "ids": [
+    "f97e8dd0d9ad9948"
+   ],
+   "datos": {
+    "id": "f97e8dd0d9ad9948",
+    "date": "2026-12-12",
+    "title": "CONVERSATORIO PÚBLICO INDEX — MIAMI/SANTO DOMINGO’26",
+    "venue": "Quinta Dominica, calle Padre Billini 202, Zona Colonial",
+    "zone": "Ciudad Colonial",
+    "address": "Calle Padre Billini 202, Ciudad Colonial",
+    "venueId": "quinta-dominica",
+    "cat": "Cultura",
+    "cats": [
+     "Cultura"
+    ],
+    "price": 0,
+    "time": "17:00",
+    "srcName": "Zona Colonial",
+    "srcUrl": "https://zonacolonial.do/actividad/conversatorio-publico-index-miami-santo-domingo26/",
+    "sources": [
+     {
+      "srcName": "Zona Colonial",
+      "srcUrl": "https://zonacolonial.do/actividad/conversatorio-publico-index-miami-santo-domingo26/"
+     }
+    ]
+   }
+  },
   "corito-en-la-zona-en-musica-en-el-parque-2026-12-05": {
    "ids": [
     "8baf6da2a51c034f"
@@ -914,6 +994,31 @@
      {
       "srcName": "Zona Colonial",
       "srcUrl": "https://zonacolonial.do/actividad/coro-armonia-musica-en-el-parque/"
+     }
+    ]
+   }
+  },
+  "coucou-live-jazz-night-2026-12-16": {
+   "ids": [
+    "d6c2fe4db857adbc"
+   ],
+   "datos": {
+    "id": "d6c2fe4db857adbc",
+    "date": "2026-12-16",
+    "title": "COUCOU Live Jazz Night",
+    "cat": "Música",
+    "cats": [
+     "Música"
+    ],
+    "price": 500,
+    "time": "12:00",
+    "description": "Este miércoles 16 COUOCU rinde homenaje a uno de los músicos más importantes del jazz, presentando: Chet Baker Live . Los músicos serán, desde Alemania: Martyn Badzai en trompeta, Piet Jeske en batería y Denny Seidel en piano; a ellos se les une el dominicano Sebastián Mueses en ",
+    "srcName": "Jazz en Dominicana",
+    "srcUrl": "https://www.jazzendominicana.com/2026/12/jazz-en-vivo-en-rd-del-13-al-19-de.html#2026-12-16-coucou-live-jazz-night",
+    "sources": [
+     {
+      "srcName": "Jazz en Dominicana",
+      "srcUrl": "https://www.jazzendominicana.com/2026/12/jazz-en-vivo-en-rd-del-13-al-19-de.html#2026-12-16-coucou-live-jazz-night"
      }
     ]
    }
@@ -1450,6 +1555,32 @@
     ]
    }
   },
+  "encuentro-juvenil-ciudad-colonial-2026-12-12": {
+   "ids": [
+    "0288a6319fdd5c00"
+   ],
+   "datos": {
+    "id": "0288a6319fdd5c00",
+    "date": "2026-12-12",
+    "title": "ENCUENTRO JUVENIL CIUDAD COLONIAL",
+    "venue": "Casa Mella Russo, calle Duarte 99, Ciudad Colonial",
+    "zone": "Ciudad Colonial",
+    "cat": "Cultura",
+    "cats": [
+     "Cultura"
+    ],
+    "price": 0,
+    "time": "16:00",
+    "srcName": "Zona Colonial",
+    "srcUrl": "https://zonacolonial.do/actividad/encuentro-juvenil-ciudad-colonial/",
+    "sources": [
+     {
+      "srcName": "Zona Colonial",
+      "srcUrl": "https://zonacolonial.do/actividad/encuentro-juvenil-ciudad-colonial/"
+     }
+    ]
+   }
+  },
   "entrepatio-navideno-tardeo-cultural-2026-12-05": {
    "ids": [
     "5217e4b0f26186a0"
@@ -1528,6 +1659,33 @@
      {
       "srcName": "Zona Colonial",
       "srcUrl": "https://zonacolonial.do/actividad/exposicion-arqueologia-del-conectar-de-carmen-talavera-%c2%b7-11-de-diciembre/"
+     }
+    ]
+   }
+  },
+  "exposicion-arqueologia-del-conectar-de-carmen-talavera-12-2026-12-12": {
+   "ids": [
+    "7a154a5f141d5d8e"
+   ],
+   "datos": {
+    "id": "7a154a5f141d5d8e",
+    "date": "2026-12-12",
+    "title": "EXPOSICIÓN: «ARQUEOLOGÍA DEL CONECTAR» DE CARMEN TALAVERA · 12 DE DICIEMBRE",
+    "venue": "Centro Cultural de España en Santo Domingo",
+    "zone": "Ciudad Colonial",
+    "address": "Calle Arzobispo Meriño 2, Ciudad Colonial",
+    "venueId": "centro-cultural-de-espana",
+    "cat": "Arte",
+    "cats": [
+     "Arte"
+    ],
+    "price": 0,
+    "srcName": "Zona Colonial",
+    "srcUrl": "https://zonacolonial.do/actividad/exposicion-arqueologia-del-conectar-de-carmen-talavera-%c2%b7-12-de-diciembre/",
+    "sources": [
+     {
+      "srcName": "Zona Colonial",
+      "srcUrl": "https://zonacolonial.do/actividad/exposicion-arqueologia-del-conectar-de-carmen-talavera-%c2%b7-12-de-diciembre/"
      }
     ]
    }
@@ -1690,6 +1848,33 @@
      {
       "srcName": "Zona Colonial",
       "srcUrl": "https://zonacolonial.do/actividad/exposicion-arqueologia-del-conectar-de-carmen-talavera-%c2%b7-9-de-diciembre/"
+     }
+    ]
+   }
+  },
+  "exposicion-temporal-de-vestuarios-hilos-de-poder-12-de-2026-12-12": {
+   "ids": [
+    "09811aefa8fa8176"
+   ],
+   "datos": {
+    "id": "09811aefa8fa8176",
+    "date": "2026-12-12",
+    "title": "EXPOSICIÓN TEMPORAL DE VESTUARIOS: «HILOS DE PODER» · 12 DE DICIEMBRE",
+    "venue": "Palacio Virreinal Museo Diego Colón, Zona Colonial",
+    "zone": "Ciudad Colonial",
+    "cat": "Arte",
+    "cats": [
+     "Arte"
+    ],
+    "price": 300,
+    "price_max": 300,
+    "time": "10:00",
+    "srcName": "Zona Colonial",
+    "srcUrl": "https://zonacolonial.do/actividad/exposicion-temporal-de-vestuarios-hilos-de-poder-%c2%b7-12-de-diciembre/",
+    "sources": [
+     {
+      "srcName": "Zona Colonial",
+      "srcUrl": "https://zonacolonial.do/actividad/exposicion-temporal-de-vestuarios-hilos-de-poder-%c2%b7-12-de-diciembre/"
      }
     ]
    }
@@ -1950,8 +2135,8 @@
    "datos": {
     "id": "6edb46004b2e6508",
     "date": "2026-12-18",
-    "title": "Fiesta Sunset Jazz - 17 años y evento no. 750 con Edwin Benzo Jazz Quartet",
-    "venue": "Dominican Fiesta Hotel",
+    "title": "Fiesta Sunset Jazz: 17 años y evento no. 750 - Edwin Benzo Jazz Quartet",
+    "venue": "Dominican Fiesta Hotel - Fiesta Sunset Jazz",
     "zone": "Mirador Sur",
     "venueId": "dominican-fiesta",
     "cat": "Música",
@@ -1992,6 +2177,34 @@
      {
       "srcName": "Jazz en Dominicana",
       "srcUrl": "https://www.jazzendominicana.com/2026/12/jazz-en-vivo-en-rd-del-6-al-12-de.html#2026-12-11-fiesta-sunset-jazz-concierto-de-intercambio-cultur"
+     }
+    ]
+   }
+  },
+  "fiesta-sunset-jazz-presenta-al-edwin-benzo-jazz-quartet-2026-12-18": {
+   "ids": [
+    "ed15a8f22ab72fbb"
+   ],
+   "datos": {
+    "id": "ed15a8f22ab72fbb",
+    "date": "2026-12-18",
+    "title": "Fiesta Sunset Jazz presenta al Edwin Benzo Jazz Quartet",
+    "venue": "Dominican Fiesta Hotel & Casino",
+    "zone": "Mirador Sur",
+    "venueId": "dominican-fiesta",
+    "cat": "Música",
+    "cats": [
+     "Música"
+    ],
+    "price": 0,
+    "time": "20:00",
+    "description": "El viernes 18 de diciembre será una muy especial noche en el Fiesta Sunset Jazz ya que el concierto que presentaremos será un triple festejo! El debut del Edwin Benzo Jazz Quartet, el evento no. 750 en el reconocido espacio, y el cierre de su temporada 17! El debutante Edwin Benz",
+    "srcName": "Jazz en Dominicana",
+    "srcUrl": "https://www.jazzendominicana.com/2026/12/jazz-en-vivo-en-rd-del-13-al-19-de.html#2026-12-18-fiesta-sunset-jazz-presenta-al-edwin-benzo-jazz-qu",
+    "sources": [
+     {
+      "srcName": "Jazz en Dominicana",
+      "srcUrl": "https://www.jazzendominicana.com/2026/12/jazz-en-vivo-en-rd-del-13-al-19-de.html#2026-12-18-fiesta-sunset-jazz-presenta-al-edwin-benzo-jazz-qu"
      }
     ]
    }
@@ -2599,6 +2812,32 @@
      {
       "srcName": "Ticketmax",
       "srcUrl": "https://ticketmax.org/evento/900844/"
+     }
+    ]
+   }
+  },
+  "mache-mache-collective-en-musica-en-el-parque-2026-12-13": {
+   "ids": [
+    "c34aaf735a7fccaa"
+   ],
+   "datos": {
+    "id": "c34aaf735a7fccaa",
+    "date": "2026-12-13",
+    "title": "Maché Maché Collective en Música en el Parque",
+    "venue": "Parque Duarte, Ciudad Colonial",
+    "zone": "Ciudad Colonial",
+    "cat": "Música",
+    "cats": [
+     "Música"
+    ],
+    "price": 0,
+    "time": "19:00",
+    "srcName": "Zona Colonial",
+    "srcUrl": "https://zonacolonial.do/actividad/mache-mache-collective-musica-en-el-parque/",
+    "sources": [
+     {
+      "srcName": "Zona Colonial",
+      "srcUrl": "https://zonacolonial.do/actividad/mache-mache-collective-musica-en-el-parque/"
      }
     ]
    }
@@ -3283,6 +3522,32 @@
     ]
    }
   },
+  "paseo-con-turi-y-grinch-12-de-diciembre-2026-12-12": {
+   "ids": [
+    "8aec8dca6a2a4f57"
+   ],
+   "datos": {
+    "id": "8aec8dca6a2a4f57",
+    "date": "2026-12-12",
+    "title": "PASEO CON TURI Y GRINCH · 12 DE DICIEMBRE",
+    "venue": "Parque Duarte, Ciudad Colonial",
+    "zone": "Ciudad Colonial",
+    "cat": "Cultura",
+    "cats": [
+     "Cultura"
+    ],
+    "price": 0,
+    "time": "16:00",
+    "srcName": "Zona Colonial",
+    "srcUrl": "https://zonacolonial.do/actividad/paseo-con-turi-y-grinch-%c2%b7-12-de-diciembre/",
+    "sources": [
+     {
+      "srcName": "Zona Colonial",
+      "srcUrl": "https://zonacolonial.do/actividad/paseo-con-turi-y-grinch-%c2%b7-12-de-diciembre/"
+     }
+    ]
+   }
+  },
   "pavel-nunez-tu-en-mi-vida-sessions-2026-12-09": {
    "ids": [
     "0a2ef37789b5b024",
@@ -3290,7 +3555,7 @@
    ],
    "datos": {
     "id": "0addca6c0292ae72",
-    "date": "2026-12-11",
+    "date": "2026-12-12",
     "end": "2026-12-23",
     "title": "Pavel Núñez: Tú en mi vida Sessions",
     "venue": "Casa de Teatro",
@@ -3433,13 +3698,14 @@
   },
   "quisqueya-pa-los-ninos-concierto-con-estefany-vasquez-2026-12-12": {
    "ids": [
+    "188d4aafd11ca3aa",
     "ca5fcb61b5e159b1"
    ],
    "datos": {
-    "id": "ca5fcb61b5e159b1",
+    "id": "188d4aafd11ca3aa",
     "date": "2026-12-12",
-    "title": "Quisqueya pa' los niños - Concierto con Estefany Vásquez",
-    "venue": "Patio CCESD, Arzobispo Meriño #2, Ciudad Colonial, Santo Domingo",
+    "title": "CONCIERTO INFANTIL «QUISQUEYA PA’ LOS NIÑOS» · ESTEFANY VÁSQUEZ",
+    "venue": "Centro Cultural de España en Santo Domingo, calle Arzobispo Meriño, Ciudad Colonial",
     "zone": "Ciudad Colonial",
     "address": "Calle Arzobispo Meriño 2, Ciudad Colonial",
     "venueId": "centro-cultural-de-espana",
@@ -3449,9 +3715,13 @@
     ],
     "price": 0,
     "time": "17:00",
-    "srcName": "Centro Cultural de España",
-    "srcUrl": "https://ccesd.aecid.es/w/quisqueya-pa-los-ni%C3%B1os",
+    "srcName": "Zona Colonial",
+    "srcUrl": "https://zonacolonial.do/actividad/concierto-infantil-quisqueya-pa-los-ninos-%c2%b7-estefany-vasquez/",
     "sources": [
+     {
+      "srcName": "Zona Colonial",
+      "srcUrl": "https://zonacolonial.do/actividad/concierto-infantil-quisqueya-pa-los-ninos-%c2%b7-estefany-vasquez/"
+     },
      {
       "srcName": "Centro Cultural de España",
       "srcUrl": "https://ccesd.aecid.es/w/quisqueya-pa-los-ni%C3%B1os"
@@ -3744,6 +4014,32 @@
     ]
    }
   },
+  "sabado-con-los-ninos-celebrar-lo-que-somos-2026-12-12": {
+   "ids": [
+    "4e15ae1cc0da4577"
+   ],
+   "datos": {
+    "id": "4e15ae1cc0da4577",
+    "date": "2026-12-12",
+    "title": "SÁBADO CON LOS NIÑOS: «CELEBRAR LO QUE SOMOS»",
+    "venue": "Museo Memorial de la Resistencia Dominicana, C/ Arzobispo Nouel #210, Ciudad Colonial",
+    "zone": "Ciudad Colonial",
+    "cat": "Cultura",
+    "cats": [
+     "Cultura"
+    ],
+    "price": 0,
+    "time": "16:00",
+    "srcName": "Zona Colonial",
+    "srcUrl": "https://zonacolonial.do/actividad/sabado-con-los-ninos-celebrar-lo-que-somos/",
+    "sources": [
+     {
+      "srcName": "Zona Colonial",
+      "srcUrl": "https://zonacolonial.do/actividad/sabado-con-los-ninos-celebrar-lo-que-somos/"
+     }
+    ]
+   }
+  },
   "sabado-con-los-ninos-taller-la-ciencia-de-la-navidad-2026-12-05": {
    "ids": [
     "35308c2e126011b0"
@@ -3765,6 +4061,34 @@
      {
       "srcName": "Zona Colonial",
       "srcUrl": "https://zonacolonial.do/actividad/sabado-con-los-ninos-la-ciencia-de-la-navidad/"
+     }
+    ]
+   }
+  },
+  "sandy-gabriel-jazz-residence-2026-12-17": {
+   "ids": [
+    "feb2c3d59f609918"
+   ],
+   "datos": {
+    "id": "feb2c3d59f609918",
+    "date": "2026-12-17",
+    "title": "Sandy Gabriel Jazz Residence",
+    "venue": "The Green Room",
+    "zone": "Piantini",
+    "venueId": "the-green-room",
+    "cat": "Música",
+    "cats": [
+     "Música"
+    ],
+    "price": 0,
+    "time": "21:30",
+    "description": "Este jueves se llega al cierre de esta temporada del Sandy Gabriel Jazz Residence. Comenta Sandy: ¨Ven a disfrutar con nosotros el último concierto de la primera temporada del SANDY GABRIEL JAZZ RESIDENCE este jueves 17 de diciembre en the Green Room junto a nuestra artista invit",
+    "srcName": "Jazz en Dominicana",
+    "srcUrl": "https://www.jazzendominicana.com/2026/12/jazz-en-vivo-en-rd-del-13-al-19-de.html#2026-12-17-sandy-gabriel-jazz-residence",
+    "sources": [
+     {
+      "srcName": "Jazz en Dominicana",
+      "srcUrl": "https://www.jazzendominicana.com/2026/12/jazz-en-vivo-en-rd-del-13-al-19-de.html#2026-12-17-sandy-gabriel-jazz-residence"
      }
     ]
    }
@@ -4167,6 +4491,33 @@
     ]
    }
   },
+  "the-jazz-room-2026-12-19": {
+   "ids": [
+    "7950c4d82da46237"
+   ],
+   "datos": {
+    "id": "7950c4d82da46237",
+    "date": "2026-12-19",
+    "title": "The Jazz Room",
+    "venue": "The Green Room",
+    "zone": "Piantini",
+    "venueId": "the-green-room",
+    "cat": "Música",
+    "cats": [
+     "Música"
+    ],
+    "price": 900,
+    "description": "The Jazz Room by Fever en The Green Room. Vive una noche que trae de vuelta el ritmo del jazz de las calles de Nueva Orleans de los años 20: cálida, vibrante e imposible de resistir. The Jazz Room at The Green Room, en la Calle Andrés Julio Aybar 17 segundo piso, del Ensanche Pia",
+    "srcName": "Jazz en Dominicana",
+    "srcUrl": "https://www.jazzendominicana.com/2026/12/jazz-en-vivo-en-rd-del-13-al-19-de.html#2026-12-19-the-jazz-room",
+    "sources": [
+     {
+      "srcName": "Jazz en Dominicana",
+      "srcUrl": "https://www.jazzendominicana.com/2026/12/jazz-en-vivo-en-rd-del-13-al-19-de.html#2026-12-19-the-jazz-room"
+     }
+    ]
+   }
+  },
   "todo-estara-bien-2026-12-10": {
    "ids": [
     "d20294df6b1a9ec3",
@@ -4446,6 +4797,30 @@
      {
       "srcName": "Zona Colonial",
       "srcUrl": "https://zonacolonial.do/actividad/turizoneando-2026-en-la-ciudad-colonial-%c2%b7-11-de-diciembre/"
+     }
+    ]
+   }
+  },
+  "turizoneando-2026-en-la-ciudad-colonial-12-de-diciembre-2026-12-12": {
+   "ids": [
+    "3eda35d8da4753f7"
+   ],
+   "datos": {
+    "id": "3eda35d8da4753f7",
+    "date": "2026-12-12",
+    "title": "TURIZONEANDO 2026 EN LA CIUDAD COLONIAL · 12 DE DICIEMBRE",
+    "venue": "Ciudad Colonial",
+    "zone": "Ciudad Colonial",
+    "cat": "Cultura",
+    "cats": [
+     "Cultura"
+    ],
+    "srcName": "Zona Colonial",
+    "srcUrl": "https://zonacolonial.do/actividad/turizoneando-2026-en-la-ciudad-colonial-%c2%b7-12-de-diciembre/",
+    "sources": [
+     {
+      "srcName": "Zona Colonial",
+      "srcUrl": "https://zonacolonial.do/actividad/turizoneando-2026-en-la-ciudad-colonial-%c2%b7-12-de-diciembre/"
      }
     ]
    }

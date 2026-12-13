@@ -1,39 +1,8 @@
 {
-  "generated_at": "2026-12-12T03:33:21+00:00",
-  "today": "2026-12-11",
-  "count": 88,
+  "generated_at": "2026-12-13T02:08:49+00:00",
+  "today": "2026-12-12",
+  "count": 85,
   "events": [
-    {
-      "id": "1918bc91dc820b07",
-      "source": "ticketmax",
-      "date": "2026-11-18",
-      "end": "2026-12-11",
-      "sessions": null,
-      "title": "Vino & Tinta | Miércoles 18 Noviembre al Viernes 11 Diciembre 2026",
-      "venue": "Centro Cultural Casa Libros",
-      "zone": "",
-      "cat": "Arte",
-      "cats": [
-        "Arte",
-        "Gastronomía"
-      ],
-      "price": 300,
-      "price_max": null,
-      "time": "18:00",
-      "kids": false,
-      "tags": [],
-      "description": "",
-      "ticketUrl": "https://ticketmax.org/evento/900717/",
-      "srcName": "Ticketmax",
-      "srcUrl": "https://ticketmax.org/evento/900717/",
-      "sources": [
-        {
-          "srcName": "Ticketmax",
-          "srcUrl": "https://ticketmax.org/evento/900717/"
-        }
-      ],
-      "url": "/evento/vino-tinta-miercoles-18-noviembre-al-viernes-11-diciembre-2026-11-18/"
-    },
     {
       "id": "b6aea8882f385f54",
       "source": "ticketmax",
@@ -65,44 +34,12 @@
       "url": "/evento/microrrelato-en-casa-sabado-5-al-lunes-28-diciembre-2026-2026-12-05/"
     },
     {
-      "id": "004e56ab7bc00356",
-      "source": "tix",
-      "date": "2026-12-10",
-      "end": "2026-12-11",
-      "sessions": null,
-      "title": "Terapia Intensiva",
-      "venue": "Local 3 : Calle Max. Herriquez Ureña 33",
-      "zone": "",
-      "cat": "Teatro",
-      "cats": [
-        "Teatro"
-      ],
-      "price": null,
-      "price_max": null,
-      "time": "",
-      "kids": false,
-      "tags": [],
-      "description": "RESEÑA – Terapia Intensiva Néstor Mora llega con Terapia Intensiva, un show de stand-up comedy donde las situaciones absurdas, las experiencias de la vida y esas pequeñas locuras que todos llevamos dentro se convierten en material para reír. Con su humor ácido, sus personajes y…",
-      "ticketUrl": "https://tix.do/event/TerapiaIntensiva-1",
-      "srcName": "TIX",
-      "srcUrl": "https://tix.do/event/TerapiaIntensiva-1",
-      "sources": [
-        {
-          "srcName": "TIX",
-          "srcUrl": "https://tix.do/event/TerapiaIntensiva-1"
-        }
-      ],
-      "venueId": "max-henriquez-urena-33",
-      "address": "Local 3: Calle Max. Henríquez Ureña 33",
-      "url": "/evento/terapia-intensiva-2026-12-10/"
-    },
-    {
-      "id": "5b7db3ab0ef940eb",
+      "id": "afb688ded44448e7",
       "source": "zona_colonial",
-      "date": "2026-12-11",
+      "date": "2026-12-12",
       "end": null,
       "sessions": null,
-      "title": "ÁRBOL DE LOS DESEOS · 11 DE DICIEMBRE",
+      "title": "ÁRBOL DE LOS DESEOS · 12 DE DICIEMBRE",
       "venue": "Explanada del Convento de los Dominicos, Ciudad Colonial",
       "zone": "Ciudad Colonial",
       "cat": "Cultura",
@@ -117,22 +54,22 @@
       "description": "",
       "ticketUrl": "",
       "srcName": "Zona Colonial",
-      "srcUrl": "https://zonacolonial.do/actividad/arbol-de-los-deseos-11-de-diciembre/",
+      "srcUrl": "https://zonacolonial.do/actividad/arbol-de-los-deseos-12-de-diciembre/",
       "sources": [
         {
           "srcName": "Zona Colonial",
-          "srcUrl": "https://zonacolonial.do/actividad/arbol-de-los-deseos-11-de-diciembre/"
+          "srcUrl": "https://zonacolonial.do/actividad/arbol-de-los-deseos-12-de-diciembre/"
         }
       ],
-      "url": "/evento/arbol-de-los-deseos-11-de-diciembre-2026-12-11/"
+      "url": "/evento/arbol-de-los-deseos-12-de-diciembre-2026-12-12/"
     },
     {
-      "id": "083240d5b213b1fc",
+      "id": "7a154a5f141d5d8e",
       "source": "zona_colonial",
-      "date": "2026-12-11",
+      "date": "2026-12-12",
       "end": null,
       "sessions": null,
-      "title": "EXPOSICIÓN: «ARQUEOLOGÍA DEL CONECTAR» DE CARMEN TALAVERA · 11 DE DICIEMBRE",
+      "title": "EXPOSICIÓN: «ARQUEOLOGÍA DEL CONECTAR» DE CARMEN TALAVERA · 12 DE DICIEMBRE",
       "venue": "Centro Cultural de España en Santo Domingo",
       "zone": "Ciudad Colonial",
       "cat": "Arte",
@@ -147,21 +84,21 @@
       "description": "",
       "ticketUrl": "",
       "srcName": "Zona Colonial",
-      "srcUrl": "https://zonacolonial.do/actividad/exposicion-arqueologia-del-conectar-de-carmen-talavera-%c2%b7-11-de-diciembre/",
+      "srcUrl": "https://zonacolonial.do/actividad/exposicion-arqueologia-del-conectar-de-carmen-talavera-%c2%b7-12-de-diciembre/",
       "sources": [
         {
           "srcName": "Zona Colonial",
-          "srcUrl": "https://zonacolonial.do/actividad/exposicion-arqueologia-del-conectar-de-carmen-talavera-%c2%b7-11-de-diciembre/"
+          "srcUrl": "https://zonacolonial.do/actividad/exposicion-arqueologia-del-conectar-de-carmen-talavera-%c2%b7-12-de-diciembre/"
         }
       ],
       "venueId": "centro-cultural-de-espana",
       "address": "Calle Arzobispo Meriño 2, Ciudad Colonial",
-      "url": "/evento/exposicion-arqueologia-del-conectar-de-carmen-talavera-11-2026-12-11/"
+      "url": "/evento/exposicion-arqueologia-del-conectar-de-carmen-talavera-12-2026-12-12/"
     },
     {
       "id": "0addca6c0292ae72",
       "source": "tix",
-      "date": "2026-12-11",
+      "date": "2026-12-12",
       "end": "2026-12-23",
       "sessions": null,
       "title": "Pavel Núñez: Tú en mi vida Sessions",
@@ -191,45 +128,12 @@
       "url": "/evento/pavel-nunez-tu-en-mi-vida-sessions-2026-12-09/"
     },
     {
-      "id": "45502103718b1c42",
-      "source": "jazz_en_dominicana",
-      "date": "2026-12-11",
-      "end": null,
-      "sessions": null,
-      "title": "The Jazz Room",
-      "venue": "The Green Room",
-      "zone": "Piantini",
-      "cat": "Música",
-      "cats": [
-        "Música"
-      ],
-      "price": 900,
-      "price_max": null,
-      "time": "",
-      "kids": false,
-      "tags": [
-        "jazz"
-      ],
-      "description": "The Jazz Room by Fever en The Green Room. Vive una noche que trae de vuelta el ritmo del jazz de las calles de Nueva Orleans de los años 20: cálida, vibrante e imposible de resistir. The Jazz Room at The Green Room, en la Calle Andrés Julio Aybar 17 segundo piso, del Ensanche Pia",
-      "ticketUrl": "",
-      "srcName": "Jazz en Dominicana",
-      "srcUrl": "https://www.jazzendominicana.com/2026/12/jazz-en-vivo-en-rd-del-6-al-12-de.html#2026-12-11-the-jazz-room",
-      "sources": [
-        {
-          "srcName": "Jazz en Dominicana",
-          "srcUrl": "https://www.jazzendominicana.com/2026/12/jazz-en-vivo-en-rd-del-6-al-12-de.html#2026-12-11-the-jazz-room"
-        }
-      ],
-      "venueId": "the-green-room",
-      "url": "/evento/the-jazz-room-2026-12-11/"
-    },
-    {
-      "id": "0b1c41f90fb2bad8",
+      "id": "3eda35d8da4753f7",
       "source": "zona_colonial",
-      "date": "2026-12-11",
+      "date": "2026-12-12",
       "end": null,
       "sessions": null,
-      "title": "TURIZONEANDO 2026 EN LA CIUDAD COLONIAL · 11 DE DICIEMBRE",
+      "title": "TURIZONEANDO 2026 EN LA CIUDAD COLONIAL · 12 DE DICIEMBRE",
       "venue": "Ciudad Colonial",
       "zone": "Ciudad Colonial",
       "cat": "Cultura",
@@ -244,22 +148,22 @@
       "description": "",
       "ticketUrl": "",
       "srcName": "Zona Colonial",
-      "srcUrl": "https://zonacolonial.do/actividad/turizoneando-2026-en-la-ciudad-colonial-%c2%b7-11-de-diciembre/",
+      "srcUrl": "https://zonacolonial.do/actividad/turizoneando-2026-en-la-ciudad-colonial-%c2%b7-12-de-diciembre/",
       "sources": [
         {
           "srcName": "Zona Colonial",
-          "srcUrl": "https://zonacolonial.do/actividad/turizoneando-2026-en-la-ciudad-colonial-%c2%b7-11-de-diciembre/"
+          "srcUrl": "https://zonacolonial.do/actividad/turizoneando-2026-en-la-ciudad-colonial-%c2%b7-12-de-diciembre/"
         }
       ],
-      "url": "/evento/turizoneando-2026-en-la-ciudad-colonial-11-de-diciembre-2026-12-11/"
+      "url": "/evento/turizoneando-2026-en-la-ciudad-colonial-12-de-diciembre-2026-12-12/"
     },
     {
-      "id": "61007b6887088742",
+      "id": "09811aefa8fa8176",
       "source": "zona_colonial",
-      "date": "2026-12-11",
+      "date": "2026-12-12",
       "end": null,
       "sessions": null,
-      "title": "EXPOSICIÓN TEMPORAL DE VESTUARIOS: «HILOS DE PODER»",
+      "title": "EXPOSICIÓN TEMPORAL DE VESTUARIOS: «HILOS DE PODER» · 12 DE DICIEMBRE",
       "venue": "Palacio Virreinal Museo Diego Colón, Zona Colonial",
       "zone": "Ciudad Colonial",
       "cat": "Arte",
@@ -274,331 +178,14 @@
       "description": "",
       "ticketUrl": "",
       "srcName": "Zona Colonial",
-      "srcUrl": "https://zonacolonial.do/actividad/exposicion-temporal-de-vestuarios-hilos-de-poder/",
+      "srcUrl": "https://zonacolonial.do/actividad/exposicion-temporal-de-vestuarios-hilos-de-poder-%c2%b7-12-de-diciembre/",
       "sources": [
         {
           "srcName": "Zona Colonial",
-          "srcUrl": "https://zonacolonial.do/actividad/exposicion-temporal-de-vestuarios-hilos-de-poder/"
+          "srcUrl": "https://zonacolonial.do/actividad/exposicion-temporal-de-vestuarios-hilos-de-poder-%c2%b7-12-de-diciembre/"
         }
       ],
-      "url": "/evento/exposicion-temporal-de-vestuarios-hilos-de-poder-2026-12-11/"
-    },
-    {
-      "id": "616a915e6c94108f",
-      "source": "ticketmax",
-      "date": "2026-12-11",
-      "end": null,
-      "sessions": null,
-      "title": "TRASLADO AL FESTIVAL PRESIDENTE",
-      "venue": "Estadio Olímpico Félix Sánchez",
-      "zone": "",
-      "cat": "Cultura",
-      "cats": [
-        "Cultura"
-      ],
-      "price": 1650,
-      "price_max": 2950,
-      "time": "13:00",
-      "kids": false,
-      "tags": [],
-      "description": "Experiencia Incluye: * Traslado Ida y Vuelta * Open Bar * Refrigerio * Asistencia de nuestros #4RutasStaff * Cobertura Memovid * Botiquín de Primeros Auxilios. * Seguro de Viaje. * Seguridad abordo Salida: Punta Cana : Downton La Romana: Jumbo San Pedro de Macoris: Mcdonalds",
-      "ticketUrl": "https://ticketmax.org/evento/254996/",
-      "srcName": "Ticketmax",
-      "srcUrl": "https://ticketmax.org/evento/254996/",
-      "sources": [
-        {
-          "srcName": "Ticketmax",
-          "srcUrl": "https://ticketmax.org/evento/254996/"
-        }
-      ],
-      "venueId": "estadio-olimpico",
-      "url": "/evento/traslado-al-festival-presidente-2026-12-11/"
-    },
-    {
-      "id": "8d53973198625238",
-      "source": "zona_colonial",
-      "date": "2026-12-11",
-      "end": null,
-      "sessions": null,
-      "title": "Taller de Voz con Pedro Pablo Reyes",
-      "venue": "Museo de las Atarazanas Reales",
-      "zone": "Ciudad Colonial",
-      "cat": "Cultura",
-      "cats": [
-        "Cultura"
-      ],
-      "price": 0,
-      "price_max": null,
-      "time": "15:00",
-      "kids": false,
-      "tags": [],
-      "description": "Taller de voz abierto a todo público, impartido por Pedro Pablo Reyes en el Museo de las Atarazanas Reales.",
-      "ticketUrl": "",
-      "srcName": "Zona Colonial",
-      "srcUrl": "https://zonacolonial.do/actividad/taller-de-voz-con-pedro-pablo-reyes/",
-      "sources": [
-        {
-          "srcName": "Zona Colonial",
-          "srcUrl": "https://zonacolonial.do/actividad/taller-de-voz-con-pedro-pablo-reyes/"
-        },
-        {
-          "srcName": "Red Nacional de Museos",
-          "srcUrl": "https://museosrd.gob.do/evento/taller-de-voz-con-pedro-pablo-reyes/"
-        }
-      ],
-      "url": "/evento/taller-de-voz-con-pedro-pablo-reyes-2026-12-11/"
-    },
-    {
-      "id": "189ca9428998c0d2",
-      "source": "zona_colonial",
-      "date": "2026-12-11",
-      "end": null,
-      "sessions": null,
-      "title": "VELADA CONMEMORATIVA · NATALICIO DE CARLOS GARDEL",
-      "venue": "Parque Carlos Gardel, calle Espaillat esq. José Gabriel García, Zona Colonial",
-      "zone": "Ciudad Colonial",
-      "cat": "Música",
-      "cats": [
-        "Música"
-      ],
-      "price": 0,
-      "price_max": null,
-      "time": "18:00",
-      "kids": false,
-      "tags": [],
-      "description": "",
-      "ticketUrl": "",
-      "srcName": "Zona Colonial",
-      "srcUrl": "https://zonacolonial.do/actividad/velada-conmemorativa-natalicio-carlos-gardel/",
-      "sources": [
-        {
-          "srcName": "Zona Colonial",
-          "srcUrl": "https://zonacolonial.do/actividad/velada-conmemorativa-natalicio-carlos-gardel/"
-        }
-      ],
-      "url": "/evento/velada-conmemorativa-natalicio-de-carlos-gardel-2026-12-11/"
-    },
-    {
-      "id": "5bc17c53f617828b",
-      "source": "ticketmax",
-      "date": "2026-12-11",
-      "end": null,
-      "sessions": null,
-      "title": "Vino & Tinta 11.12.26 | 6:00 PM - 8:00 PM",
-      "venue": "Centro Cultural Casa Libros",
-      "zone": "",
-      "cat": "Arte",
-      "cats": [
-        "Arte",
-        "Gastronomía"
-      ],
-      "price": 300,
-      "price_max": null,
-      "time": "18:00",
-      "kids": true,
-      "tags": [],
-      "description": "📖 ¡Hay historias que merecen escucharse en vivo! Vive una noche de poesía y literatura con Randolfo Ariostto Jiménez. 📅11 de Diciembre | Casa Libros, Gazcue. 📲 ¡Reserva hoy! wa.me/18292648185 #VinoYTinta #CasaLibrosRD #PoesíaDominicana #TertuliaLiteraria #LiteraturaDominicana",
-      "ticketUrl": "https://ticketmax.org/evento/900662/",
-      "srcName": "Ticketmax",
-      "srcUrl": "https://ticketmax.org/evento/900662/",
-      "sources": [
-        {
-          "srcName": "Ticketmax",
-          "srcUrl": "https://ticketmax.org/evento/900662/"
-        }
-      ],
-      "url": "/evento/vino-tinta-11-12-26-6-00-pm-8-00-pm-2026-12-11/"
-    },
-    {
-      "id": "9df6279742cb24d8",
-      "source": "zona_colonial",
-      "date": "2026-12-11",
-      "end": null,
-      "sessions": null,
-      "title": "BACHATA VIVA · HOMENAJE A LEONARDO PANIAGUA",
-      "venue": "Centro Cultural Banreservas, calle Isabel la Católica #202, Ciudad Colonial",
-      "zone": "Ciudad Colonial",
-      "cat": "Cultura",
-      "cats": [
-        "Cultura"
-      ],
-      "price": 0,
-      "price_max": null,
-      "time": "18:30",
-      "kids": false,
-      "tags": [],
-      "description": "",
-      "ticketUrl": "",
-      "srcName": "Zona Colonial",
-      "srcUrl": "https://zonacolonial.do/actividad/bachata-viva-%c2%b7-homenaje-a-leonardo-paniagua/",
-      "sources": [
-        {
-          "srcName": "Zona Colonial",
-          "srcUrl": "https://zonacolonial.do/actividad/bachata-viva-%c2%b7-homenaje-a-leonardo-paniagua/"
-        }
-      ],
-      "venueId": "centro-cultural-banreservas",
-      "url": "/evento/bachata-viva-homenaje-a-leonardo-paniagua-2026-12-11/"
-    },
-    {
-      "id": "4227d7e6e655a4c5",
-      "source": "zona_colonial",
-      "date": "2026-12-11",
-      "end": null,
-      "sessions": null,
-      "title": "CONCIERTO NAVIDEÑO — FUNDACIÓN FIESTA CLÁSICA",
-      "venue": "Auditorio Fiesta Clásica, calle 19 de Marzo esquina Portes, Zona Colonial",
-      "zone": "Ciudad Colonial",
-      "cat": "Música",
-      "cats": [
-        "Música"
-      ],
-      "price": 0,
-      "price_max": null,
-      "time": "19:30",
-      "kids": false,
-      "tags": [],
-      "description": "",
-      "ticketUrl": "",
-      "srcName": "Zona Colonial",
-      "srcUrl": "https://zonacolonial.do/actividad/concierto-navideno-fundacion-fiesta-clasica/",
-      "sources": [
-        {
-          "srcName": "Zona Colonial",
-          "srcUrl": "https://zonacolonial.do/actividad/concierto-navideno-fundacion-fiesta-clasica/"
-        }
-      ],
-      "url": "/evento/concierto-navideno-fundacion-fiesta-clasica-2026-12-11/"
-    },
-    {
-      "id": "b46344e4821b95bb",
-      "source": "jazz_en_dominicana",
-      "date": "2026-12-11",
-      "end": null,
-      "sessions": null,
-      "title": "Fiesta Sunset Jazz - Concierto de intercambio Cultural UNPHU Music & HFMT - Invierno 2026",
-      "venue": "Dominican Fiesta Hotel & Casino",
-      "zone": "Mirador Sur",
-      "cat": "Música",
-      "cats": [
-        "Música"
-      ],
-      "price": 0,
-      "price_max": null,
-      "time": "20:00",
-      "kids": false,
-      "tags": [
-        "jazz"
-      ],
-      "description": "Desde que en el 2016 fue inaugurada la Escuela Internacional de Música Contemporánea de la UNPHU, el Dominican Fiesta Hotel y Jazz en Dominicana a través de su reconocido espacio Fiesta Sunset Jazz, ha venido haciendo variadas presentaciones de sus profesores y estudiantes. Sea l",
-      "ticketUrl": "",
-      "srcName": "Jazz en Dominicana",
-      "srcUrl": "https://www.jazzendominicana.com/2026/12/jazz-en-vivo-en-rd-del-6-al-12-de.html#2026-12-11-fiesta-sunset-jazz-concierto-de-intercambio-cultur",
-      "sources": [
-        {
-          "srcName": "Jazz en Dominicana",
-          "srcUrl": "https://www.jazzendominicana.com/2026/12/jazz-en-vivo-en-rd-del-6-al-12-de.html#2026-12-11-fiesta-sunset-jazz-concierto-de-intercambio-cultur"
-        }
-      ],
-      "venueId": "dominican-fiesta",
-      "url": "/evento/fiesta-sunset-jazz-concierto-de-intercambio-cultural-unphu-2026-12-11/"
-    },
-    {
-      "id": "37ba4c4208431e92",
-      "source": "ticketmax",
-      "date": "2026-12-11",
-      "end": null,
-      "sessions": null,
-      "title": "TODO ESTARÁ BIEN",
-      "venue": "Casa de Teatro",
-      "zone": "Ciudad Colonial",
-      "cat": "Teatro",
-      "cats": [
-        "Teatro"
-      ],
-      "price": 1600,
-      "price_max": null,
-      "time": "20:30",
-      "kids": false,
-      "tags": [],
-      "description": "",
-      "ticketUrl": "https://ticketmax.org/evento/900153/",
-      "srcName": "Ticketmax",
-      "srcUrl": "https://ticketmax.org/evento/900153/",
-      "sources": [
-        {
-          "srcName": "Ticketmax",
-          "srcUrl": "https://ticketmax.org/evento/900153/"
-        },
-        {
-          "srcName": "Zona Colonial",
-          "srcUrl": "https://zonacolonial.do/actividad/obra-teatral-y-musical-todo-estara-bien-%c2%b7-11-de-diciembre/"
-        }
-      ],
-      "venueId": "casa-de-teatro",
-      "address": "Calle Arzobispo Meriño, Ciudad Colonial",
-      "url": "/evento/todo-estara-bien-2026-12-11/"
-    },
-    {
-      "id": "1e2c1a7099d2c592",
-      "source": "zona_colonial",
-      "date": "2026-12-11",
-      "end": null,
-      "sessions": null,
-      "title": "Merengue en San Antón con Subanda · Turizoneando Navidad",
-      "venue": "Plaza San Antón",
-      "zone": "Ciudad Colonial",
-      "cat": "Cultura",
-      "cats": [
-        "Cultura"
-      ],
-      "price": 0,
-      "price_max": null,
-      "time": "21:00",
-      "kids": false,
-      "tags": [],
-      "description": "",
-      "ticketUrl": "",
-      "srcName": "Zona Colonial",
-      "srcUrl": "https://zonacolonial.do/actividad/merengue-en-san-anton-con-subanda-turizoneando-navidad/",
-      "sources": [
-        {
-          "srcName": "Zona Colonial",
-          "srcUrl": "https://zonacolonial.do/actividad/merengue-en-san-anton-con-subanda-turizoneando-navidad/"
-        }
-      ],
-      "url": "/evento/merengue-en-san-anton-con-subanda-turizoneando-navidad-2026-12-11/"
-    },
-    {
-      "id": "0d17eba69121c132",
-      "source": "ticketmax",
-      "date": "2026-12-11",
-      "end": null,
-      "sessions": null,
-      "title": "Sí y… Nights! Improv Show",
-      "venue": "Velvet Room",
-      "zone": "",
-      "cat": "Teatro",
-      "cats": [
-        "Teatro"
-      ],
-      "price": 700,
-      "price_max": null,
-      "time": "21:30",
-      "kids": false,
-      "tags": [],
-      "description": "Sí y Nights: Improv Show Una noche de pura improvisación. Cinco actores en escena, sin guion ni dirección: lo que pase dependerá del momento… y del público. ¡Entretenimiento fuera de lo común y risas garantizadas! ⭐️ Host: Suzette Reyes 📍 Velvet Room, Bloom, Av. Enriquillo 28 🍹🍔…",
-      "ticketUrl": "https://ticketmax.org/evento/900828/",
-      "srcName": "Ticketmax",
-      "srcUrl": "https://ticketmax.org/evento/900828/",
-      "sources": [
-        {
-          "srcName": "Ticketmax",
-          "srcUrl": "https://ticketmax.org/evento/900828/"
-        }
-      ],
-      "venueId": "velvet-room",
-      "url": "/evento/si-y-nights-improv-show-2026-12-11/"
+      "url": "/evento/exposicion-temporal-de-vestuarios-hilos-de-poder-12-de-2026-12-12/"
     },
     {
       "id": "86148a08158270cd",
@@ -756,6 +343,36 @@
       "url": "/evento/traslado-al-festival-presidente-2026-12-12/"
     },
     {
+      "id": "0288a6319fdd5c00",
+      "source": "zona_colonial",
+      "date": "2026-12-12",
+      "end": null,
+      "sessions": null,
+      "title": "ENCUENTRO JUVENIL CIUDAD COLONIAL",
+      "venue": "Casa Mella Russo, calle Duarte 99, Ciudad Colonial",
+      "zone": "Ciudad Colonial",
+      "cat": "Cultura",
+      "cats": [
+        "Cultura"
+      ],
+      "price": 0,
+      "price_max": null,
+      "time": "16:00",
+      "kids": false,
+      "tags": [],
+      "description": "",
+      "ticketUrl": "",
+      "srcName": "Zona Colonial",
+      "srcUrl": "https://zonacolonial.do/actividad/encuentro-juvenil-ciudad-colonial/",
+      "sources": [
+        {
+          "srcName": "Zona Colonial",
+          "srcUrl": "https://zonacolonial.do/actividad/encuentro-juvenil-ciudad-colonial/"
+        }
+      ],
+      "url": "/evento/encuentro-juvenil-ciudad-colonial-2026-12-12/"
+    },
+    {
       "id": "31daa9527c09a737",
       "source": "ticketmax",
       "date": "2026-12-12",
@@ -786,13 +403,73 @@
       "url": "/evento/hay-palabras-que-no-se-escriben-arden-evento-gratuito-4-00-2026-12-12/"
     },
     {
-      "id": "ca5fcb61b5e159b1",
-      "source": "cce",
+      "id": "8aec8dca6a2a4f57",
+      "source": "zona_colonial",
       "date": "2026-12-12",
       "end": null,
       "sessions": null,
-      "title": "Quisqueya pa' los niños - Concierto con Estefany Vásquez",
-      "venue": "Patio CCESD, Arzobispo Meriño #2, Ciudad Colonial, Santo Domingo",
+      "title": "PASEO CON TURI Y GRINCH · 12 DE DICIEMBRE",
+      "venue": "Parque Duarte, Ciudad Colonial",
+      "zone": "Ciudad Colonial",
+      "cat": "Cultura",
+      "cats": [
+        "Cultura"
+      ],
+      "price": 0,
+      "price_max": null,
+      "time": "16:00",
+      "kids": false,
+      "tags": [],
+      "description": "",
+      "ticketUrl": "",
+      "srcName": "Zona Colonial",
+      "srcUrl": "https://zonacolonial.do/actividad/paseo-con-turi-y-grinch-%c2%b7-12-de-diciembre/",
+      "sources": [
+        {
+          "srcName": "Zona Colonial",
+          "srcUrl": "https://zonacolonial.do/actividad/paseo-con-turi-y-grinch-%c2%b7-12-de-diciembre/"
+        }
+      ],
+      "url": "/evento/paseo-con-turi-y-grinch-12-de-diciembre-2026-12-12/"
+    },
+    {
+      "id": "4e15ae1cc0da4577",
+      "source": "zona_colonial",
+      "date": "2026-12-12",
+      "end": null,
+      "sessions": null,
+      "title": "SÁBADO CON LOS NIÑOS: «CELEBRAR LO QUE SOMOS»",
+      "venue": "Museo Memorial de la Resistencia Dominicana, C/ Arzobispo Nouel #210, Ciudad Colonial",
+      "zone": "Ciudad Colonial",
+      "cat": "Cultura",
+      "cats": [
+        "Cultura"
+      ],
+      "price": 0,
+      "price_max": null,
+      "time": "16:00",
+      "kids": true,
+      "tags": [],
+      "description": "",
+      "ticketUrl": "",
+      "srcName": "Zona Colonial",
+      "srcUrl": "https://zonacolonial.do/actividad/sabado-con-los-ninos-celebrar-lo-que-somos/",
+      "sources": [
+        {
+          "srcName": "Zona Colonial",
+          "srcUrl": "https://zonacolonial.do/actividad/sabado-con-los-ninos-celebrar-lo-que-somos/"
+        }
+      ],
+      "url": "/evento/sabado-con-los-ninos-celebrar-lo-que-somos-2026-12-12/"
+    },
+    {
+      "id": "188d4aafd11ca3aa",
+      "source": "zona_colonial",
+      "date": "2026-12-12",
+      "end": null,
+      "sessions": null,
+      "title": "CONCIERTO INFANTIL «QUISQUEYA PA’ LOS NIÑOS» · ESTEFANY VÁSQUEZ",
+      "venue": "Centro Cultural de España en Santo Domingo, calle Arzobispo Meriño, Ciudad Colonial",
       "zone": "Ciudad Colonial",
       "cat": "Música",
       "cats": [
@@ -805,9 +482,13 @@
       "tags": [],
       "description": "",
       "ticketUrl": "",
-      "srcName": "Centro Cultural de España",
-      "srcUrl": "https://ccesd.aecid.es/w/quisqueya-pa-los-ni%C3%B1os",
+      "srcName": "Zona Colonial",
+      "srcUrl": "https://zonacolonial.do/actividad/concierto-infantil-quisqueya-pa-los-ninos-%c2%b7-estefany-vasquez/",
       "sources": [
+        {
+          "srcName": "Zona Colonial",
+          "srcUrl": "https://zonacolonial.do/actividad/concierto-infantil-quisqueya-pa-los-ninos-%c2%b7-estefany-vasquez/"
+        },
         {
           "srcName": "Centro Cultural de España",
           "srcUrl": "https://ccesd.aecid.es/w/quisqueya-pa-los-ni%C3%B1os"
@@ -816,6 +497,38 @@
       "venueId": "centro-cultural-de-espana",
       "address": "Calle Arzobispo Meriño 2, Ciudad Colonial",
       "url": "/evento/quisqueya-pa-los-ninos-concierto-con-estefany-vasquez-2026-12-12/"
+    },
+    {
+      "id": "f97e8dd0d9ad9948",
+      "source": "zona_colonial",
+      "date": "2026-12-12",
+      "end": null,
+      "sessions": null,
+      "title": "CONVERSATORIO PÚBLICO INDEX — MIAMI/SANTO DOMINGO’26",
+      "venue": "Quinta Dominica, calle Padre Billini 202, Zona Colonial",
+      "zone": "Ciudad Colonial",
+      "cat": "Cultura",
+      "cats": [
+        "Cultura"
+      ],
+      "price": 0,
+      "price_max": null,
+      "time": "17:00",
+      "kids": false,
+      "tags": [],
+      "description": "",
+      "ticketUrl": "",
+      "srcName": "Zona Colonial",
+      "srcUrl": "https://zonacolonial.do/actividad/conversatorio-publico-index-miami-santo-domingo26/",
+      "sources": [
+        {
+          "srcName": "Zona Colonial",
+          "srcUrl": "https://zonacolonial.do/actividad/conversatorio-publico-index-miami-santo-domingo26/"
+        }
+      ],
+      "venueId": "quinta-dominica",
+      "address": "Calle Padre Billini 202, Ciudad Colonial",
+      "url": "/evento/conversatorio-publico-index-miami-santo-domingo26-2026-12-12/"
     },
     {
       "id": "afe5fd30111ab60a",
@@ -1169,6 +882,36 @@
       "url": "/serie/domingos-de-bonye/"
     },
     {
+      "id": "c34aaf735a7fccaa",
+      "source": "zona_colonial",
+      "date": "2026-12-13",
+      "end": null,
+      "sessions": null,
+      "title": "Maché Maché Collective en Música en el Parque",
+      "venue": "Parque Duarte, Ciudad Colonial",
+      "zone": "Ciudad Colonial",
+      "cat": "Música",
+      "cats": [
+        "Música"
+      ],
+      "price": 0,
+      "price_max": null,
+      "time": "19:00",
+      "kids": false,
+      "tags": [],
+      "description": "",
+      "ticketUrl": "",
+      "srcName": "Zona Colonial",
+      "srcUrl": "https://zonacolonial.do/actividad/mache-mache-collective-musica-en-el-parque/",
+      "sources": [
+        {
+          "srcName": "Zona Colonial",
+          "srcUrl": "https://zonacolonial.do/actividad/mache-mache-collective-musica-en-el-parque/"
+        }
+      ],
+      "url": "/evento/mache-mache-collective-en-musica-en-el-parque-2026-12-13/"
+    },
+    {
       "id": "57cabc7fdbcec953",
       "source": "ticketmax",
       "date": "2026-12-13",
@@ -1198,6 +941,38 @@
       ],
       "venueId": "velvet-room",
       "url": "/evento/frublazita-navideno-2026-12-13/"
+    },
+    {
+      "id": "d6c2fe4db857adbc",
+      "source": "jazz_en_dominicana",
+      "date": "2026-12-16",
+      "end": null,
+      "sessions": null,
+      "title": "COUCOU Live Jazz Night",
+      "venue": "",
+      "zone": "",
+      "cat": "Música",
+      "cats": [
+        "Música"
+      ],
+      "price": 500,
+      "price_max": null,
+      "time": "12:00",
+      "kids": false,
+      "tags": [
+        "jazz"
+      ],
+      "description": "Este miércoles 16 COUOCU rinde homenaje a uno de los músicos más importantes del jazz, presentando: Chet Baker Live . Los músicos serán, desde Alemania: Martyn Badzai en trompeta, Piet Jeske en batería y Denny Seidel en piano; a ellos se les une el dominicano Sebastián Mueses en ",
+      "ticketUrl": "",
+      "srcName": "Jazz en Dominicana",
+      "srcUrl": "https://www.jazzendominicana.com/2026/12/jazz-en-vivo-en-rd-del-13-al-19-de.html#2026-12-16-coucou-live-jazz-night",
+      "sources": [
+        {
+          "srcName": "Jazz en Dominicana",
+          "srcUrl": "https://www.jazzendominicana.com/2026/12/jazz-en-vivo-en-rd-del-13-al-19-de.html#2026-12-16-coucou-live-jazz-night"
+        }
+      ],
+      "url": "/evento/coucou-live-jazz-night-2026-12-16/"
     },
     {
       "id": "18b32beaac34b3b3",
@@ -1416,6 +1191,39 @@
       "url": "/evento/concierto-navijazz-2026-2026-12-17/"
     },
     {
+      "id": "feb2c3d59f609918",
+      "source": "jazz_en_dominicana",
+      "date": "2026-12-17",
+      "end": null,
+      "sessions": null,
+      "title": "Sandy Gabriel Jazz Residence",
+      "venue": "The Green Room",
+      "zone": "Piantini",
+      "cat": "Música",
+      "cats": [
+        "Música"
+      ],
+      "price": 0,
+      "price_max": null,
+      "time": "21:30",
+      "kids": false,
+      "tags": [
+        "jazz"
+      ],
+      "description": "Este jueves se llega al cierre de esta temporada del Sandy Gabriel Jazz Residence. Comenta Sandy: ¨Ven a disfrutar con nosotros el último concierto de la primera temporada del SANDY GABRIEL JAZZ RESIDENCE este jueves 17 de diciembre en the Green Room junto a nuestra artista invit",
+      "ticketUrl": "",
+      "srcName": "Jazz en Dominicana",
+      "srcUrl": "https://www.jazzendominicana.com/2026/12/jazz-en-vivo-en-rd-del-13-al-19-de.html#2026-12-17-sandy-gabriel-jazz-residence",
+      "sources": [
+        {
+          "srcName": "Jazz en Dominicana",
+          "srcUrl": "https://www.jazzendominicana.com/2026/12/jazz-en-vivo-en-rd-del-13-al-19-de.html#2026-12-17-sandy-gabriel-jazz-residence"
+        }
+      ],
+      "venueId": "the-green-room",
+      "url": "/evento/sandy-gabriel-jazz-residence-2026-12-17/"
+    },
+    {
       "id": "caeae21559164576",
       "source": "tix",
       "date": "2026-12-18",
@@ -1453,8 +1261,8 @@
       "date": "2026-12-18",
       "end": null,
       "sessions": null,
-      "title": "Fiesta Sunset Jazz - 17 años y evento no. 750 con Edwin Benzo Jazz Quartet",
-      "venue": "Dominican Fiesta Hotel",
+      "title": "Fiesta Sunset Jazz: 17 años y evento no. 750 - Edwin Benzo Jazz Quartet",
+      "venue": "Dominican Fiesta Hotel - Fiesta Sunset Jazz",
       "zone": "Mirador Sur",
       "cat": "Música",
       "cats": [
@@ -1575,6 +1383,39 @@
         }
       ],
       "url": "/evento/fuerza-visual-unidad-en-la-mirada-2026-12-18/"
+    },
+    {
+      "id": "ed15a8f22ab72fbb",
+      "source": "jazz_en_dominicana",
+      "date": "2026-12-18",
+      "end": null,
+      "sessions": null,
+      "title": "Fiesta Sunset Jazz presenta al Edwin Benzo Jazz Quartet",
+      "venue": "Dominican Fiesta Hotel & Casino",
+      "zone": "Mirador Sur",
+      "cat": "Música",
+      "cats": [
+        "Música"
+      ],
+      "price": 0,
+      "price_max": null,
+      "time": "20:00",
+      "kids": false,
+      "tags": [
+        "jazz"
+      ],
+      "description": "El viernes 18 de diciembre será una muy especial noche en el Fiesta Sunset Jazz ya que el concierto que presentaremos será un triple festejo! El debut del Edwin Benzo Jazz Quartet, el evento no. 750 en el reconocido espacio, y el cierre de su temporada 17! El debutante Edwin Benz",
+      "ticketUrl": "",
+      "srcName": "Jazz en Dominicana",
+      "srcUrl": "https://www.jazzendominicana.com/2026/12/jazz-en-vivo-en-rd-del-13-al-19-de.html#2026-12-18-fiesta-sunset-jazz-presenta-al-edwin-benzo-jazz-qu",
+      "sources": [
+        {
+          "srcName": "Jazz en Dominicana",
+          "srcUrl": "https://www.jazzendominicana.com/2026/12/jazz-en-vivo-en-rd-del-13-al-19-de.html#2026-12-18-fiesta-sunset-jazz-presenta-al-edwin-benzo-jazz-qu"
+        }
+      ],
+      "venueId": "dominican-fiesta",
+      "url": "/evento/fiesta-sunset-jazz-presenta-al-edwin-benzo-jazz-quartet-2026-12-18/"
     },
     {
       "id": "d2c43b15a1e7b514",
@@ -1704,6 +1545,39 @@
       ],
       "venueId": "bloom-sdq",
       "url": "/evento/social-brunch-party-hennesy-bloom-sabado-19-diciembre-2026-12-19/"
+    },
+    {
+      "id": "7950c4d82da46237",
+      "source": "jazz_en_dominicana",
+      "date": "2026-12-19",
+      "end": null,
+      "sessions": null,
+      "title": "The Jazz Room",
+      "venue": "The Green Room",
+      "zone": "Piantini",
+      "cat": "Música",
+      "cats": [
+        "Música"
+      ],
+      "price": 900,
+      "price_max": null,
+      "time": "",
+      "kids": false,
+      "tags": [
+        "jazz"
+      ],
+      "description": "The Jazz Room by Fever en The Green Room. Vive una noche que trae de vuelta el ritmo del jazz de las calles de Nueva Orleans de los años 20: cálida, vibrante e imposible de resistir. The Jazz Room at The Green Room, en la Calle Andrés Julio Aybar 17 segundo piso, del Ensanche Pia",
+      "ticketUrl": "",
+      "srcName": "Jazz en Dominicana",
+      "srcUrl": "https://www.jazzendominicana.com/2026/12/jazz-en-vivo-en-rd-del-13-al-19-de.html#2026-12-19-the-jazz-room",
+      "sources": [
+        {
+          "srcName": "Jazz en Dominicana",
+          "srcUrl": "https://www.jazzendominicana.com/2026/12/jazz-en-vivo-en-rd-del-13-al-19-de.html#2026-12-19-the-jazz-room"
+        }
+      ],
+      "venueId": "the-green-room",
+      "url": "/evento/the-jazz-room-2026-12-19/"
     },
     {
       "id": "5f7a9275373f8332",
@@ -2552,6 +2426,36 @@
         }
       ],
       "url": "/evento/traslado-a-romeo-prince-royce-2027-02-13/"
+    },
+    {
+      "id": "e86253b8647f6b1b",
+      "source": "ticketmax",
+      "date": "2027-02-13",
+      "end": null,
+      "sessions": null,
+      "title": "Clásicos Románticos de San Valentín- Carlos Moore",
+      "venue": "Monte Cristo",
+      "zone": "",
+      "cat": "Música",
+      "cats": [
+        "Música"
+      ],
+      "price": 1000,
+      "price_max": null,
+      "time": "20:00",
+      "kids": false,
+      "tags": [],
+      "description": "EL REY LATINO SHOW by Carlos Moore, ahora presenta los CLÁSICOS ROMÁNTICOS de San Valentín para disfrutar de una noche romántica en pareja o soltero/a. Los solteros se vestirán de verde y los enamorados de rojo. Hoy en día en ningún otro lugar o evento podrás sentir el ambiente…",
+      "ticketUrl": "https://ticketmax.org/evento/901804/",
+      "srcName": "Ticketmax",
+      "srcUrl": "https://ticketmax.org/evento/901804/",
+      "sources": [
+        {
+          "srcName": "Ticketmax",
+          "srcUrl": "https://ticketmax.org/evento/901804/"
+        }
+      ],
+      "url": "/evento/clasicos-romanticos-de-san-valentin-carlos-moore-2027-02-13/"
     },
     {
       "id": "3f2ee6ab2c9344d4",

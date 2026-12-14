@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-13T02:08:49+00:00",
-  "today": "2026-12-12",
-  "count": 85,
+  "generated_at": "2026-12-14T02:04:01+00:00",
+  "today": "2026-12-13",
+  "count": 80,
   "events": [
     {
       "id": "b6aea8882f385f54",
@@ -34,12 +34,12 @@
       "url": "/evento/microrrelato-en-casa-sabado-5-al-lunes-28-diciembre-2026-2026-12-05/"
     },
     {
-      "id": "afb688ded44448e7",
+      "id": "90b84eeeeb6f2af3",
       "source": "zona_colonial",
-      "date": "2026-12-12",
+      "date": "2026-12-13",
       "end": null,
       "sessions": null,
-      "title": "ÁRBOL DE LOS DESEOS · 12 DE DICIEMBRE",
+      "title": "ÁRBOL DE LOS DESEOS · 13 DE DICIEMBRE",
       "venue": "Explanada del Convento de los Dominicos, Ciudad Colonial",
       "zone": "Ciudad Colonial",
       "cat": "Cultura",
@@ -54,22 +54,22 @@
       "description": "",
       "ticketUrl": "",
       "srcName": "Zona Colonial",
-      "srcUrl": "https://zonacolonial.do/actividad/arbol-de-los-deseos-12-de-diciembre/",
+      "srcUrl": "https://zonacolonial.do/actividad/arbol-de-los-deseos-13-de-diciembre/",
       "sources": [
         {
           "srcName": "Zona Colonial",
-          "srcUrl": "https://zonacolonial.do/actividad/arbol-de-los-deseos-12-de-diciembre/"
+          "srcUrl": "https://zonacolonial.do/actividad/arbol-de-los-deseos-13-de-diciembre/"
         }
       ],
-      "url": "/evento/arbol-de-los-deseos-12-de-diciembre-2026-12-12/"
+      "url": "/evento/arbol-de-los-deseos-13-de-diciembre-2026-12-13/"
     },
     {
-      "id": "7a154a5f141d5d8e",
+      "id": "e29d16cc40124182",
       "source": "zona_colonial",
-      "date": "2026-12-12",
+      "date": "2026-12-13",
       "end": null,
       "sessions": null,
-      "title": "EXPOSICIÓN: «ARQUEOLOGÍA DEL CONECTAR» DE CARMEN TALAVERA · 12 DE DICIEMBRE",
+      "title": "EXPOSICIÓN: «ARQUEOLOGÍA DEL CONECTAR» DE CARMEN TALAVERA · 13 DE DICIEMBRE",
       "venue": "Centro Cultural de España en Santo Domingo",
       "zone": "Ciudad Colonial",
       "cat": "Arte",
@@ -84,21 +84,21 @@
       "description": "",
       "ticketUrl": "",
       "srcName": "Zona Colonial",
-      "srcUrl": "https://zonacolonial.do/actividad/exposicion-arqueologia-del-conectar-de-carmen-talavera-%c2%b7-12-de-diciembre/",
+      "srcUrl": "https://zonacolonial.do/actividad/exposicion-arqueologia-del-conectar-de-carmen-talavera-%c2%b7-13-de-diciembre/",
       "sources": [
         {
           "srcName": "Zona Colonial",
-          "srcUrl": "https://zonacolonial.do/actividad/exposicion-arqueologia-del-conectar-de-carmen-talavera-%c2%b7-12-de-diciembre/"
+          "srcUrl": "https://zonacolonial.do/actividad/exposicion-arqueologia-del-conectar-de-carmen-talavera-%c2%b7-13-de-diciembre/"
         }
       ],
       "venueId": "centro-cultural-de-espana",
       "address": "Calle Arzobispo Meriño 2, Ciudad Colonial",
-      "url": "/evento/exposicion-arqueologia-del-conectar-de-carmen-talavera-12-2026-12-12/"
+      "url": "/evento/exposicion-arqueologia-del-conectar-de-carmen-talavera-13-2026-12-13/"
     },
     {
       "id": "0addca6c0292ae72",
       "source": "tix",
-      "date": "2026-12-12",
+      "date": "2026-12-13",
       "end": "2026-12-23",
       "sessions": null,
       "title": "Pavel Núñez: Tú en mi vida Sessions",
@@ -128,12 +128,12 @@
       "url": "/evento/pavel-nunez-tu-en-mi-vida-sessions-2026-12-09/"
     },
     {
-      "id": "3eda35d8da4753f7",
+      "id": "fc42fc4888a85c1d",
       "source": "zona_colonial",
-      "date": "2026-12-12",
+      "date": "2026-12-13",
       "end": null,
       "sessions": null,
-      "title": "TURIZONEANDO 2026 EN LA CIUDAD COLONIAL · 12 DE DICIEMBRE",
+      "title": "TURIZONEANDO 2026 EN LA CIUDAD COLONIAL · 13 DE DICIEMBRE",
       "venue": "Ciudad Colonial",
       "zone": "Ciudad Colonial",
       "cat": "Cultura",
@@ -148,22 +148,82 @@
       "description": "",
       "ticketUrl": "",
       "srcName": "Zona Colonial",
-      "srcUrl": "https://zonacolonial.do/actividad/turizoneando-2026-en-la-ciudad-colonial-%c2%b7-12-de-diciembre/",
+      "srcUrl": "https://zonacolonial.do/actividad/turizoneando-2026-en-la-ciudad-colonial-%c2%b7-13-de-diciembre/",
       "sources": [
         {
           "srcName": "Zona Colonial",
-          "srcUrl": "https://zonacolonial.do/actividad/turizoneando-2026-en-la-ciudad-colonial-%c2%b7-12-de-diciembre/"
+          "srcUrl": "https://zonacolonial.do/actividad/turizoneando-2026-en-la-ciudad-colonial-%c2%b7-13-de-diciembre/"
         }
       ],
-      "url": "/evento/turizoneando-2026-en-la-ciudad-colonial-12-de-diciembre-2026-12-12/"
+      "url": "/evento/turizoneando-2026-en-la-ciudad-colonial-13-de-diciembre-2026-12-13/"
     },
     {
-      "id": "09811aefa8fa8176",
+      "id": "86da2c047385d743",
       "source": "zona_colonial",
-      "date": "2026-12-12",
+      "date": "2026-12-13",
       "end": null,
       "sessions": null,
-      "title": "EXPOSICIÓN TEMPORAL DE VESTUARIOS: «HILOS DE PODER» · 12 DE DICIEMBRE",
+      "title": "Áurea Run Club · 5K por la Zona Colonial",
+      "venue": "Áurea, calle Isabel la Católica #257, Zona Colonial",
+      "zone": "Ciudad Colonial",
+      "cat": "Cultura",
+      "cats": [
+        "Cultura"
+      ],
+      "price": 0,
+      "price_max": null,
+      "time": "06:00",
+      "kids": false,
+      "tags": [],
+      "description": "",
+      "ticketUrl": "",
+      "srcName": "Zona Colonial",
+      "srcUrl": "https://zonacolonial.do/actividad/aurea-run-club-%c2%b7-5k-por-la-zona-colonial/",
+      "sources": [
+        {
+          "srcName": "Zona Colonial",
+          "srcUrl": "https://zonacolonial.do/actividad/aurea-run-club-%c2%b7-5k-por-la-zona-colonial/"
+        }
+      ],
+      "url": "/evento/aurea-run-club-5k-por-la-zona-colonial-2026-12-13/"
+    },
+    {
+      "id": "3cdbd33a43617a13",
+      "source": "zona_colonial",
+      "date": "2026-12-13",
+      "end": null,
+      "sessions": null,
+      "title": "Ride Navideño en bici por la Ciudad Colonial",
+      "venue": "Zona Bici",
+      "zone": "",
+      "cat": "Cultura",
+      "cats": [
+        "Cultura"
+      ],
+      "price": 600,
+      "price_max": 600,
+      "time": "09:00",
+      "kids": false,
+      "tags": [],
+      "description": "",
+      "ticketUrl": "",
+      "srcName": "Zona Colonial",
+      "srcUrl": "https://zonacolonial.do/actividad/ride-navideno-zona-bici-ciudad-colonial/",
+      "sources": [
+        {
+          "srcName": "Zona Colonial",
+          "srcUrl": "https://zonacolonial.do/actividad/ride-navideno-zona-bici-ciudad-colonial/"
+        }
+      ],
+      "url": "/evento/ride-navideno-en-bici-por-la-ciudad-colonial-2026-12-13/"
+    },
+    {
+      "id": "a08398adac5020a9",
+      "source": "zona_colonial",
+      "date": "2026-12-13",
+      "end": null,
+      "sessions": null,
+      "title": "EXPOSICIÓN TEMPORAL DE VESTUARIOS: «HILOS DE PODER» · 13 DE DICIEMBRE",
       "venue": "Palacio Virreinal Museo Diego Colón, Zona Colonial",
       "zone": "Ciudad Colonial",
       "cat": "Arte",
@@ -178,22 +238,22 @@
       "description": "",
       "ticketUrl": "",
       "srcName": "Zona Colonial",
-      "srcUrl": "https://zonacolonial.do/actividad/exposicion-temporal-de-vestuarios-hilos-de-poder-%c2%b7-12-de-diciembre/",
+      "srcUrl": "https://zonacolonial.do/actividad/exposicion-temporal-de-vestuarios-hilos-de-poder-%c2%b7-13-de-diciembre/",
       "sources": [
         {
           "srcName": "Zona Colonial",
-          "srcUrl": "https://zonacolonial.do/actividad/exposicion-temporal-de-vestuarios-hilos-de-poder-%c2%b7-12-de-diciembre/"
+          "srcUrl": "https://zonacolonial.do/actividad/exposicion-temporal-de-vestuarios-hilos-de-poder-%c2%b7-13-de-diciembre/"
         }
       ],
-      "url": "/evento/exposicion-temporal-de-vestuarios-hilos-de-poder-12-de-2026-12-12/"
+      "url": "/evento/exposicion-temporal-de-vestuarios-hilos-de-poder-13-de-2026-12-13/"
     },
     {
-      "id": "86148a08158270cd",
+      "id": "8623f6e770ead834",
       "source": "zona_colonial",
-      "date": "2026-12-12",
+      "date": "2026-12-13",
       "end": null,
       "sessions": null,
-      "title": "MERCADITO ARTESANAL · TURIZONEANDO NAVIDAD · 12 DE DICIEMBRE",
+      "title": "MERCADITO ARTESANAL · TURIZONEANDO NAVIDAD · 13 DE DICIEMBRE",
       "venue": "Parque Duarte, Ciudad Colonial",
       "zone": "Ciudad Colonial",
       "cat": "Cultura",
@@ -208,607 +268,14 @@
       "description": "",
       "ticketUrl": "",
       "srcName": "Zona Colonial",
-      "srcUrl": "https://zonacolonial.do/actividad/mercadito-artesanal-%c2%b7-turizoneando-navidad-%c2%b7-12-de-diciembre/",
+      "srcUrl": "https://zonacolonial.do/actividad/mercadito-artesanal-%c2%b7-turizoneando-navidad-%c2%b7-13-de-diciembre/",
       "sources": [
         {
           "srcName": "Zona Colonial",
-          "srcUrl": "https://zonacolonial.do/actividad/mercadito-artesanal-%c2%b7-turizoneando-navidad-%c2%b7-12-de-diciembre/"
+          "srcUrl": "https://zonacolonial.do/actividad/mercadito-artesanal-%c2%b7-turizoneando-navidad-%c2%b7-13-de-diciembre/"
         }
       ],
-      "url": "/evento/mercadito-artesanal-turizoneando-navidad-12-de-diciembre-2026-12-12/"
-    },
-    {
-      "id": "35549aa3f79811ad",
-      "source": "cce",
-      "date": "2026-12-12",
-      "end": null,
-      "sessions": null,
-      "title": "Pase sin tocar",
-      "venue": "Espacios de los artistas en la Ciudad Colonial",
-      "zone": "Ciudad Colonial",
-      "cat": "Arte",
-      "cats": [
-        "Arte"
-      ],
-      "price": null,
-      "price_max": null,
-      "time": "10:00",
-      "kids": false,
-      "tags": [],
-      "description": "",
-      "ticketUrl": "",
-      "srcName": "Centro Cultural de España",
-      "srcUrl": "https://ccesd.aecid.es/w/pase-sin-tocar",
-      "sources": [
-        {
-          "srcName": "Centro Cultural de España",
-          "srcUrl": "https://ccesd.aecid.es/w/pase-sin-tocar"
-        }
-      ],
-      "url": "/evento/pase-sin-tocar-2026-12-12/"
-    },
-    {
-      "id": "4d02139a29b8f13b",
-      "source": "zona_colonial",
-      "date": "2026-12-12",
-      "end": null,
-      "sessions": null,
-      "title": "RECORRIDO «PASE SIN TOCAR»",
-      "venue": "Centro Cultural de España en Santo Domingo",
-      "zone": "Ciudad Colonial",
-      "cat": "Cultura",
-      "cats": [
-        "Cultura"
-      ],
-      "price": null,
-      "price_max": null,
-      "time": "10:00",
-      "kids": false,
-      "tags": [],
-      "description": "",
-      "ticketUrl": "",
-      "srcName": "Zona Colonial",
-      "srcUrl": "https://zonacolonial.do/actividad/recorrido-pase-sin-tocar/",
-      "sources": [
-        {
-          "srcName": "Zona Colonial",
-          "srcUrl": "https://zonacolonial.do/actividad/recorrido-pase-sin-tocar/"
-        }
-      ],
-      "venueId": "centro-cultural-de-espana",
-      "address": "Calle Arzobispo Meriño 2, Ciudad Colonial",
-      "url": "/evento/recorrido-pase-sin-tocar-2026-12-12/"
-    },
-    {
-      "id": "485659973a724543",
-      "source": "zona_colonial",
-      "date": "2026-12-12",
-      "end": null,
-      "sessions": null,
-      "title": "EL PAISAJE DOMINICANO EN ELSA NÚÑEZ",
-      "venue": "Centro Cultural Taíno Casa del Cordón, calle Isabel la Católica esquina Emiliano Tejera, Ciudad Colonial",
-      "zone": "Ciudad Colonial",
-      "cat": "Cultura",
-      "cats": [
-        "Cultura"
-      ],
-      "price": 0,
-      "price_max": null,
-      "time": "10:30",
-      "kids": false,
-      "tags": [],
-      "description": "",
-      "ticketUrl": "",
-      "srcName": "Zona Colonial",
-      "srcUrl": "https://zonacolonial.do/actividad/el-paisaje-dominicano-en-elsa-nunez/",
-      "sources": [
-        {
-          "srcName": "Zona Colonial",
-          "srcUrl": "https://zonacolonial.do/actividad/el-paisaje-dominicano-en-elsa-nunez/"
-        }
-      ],
-      "venueId": "casa-del-cordon",
-      "address": "Calle Isabel la Católica, Ciudad Colonial",
-      "url": "/evento/el-paisaje-dominicano-en-elsa-nunez-2026-12-12/"
-    },
-    {
-      "id": "56d9b753bff50ba1",
-      "source": "ticketmax",
-      "date": "2026-12-12",
-      "end": null,
-      "sessions": null,
-      "title": "TRASLADO AL FESTIVAL PRESIDENTE",
-      "venue": "Estadio Olímpico Félix Sánchez",
-      "zone": "",
-      "cat": "Cultura",
-      "cats": [
-        "Cultura"
-      ],
-      "price": 1650,
-      "price_max": 2950,
-      "time": "13:00",
-      "kids": false,
-      "tags": [],
-      "description": "Experiencia Incluye: * Traslado Ida y Vuelta * Open Bar * Refrigerio * Asistencia de nuestros #4RutasStaff * Cobertura Memovid * Botiquín de Primeros Auxilios. * Seguro de Viaje. * Seguridad abordo Salida: Punta Cana : Downton La Romana: Jumbo San Pedro de Macoris: Mcdonalds",
-      "ticketUrl": "https://ticketmax.org/evento/255031/",
-      "srcName": "Ticketmax",
-      "srcUrl": "https://ticketmax.org/evento/255031/",
-      "sources": [
-        {
-          "srcName": "Ticketmax",
-          "srcUrl": "https://ticketmax.org/evento/255031/"
-        }
-      ],
-      "venueId": "estadio-olimpico",
-      "url": "/evento/traslado-al-festival-presidente-2026-12-12/"
-    },
-    {
-      "id": "0288a6319fdd5c00",
-      "source": "zona_colonial",
-      "date": "2026-12-12",
-      "end": null,
-      "sessions": null,
-      "title": "ENCUENTRO JUVENIL CIUDAD COLONIAL",
-      "venue": "Casa Mella Russo, calle Duarte 99, Ciudad Colonial",
-      "zone": "Ciudad Colonial",
-      "cat": "Cultura",
-      "cats": [
-        "Cultura"
-      ],
-      "price": 0,
-      "price_max": null,
-      "time": "16:00",
-      "kids": false,
-      "tags": [],
-      "description": "",
-      "ticketUrl": "",
-      "srcName": "Zona Colonial",
-      "srcUrl": "https://zonacolonial.do/actividad/encuentro-juvenil-ciudad-colonial/",
-      "sources": [
-        {
-          "srcName": "Zona Colonial",
-          "srcUrl": "https://zonacolonial.do/actividad/encuentro-juvenil-ciudad-colonial/"
-        }
-      ],
-      "url": "/evento/encuentro-juvenil-ciudad-colonial-2026-12-12/"
-    },
-    {
-      "id": "31daa9527c09a737",
-      "source": "ticketmax",
-      "date": "2026-12-12",
-      "end": null,
-      "sessions": null,
-      "title": "🔥 HAY PALABRAS QUE NO SE ESCRIBEN… ¡ARDEN! EVENTO GRATUITO | 4:00 PM - 6:00 PM",
-      "venue": "Centro Cultural Casa Libros",
-      "zone": "",
-      "cat": "Arte",
-      "cats": [
-        "Arte"
-      ],
-      "price": 0,
-      "price_max": null,
-      "time": "16:00",
-      "kids": true,
-      "tags": [],
-      "description": "🔥 HAY PALABRAS QUE NO SE ESCRIBEN… ¡ARDEN! ¿Qué sucede cuando la tinta se convierte en fuego y las palabras adquieren el filo de un machete? Descúbrelo en el lanzamiento de «Machete, tinta y fuego», del escritor José Antonio de Jesús Reinoso. Una invitación a despertar la curios…",
-      "ticketUrl": "https://ticketmax.org/evento/900857/",
-      "srcName": "Ticketmax",
-      "srcUrl": "https://ticketmax.org/evento/900857/",
-      "sources": [
-        {
-          "srcName": "Ticketmax",
-          "srcUrl": "https://ticketmax.org/evento/900857/"
-        }
-      ],
-      "url": "/evento/hay-palabras-que-no-se-escriben-arden-evento-gratuito-4-00-2026-12-12/"
-    },
-    {
-      "id": "8aec8dca6a2a4f57",
-      "source": "zona_colonial",
-      "date": "2026-12-12",
-      "end": null,
-      "sessions": null,
-      "title": "PASEO CON TURI Y GRINCH · 12 DE DICIEMBRE",
-      "venue": "Parque Duarte, Ciudad Colonial",
-      "zone": "Ciudad Colonial",
-      "cat": "Cultura",
-      "cats": [
-        "Cultura"
-      ],
-      "price": 0,
-      "price_max": null,
-      "time": "16:00",
-      "kids": false,
-      "tags": [],
-      "description": "",
-      "ticketUrl": "",
-      "srcName": "Zona Colonial",
-      "srcUrl": "https://zonacolonial.do/actividad/paseo-con-turi-y-grinch-%c2%b7-12-de-diciembre/",
-      "sources": [
-        {
-          "srcName": "Zona Colonial",
-          "srcUrl": "https://zonacolonial.do/actividad/paseo-con-turi-y-grinch-%c2%b7-12-de-diciembre/"
-        }
-      ],
-      "url": "/evento/paseo-con-turi-y-grinch-12-de-diciembre-2026-12-12/"
-    },
-    {
-      "id": "4e15ae1cc0da4577",
-      "source": "zona_colonial",
-      "date": "2026-12-12",
-      "end": null,
-      "sessions": null,
-      "title": "SÁBADO CON LOS NIÑOS: «CELEBRAR LO QUE SOMOS»",
-      "venue": "Museo Memorial de la Resistencia Dominicana, C/ Arzobispo Nouel #210, Ciudad Colonial",
-      "zone": "Ciudad Colonial",
-      "cat": "Cultura",
-      "cats": [
-        "Cultura"
-      ],
-      "price": 0,
-      "price_max": null,
-      "time": "16:00",
-      "kids": true,
-      "tags": [],
-      "description": "",
-      "ticketUrl": "",
-      "srcName": "Zona Colonial",
-      "srcUrl": "https://zonacolonial.do/actividad/sabado-con-los-ninos-celebrar-lo-que-somos/",
-      "sources": [
-        {
-          "srcName": "Zona Colonial",
-          "srcUrl": "https://zonacolonial.do/actividad/sabado-con-los-ninos-celebrar-lo-que-somos/"
-        }
-      ],
-      "url": "/evento/sabado-con-los-ninos-celebrar-lo-que-somos-2026-12-12/"
-    },
-    {
-      "id": "188d4aafd11ca3aa",
-      "source": "zona_colonial",
-      "date": "2026-12-12",
-      "end": null,
-      "sessions": null,
-      "title": "CONCIERTO INFANTIL «QUISQUEYA PA’ LOS NIÑOS» · ESTEFANY VÁSQUEZ",
-      "venue": "Centro Cultural de España en Santo Domingo, calle Arzobispo Meriño, Ciudad Colonial",
-      "zone": "Ciudad Colonial",
-      "cat": "Música",
-      "cats": [
-        "Música"
-      ],
-      "price": 0,
-      "price_max": null,
-      "time": "17:00",
-      "kids": true,
-      "tags": [],
-      "description": "",
-      "ticketUrl": "",
-      "srcName": "Zona Colonial",
-      "srcUrl": "https://zonacolonial.do/actividad/concierto-infantil-quisqueya-pa-los-ninos-%c2%b7-estefany-vasquez/",
-      "sources": [
-        {
-          "srcName": "Zona Colonial",
-          "srcUrl": "https://zonacolonial.do/actividad/concierto-infantil-quisqueya-pa-los-ninos-%c2%b7-estefany-vasquez/"
-        },
-        {
-          "srcName": "Centro Cultural de España",
-          "srcUrl": "https://ccesd.aecid.es/w/quisqueya-pa-los-ni%C3%B1os"
-        }
-      ],
-      "venueId": "centro-cultural-de-espana",
-      "address": "Calle Arzobispo Meriño 2, Ciudad Colonial",
-      "url": "/evento/quisqueya-pa-los-ninos-concierto-con-estefany-vasquez-2026-12-12/"
-    },
-    {
-      "id": "f97e8dd0d9ad9948",
-      "source": "zona_colonial",
-      "date": "2026-12-12",
-      "end": null,
-      "sessions": null,
-      "title": "CONVERSATORIO PÚBLICO INDEX — MIAMI/SANTO DOMINGO’26",
-      "venue": "Quinta Dominica, calle Padre Billini 202, Zona Colonial",
-      "zone": "Ciudad Colonial",
-      "cat": "Cultura",
-      "cats": [
-        "Cultura"
-      ],
-      "price": 0,
-      "price_max": null,
-      "time": "17:00",
-      "kids": false,
-      "tags": [],
-      "description": "",
-      "ticketUrl": "",
-      "srcName": "Zona Colonial",
-      "srcUrl": "https://zonacolonial.do/actividad/conversatorio-publico-index-miami-santo-domingo26/",
-      "sources": [
-        {
-          "srcName": "Zona Colonial",
-          "srcUrl": "https://zonacolonial.do/actividad/conversatorio-publico-index-miami-santo-domingo26/"
-        }
-      ],
-      "venueId": "quinta-dominica",
-      "address": "Calle Padre Billini 202, Ciudad Colonial",
-      "url": "/evento/conversatorio-publico-index-miami-santo-domingo26-2026-12-12/"
-    },
-    {
-      "id": "afe5fd30111ab60a",
-      "source": "zona_colonial",
-      "date": "2026-12-12",
-      "end": null,
-      "sessions": null,
-      "title": "CONCIERTO ROCK: RICO ZAPATA Y AMIGOS",
-      "venue": "Centro Dominico Alemán, calle Isabel La Católica 212, Zona Colonial",
-      "zone": "Ciudad Colonial",
-      "cat": "Música",
-      "cats": [
-        "Música"
-      ],
-      "price": null,
-      "price_max": null,
-      "time": "20:00",
-      "kids": false,
-      "tags": [],
-      "description": "",
-      "ticketUrl": "",
-      "srcName": "Zona Colonial",
-      "srcUrl": "https://zonacolonial.do/actividad/concierto-rock-rico-zapata-y-amigos/",
-      "sources": [
-        {
-          "srcName": "Zona Colonial",
-          "srcUrl": "https://zonacolonial.do/actividad/concierto-rock-rico-zapata-y-amigos/"
-        }
-      ],
-      "url": "/evento/concierto-rock-rico-zapata-y-amigos-2026-12-12/"
-    },
-    {
-      "id": "099d2ae483761232",
-      "source": "zona_colonial",
-      "date": "2026-12-12",
-      "end": null,
-      "sessions": null,
-      "title": "Omar Quezada en Música en el Parque",
-      "venue": "Parque Duarte, Ciudad Colonial",
-      "zone": "Ciudad Colonial",
-      "cat": "Música",
-      "cats": [
-        "Música"
-      ],
-      "price": 0,
-      "price_max": null,
-      "time": "20:00",
-      "kids": false,
-      "tags": [],
-      "description": "",
-      "ticketUrl": "",
-      "srcName": "Zona Colonial",
-      "srcUrl": "https://zonacolonial.do/actividad/omar-quezada-musica-en-el-parque/",
-      "sources": [
-        {
-          "srcName": "Zona Colonial",
-          "srcUrl": "https://zonacolonial.do/actividad/omar-quezada-musica-en-el-parque/"
-        }
-      ],
-      "url": "/evento/omar-quezada-en-musica-en-el-parque-2026-12-12/"
-    },
-    {
-      "id": "d30014c1f89c74e2",
-      "source": "zona_colonial",
-      "date": "2026-12-12",
-      "end": null,
-      "sessions": null,
-      "title": "Kaovanny presenta ‘Agua’ en vivo en Casa de Teatro",
-      "venue": "Casa de Teatro",
-      "zone": "Ciudad Colonial",
-      "cat": "Teatro",
-      "cats": [
-        "Teatro"
-      ],
-      "price": 500,
-      "price_max": 500,
-      "time": "20:30",
-      "kids": false,
-      "tags": [],
-      "description": "",
-      "ticketUrl": "",
-      "srcName": "Zona Colonial",
-      "srcUrl": "https://zonacolonial.do/actividad/kaovanny-agua-en-vivo-casa-de-teatro/",
-      "sources": [
-        {
-          "srcName": "Zona Colonial",
-          "srcUrl": "https://zonacolonial.do/actividad/kaovanny-agua-en-vivo-casa-de-teatro/"
-        }
-      ],
-      "venueId": "casa-de-teatro",
-      "address": "Calle Arzobispo Meriño, Ciudad Colonial",
-      "url": "/evento/kaovanny-presenta-agua-en-vivo-en-casa-de-teatro-2026-12-12/"
-    },
-    {
-      "id": "45f2a0b545d8d787",
-      "source": "zona_colonial",
-      "date": "2026-12-12",
-      "end": null,
-      "sessions": null,
-      "title": "Las Grandes del Bolero",
-      "venue": "Avenida John F. Kennedy esquina Bienvenido García Gautier, segundo nivel de Galería 360, Santo Domingo, República Dominicana",
-      "zone": "Ciudad Colonial",
-      "cat": "Música",
-      "cats": [
-        "Música"
-      ],
-      "price": 2010,
-      "price_max": 2010,
-      "time": "20:30",
-      "kids": false,
-      "tags": [],
-      "description": "",
-      "ticketUrl": "",
-      "srcName": "Zona Colonial",
-      "srcUrl": "https://zonacolonial.do/actividad/las-grandes-del-bolero/",
-      "sources": [
-        {
-          "srcName": "Zona Colonial",
-          "srcUrl": "https://zonacolonial.do/actividad/las-grandes-del-bolero/"
-        }
-      ],
-      "venueId": "galeria-360",
-      "url": "/evento/las-grandes-del-bolero-2026-12-12/"
-    },
-    {
-      "id": "03013ffe39dbcc64",
-      "source": "zona_colonial",
-      "date": "2026-12-12",
-      "end": null,
-      "sessions": null,
-      "title": "Dapatres en Música en el Parque",
-      "venue": "Parque Duarte, Ciudad Colonial",
-      "zone": "Ciudad Colonial",
-      "cat": "Música",
-      "cats": [
-        "Música"
-      ],
-      "price": 0,
-      "price_max": null,
-      "time": "21:00",
-      "kids": false,
-      "tags": [],
-      "description": "",
-      "ticketUrl": "",
-      "srcName": "Zona Colonial",
-      "srcUrl": "https://zonacolonial.do/actividad/dapatres-musica-en-el-parque/",
-      "sources": [
-        {
-          "srcName": "Zona Colonial",
-          "srcUrl": "https://zonacolonial.do/actividad/dapatres-musica-en-el-parque/"
-        }
-      ],
-      "url": "/evento/dapatres-en-musica-en-el-parque-2026-12-12/"
-    },
-    {
-      "id": "4ad63f98d694fd56",
-      "source": "tix",
-      "date": "2026-12-12",
-      "end": null,
-      "sessions": null,
-      "title": "Miguel Inzunza",
-      "venue": "The Green Room",
-      "zone": "Piantini",
-      "cat": "Música",
-      "cats": [
-        "Música"
-      ],
-      "price": null,
-      "price_max": null,
-      "time": "21:00",
-      "kids": false,
-      "tags": [],
-      "description": "Vuelve a estar entre nosotros uno de los cantautores mexicanos más importantes de su generación: Miguel Inzunza. Este próximo 12 de diciembre en The Green Room, la canción, la poesía y el encuentro con los trova-adictos será inevitable. Ven a presenciar la integridad de la canci…",
-      "ticketUrl": "https://tix.do/event/MiguelInzunza-1",
-      "srcName": "TIX",
-      "srcUrl": "https://tix.do/event/MiguelInzunza-1",
-      "sources": [
-        {
-          "srcName": "TIX",
-          "srcUrl": "https://tix.do/event/MiguelInzunza-1"
-        }
-      ],
-      "venueId": "the-green-room",
-      "url": "/evento/miguel-inzunza-2026-12-12/"
-    },
-    {
-      "id": "bfa98272e9a8efcd",
-      "source": "zona_colonial",
-      "date": "2026-12-12",
-      "end": null,
-      "sessions": null,
-      "title": "RINCONCITO TIMBALERO · TURIZONEANDO NAVIDAD · 12 DE DICIEMBRE",
-      "venue": "Ruinas de San Francisco",
-      "zone": "Ciudad Colonial",
-      "cat": "Música",
-      "cats": [
-        "Música"
-      ],
-      "price": 0,
-      "price_max": null,
-      "time": "21:00",
-      "kids": false,
-      "tags": [],
-      "description": "",
-      "ticketUrl": "",
-      "srcName": "Zona Colonial",
-      "srcUrl": "https://zonacolonial.do/actividad/rinconcito-timbalero-%c2%b7-turizoneando-navidad-%c2%b7-12-de-diciembre/",
-      "sources": [
-        {
-          "srcName": "Zona Colonial",
-          "srcUrl": "https://zonacolonial.do/actividad/rinconcito-timbalero-%c2%b7-turizoneando-navidad-%c2%b7-12-de-diciembre/"
-        }
-      ],
-      "venueId": "ruinas-san-francisco",
-      "address": "Calle Hostos, Zona Colonial",
-      "lat": 18.47694,
-      "lng": -69.88567,
-      "geoPrecision": "edificio",
-      "url": "/evento/rinconcito-timbalero-turizoneando-navidad-12-de-diciembre-2026-12-12/"
-    },
-    {
-      "id": "65a85341b5f63ebd",
-      "source": "ticketmax",
-      "date": "2026-12-12",
-      "end": null,
-      "sessions": null,
-      "title": "VALERIE MORALES, DEL MIL MANERAS",
-      "venue": "Velvet Room",
-      "zone": "",
-      "cat": "Música",
-      "cats": [
-        "Música"
-      ],
-      "price": 1000,
-      "price_max": null,
-      "time": "21:30",
-      "kids": false,
-      "tags": [],
-      "description": "",
-      "ticketUrl": "https://ticketmax.org/evento/900706/",
-      "srcName": "Ticketmax",
-      "srcUrl": "https://ticketmax.org/evento/900706/",
-      "sources": [
-        {
-          "srcName": "Ticketmax",
-          "srcUrl": "https://ticketmax.org/evento/900706/"
-        }
-      ],
-      "venueId": "velvet-room",
-      "url": "/evento/valerie-morales-del-mil-maneras-2026-12-12/"
-    },
-    {
-      "id": "14c20378fc5d1754",
-      "source": "zona_colonial",
-      "date": "2026-12-12",
-      "end": null,
-      "sessions": null,
-      "title": "Mercedes en Vivo · Turizoneando Navidad · 12 de diciembre",
-      "venue": "Plaza Tirso de Molina, Ciudad Colonial",
-      "zone": "Ciudad Colonial",
-      "cat": "Cultura",
-      "cats": [
-        "Cultura"
-      ],
-      "price": 0,
-      "price_max": null,
-      "time": "22:00",
-      "kids": false,
-      "tags": [],
-      "description": "",
-      "ticketUrl": "",
-      "srcName": "Zona Colonial",
-      "srcUrl": "https://zonacolonial.do/actividad/mercedes-en-vivo-turizoneando-navidad-12-de-diciembre/",
-      "sources": [
-        {
-          "srcName": "Zona Colonial",
-          "srcUrl": "https://zonacolonial.do/actividad/mercedes-en-vivo-turizoneando-navidad-12-de-diciembre/"
-        }
-      ],
-      "url": "/evento/mercedes-en-vivo-turizoneando-navidad-12-de-diciembre-2026-12-12/"
+      "url": "/evento/mercadito-artesanal-turizoneando-navidad-13-de-diciembre-2026-12-13/"
     },
     {
       "id": "d9502c7909c91214",
@@ -841,6 +308,165 @@
       "venueId": "sala-manuel-rueda",
       "address": "Palacio de Bellas Artes, Av. Máximo Gómez esq. Av. Independencia",
       "url": "/evento/el-grinch-desde-la-montana-2026-12-13/"
+    },
+    {
+      "id": "0c89e0ce737b74b9",
+      "source": "zona_colonial",
+      "date": "2026-12-13",
+      "end": null,
+      "sessions": null,
+      "title": "PASEO CON TURI Y GRINCH · 13 DE DICIEMBRE",
+      "venue": "Parque Duarte, Ciudad Colonial",
+      "zone": "Ciudad Colonial",
+      "cat": "Cultura",
+      "cats": [
+        "Cultura"
+      ],
+      "price": 0,
+      "price_max": null,
+      "time": "16:00",
+      "kids": false,
+      "tags": [],
+      "description": "",
+      "ticketUrl": "",
+      "srcName": "Zona Colonial",
+      "srcUrl": "https://zonacolonial.do/actividad/paseo-con-turi-y-grinch-%c2%b7-13-de-diciembre/",
+      "sources": [
+        {
+          "srcName": "Zona Colonial",
+          "srcUrl": "https://zonacolonial.do/actividad/paseo-con-turi-y-grinch-%c2%b7-13-de-diciembre/"
+        }
+      ],
+      "url": "/evento/paseo-con-turi-y-grinch-13-de-diciembre-2026-12-13/"
+    },
+    {
+      "id": "31151d2a886785b3",
+      "source": "zona_colonial",
+      "date": "2026-12-13",
+      "end": null,
+      "sessions": null,
+      "title": "DRINK & DRAW — BELÉN SOBRE BANDEJA DE MADERA",
+      "venue": "Quinta Dominica, calle Padre Billini #102, Ciudad Colonial",
+      "zone": "Ciudad Colonial",
+      "cat": "Cultura",
+      "cats": [
+        "Cultura"
+      ],
+      "price": 1500,
+      "price_max": 1500,
+      "time": "16:30",
+      "kids": false,
+      "tags": [],
+      "description": "",
+      "ticketUrl": "",
+      "srcName": "Zona Colonial",
+      "srcUrl": "https://zonacolonial.do/actividad/drink-draw-belen-sobre-bandeja-de-madera/",
+      "sources": [
+        {
+          "srcName": "Zona Colonial",
+          "srcUrl": "https://zonacolonial.do/actividad/drink-draw-belen-sobre-bandeja-de-madera/"
+        }
+      ],
+      "venueId": "quinta-dominica",
+      "address": "Calle Padre Billini 202, Ciudad Colonial",
+      "url": "/evento/drink-draw-belen-sobre-bandeja-de-madera-2026-12-13/"
+    },
+    {
+      "id": "12278e91d8411692",
+      "source": "zona_colonial",
+      "date": "2026-12-13",
+      "end": null,
+      "sessions": null,
+      "title": "EL FLAUTISTA DE HAMELÍN",
+      "venue": "Centro Cultural Taíno Casa del Cordón, calle Isabel la Católica esquina Emiliano Tejera, Ciudad Colonial",
+      "zone": "Ciudad Colonial",
+      "cat": "Cultura",
+      "cats": [
+        "Cultura"
+      ],
+      "price": 0,
+      "price_max": null,
+      "time": "17:00",
+      "kids": false,
+      "tags": [],
+      "description": "",
+      "ticketUrl": "",
+      "srcName": "Zona Colonial",
+      "srcUrl": "https://zonacolonial.do/actividad/el-flautista-de-hamelin-2/",
+      "sources": [
+        {
+          "srcName": "Zona Colonial",
+          "srcUrl": "https://zonacolonial.do/actividad/el-flautista-de-hamelin-2/"
+        }
+      ],
+      "venueId": "casa-del-cordon",
+      "address": "Calle Isabel la Católica, Ciudad Colonial",
+      "url": "/evento/el-flautista-de-hamelin-2026-12-13/"
+    },
+    {
+      "id": "d8c02d1821f3560a",
+      "source": "zona_colonial",
+      "date": "2026-12-13",
+      "end": null,
+      "sessions": null,
+      "title": "Villancicos navideños con la Compañía Lírica Nacional",
+      "venue": "Museo de las Atarazanas Reales",
+      "zone": "Ciudad Colonial",
+      "cat": "Música",
+      "cats": [
+        "Música"
+      ],
+      "price": 0,
+      "price_max": null,
+      "time": "17:00",
+      "kids": false,
+      "tags": [],
+      "description": "",
+      "ticketUrl": "",
+      "srcName": "Zona Colonial",
+      "srcUrl": "https://zonacolonial.do/actividad/villancicos-navidenos-con-la-compania-lirica-nacional/",
+      "sources": [
+        {
+          "srcName": "Zona Colonial",
+          "srcUrl": "https://zonacolonial.do/actividad/villancicos-navidenos-con-la-compania-lirica-nacional/"
+        }
+      ],
+      "url": "/evento/villancicos-navidenos-con-la-compania-lirica-nacional-2026-12-13/"
+    },
+    {
+      "id": "95205634344e65e9",
+      "source": "zona_colonial",
+      "date": "2026-12-13",
+      "end": null,
+      "sessions": null,
+      "title": "BONYÉ EN LAS RUINAS DE SAN FRANCISCO",
+      "venue": "Ruinas de San Francisco, Ciudad Colonial",
+      "zone": "Ciudad Colonial",
+      "cat": "Cultura",
+      "cats": [
+        "Cultura"
+      ],
+      "price": 0,
+      "price_max": null,
+      "time": "18:00",
+      "kids": false,
+      "tags": [],
+      "description": "",
+      "ticketUrl": "",
+      "srcName": "Zona Colonial",
+      "srcUrl": "https://zonacolonial.do/actividad/bonye-en-ruinas-de-san-francisco/",
+      "sources": [
+        {
+          "srcName": "Zona Colonial",
+          "srcUrl": "https://zonacolonial.do/actividad/bonye-en-ruinas-de-san-francisco/"
+        }
+      ],
+      "venueId": "ruinas-san-francisco",
+      "address": "Calle Hostos, Zona Colonial",
+      "lat": 18.47694,
+      "lng": -69.88567,
+      "geoPrecision": "edificio",
+      "url": "/evento/bonye-en-las-ruinas-de-san-francisco-2026-12-13/"
     },
     {
       "id": "824479ba7666adca",
@@ -943,6 +569,71 @@
       "url": "/evento/frublazita-navideno-2026-12-13/"
     },
     {
+      "id": "58ef5f0075d3b5c5",
+      "source": "zona_colonial",
+      "date": "2026-12-15",
+      "end": null,
+      "sessions": null,
+      "title": "Lenny Abreu: concierto navideño en Casa de Teatro",
+      "venue": "Casa de Teatro",
+      "zone": "Ciudad Colonial",
+      "cat": "Música",
+      "cats": [
+        "Música",
+        "Teatro"
+      ],
+      "price": null,
+      "price_max": null,
+      "time": "20:30",
+      "kids": false,
+      "tags": [],
+      "description": "",
+      "ticketUrl": "",
+      "srcName": "Zona Colonial",
+      "srcUrl": "https://zonacolonial.do/actividad/lenny-abreu-concierto-navideno-casa-de-teatro/",
+      "sources": [
+        {
+          "srcName": "Zona Colonial",
+          "srcUrl": "https://zonacolonial.do/actividad/lenny-abreu-concierto-navideno-casa-de-teatro/"
+        }
+      ],
+      "venueId": "casa-de-teatro",
+      "address": "Calle Arzobispo Meriño, Ciudad Colonial",
+      "url": "/evento/lenny-abreu-concierto-navideno-en-casa-de-teatro-2026-12-15/"
+    },
+    {
+      "id": "da6a34bfe1ecfa11",
+      "source": "zona_colonial",
+      "date": "2026-12-15",
+      "end": null,
+      "sessions": null,
+      "title": "TEATRO: «ANTÍGONA» DE JOSÉ WATANABE",
+      "venue": "Casa de Teatro",
+      "zone": "Ciudad Colonial",
+      "cat": "Teatro",
+      "cats": [
+        "Teatro"
+      ],
+      "price": 1000,
+      "price_max": 1000,
+      "time": "20:30",
+      "kids": false,
+      "tags": [],
+      "description": "",
+      "ticketUrl": "",
+      "srcName": "Zona Colonial",
+      "srcUrl": "https://zonacolonial.do/actividad/teatro-antigona-de-jose-watanabe/",
+      "sources": [
+        {
+          "srcName": "Zona Colonial",
+          "srcUrl": "https://zonacolonial.do/actividad/teatro-antigona-de-jose-watanabe/"
+        }
+      ],
+      "venueId": "casa-de-teatro",
+      "address": "Calle Arzobispo Meriño, Ciudad Colonial",
+      "url": "/evento/teatro-antigona-de-jose-watanabe-2026-12-15/"
+    },
+    {
       "id": "d6c2fe4db857adbc",
       "source": "jazz_en_dominicana",
       "date": "2026-12-16",
@@ -1036,6 +727,70 @@
       "url": "/evento/vino-tinta-16-12-26-6-00-pm-8-00-pm-2026-12-16/"
     },
     {
+      "id": "7a138e95bbbf6004",
+      "source": "zona_colonial",
+      "date": "2026-12-16",
+      "end": null,
+      "sessions": null,
+      "title": "CONVERSATORIO «¡A VIVA VOZ! EL LIRISMO DOMINICANO PARA EL MUNDO»",
+      "venue": "Centro Cultural Taíno Casa del Cordón, calle Isabel la Católica esq. Emiliano Tejera, Ciudad Colonial",
+      "zone": "Ciudad Colonial",
+      "cat": "Cultura",
+      "cats": [
+        "Cultura"
+      ],
+      "price": 0,
+      "price_max": null,
+      "time": "19:00",
+      "kids": false,
+      "tags": [],
+      "description": "",
+      "ticketUrl": "",
+      "srcName": "Zona Colonial",
+      "srcUrl": "https://zonacolonial.do/actividad/conversatorio-a-viva-voz-el-lirismo-dominicano-para-el-mundo/",
+      "sources": [
+        {
+          "srcName": "Zona Colonial",
+          "srcUrl": "https://zonacolonial.do/actividad/conversatorio-a-viva-voz-el-lirismo-dominicano-para-el-mundo/"
+        }
+      ],
+      "venueId": "casa-del-cordon",
+      "address": "Calle Isabel la Católica, Ciudad Colonial",
+      "url": "/evento/conversatorio-a-viva-voz-el-lirismo-dominicano-para-el-mundo-2026-12-16/"
+    },
+    {
+      "id": "94d36718609b6ae0",
+      "source": "zona_colonial",
+      "date": "2026-12-16",
+      "end": null,
+      "sessions": null,
+      "title": "PAVEL NÚÑEZ & EL CORREDOR DE LA 27: «TÚ EN MI VIDA SESSIONS» · 16 DE DICIEMBRE",
+      "venue": "Casa de Teatro",
+      "zone": "Ciudad Colonial",
+      "cat": "Música",
+      "cats": [
+        "Música"
+      ],
+      "price": 2000,
+      "price_max": 2000,
+      "time": "21:00",
+      "kids": false,
+      "tags": [],
+      "description": "",
+      "ticketUrl": "",
+      "srcName": "Zona Colonial",
+      "srcUrl": "https://zonacolonial.do/actividad/pavel-nunez-el-corredor-de-la-27-tu-en-mi-vida-sessions-%c2%b7-16-de-diciembre/",
+      "sources": [
+        {
+          "srcName": "Zona Colonial",
+          "srcUrl": "https://zonacolonial.do/actividad/pavel-nunez-el-corredor-de-la-27-tu-en-mi-vida-sessions-%c2%b7-16-de-diciembre/"
+        }
+      ],
+      "venueId": "casa-de-teatro",
+      "address": "Calle Arzobispo Meriño, Ciudad Colonial",
+      "url": "/evento/pavel-nunez-el-corredor-de-la-27-tu-en-mi-vida-sessions-16-2026-12-16/"
+    },
+    {
       "id": "571b3769eab9a2d3",
       "source": "tix",
       "date": "2026-12-16",
@@ -1065,6 +820,38 @@
       ],
       "venueId": "the-green-room",
       "url": "/evento/cusiteo-cuidao-si-te-ofendes-vol-4-2026-12-16/"
+    },
+    {
+      "id": "9ed52a83929898bf",
+      "source": "zona_colonial",
+      "date": "2026-12-17",
+      "end": null,
+      "sessions": null,
+      "title": "Conferencia: La Navidad en el Nuevo Mundo también comenzó aquí",
+      "venue": "Museo de la Catedral, Isabel la Católica 103, Ciudad Colonial",
+      "zone": "Ciudad Colonial",
+      "cat": "Cultura",
+      "cats": [
+        "Cultura"
+      ],
+      "price": 0,
+      "price_max": null,
+      "time": "19:30",
+      "kids": false,
+      "tags": [],
+      "description": "",
+      "ticketUrl": "",
+      "srcName": "Zona Colonial",
+      "srcUrl": "https://zonacolonial.do/actividad/conferencia-la-navidad-en-el-nuevo-mundo-tambien-comenzo-aqui/",
+      "sources": [
+        {
+          "srcName": "Zona Colonial",
+          "srcUrl": "https://zonacolonial.do/actividad/conferencia-la-navidad-en-el-nuevo-mundo-tambien-comenzo-aqui/"
+        }
+      ],
+      "venueId": "museo-de-la-catedral",
+      "address": "Calle Isabel la Católica 103, Ciudad Colonial",
+      "url": "/evento/conferencia-la-navidad-en-el-nuevo-mundo-tambien-comenzo-2026-12-17/"
     },
     {
       "id": "456d85060c231ac6",
@@ -1097,28 +884,32 @@
       "url": "/evento/el-ultimo-del-ano-2026-12-18/"
     },
     {
-      "id": "16a909a97c4cc4d5",
-      "source": "tix",
+      "id": "1b2b49921ec80d07",
+      "source": "zona_colonial",
       "date": "2026-12-17",
       "end": null,
       "sessions": null,
-      "title": "Giorgio Siladi en Los Reales Colonial",
+      "title": "GIORGIO SILADI EN LOS REALES COLONIAL",
       "venue": "Los Reales Colonial",
-      "zone": "",
+      "zone": "Ciudad Colonial",
       "cat": "Música",
       "cats": [
         "Música"
       ],
-      "price": null,
-      "price_max": null,
+      "price": 800,
+      "price_max": 800,
       "time": "20:00",
       "kids": false,
       "tags": [],
       "description": "Giorgio Siladi presenta en vivo Así Inventamos el Fuego, su tercer álbum de estudio y el cierre de una trilogía iniciada en 2020 con Todo Se Mueve y continuada con Quemar La Casa. El concierto reunirá canciones de las tres producciones en un recorrido por la evolución artística…",
       "ticketUrl": "https://tix.do/event/GiorgioSiladienLosRealesColonial-1",
-      "srcName": "TIX",
-      "srcUrl": "https://tix.do/event/GiorgioSiladienLosRealesColonial-1",
+      "srcName": "Zona Colonial",
+      "srcUrl": "https://zonacolonial.do/actividad/giorgio-siladi-en-los-reales-colonial/",
       "sources": [
+        {
+          "srcName": "Zona Colonial",
+          "srcUrl": "https://zonacolonial.do/actividad/giorgio-siladi-en-los-reales-colonial/"
+        },
         {
           "srcName": "TIX",
           "srcUrl": "https://tix.do/event/GiorgioSiladienLosRealesColonial-1"
@@ -1191,6 +982,38 @@
       "url": "/evento/concierto-navijazz-2026-2026-12-17/"
     },
     {
+      "id": "3befe3c16b74f655",
+      "source": "zona_colonial",
+      "date": "2026-12-17",
+      "end": null,
+      "sessions": null,
+      "title": "Renaldy presenta A Buen Tiempo",
+      "venue": "Mesita de Noche Bar, Casa de Teatro, Arzobispo Meriño 110, Zona Colonial",
+      "zone": "Ciudad Colonial",
+      "cat": "Cultura",
+      "cats": [
+        "Cultura"
+      ],
+      "price": 600,
+      "price_max": 600,
+      "time": "20:30",
+      "kids": false,
+      "tags": [],
+      "description": "",
+      "ticketUrl": "",
+      "srcName": "Zona Colonial",
+      "srcUrl": "https://zonacolonial.do/actividad/renaldy-presenta-a-buen-tiempo/",
+      "sources": [
+        {
+          "srcName": "Zona Colonial",
+          "srcUrl": "https://zonacolonial.do/actividad/renaldy-presenta-a-buen-tiempo/"
+        }
+      ],
+      "venueId": "casa-de-teatro",
+      "address": "Calle Arzobispo Meriño, Ciudad Colonial",
+      "url": "/evento/renaldy-presenta-a-buen-tiempo-2026-12-17/"
+    },
+    {
       "id": "feb2c3d59f609918",
       "source": "jazz_en_dominicana",
       "date": "2026-12-17",
@@ -1261,7 +1084,7 @@
       "date": "2026-12-18",
       "end": null,
       "sessions": null,
-      "title": "Fiesta Sunset Jazz: 17 años y evento no. 750 - Edwin Benzo Jazz Quartet",
+      "title": "Fiesta Sunset Jazz - 17 años y evento no. 750 con Edwin Benzo Jazz Quartet",
       "venue": "Dominican Fiesta Hotel - Fiesta Sunset Jazz",
       "zone": "Mirador Sur",
       "cat": "Música",
@@ -2070,6 +1893,45 @@
       ],
       "venueId": "pabellon-fama-deporte",
       "url": "/evento/musical-infantil-tunicas-de-colores-2027-01-09/"
+    },
+    {
+      "id": "7b7f9c09cf9060dd",
+      "source": "recurring",
+      "date": "2027-01-10",
+      "end": null,
+      "sessions": null,
+      "title": "Domingos de Bonyé",
+      "venue": "Ruinas de San Francisco, calle Hostos, Zona Colonial",
+      "zone": "Ciudad Colonial",
+      "cat": "Música",
+      "cats": [
+        "Música",
+        "Cultura"
+      ],
+      "price": 0,
+      "price_max": null,
+      "time": "18:00",
+      "kids": false,
+      "tags": [
+        "cultura",
+        "serie"
+      ],
+      "description": "Música en vivo al aire libre con el grupo Bonyé: tambora, son, salsa y merengue.",
+      "ticketUrl": "",
+      "srcName": "SalsaVida",
+      "srcUrl": "https://www.salsavida.com/event/dominican-republic/santo-domingo/bonye-at-the-ruins-of-san-francisco/#bonye-domingos-2027-01-10",
+      "sources": [
+        {
+          "srcName": "SalsaVida",
+          "srcUrl": "https://www.salsavida.com/event/dominican-republic/santo-domingo/bonye-at-the-ruins-of-san-francisco/#bonye-domingos-2027-01-10"
+        }
+      ],
+      "venueId": "ruinas-san-francisco",
+      "address": "Calle Hostos, Zona Colonial",
+      "lat": 18.47694,
+      "lng": -69.88567,
+      "geoPrecision": "edificio",
+      "url": "/serie/domingos-de-bonye/"
     },
     {
       "id": "b867046060968580",

@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T02:08:49+00:00",
+  "generated_at": "2026-12-14T02:04:01+00:00",
   "count": 21,
   "venues": [
     {
@@ -66,15 +66,6 @@
       "precision": null
     },
     {
-      "id": "estadio-olimpico",
-      "name": "Estadio Olímpico Félix Sánchez",
-      "address": null,
-      "zone": "",
-      "lat": null,
-      "lng": null,
-      "precision": null
-    },
-    {
       "id": "galeria-360",
       "name": "Galería 360",
       "address": null,
@@ -124,6 +115,15 @@
       "name": "Los Reales Colonial",
       "address": null,
       "zone": "",
+      "lat": null,
+      "lng": null,
+      "precision": null
+    },
+    {
+      "id": "museo-de-la-catedral",
+      "name": "Museo de la Catedral",
+      "address": "Calle Isabel la Católica 103, Ciudad Colonial",
+      "zone": "Ciudad Colonial",
       "lat": null,
       "lng": null,
       "precision": null

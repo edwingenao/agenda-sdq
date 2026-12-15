@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T02:04:01+00:00",
+  "generated_at": "2026-12-15T07:49:25+00:00",
   "count": 21,
   "venues": [
     {
@@ -33,6 +33,15 @@
       "id": "casa-del-cordon",
       "name": "Casa del Cordón",
       "address": "Calle Isabel la Católica, Ciudad Colonial",
+      "zone": "Ciudad Colonial",
+      "lat": null,
+      "lng": null,
+      "precision": null
+    },
+    {
+      "id": "centro-cultural-banreservas",
+      "name": "Centro Cultural Banreservas",
+      "address": null,
       "zone": "Ciudad Colonial",
       "lat": null,
       "lng": null,
@@ -138,10 +147,10 @@
       "precision": null
     },
     {
-      "id": "quinta-dominica",
-      "name": "Quinta Dominica",
-      "address": "Calle Padre Billini 202, Ciudad Colonial",
-      "zone": "Ciudad Colonial",
+      "id": "republica-brewing",
+      "name": "República Brewing",
+      "address": null,
+      "zone": "",
       "lat": null,
       "lng": null,
       "precision": null
@@ -154,15 +163,6 @@
       "lat": 18.47694,
       "lng": -69.88567,
       "precision": "edificio"
-    },
-    {
-      "id": "sala-manuel-rueda",
-      "name": "Sala Manuel Rueda (Bellas Artes)",
-      "address": "Palacio de Bellas Artes, Av. Máximo Gómez esq. Av. Independencia",
-      "zone": "",
-      "lat": null,
-      "lng": null,
-      "precision": null
     },
     {
       "id": "teatro-nacional",

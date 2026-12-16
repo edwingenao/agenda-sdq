@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-16T04:51:34+00:00",
+  "generated_at": "2026-12-16T20:02:34+00:00",
   "today": "2026-12-16",
-  "count": 82,
+  "count": 84,
   "events": [
     {
       "id": "b6aea8882f385f54",
@@ -730,8 +730,8 @@
       "date": "2026-12-18",
       "end": null,
       "sessions": null,
-      "title": "Fiesta Sunset Jazz - 17 años y evento no. 750 con Edwin Benzo Jazz Quartet",
-      "venue": "Dominican Fiesta Hotel - Fiesta Sunset Jazz",
+      "title": "Fiesta Sunset Jazz - 17 años y evento 750 con Edwin Benzo Jazz Quartet",
+      "venue": "Dominican Fiesta Hotel",
       "zone": "Mirador Sur",
       "cat": "Música",
       "cats": [
@@ -1265,6 +1265,66 @@
       ],
       "venueId": "bloom-sdq",
       "url": "/evento/social-brunch-party-hennesy-bloom-sabado-19-diciembre-2026-12-19/"
+    },
+    {
+      "id": "aa47ad7082eee776",
+      "source": "zona_colonial",
+      "date": "2026-12-19",
+      "end": null,
+      "sessions": null,
+      "title": "AGUINALDO NAVIDEÑO · CHU CHU COLONIAL · 19 DE DICIEMBRE",
+      "venue": "Recorrido",
+      "zone": "Ciudad Colonial",
+      "cat": "Cultura",
+      "cats": [
+        "Cultura"
+      ],
+      "price": 0,
+      "price_max": null,
+      "time": "18:00",
+      "kids": false,
+      "tags": [],
+      "description": "",
+      "ticketUrl": "",
+      "srcName": "Zona Colonial",
+      "srcUrl": "https://zonacolonial.do/actividad/aguinaldo-navideno-%c2%b7-chu-chu-colonial-%c2%b7-19-de-diciembre/",
+      "sources": [
+        {
+          "srcName": "Zona Colonial",
+          "srcUrl": "https://zonacolonial.do/actividad/aguinaldo-navideno-%c2%b7-chu-chu-colonial-%c2%b7-19-de-diciembre/"
+        }
+      ],
+      "url": "/evento/aguinaldo-navideno-chu-chu-colonial-19-de-diciembre-2026-12-19/"
+    },
+    {
+      "id": "cea5f5f4c580adf5",
+      "source": "zona_colonial",
+      "date": "2026-12-19",
+      "end": null,
+      "sessions": null,
+      "title": "TEMPLOS DE LUZ · 19 DE DICIEMBRE",
+      "venue": "Templos de la Zona",
+      "zone": "Ciudad Colonial",
+      "cat": "Cultura",
+      "cats": [
+        "Cultura"
+      ],
+      "price": 0,
+      "price_max": null,
+      "time": "18:00",
+      "kids": false,
+      "tags": [],
+      "description": "",
+      "ticketUrl": "",
+      "srcName": "Zona Colonial",
+      "srcUrl": "https://zonacolonial.do/actividad/templos-de-luz-%c2%b7-19-de-diciembre/",
+      "sources": [
+        {
+          "srcName": "Zona Colonial",
+          "srcUrl": "https://zonacolonial.do/actividad/templos-de-luz-%c2%b7-19-de-diciembre/"
+        }
+      ],
+      "url": "/evento/templos-de-luz-19-de-diciembre-2026-12-19/"
     },
     {
       "id": "227b2f977cbae7f3",
@@ -2255,7 +2315,7 @@
       "date": "2027-02-06",
       "end": null,
       "sessions": null,
-      "title": "BLIPI | SANTO DOMINGO",
+      "title": "BLIPPI | SANTO DOMINGO",
       "venue": "Auditorio Casa San Pablo",
       "zone": "",
       "cat": "Cultura",

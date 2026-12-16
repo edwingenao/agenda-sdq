@@ -325,6 +325,31 @@
     ]
    }
   },
+  "arbol-de-los-deseos-16-de-diciembre-2026-12-16": {
+   "ids": [
+    "c79ce9342b698f8e"
+   ],
+   "datos": {
+    "id": "c79ce9342b698f8e",
+    "date": "2026-12-16",
+    "title": "ÁRBOL DE LOS DESEOS · 16 DE DICIEMBRE",
+    "venue": "Explanada del Convento de los Dominicos, Ciudad Colonial",
+    "zone": "Ciudad Colonial",
+    "cat": "Cultura",
+    "cats": [
+     "Cultura"
+    ],
+    "price": 0,
+    "srcName": "Zona Colonial",
+    "srcUrl": "https://zonacolonial.do/actividad/arbol-de-los-deseos-16-de-diciembre/",
+    "sources": [
+     {
+      "srcName": "Zona Colonial",
+      "srcUrl": "https://zonacolonial.do/actividad/arbol-de-los-deseos-16-de-diciembre/"
+     }
+    ]
+   }
+  },
   "arbol-de-los-deseos-4-de-diciembre-2026-12-04": {
    "ids": [
     "95faef8c9cd69e09"
@@ -833,6 +858,31 @@
      {
       "srcName": "Zona Colonial",
       "srcUrl": "https://zonacolonial.do/actividad/cineforum-mmrd-el-blanco/"
+     }
+    ]
+   }
+  },
+  "cineforum-mmrd-placido-2026-12-17": {
+   "ids": [
+    "f9d785b4c7bd8969"
+   ],
+   "datos": {
+    "id": "f9d785b4c7bd8969",
+    "date": "2026-12-17",
+    "title": "CINEFÓRUM MMRD: «PLÁCIDO»",
+    "venue": "Auditorio Alma y Juan Vicini, Museo Memorial de la Resistencia Dominicana, C/ Arzobispo Nouel #210",
+    "cat": "Cine",
+    "cats": [
+     "Cine"
+    ],
+    "price": 0,
+    "time": "18:00",
+    "srcName": "Zona Colonial",
+    "srcUrl": "https://zonacolonial.do/actividad/cineforum-mmrd-placido/",
+    "sources": [
+     {
+      "srcName": "Zona Colonial",
+      "srcUrl": "https://zonacolonial.do/actividad/cineforum-mmrd-placido/"
      }
     ]
    }
@@ -2023,6 +2073,32 @@
     ]
    }
   },
+  "especial-de-navidad-ana-belen-viernes-musicales-2026-12-18": {
+   "ids": [
+    "f6431e9213e2b5e2"
+   ],
+   "datos": {
+    "id": "f6431e9213e2b5e2",
+    "date": "2026-12-18",
+    "title": "Especial de Navidad: Ana Belén — Viernes Musicales",
+    "venue": "Patio Caribeño, Centro León",
+    "cat": "Cine",
+    "cats": [
+     "Cine",
+     "Música"
+    ],
+    "time": "20:00",
+    "description": "Proyección del concierto «A los hombres que amé» (2011), de Ana Belén, con la participación de reconocidos artistas de la música española.",
+    "srcName": "Red Nacional de Museos",
+    "srcUrl": "https://museosrd.gob.do/evento/especial-de-navidad-ana-belen-viernes-musicales/",
+    "sources": [
+     {
+      "srcName": "Red Nacional de Museos",
+      "srcUrl": "https://museosrd.gob.do/evento/especial-de-navidad-ana-belen-viernes-musicales/"
+     }
+    ]
+   }
+  },
   "exposicion-arqueologia-del-conectar-de-carmen-talavera-10-2026-12-10": {
    "ids": [
     "824b3566f44a6115"
@@ -2154,6 +2230,33 @@
      {
       "srcName": "Zona Colonial",
       "srcUrl": "https://zonacolonial.do/actividad/exposicion-arqueologia-del-conectar-de-carmen-talavera-%c2%b7-15-de-diciembre/"
+     }
+    ]
+   }
+  },
+  "exposicion-arqueologia-del-conectar-de-carmen-talavera-16-2026-12-16": {
+   "ids": [
+    "d3da84f75312824a"
+   ],
+   "datos": {
+    "id": "d3da84f75312824a",
+    "date": "2026-12-16",
+    "title": "EXPOSICIÓN: «ARQUEOLOGÍA DEL CONECTAR» DE CARMEN TALAVERA · 16 DE DICIEMBRE",
+    "venue": "Centro Cultural de España en Santo Domingo",
+    "zone": "Ciudad Colonial",
+    "address": "Calle Arzobispo Meriño 2, Ciudad Colonial",
+    "venueId": "centro-cultural-de-espana",
+    "cat": "Arte",
+    "cats": [
+     "Arte"
+    ],
+    "price": 0,
+    "srcName": "Zona Colonial",
+    "srcUrl": "https://zonacolonial.do/actividad/exposicion-arqueologia-del-conectar-de-carmen-talavera-%c2%b7-16-de-diciembre/",
+    "sources": [
+     {
+      "srcName": "Zona Colonial",
+      "srcUrl": "https://zonacolonial.do/actividad/exposicion-arqueologia-del-conectar-de-carmen-talavera-%c2%b7-16-de-diciembre/"
      }
     ]
    }
@@ -2593,6 +2696,32 @@
     ]
    }
   },
+  "feria-del-libro-de-la-zona-colonial-19-de-diciembre-2026-12-19": {
+   "ids": [
+    "6ec6d4fb5340c758"
+   ],
+   "datos": {
+    "id": "6ec6d4fb5340c758",
+    "date": "2026-12-19",
+    "title": "Feria del Libro de la Zona Colonial · 19 DE DICIEMBRE",
+    "venue": "El Conde esquina Duarte",
+    "zone": "Ciudad Colonial",
+    "cat": "Cultura",
+    "cats": [
+     "Cultura"
+    ],
+    "price": 0,
+    "time": "10:00",
+    "srcName": "Zona Colonial",
+    "srcUrl": "https://zonacolonial.do/actividad/feria-del-libro-de-la-zona-colonial/",
+    "sources": [
+     {
+      "srcName": "Zona Colonial",
+      "srcUrl": "https://zonacolonial.do/actividad/feria-del-libro-de-la-zona-colonial/"
+     }
+    ]
+   }
+  },
   "feria-del-libro-zona-colonial-sabado-19-al-domingo-20-2026-12-19": {
    "ids": [
     "5f7a9275373f8332"
@@ -2658,7 +2787,7 @@
     "id": "6edb46004b2e6508",
     "date": "2026-12-18",
     "title": "Fiesta Sunset Jazz - 17 años y evento no. 750 con Edwin Benzo Jazz Quartet",
-    "venue": "Dominican Fiesta Hotel",
+    "venue": "Dominican Fiesta Hotel - Fiesta Sunset Jazz",
     "zone": "Mirador Sur",
     "venueId": "dominican-fiesta",
     "cat": "Música",
@@ -2808,6 +2937,32 @@
      {
       "srcName": "Funglode",
       "srcUrl": "https://funglode.org/agenda/fuerza-visual-unidad-en-la-mirada/"
+     }
+    ]
+   }
+  },
+  "gelato-trio-concierto-de-fin-de-ano-a-la-vera-del-rio-2026-12-19": {
+   "ids": [
+    "227b2f977cbae7f3"
+   ],
+   "datos": {
+    "id": "227b2f977cbae7f3",
+    "date": "2026-12-19",
+    "title": "Gelato Trío: concierto de fin de año a la vera del río",
+    "venue": "Fuerte del Ángulo, Santa Bárbara",
+    "zone": "Ciudad Colonial",
+    "cat": "Música",
+    "cats": [
+     "Música"
+    ],
+    "price": 0,
+    "time": "20:00",
+    "srcName": "Zona Colonial",
+    "srcUrl": "https://zonacolonial.do/actividad/gelato-trio-concierto-de-fin-de-ano-a-la-vera-del-rio/",
+    "sources": [
+     {
+      "srcName": "Zona Colonial",
+      "srcUrl": "https://zonacolonial.do/actividad/gelato-trio-concierto-de-fin-de-ano-a-la-vera-del-rio/"
      }
     ]
    }
@@ -3341,6 +3496,34 @@
      {
       "srcName": "Ticketmax",
       "srcUrl": "https://ticketmax.org/evento/900519/"
+     }
+    ]
+   }
+  },
+  "lo-que-la-cama-sabe-y-la-boca-calla-elaine-feliz-2027-01-27": {
+   "ids": [
+    "8277cb21f147cef8"
+   ],
+   "datos": {
+    "id": "8277cb21f147cef8",
+    "date": "2027-01-27",
+    "title": "LO QUE LA CAMA SABE Y LA BOCA CALLA | ELAINE FELIZ",
+    "venue": "Velvet Room",
+    "venueId": "velvet-room",
+    "cat": "Teatro",
+    "cats": [
+     "Teatro"
+    ],
+    "price": 1500,
+    "time": "20:00",
+    "description": "Lo que la cama sabe y la boca calla es un show de Elaine Féliz para reírnos de la sexualidad real: la del deseo, la culpa, el cuerpo, los silencios, los límites y todas esas ideas mal aprendidas que también se meten en la cama. Una noche con humor, verdad y cero anestesia para h…",
+    "ticketUrl": "https://ticketmax.org/evento/901822/",
+    "srcName": "Ticketmax",
+    "srcUrl": "https://ticketmax.org/evento/901822/",
+    "sources": [
+     {
+      "srcName": "Ticketmax",
+      "srcUrl": "https://ticketmax.org/evento/901822/"
      }
     ]
    }
@@ -4243,13 +4426,49 @@
   "pavel-nunez-tu-en-mi-vida-sessions-2026-12-09": {
    "ids": [
     "0a2ef37789b5b024",
-    "0addca6c0292ae72"
+    "0addca6c0292ae72",
+    "94d36718609b6ae0"
    ],
    "datos": {
-    "id": "0addca6c0292ae72",
-    "date": "2026-12-15",
-    "end": "2026-12-23",
-    "title": "Pavel Núñez: Tú en mi vida Sessions",
+    "id": "94d36718609b6ae0",
+    "date": "2026-12-16",
+    "title": "PAVEL NÚÑEZ & EL CORREDOR DE LA 27: «TÚ EN MI VIDA SESSIONS» · 16 DE DICIEMBRE",
+    "venue": "Casa de Teatro",
+    "zone": "Ciudad Colonial",
+    "address": "Calle Arzobispo Meriño, Ciudad Colonial",
+    "venueId": "casa-de-teatro",
+    "cat": "Música",
+    "cats": [
+     "Música"
+    ],
+    "price": 2000,
+    "price_max": 2000,
+    "time": "21:00",
+    "description": "Luego de su paso por Estados Unidos con su “Tu en vida Tour “, Pavel y el Corredor de la 27 regresan a RD con “Tu en mi vida SESSIONS” para una hermosa residencia melódica en Casa De teatro, los primeros 4 miércoles de diciembre. Hasta entonces la canción queda pausa, suspendida…",
+    "ticketUrl": "https://tix.do/event/Pavel-19",
+    "srcName": "Zona Colonial",
+    "srcUrl": "https://zonacolonial.do/actividad/pavel-nunez-el-corredor-de-la-27-tu-en-mi-vida-sessions-%c2%b7-16-de-diciembre/",
+    "sources": [
+     {
+      "srcName": "Zona Colonial",
+      "srcUrl": "https://zonacolonial.do/actividad/pavel-nunez-el-corredor-de-la-27-tu-en-mi-vida-sessions-%c2%b7-16-de-diciembre/"
+     },
+     {
+      "srcName": "TIX",
+      "srcUrl": "https://tix.do/event/Pavel-19"
+     }
+    ]
+   }
+  },
+  "pavel-nunez-tu-en-mi-vida-sessions-2027-2026-12-16": {
+   "ids": [
+    "8ad8815294c96d18"
+   ],
+   "datos": {
+    "id": "8ad8815294c96d18",
+    "date": "2026-12-16",
+    "end": "2026-12-17",
+    "title": "Pavel Núñez: Tú en mi vida sessions 2027",
     "venue": "Casa de Teatro",
     "zone": "Ciudad Colonial",
     "address": "Calle Arzobispo Meriño, Ciudad Colonial",
@@ -4259,13 +4478,13 @@
      "Música"
     ],
     "description": "Luego de su paso por Estados Unidos con su “Tu en vida Tour “, Pavel y el Corredor de la 27 regresan a RD con “Tu en mi vida SESSIONS” para una hermosa residencia melódica en Casa De teatro, los primeros 4 miércoles de diciembre. Hasta entonces la canción queda pausa, suspendida…",
-    "ticketUrl": "https://tix.do/event/Pavel-19",
+    "ticketUrl": "https://tix.do/event/PavelNunezTuenmividasessions2027-1",
     "srcName": "TIX",
-    "srcUrl": "https://tix.do/event/Pavel-19",
+    "srcUrl": "https://tix.do/event/PavelNunezTuenmividasessions2027-1",
     "sources": [
      {
       "srcName": "TIX",
-      "srcUrl": "https://tix.do/event/Pavel-19"
+      "srcUrl": "https://tix.do/event/PavelNunezTuenmividasessions2027-1"
      }
     ]
    }
@@ -4322,6 +4541,57 @@
      {
       "srcName": "Ticketmax",
       "srcUrl": "https://ticketmax.org/evento/900512/"
+     }
+    ]
+   }
+  },
+  "posadas-navidenas-en-la-catedral-primada-16-de-diciembre-2026-12-16": {
+   "ids": [
+    "40a91e59cbb6cf8c"
+   ],
+   "datos": {
+    "id": "40a91e59cbb6cf8c",
+    "date": "2026-12-16",
+    "title": "POSADAS NAVIDEÑAS EN LA CATEDRAL PRIMADA · 16 DE DICIEMBRE",
+    "venue": "Plazoleta de la Catedral Primada de América",
+    "cat": "Cultura",
+    "cats": [
+     "Cultura"
+    ],
+    "price": 0,
+    "time": "18:30",
+    "srcName": "Zona Colonial",
+    "srcUrl": "https://zonacolonial.do/actividad/posadas-navidenas-en-la-catedral-primada-%c2%b7-16-de-diciembre/",
+    "sources": [
+     {
+      "srcName": "Zona Colonial",
+      "srcUrl": "https://zonacolonial.do/actividad/posadas-navidenas-en-la-catedral-primada-%c2%b7-16-de-diciembre/"
+     }
+    ]
+   }
+  },
+  "presentacion-de-la-compania-lirica-nacional-de-bellas-artes-2026-12-18": {
+   "ids": [
+    "9f2fe71deb73b166"
+   ],
+   "datos": {
+    "id": "9f2fe71deb73b166",
+    "date": "2026-12-18",
+    "title": "Presentación de la Compañía Lírica Nacional de Bellas Artes",
+    "venue": "Museo Fortaleza de Santo Domingo",
+    "cat": "Música",
+    "cats": [
+     "Música",
+     "Arte"
+    ],
+    "time": "19:00",
+    "description": "Una velada dedicada a la música lírica con la Compañía Lírica Nacional de Bellas Artes en el Museo Fortaleza de Santo Domingo.",
+    "srcName": "Red Nacional de Museos",
+    "srcUrl": "https://museosrd.gob.do/evento/presentacion-de-la-compania-lirica-nacional-de-bellas-artes/",
+    "sources": [
+     {
+      "srcName": "Red Nacional de Museos",
+      "srcUrl": "https://museosrd.gob.do/evento/presentacion-de-la-compania-lirica-nacional-de-bellas-artes/"
      }
     ]
    }
@@ -4697,6 +4967,34 @@
      {
       "srcName": "Zona Colonial",
       "srcUrl": "https://zonacolonial.do/actividad/rinconcito-timbalero-%c2%b7-turizoneando-navidad-%c2%b7-12-de-diciembre/"
+     }
+    ]
+   }
+  },
+  "rinconcito-timbalero-turizoneando-navidad-19-de-diciembre-2026-12-19": {
+   "ids": [
+    "79dd06d295d14ce0"
+   ],
+   "datos": {
+    "id": "79dd06d295d14ce0",
+    "date": "2026-12-19",
+    "title": "RINCONCITO TIMBALERO · TURIZONEANDO NAVIDAD · 19 DE DICIEMBRE",
+    "venue": "Ruinas de San Francisco",
+    "zone": "Ciudad Colonial",
+    "address": "Calle Hostos, Zona Colonial",
+    "venueId": "ruinas-san-francisco",
+    "cat": "Música",
+    "cats": [
+     "Música"
+    ],
+    "price": 0,
+    "time": "21:00",
+    "srcName": "Zona Colonial",
+    "srcUrl": "https://zonacolonial.do/actividad/rinconcito-timbalero-%c2%b7-turizoneando-navidad-%c2%b7-19-de-diciembre/",
+    "sources": [
+     {
+      "srcName": "Zona Colonial",
+      "srcUrl": "https://zonacolonial.do/actividad/rinconcito-timbalero-%c2%b7-turizoneando-navidad-%c2%b7-19-de-diciembre/"
      }
     ]
    }
@@ -5699,6 +5997,30 @@
      {
       "srcName": "Zona Colonial",
       "srcUrl": "https://zonacolonial.do/actividad/turizoneando-2026-en-la-ciudad-colonial-%c2%b7-15-de-diciembre/"
+     }
+    ]
+   }
+  },
+  "turizoneando-2026-en-la-ciudad-colonial-16-de-diciembre-2026-12-16": {
+   "ids": [
+    "74276cd6f7596f93"
+   ],
+   "datos": {
+    "id": "74276cd6f7596f93",
+    "date": "2026-12-16",
+    "title": "TURIZONEANDO 2026 EN LA CIUDAD COLONIAL · 16 DE DICIEMBRE",
+    "venue": "Ciudad Colonial",
+    "zone": "Ciudad Colonial",
+    "cat": "Cultura",
+    "cats": [
+     "Cultura"
+    ],
+    "srcName": "Zona Colonial",
+    "srcUrl": "https://zonacolonial.do/actividad/turizoneando-2026-en-la-ciudad-colonial-%c2%b7-16-de-diciembre/",
+    "sources": [
+     {
+      "srcName": "Zona Colonial",
+      "srcUrl": "https://zonacolonial.do/actividad/turizoneando-2026-en-la-ciudad-colonial-%c2%b7-16-de-diciembre/"
      }
     ]
    }

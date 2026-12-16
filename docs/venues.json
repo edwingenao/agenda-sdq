@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-15T07:49:25+00:00",
-  "count": 21,
+  "generated_at": "2026-12-16T04:51:34+00:00",
+  "count": 20,
   "venues": [
     {
       "id": "auditorio-casa-san-pablo",
@@ -33,15 +33,6 @@
       "id": "casa-del-cordon",
       "name": "Casa del Cordón",
       "address": "Calle Isabel la Católica, Ciudad Colonial",
-      "zone": "Ciudad Colonial",
-      "lat": null,
-      "lng": null,
-      "precision": null
-    },
-    {
-      "id": "centro-cultural-banreservas",
-      "name": "Centro Cultural Banreservas",
-      "address": null,
       "zone": "Ciudad Colonial",
       "lat": null,
       "lng": null,

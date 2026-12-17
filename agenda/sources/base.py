@@ -35,10 +35,14 @@ class Source:
         self.max_details = max_details if max_details is not None else self.default_max_details
         self.log = log
 
+    def page_fingerprint(self, html: str) -> str:
+        """Huella que decide si una página cambió. Por defecto, todo su texto visible."""
+        return fingerprint(html)
+
     def fetch_page(self, url: str, force: bool = False) -> tuple[str, str, bool]:
         """(html, huella, cambió). Si no cambió, se marca como visto y el adaptador la salta."""
         html = self.fetcher.get(url, delay=self.delay).text
-        fp = fingerprint(html)
+        fp = self.page_fingerprint(html)
         changed = force or self.db.page_changed(url, fp)
         if not changed:
             self.db.touch_url(url, self.now)

@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-17T16:45:54+00:00",
-  "today": "2026-12-17",
-  "count": 83,
+  "generated_at": "2026-12-18T16:26:25+00:00",
+  "today": "2026-12-18",
+  "count": 78,
   "events": [
     {
       "id": "b6aea8882f385f54",
@@ -94,44 +94,12 @@
       "url": "/evento/dona-con-amor-un-juguete-una-gran-sonrisa-martes-15-al-2026-12-15/"
     },
     {
-      "id": "8ad8815294c96d18",
-      "source": "tix",
-      "date": "2026-12-16",
-      "end": "2026-12-17",
-      "sessions": null,
-      "title": "Pavel Núñez: Tú en mi vida sessions 2027",
-      "venue": "Casa de Teatro",
-      "zone": "Ciudad Colonial",
-      "cat": "Música",
-      "cats": [
-        "Música"
-      ],
-      "price": null,
-      "price_max": null,
-      "time": "",
-      "kids": false,
-      "tags": [],
-      "description": "Luego de su paso por Estados Unidos con su “Tu en vida Tour “, Pavel y el Corredor de la 27 regresan a RD con “Tu en mi vida SESSIONS” para una hermosa residencia melódica en Casa De teatro, los primeros 4 miércoles de diciembre. Hasta entonces la canción queda pausa, suspendida…",
-      "ticketUrl": "https://tix.do/event/PavelNunezTuenmividasessions2027-1",
-      "srcName": "TIX",
-      "srcUrl": "https://tix.do/event/PavelNunezTuenmividasessions2027-1",
-      "sources": [
-        {
-          "srcName": "TIX",
-          "srcUrl": "https://tix.do/event/PavelNunezTuenmividasessions2027-1"
-        }
-      ],
-      "venueId": "casa-de-teatro",
-      "address": "Calle Arzobispo Meriño, Ciudad Colonial",
-      "url": "/evento/pavel-nunez-tu-en-mi-vida-sessions-2027-2026-12-16/"
-    },
-    {
-      "id": "4c706a43024d9da7",
+      "id": "aa0d883828d4d9eb",
       "source": "zona_colonial",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "end": null,
       "sessions": null,
-      "title": "ÁRBOL DE LOS DESEOS · 17 DE DICIEMBRE",
+      "title": "ÁRBOL DE LOS DESEOS · 18 DE DICIEMBRE",
       "venue": "Explanada del Convento de los Dominicos, Ciudad Colonial",
       "zone": "Ciudad Colonial",
       "cat": "Cultura",
@@ -146,22 +114,22 @@
       "description": "",
       "ticketUrl": "",
       "srcName": "Zona Colonial",
-      "srcUrl": "https://zonacolonial.do/actividad/arbol-de-los-deseos-17-de-diciembre/",
+      "srcUrl": "https://zonacolonial.do/actividad/arbol-de-los-deseos-18-de-diciembre/",
       "sources": [
         {
           "srcName": "Zona Colonial",
-          "srcUrl": "https://zonacolonial.do/actividad/arbol-de-los-deseos-17-de-diciembre/"
+          "srcUrl": "https://zonacolonial.do/actividad/arbol-de-los-deseos-18-de-diciembre/"
         }
       ],
-      "url": "/evento/arbol-de-los-deseos-17-de-diciembre-2026-12-17/"
+      "url": "/evento/arbol-de-los-deseos-18-de-diciembre-2026-12-18/"
     },
     {
-      "id": "64b11b4195714f02",
+      "id": "96c668afc6063be3",
       "source": "zona_colonial",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "end": null,
       "sessions": null,
-      "title": "EXPOSICIÓN: «ARQUEOLOGÍA DEL CONECTAR» DE CARMEN TALAVERA · 17 DE DICIEMBRE",
+      "title": "EXPOSICIÓN: «ARQUEOLOGÍA DEL CONECTAR» DE CARMEN TALAVERA · 18 DE DICIEMBRE",
       "venue": "Centro Cultural de España en Santo Domingo",
       "zone": "Ciudad Colonial",
       "cat": "Arte",
@@ -176,21 +144,54 @@
       "description": "",
       "ticketUrl": "",
       "srcName": "Zona Colonial",
-      "srcUrl": "https://zonacolonial.do/actividad/exposicion-arqueologia-del-conectar-de-carmen-talavera-%c2%b7-17-de-diciembre/",
+      "srcUrl": "https://zonacolonial.do/actividad/exposicion-arqueologia-del-conectar-de-carmen-talavera-%c2%b7-18-de-diciembre/",
       "sources": [
         {
           "srcName": "Zona Colonial",
-          "srcUrl": "https://zonacolonial.do/actividad/exposicion-arqueologia-del-conectar-de-carmen-talavera-%c2%b7-17-de-diciembre/"
+          "srcUrl": "https://zonacolonial.do/actividad/exposicion-arqueologia-del-conectar-de-carmen-talavera-%c2%b7-18-de-diciembre/"
         }
       ],
       "venueId": "centro-cultural-de-espana",
       "address": "Calle Arzobispo Meriño 2, Ciudad Colonial",
-      "url": "/evento/exposicion-arqueologia-del-conectar-de-carmen-talavera-17-2026-12-17/"
+      "url": "/evento/exposicion-arqueologia-del-conectar-de-carmen-talavera-18-2026-12-18/"
+    },
+    {
+      "id": "6edb46004b2e6508",
+      "source": "jazz_en_dominicana",
+      "date": "2026-12-18",
+      "end": null,
+      "sessions": null,
+      "title": "Fiesta Sunset Jazz - 17 años y evento 750 con Edwin Benzo Jazz Quartet",
+      "venue": "Dominican Fiesta Hotel - Fiesta Sunset Jazz",
+      "zone": "Mirador Sur",
+      "cat": "Música",
+      "cats": [
+        "Música"
+      ],
+      "price": null,
+      "price_max": null,
+      "time": "",
+      "kids": false,
+      "tags": [
+        "jazz"
+      ],
+      "description": "",
+      "ticketUrl": "",
+      "srcName": "Jazz en Dominicana",
+      "srcUrl": "https://www.jazzendominicana.com/2026/12/fiesta-sunset-jazz-al-cumplir-17-anos-y.html",
+      "sources": [
+        {
+          "srcName": "Jazz en Dominicana",
+          "srcUrl": "https://www.jazzendominicana.com/2026/12/fiesta-sunset-jazz-al-cumplir-17-anos-y.html"
+        }
+      ],
+      "venueId": "dominican-fiesta",
+      "url": "/evento/fiesta-sunset-jazz-17-anos-y-evento-750-2026-12-18/"
     },
     {
       "id": "0addca6c0292ae72",
       "source": "tix",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "end": "2026-12-23",
       "sessions": null,
       "title": "Pavel Núñez: Tú en mi vida Sessions",
@@ -220,12 +221,12 @@
       "url": "/evento/pavel-nunez-tu-en-mi-vida-sessions-2026-12-09/"
     },
     {
-      "id": "404e1ae3a24ac390",
+      "id": "965230928b57c6d5",
       "source": "zona_colonial",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "end": null,
       "sessions": null,
-      "title": "TURIZONEANDO 2026 EN LA CIUDAD COLONIAL · 17 DE DICIEMBRE",
+      "title": "TURIZONEANDO 2026 EN LA CIUDAD COLONIAL · 18 DE DICIEMBRE",
       "venue": "Ciudad Colonial",
       "zone": "Ciudad Colonial",
       "cat": "Cultura",
@@ -240,362 +241,14 @@
       "description": "",
       "ticketUrl": "",
       "srcName": "Zona Colonial",
-      "srcUrl": "https://zonacolonial.do/actividad/turizoneando-2026-en-la-ciudad-colonial-%c2%b7-17-de-diciembre/",
+      "srcUrl": "https://zonacolonial.do/actividad/turizoneando-2026-en-la-ciudad-colonial-%c2%b7-18-de-diciembre/",
       "sources": [
         {
           "srcName": "Zona Colonial",
-          "srcUrl": "https://zonacolonial.do/actividad/turizoneando-2026-en-la-ciudad-colonial-%c2%b7-17-de-diciembre/"
+          "srcUrl": "https://zonacolonial.do/actividad/turizoneando-2026-en-la-ciudad-colonial-%c2%b7-18-de-diciembre/"
         }
       ],
-      "url": "/evento/turizoneando-2026-en-la-ciudad-colonial-17-de-diciembre-2026-12-17/"
-    },
-    {
-      "id": "f9d785b4c7bd8969",
-      "source": "zona_colonial",
-      "date": "2026-12-17",
-      "end": null,
-      "sessions": null,
-      "title": "CINEFÓRUM MMRD: «PLÁCIDO»",
-      "venue": "Auditorio Alma y Juan Vicini, Museo Memorial de la Resistencia Dominicana, C/ Arzobispo Nouel #210",
-      "zone": "",
-      "cat": "Cine",
-      "cats": [
-        "Cine"
-      ],
-      "price": 0,
-      "price_max": null,
-      "time": "18:00",
-      "kids": false,
-      "tags": [],
-      "description": "",
-      "ticketUrl": "",
-      "srcName": "Zona Colonial",
-      "srcUrl": "https://zonacolonial.do/actividad/cineforum-mmrd-placido/",
-      "sources": [
-        {
-          "srcName": "Zona Colonial",
-          "srcUrl": "https://zonacolonial.do/actividad/cineforum-mmrd-placido/"
-        }
-      ],
-      "url": "/evento/cineforum-mmrd-placido-2026-12-17/"
-    },
-    {
-      "id": "1536cd8d12932cea",
-      "source": "zona_colonial",
-      "date": "2026-12-17",
-      "end": null,
-      "sessions": null,
-      "title": "POSADAS NAVIDEÑAS EN LA CATEDRAL PRIMADA · 17 DE DICIEMBRE",
-      "venue": "Plazoleta de la Catedral Primada de América",
-      "zone": "",
-      "cat": "Cultura",
-      "cats": [
-        "Cultura"
-      ],
-      "price": 0,
-      "price_max": null,
-      "time": "18:30",
-      "kids": false,
-      "tags": [],
-      "description": "",
-      "ticketUrl": "",
-      "srcName": "Zona Colonial",
-      "srcUrl": "https://zonacolonial.do/actividad/posadas-navidenas-en-la-catedral-primada-%c2%b7-17-de-diciembre/",
-      "sources": [
-        {
-          "srcName": "Zona Colonial",
-          "srcUrl": "https://zonacolonial.do/actividad/posadas-navidenas-en-la-catedral-primada-%c2%b7-17-de-diciembre/"
-        }
-      ],
-      "url": "/evento/posadas-navidenas-en-la-catedral-primada-17-de-diciembre-2026-12-17/"
-    },
-    {
-      "id": "040240497bd946e1",
-      "source": "zona_colonial",
-      "date": "2026-12-17",
-      "end": null,
-      "sessions": null,
-      "title": "Canta la Navidad: Parranda Parroquial en Regina Angelorum",
-      "venue": "Iglesia del Convento Regina Angelorum",
-      "zone": "Ciudad Colonial",
-      "cat": "Música",
-      "cats": [
-        "Música"
-      ],
-      "price": 0,
-      "price_max": null,
-      "time": "19:00",
-      "kids": false,
-      "tags": [],
-      "description": "",
-      "ticketUrl": "",
-      "srcName": "Zona Colonial",
-      "srcUrl": "https://zonacolonial.do/actividad/canta-la-navidad-parranda-parroquial-en-regina-angelorum/",
-      "sources": [
-        {
-          "srcName": "Zona Colonial",
-          "srcUrl": "https://zonacolonial.do/actividad/canta-la-navidad-parranda-parroquial-en-regina-angelorum/"
-        }
-      ],
-      "url": "/evento/canta-la-navidad-parranda-parroquial-en-regina-angelorum-2026-12-17/"
-    },
-    {
-      "id": "9ed52a83929898bf",
-      "source": "zona_colonial",
-      "date": "2026-12-17",
-      "end": null,
-      "sessions": null,
-      "title": "Conferencia: La Navidad en el Nuevo Mundo también comenzó aquí",
-      "venue": "Museo de la Catedral, Isabel la Católica 103, Ciudad Colonial",
-      "zone": "Ciudad Colonial",
-      "cat": "Cultura",
-      "cats": [
-        "Cultura"
-      ],
-      "price": 0,
-      "price_max": null,
-      "time": "19:30",
-      "kids": false,
-      "tags": [],
-      "description": "",
-      "ticketUrl": "",
-      "srcName": "Zona Colonial",
-      "srcUrl": "https://zonacolonial.do/actividad/conferencia-la-navidad-en-el-nuevo-mundo-tambien-comenzo-aqui/",
-      "sources": [
-        {
-          "srcName": "Zona Colonial",
-          "srcUrl": "https://zonacolonial.do/actividad/conferencia-la-navidad-en-el-nuevo-mundo-tambien-comenzo-aqui/"
-        }
-      ],
-      "venueId": "museo-de-la-catedral",
-      "address": "Calle Isabel la Católica 103, Ciudad Colonial",
-      "url": "/evento/conferencia-la-navidad-en-el-nuevo-mundo-tambien-comenzo-2026-12-17/"
-    },
-    {
-      "id": "456d85060c231ac6",
-      "source": "ticketmax",
-      "date": "2026-12-17",
-      "end": null,
-      "sessions": null,
-      "title": "El Último del Año. 🎄🎄🎄",
-      "venue": "Scissors Bar & Lounge",
-      "zone": "",
-      "cat": "Arte",
-      "cats": [
-        "Arte"
-      ],
-      "price": 750,
-      "price_max": null,
-      "time": "19:30",
-      "kids": false,
-      "tags": [],
-      "description": "Espectáculo de Humor picante y de doble sentido con el comediante Alexander Corleone que cuenta con Rutinas de Stand-Up Comedy, Parodias, Cuentos e Invitados Especiales en Scissors Bar and Lounge. Un compendio de sus principales shows de humor donde el público será el gran prota…",
-      "ticketUrl": "https://ticketmax.org/evento/900849/",
-      "srcName": "Ticketmax",
-      "srcUrl": "https://ticketmax.org/evento/900849/",
-      "sources": [
-        {
-          "srcName": "Ticketmax",
-          "srcUrl": "https://ticketmax.org/evento/900849/"
-        }
-      ],
-      "url": "/evento/el-ultimo-del-ano-2026-12-18/"
-    },
-    {
-      "id": "1b2b49921ec80d07",
-      "source": "zona_colonial",
-      "date": "2026-12-17",
-      "end": null,
-      "sessions": null,
-      "title": "GIORGIO SILADI EN LOS REALES COLONIAL",
-      "venue": "Los Reales Colonial",
-      "zone": "Ciudad Colonial",
-      "cat": "Música",
-      "cats": [
-        "Música"
-      ],
-      "price": 800,
-      "price_max": 800,
-      "time": "20:00",
-      "kids": false,
-      "tags": [],
-      "description": "Giorgio Siladi presenta en vivo Así Inventamos el Fuego, su tercer álbum de estudio y el cierre de una trilogía iniciada en 2020 con Todo Se Mueve y continuada con Quemar La Casa. El concierto reunirá canciones de las tres producciones en un recorrido por la evolución artística…",
-      "ticketUrl": "https://tix.do/event/GiorgioSiladienLosRealesColonial-1",
-      "srcName": "Zona Colonial",
-      "srcUrl": "https://zonacolonial.do/actividad/giorgio-siladi-en-los-reales-colonial/",
-      "sources": [
-        {
-          "srcName": "Zona Colonial",
-          "srcUrl": "https://zonacolonial.do/actividad/giorgio-siladi-en-los-reales-colonial/"
-        },
-        {
-          "srcName": "TIX",
-          "srcUrl": "https://tix.do/event/GiorgioSiladienLosRealesColonial-1"
-        }
-      ],
-      "venueId": "los-reales-colonial",
-      "url": "/evento/giorgio-siladi-en-los-reales-colonial-2026-12-17/"
-    },
-    {
-      "id": "8d6e3c07ecbfc317",
-      "source": "ticketmax",
-      "date": "2026-12-17",
-      "end": null,
-      "sessions": null,
-      "title": "LO QUE LA CAMA SABE Y LA BOCA CALLA | ELAINE FELIZ",
-      "venue": "Velvet Room",
-      "zone": "",
-      "cat": "Teatro",
-      "cats": [
-        "Teatro"
-      ],
-      "price": 1500,
-      "price_max": null,
-      "time": "20:00",
-      "kids": false,
-      "tags": [],
-      "description": "Lo que la cama sabe y la boca calla es un show de Elaine Féliz para reírnos de la sexualidad real: la del deseo, la culpa, el cuerpo, los silencios, los límites y todas esas ideas mal aprendidas que también se meten en la cama. Una noche con humor, verdad y cero anestesia para h…",
-      "ticketUrl": "https://ticketmax.org/evento/900519/",
-      "srcName": "Ticketmax",
-      "srcUrl": "https://ticketmax.org/evento/900519/",
-      "sources": [
-        {
-          "srcName": "Ticketmax",
-          "srcUrl": "https://ticketmax.org/evento/900519/"
-        }
-      ],
-      "venueId": "velvet-room",
-      "url": "/evento/lo-que-la-cama-sabe-y-la-boca-calla-elaine-feliz-2026-12-17/"
-    },
-    {
-      "id": "065181274eb41d26",
-      "source": "jazz_en_dominicana",
-      "date": "2026-12-17",
-      "end": null,
-      "sessions": null,
-      "title": "Concierto NaviJazz 2026",
-      "venue": "Teatro de PUCMM, Santiago",
-      "zone": "",
-      "cat": "Música",
-      "cats": [
-        "Música"
-      ],
-      "price": 800,
-      "price_max": 1000,
-      "time": "20:30",
-      "kids": false,
-      "tags": [
-        "jazz"
-      ],
-      "description": "",
-      "ticketUrl": "",
-      "srcName": "Jazz en Dominicana",
-      "srcUrl": "https://www.jazzendominicana.com/2026/12/concierto-navijazz-2026.html",
-      "sources": [
-        {
-          "srcName": "Jazz en Dominicana",
-          "srcUrl": "https://www.jazzendominicana.com/2026/12/concierto-navijazz-2026.html"
-        }
-      ],
-      "url": "/evento/concierto-navijazz-2026-2026-12-17/"
-    },
-    {
-      "id": "3befe3c16b74f655",
-      "source": "zona_colonial",
-      "date": "2026-12-17",
-      "end": null,
-      "sessions": null,
-      "title": "Renaldy presenta A Buen Tiempo",
-      "venue": "Mesita de Noche Bar, Casa de Teatro, Arzobispo Meriño 110, Zona Colonial",
-      "zone": "Ciudad Colonial",
-      "cat": "Cultura",
-      "cats": [
-        "Cultura"
-      ],
-      "price": 600,
-      "price_max": 600,
-      "time": "20:30",
-      "kids": false,
-      "tags": [],
-      "description": "",
-      "ticketUrl": "",
-      "srcName": "Zona Colonial",
-      "srcUrl": "https://zonacolonial.do/actividad/renaldy-presenta-a-buen-tiempo/",
-      "sources": [
-        {
-          "srcName": "Zona Colonial",
-          "srcUrl": "https://zonacolonial.do/actividad/renaldy-presenta-a-buen-tiempo/"
-        }
-      ],
-      "venueId": "casa-de-teatro",
-      "address": "Calle Arzobispo Meriño, Ciudad Colonial",
-      "url": "/evento/renaldy-presenta-a-buen-tiempo-2026-12-17/"
-    },
-    {
-      "id": "feb2c3d59f609918",
-      "source": "jazz_en_dominicana",
-      "date": "2026-12-17",
-      "end": null,
-      "sessions": null,
-      "title": "Sandy Gabriel Jazz Residence",
-      "venue": "The Green Room",
-      "zone": "Piantini",
-      "cat": "Música",
-      "cats": [
-        "Música"
-      ],
-      "price": 0,
-      "price_max": null,
-      "time": "21:30",
-      "kids": false,
-      "tags": [
-        "jazz"
-      ],
-      "description": "Este jueves se llega al cierre de esta temporada del Sandy Gabriel Jazz Residence. Comenta Sandy: ¨Ven a disfrutar con nosotros el último concierto de la primera temporada del SANDY GABRIEL JAZZ RESIDENCE este jueves 17 de diciembre en the Green Room junto a nuestra artista invit",
-      "ticketUrl": "",
-      "srcName": "Jazz en Dominicana",
-      "srcUrl": "https://www.jazzendominicana.com/2026/12/jazz-en-vivo-en-rd-del-13-al-19-de.html#2026-12-17-sandy-gabriel-jazz-residence",
-      "sources": [
-        {
-          "srcName": "Jazz en Dominicana",
-          "srcUrl": "https://www.jazzendominicana.com/2026/12/jazz-en-vivo-en-rd-del-13-al-19-de.html#2026-12-17-sandy-gabriel-jazz-residence"
-        }
-      ],
-      "venueId": "the-green-room",
-      "url": "/evento/sandy-gabriel-jazz-residence-2026-12-17/"
-    },
-    {
-      "id": "6edb46004b2e6508",
-      "source": "jazz_en_dominicana",
-      "date": "2026-12-18",
-      "end": null,
-      "sessions": null,
-      "title": "Fiesta Sunset Jazz - 17 años y evento no. 750 con Edwin Benzo Jazz Quartet",
-      "venue": "Dominican Fiesta Hotel - Fiesta Sunset Jazz",
-      "zone": "Mirador Sur",
-      "cat": "Música",
-      "cats": [
-        "Música"
-      ],
-      "price": null,
-      "price_max": null,
-      "time": "",
-      "kids": false,
-      "tags": [
-        "jazz"
-      ],
-      "description": "",
-      "ticketUrl": "",
-      "srcName": "Jazz en Dominicana",
-      "srcUrl": "https://www.jazzendominicana.com/2026/12/fiesta-sunset-jazz-al-cumplir-17-anos-y.html",
-      "sources": [
-        {
-          "srcName": "Jazz en Dominicana",
-          "srcUrl": "https://www.jazzendominicana.com/2026/12/fiesta-sunset-jazz-al-cumplir-17-anos-y.html"
-        }
-      ],
-      "venueId": "dominican-fiesta",
-      "url": "/evento/fiesta-sunset-jazz-17-anos-y-evento-750-2026-12-18/"
+      "url": "/evento/turizoneando-2026-en-la-ciudad-colonial-18-de-diciembre-2026-12-18/"
     },
     {
       "id": "5fa51b21920761db",
@@ -752,6 +405,70 @@
         }
       ],
       "url": "/evento/compania-lirica-nacional-en-el-museo-fortaleza-de-santo-2026-12-18/"
+    },
+    {
+      "id": "222bd6b8aa016abc",
+      "source": "cce",
+      "date": "2026-12-18",
+      "end": null,
+      "sessions": null,
+      "title": "Cosecha visual: \"Del campo al concepto: productos agrícolas como fuente de inspiración creativa\"",
+      "venue": "CCESD",
+      "zone": "Ciudad Colonial",
+      "cat": "Cultura",
+      "cats": [
+        "Cultura"
+      ],
+      "price": null,
+      "price_max": null,
+      "time": "19:00",
+      "kids": false,
+      "tags": [],
+      "description": "Cosecha Visual es una convocatoria dirigida a personas creadoras de distintas disciplinas y a quienes trabajan la tierra, que propone un espacio de co-creación entre arte, diseño y agro a partir de los productos agrícolas y sus residuos. La iniciativa reunirá a 20 participantes e",
+      "ticketUrl": "",
+      "srcName": "Centro Cultural de España",
+      "srcUrl": "https://ccesd.aecid.es/w/cosecha-visual-del-campo-al-concepto-productos-agr%C3%ADcolas-como-fuente-de-inspiraci%C3%B3n-creativa-1",
+      "sources": [
+        {
+          "srcName": "Centro Cultural de España",
+          "srcUrl": "https://ccesd.aecid.es/w/cosecha-visual-del-campo-al-concepto-productos-agr%C3%ADcolas-como-fuente-de-inspiraci%C3%B3n-creativa-1"
+        }
+      ],
+      "venueId": "centro-cultural-de-espana",
+      "address": "Calle Arzobispo Meriño 2, Ciudad Colonial",
+      "url": "/evento/cosecha-visual-del-campo-al-concepto-productos-agricolas-2026-12-18/"
+    },
+    {
+      "id": "4c79160c4d2b28c6",
+      "source": "cce",
+      "date": "2026-12-18",
+      "end": null,
+      "sessions": null,
+      "title": "Cosecha visual: \"Del campo al concepto: productos agrícolas como fuente de inspiración creativa\"",
+      "venue": "CCESD",
+      "zone": "Ciudad Colonial",
+      "cat": "Cultura",
+      "cats": [
+        "Cultura"
+      ],
+      "price": null,
+      "price_max": null,
+      "time": "19:00",
+      "kids": false,
+      "tags": [],
+      "description": "Cosecha Visual es una convocatoria dirigida a personas creadoras de distintas disciplinas y a quienes trabajan la tierra, que propone un espacio de co-creación entre arte, diseño y agro a partir de los productos agrícolas y sus residuos. La iniciativa reunirá a 20 participantes e",
+      "ticketUrl": "",
+      "srcName": "Centro Cultural de España",
+      "srcUrl": "https://ccesd.aecid.es/w/cosecha-visual-del-campo-al-concepto-productos-agr%C3%ADcolas-como-fuente-de-inspiraci%C3%B3n-creativa-",
+      "sources": [
+        {
+          "srcName": "Centro Cultural de España",
+          "srcUrl": "https://ccesd.aecid.es/w/cosecha-visual-del-campo-al-concepto-productos-agr%C3%ADcolas-como-fuente-de-inspiraci%C3%B3n-creativa-"
+        }
+      ],
+      "venueId": "centro-cultural-de-espana",
+      "address": "Calle Arzobispo Meriño 2, Ciudad Colonial",
+      "url": "/evento/cosecha-visual-del-campo-al-concepto-productos-agricolas-2026-12-18-2/"
     },
     {
       "id": "2fd5bd040b334f00",
@@ -1076,6 +793,36 @@
       "url": "/evento/the-jazz-room-2026-12-19/"
     },
     {
+      "id": "755e4586f1b7a115",
+      "source": "zona_colonial",
+      "date": "2026-12-19",
+      "end": null,
+      "sessions": null,
+      "title": "NAVIDAD COLONIAL VOL. 4 · «PESEBRES, MÍSTICA Y MARAVILLAS»",
+      "venue": "Ciudad Colonial, Santo Domingo",
+      "zone": "Ciudad Colonial",
+      "cat": "Cultura",
+      "cats": [
+        "Cultura"
+      ],
+      "price": 1500,
+      "price_max": 1500,
+      "time": "09:30",
+      "kids": false,
+      "tags": [],
+      "description": "",
+      "ticketUrl": "",
+      "srcName": "Zona Colonial",
+      "srcUrl": "https://zonacolonial.do/actividad/navidad-colonial-vol-4-%c2%b7-pesebres-mistica-y-maravillas/",
+      "sources": [
+        {
+          "srcName": "Zona Colonial",
+          "srcUrl": "https://zonacolonial.do/actividad/navidad-colonial-vol-4-%c2%b7-pesebres-mistica-y-maravillas/"
+        }
+      ],
+      "url": "/evento/navidad-colonial-vol-4-pesebres-mistica-y-maravillas-2026-12-19/"
+    },
+    {
       "id": "6ec6d4fb5340c758",
       "source": "zona_colonial",
       "date": "2026-12-19",
@@ -1168,6 +915,68 @@
       "url": "/evento/social-brunch-party-hennesy-bloom-sabado-19-diciembre-2026-12-19/"
     },
     {
+      "id": "c8b3543b08fe982d",
+      "source": "zona_colonial",
+      "date": "2026-12-19",
+      "end": null,
+      "sessions": null,
+      "title": "PASEO CON TURI Y GRINCH · 19 DE DICIEMBRE",
+      "venue": "Parque Colón, Ciudad Colonial",
+      "zone": "Ciudad Colonial",
+      "cat": "Cultura",
+      "cats": [
+        "Cultura"
+      ],
+      "price": 0,
+      "price_max": null,
+      "time": "16:00",
+      "kids": false,
+      "tags": [],
+      "description": "",
+      "ticketUrl": "",
+      "srcName": "Zona Colonial",
+      "srcUrl": "https://zonacolonial.do/actividad/paseo-con-turi-y-grinch-%c2%b7-19-de-diciembre/",
+      "sources": [
+        {
+          "srcName": "Zona Colonial",
+          "srcUrl": "https://zonacolonial.do/actividad/paseo-con-turi-y-grinch-%c2%b7-19-de-diciembre/"
+        }
+      ],
+      "url": "/evento/paseo-con-turi-y-grinch-19-de-diciembre-2026-12-19/"
+    },
+    {
+      "id": "0ad10541d0bb5333",
+      "source": "zona_colonial",
+      "date": "2026-12-19",
+      "end": null,
+      "sessions": null,
+      "title": "VISITA GUIADA «TRAZO INDELEBLE» · ADA BALCÁCER",
+      "venue": "Quinta Dominica, calle Padre Billini #202",
+      "zone": "Ciudad Colonial",
+      "cat": "Cultura",
+      "cats": [
+        "Cultura"
+      ],
+      "price": 0,
+      "price_max": null,
+      "time": "17:00",
+      "kids": false,
+      "tags": [],
+      "description": "",
+      "ticketUrl": "",
+      "srcName": "Zona Colonial",
+      "srcUrl": "https://zonacolonial.do/actividad/visita-guiada-trazo-indeleble-%c2%b7-ada-balcacer/",
+      "sources": [
+        {
+          "srcName": "Zona Colonial",
+          "srcUrl": "https://zonacolonial.do/actividad/visita-guiada-trazo-indeleble-%c2%b7-ada-balcacer/"
+        }
+      ],
+      "venueId": "quinta-dominica",
+      "address": "Calle Padre Billini 202, Ciudad Colonial",
+      "url": "/evento/visita-guiada-trazo-indeleble-ada-balcacer-2026-12-19/"
+    },
+    {
       "id": "aa47ad7082eee776",
       "source": "zona_colonial",
       "date": "2026-12-19",
@@ -1196,6 +1005,36 @@
         }
       ],
       "url": "/evento/aguinaldo-navideno-chu-chu-colonial-19-de-diciembre-2026-12-19/"
+    },
+    {
+      "id": "be836cea57e334bf",
+      "source": "zona_colonial",
+      "date": "2026-12-19",
+      "end": null,
+      "sessions": null,
+      "title": "Museo Vivo en el Alcázar de Colón: Turizoneando Navidad · 19 DE DICIEMBRE",
+      "venue": "Museo Palacio Virreinal Diego Colón",
+      "zone": "Ciudad Colonial",
+      "cat": "Cultura",
+      "cats": [
+        "Cultura"
+      ],
+      "price": 0,
+      "price_max": null,
+      "time": "18:00",
+      "kids": false,
+      "tags": [],
+      "description": "",
+      "ticketUrl": "",
+      "srcName": "Zona Colonial",
+      "srcUrl": "https://zonacolonial.do/actividad/museo-vivo-en-el-alcazar-de-colon-turizoneando-navidad/",
+      "sources": [
+        {
+          "srcName": "Zona Colonial",
+          "srcUrl": "https://zonacolonial.do/actividad/museo-vivo-en-el-alcazar-de-colon-turizoneando-navidad/"
+        }
+      ],
+      "url": "/evento/museo-vivo-en-el-alcazar-de-colon-turizoneando-navidad-19-2026-12-19/"
     },
     {
       "id": "5a88110105f2cb75",

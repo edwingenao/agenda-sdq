@@ -426,6 +426,31 @@
     ]
    }
   },
+  "arbol-de-los-deseos-18-de-diciembre-2026-12-18": {
+   "ids": [
+    "aa0d883828d4d9eb"
+   ],
+   "datos": {
+    "id": "aa0d883828d4d9eb",
+    "date": "2026-12-18",
+    "title": "ÁRBOL DE LOS DESEOS · 18 DE DICIEMBRE",
+    "venue": "Explanada del Convento de los Dominicos, Ciudad Colonial",
+    "zone": "Ciudad Colonial",
+    "cat": "Cultura",
+    "cats": [
+     "Cultura"
+    ],
+    "price": 0,
+    "srcName": "Zona Colonial",
+    "srcUrl": "https://zonacolonial.do/actividad/arbol-de-los-deseos-18-de-diciembre/",
+    "sources": [
+     {
+      "srcName": "Zona Colonial",
+      "srcUrl": "https://zonacolonial.do/actividad/arbol-de-los-deseos-18-de-diciembre/"
+     }
+    ]
+   }
+  },
   "arbol-de-los-deseos-4-de-diciembre-2026-12-04": {
    "ids": [
     "95faef8c9cd69e09"
@@ -1453,6 +1478,62 @@
     ]
    }
   },
+  "cosecha-visual-del-campo-al-concepto-productos-agricolas-2026-12-18": {
+   "ids": [
+    "222bd6b8aa016abc"
+   ],
+   "datos": {
+    "id": "222bd6b8aa016abc",
+    "date": "2026-12-18",
+    "title": "Cosecha visual: \"Del campo al concepto: productos agrícolas como fuente de inspiración creativa\"",
+    "venue": "CCESD",
+    "zone": "Ciudad Colonial",
+    "address": "Calle Arzobispo Meriño 2, Ciudad Colonial",
+    "venueId": "centro-cultural-de-espana",
+    "cat": "Cultura",
+    "cats": [
+     "Cultura"
+    ],
+    "time": "19:00",
+    "description": "Cosecha Visual es una convocatoria dirigida a personas creadoras de distintas disciplinas y a quienes trabajan la tierra, que propone un espacio de co-creación entre arte, diseño y agro a partir de los productos agrícolas y sus residuos. La iniciativa reunirá a 20 participantes e",
+    "srcName": "Centro Cultural de España",
+    "srcUrl": "https://ccesd.aecid.es/w/cosecha-visual-del-campo-al-concepto-productos-agr%C3%ADcolas-como-fuente-de-inspiraci%C3%B3n-creativa-1",
+    "sources": [
+     {
+      "srcName": "Centro Cultural de España",
+      "srcUrl": "https://ccesd.aecid.es/w/cosecha-visual-del-campo-al-concepto-productos-agr%C3%ADcolas-como-fuente-de-inspiraci%C3%B3n-creativa-1"
+     }
+    ]
+   }
+  },
+  "cosecha-visual-del-campo-al-concepto-productos-agricolas-2026-12-18-2": {
+   "ids": [
+    "4c79160c4d2b28c6"
+   ],
+   "datos": {
+    "id": "4c79160c4d2b28c6",
+    "date": "2026-12-18",
+    "title": "Cosecha visual: \"Del campo al concepto: productos agrícolas como fuente de inspiración creativa\"",
+    "venue": "CCESD",
+    "zone": "Ciudad Colonial",
+    "address": "Calle Arzobispo Meriño 2, Ciudad Colonial",
+    "venueId": "centro-cultural-de-espana",
+    "cat": "Cultura",
+    "cats": [
+     "Cultura"
+    ],
+    "time": "19:00",
+    "description": "Cosecha Visual es una convocatoria dirigida a personas creadoras de distintas disciplinas y a quienes trabajan la tierra, que propone un espacio de co-creación entre arte, diseño y agro a partir de los productos agrícolas y sus residuos. La iniciativa reunirá a 20 participantes e",
+    "srcName": "Centro Cultural de España",
+    "srcUrl": "https://ccesd.aecid.es/w/cosecha-visual-del-campo-al-concepto-productos-agr%C3%ADcolas-como-fuente-de-inspiraci%C3%B3n-creativa-",
+    "sources": [
+     {
+      "srcName": "Centro Cultural de España",
+      "srcUrl": "https://ccesd.aecid.es/w/cosecha-visual-del-campo-al-concepto-productos-agr%C3%ADcolas-como-fuente-de-inspiraci%C3%B3n-creativa-"
+     }
+    ]
+   }
+  },
   "coucou-live-jazz-night-2026-12-16": {
    "ids": [
     "d6c2fe4db857adbc"
@@ -2364,6 +2445,33 @@
     ]
    }
   },
+  "exposicion-arqueologia-del-conectar-de-carmen-talavera-18-2026-12-18": {
+   "ids": [
+    "96c668afc6063be3"
+   ],
+   "datos": {
+    "id": "96c668afc6063be3",
+    "date": "2026-12-18",
+    "title": "EXPOSICIÓN: «ARQUEOLOGÍA DEL CONECTAR» DE CARMEN TALAVERA · 18 DE DICIEMBRE",
+    "venue": "Centro Cultural de España en Santo Domingo",
+    "zone": "Ciudad Colonial",
+    "address": "Calle Arzobispo Meriño 2, Ciudad Colonial",
+    "venueId": "centro-cultural-de-espana",
+    "cat": "Arte",
+    "cats": [
+     "Arte"
+    ],
+    "price": 0,
+    "srcName": "Zona Colonial",
+    "srcUrl": "https://zonacolonial.do/actividad/exposicion-arqueologia-del-conectar-de-carmen-talavera-%c2%b7-18-de-diciembre/",
+    "sources": [
+     {
+      "srcName": "Zona Colonial",
+      "srcUrl": "https://zonacolonial.do/actividad/exposicion-arqueologia-del-conectar-de-carmen-talavera-%c2%b7-18-de-diciembre/"
+     }
+    ]
+   }
+  },
   "exposicion-arqueologia-del-conectar-de-carmen-talavera-4-de-2026-12-04": {
    "ids": [
     "67a7d81f528d937e"
@@ -2889,7 +2997,7 @@
    "datos": {
     "id": "6edb46004b2e6508",
     "date": "2026-12-18",
-    "title": "Fiesta Sunset Jazz - 17 años y evento no. 750 con Edwin Benzo Jazz Quartet",
+    "title": "Fiesta Sunset Jazz - 17 años y evento 750 con Edwin Benzo Jazz Quartet",
     "venue": "Dominican Fiesta Hotel - Fiesta Sunset Jazz",
     "zone": "Mirador Sur",
     "venueId": "dominican-fiesta",
@@ -4154,6 +4262,32 @@
     ]
    }
   },
+  "museo-vivo-en-el-alcazar-de-colon-turizoneando-navidad-19-2026-12-19": {
+   "ids": [
+    "be836cea57e334bf"
+   ],
+   "datos": {
+    "id": "be836cea57e334bf",
+    "date": "2026-12-19",
+    "title": "Museo Vivo en el Alcázar de Colón: Turizoneando Navidad · 19 DE DICIEMBRE",
+    "venue": "Museo Palacio Virreinal Diego Colón",
+    "zone": "Ciudad Colonial",
+    "cat": "Cultura",
+    "cats": [
+     "Cultura"
+    ],
+    "price": 0,
+    "time": "18:00",
+    "srcName": "Zona Colonial",
+    "srcUrl": "https://zonacolonial.do/actividad/museo-vivo-en-el-alcazar-de-colon-turizoneando-navidad/",
+    "sources": [
+     {
+      "srcName": "Zona Colonial",
+      "srcUrl": "https://zonacolonial.do/actividad/museo-vivo-en-el-alcazar-de-colon-turizoneando-navidad/"
+     }
+    ]
+   }
+  },
   "musical-infantil-tunicas-de-colores-2027-01-09": {
    "ids": [
     "786e3a4c632c6a65"
@@ -4206,6 +4340,33 @@
      {
       "srcName": "Red Nacional de Museos",
       "srcUrl": "https://museosrd.gob.do/evento/navidad-bajo-el-mar/"
+     }
+    ]
+   }
+  },
+  "navidad-colonial-vol-4-pesebres-mistica-y-maravillas-2026-12-19": {
+   "ids": [
+    "755e4586f1b7a115"
+   ],
+   "datos": {
+    "id": "755e4586f1b7a115",
+    "date": "2026-12-19",
+    "title": "NAVIDAD COLONIAL VOL. 4 · «PESEBRES, MÍSTICA Y MARAVILLAS»",
+    "venue": "Ciudad Colonial, Santo Domingo",
+    "zone": "Ciudad Colonial",
+    "cat": "Cultura",
+    "cats": [
+     "Cultura"
+    ],
+    "price": 1500,
+    "price_max": 1500,
+    "time": "09:30",
+    "srcName": "Zona Colonial",
+    "srcUrl": "https://zonacolonial.do/actividad/navidad-colonial-vol-4-%c2%b7-pesebres-mistica-y-maravillas/",
+    "sources": [
+     {
+      "srcName": "Zona Colonial",
+      "srcUrl": "https://zonacolonial.do/actividad/navidad-colonial-vol-4-%c2%b7-pesebres-mistica-y-maravillas/"
      }
     ]
    }
@@ -4554,6 +4715,32 @@
     ]
    }
   },
+  "paseo-con-turi-y-grinch-19-de-diciembre-2026-12-19": {
+   "ids": [
+    "c8b3543b08fe982d"
+   ],
+   "datos": {
+    "id": "c8b3543b08fe982d",
+    "date": "2026-12-19",
+    "title": "PASEO CON TURI Y GRINCH · 19 DE DICIEMBRE",
+    "venue": "Parque Colón, Ciudad Colonial",
+    "zone": "Ciudad Colonial",
+    "cat": "Cultura",
+    "cats": [
+     "Cultura"
+    ],
+    "price": 0,
+    "time": "16:00",
+    "srcName": "Zona Colonial",
+    "srcUrl": "https://zonacolonial.do/actividad/paseo-con-turi-y-grinch-%c2%b7-19-de-diciembre/",
+    "sources": [
+     {
+      "srcName": "Zona Colonial",
+      "srcUrl": "https://zonacolonial.do/actividad/paseo-con-turi-y-grinch-%c2%b7-19-de-diciembre/"
+     }
+    ]
+   }
+  },
   "pavel-nunez-el-corredor-de-la-27-tu-en-mi-vida-sessions-16-2026-12-16": {
    "ids": [
     "94d36718609b6ae0"
@@ -4591,7 +4778,7 @@
    ],
    "datos": {
     "id": "0addca6c0292ae72",
-    "date": "2026-12-17",
+    "date": "2026-12-18",
     "end": "2026-12-23",
     "title": "Pavel Núñez: Tú en mi vida Sessions",
     "venue": "Casa de Teatro",
@@ -6281,6 +6468,30 @@
     ]
    }
   },
+  "turizoneando-2026-en-la-ciudad-colonial-18-de-diciembre-2026-12-18": {
+   "ids": [
+    "965230928b57c6d5"
+   ],
+   "datos": {
+    "id": "965230928b57c6d5",
+    "date": "2026-12-18",
+    "title": "TURIZONEANDO 2026 EN LA CIUDAD COLONIAL · 18 DE DICIEMBRE",
+    "venue": "Ciudad Colonial",
+    "zone": "Ciudad Colonial",
+    "cat": "Cultura",
+    "cats": [
+     "Cultura"
+    ],
+    "srcName": "Zona Colonial",
+    "srcUrl": "https://zonacolonial.do/actividad/turizoneando-2026-en-la-ciudad-colonial-%c2%b7-18-de-diciembre/",
+    "sources": [
+     {
+      "srcName": "Zona Colonial",
+      "srcUrl": "https://zonacolonial.do/actividad/turizoneando-2026-en-la-ciudad-colonial-%c2%b7-18-de-diciembre/"
+     }
+    ]
+   }
+  },
   "turizoneando-2026-en-la-ciudad-colonial-2026-12-04": {
    "ids": [
     "56378731d31079ff"
@@ -6752,6 +6963,34 @@
      {
       "srcName": "Ticketmax",
       "srcUrl": "https://ticketmax.org/evento/900717/"
+     }
+    ]
+   }
+  },
+  "visita-guiada-trazo-indeleble-ada-balcacer-2026-12-19": {
+   "ids": [
+    "0ad10541d0bb5333"
+   ],
+   "datos": {
+    "id": "0ad10541d0bb5333",
+    "date": "2026-12-19",
+    "title": "VISITA GUIADA «TRAZO INDELEBLE» · ADA BALCÁCER",
+    "venue": "Quinta Dominica, calle Padre Billini #202",
+    "zone": "Ciudad Colonial",
+    "address": "Calle Padre Billini 202, Ciudad Colonial",
+    "venueId": "quinta-dominica",
+    "cat": "Cultura",
+    "cats": [
+     "Cultura"
+    ],
+    "price": 0,
+    "time": "17:00",
+    "srcName": "Zona Colonial",
+    "srcUrl": "https://zonacolonial.do/actividad/visita-guiada-trazo-indeleble-%c2%b7-ada-balcacer/",
+    "sources": [
+     {
+      "srcName": "Zona Colonial",
+      "srcUrl": "https://zonacolonial.do/actividad/visita-guiada-trazo-indeleble-%c2%b7-ada-balcacer/"
      }
     ]
    }

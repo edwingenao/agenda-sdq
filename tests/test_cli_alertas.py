@@ -122,3 +122,32 @@ def test_a_broken_page_still_alerts_right_away(tmp_path, monkeypatch):
     srcs = {"b": make("b", [ev("b")]), "x": make("x", ValueError("mismatched tag"))}
     run(tmp_path, monkeypatch, srcs)
     assert "`x`: ValueError: mismatched tag" in (tmp_path / "alerta.txt").read_text(encoding="utf-8")
+
+
+def _too_many(url="https://ticketmax.org/evento/900788/"):
+    import httpx
+
+    req = httpx.Request("GET", url)
+    return httpx.HTTPStatusError("Client error '429 Too Many Requests'", request=req, response=httpx.Response(429, request=req))
+
+
+def test_429_only_alerts_from_third_run_in_a_row(tmp_path, monkeypatch):
+    """El 18 y 19 dic 2026 Ticketmax respondió 429 y la corrida quedó en rojo cada día: ahora es aviso hasta la 3.ª."""
+    srcs = {"b": make("b", [ev("b")]), "ticketmax": make("ticketmax", _too_many())}
+    alerta = tmp_path / "alerta.txt"
+    for _ in range(2):
+        assert run(tmp_path, monkeypatch, srcs) == 0
+        assert not alerta.exists()
+    run(tmp_path, monkeypatch, srcs)
+    assert "`ticketmax`: HTTPStatusError" in alerta.read_text(encoding="utf-8")
+
+
+def test_events_read_before_a_failure_are_kept(tmp_path, monkeypatch):
+    import json
+
+    err = _too_many()
+    err.partial_events = [ev("parcial")]
+    run(tmp_path, monkeypatch, {"b": make("b", [ev("b")]), "parcial": make("parcial", err)})
+    data = json.loads((tmp_path / "events.json").read_text(encoding="utf-8"))
+    data = data.get("events", data) if isinstance(data, dict) else data
+    assert "https://x.test/parcial" in json.dumps(data)

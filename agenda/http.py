@@ -4,6 +4,8 @@ from __future__ import annotations
 
 import os
 import time
+from email.utils import parsedate_to_datetime
+from datetime import datetime, timezone
 from urllib.parse import urlparse
 
 import httpx
@@ -22,9 +24,32 @@ class Unreachable(Disallowed):
     """El sitio no respondió (DNS, conexión, tiempo agotado o 5xx) al leer robots.txt: suele ser pasajero."""
 
 
+def retry_after_seconds(value: str | None) -> float | None:
+    """Segundos que pide la cabecera Retry-After (número o fecha HTTP); None si no viene o no se entiende."""
+    if not value:
+        return None
+    value = value.strip()
+    if value.isdigit():
+        return float(value)
+    try:
+        when = parsedate_to_datetime(value)
+    except (TypeError, ValueError):
+        return None
+    if when.tzinfo is None:
+        when = when.replace(tzinfo=timezone.utc)
+    return max(0.0, (when - datetime.now(timezone.utc)).total_seconds())
+
+
 class Fetcher:
     ROBOTS_ATTEMPTS = 3
     ROBOTS_RETRY_WAIT = 10.0  # segundos; la espera crece: 10 s y 20 s
+    # 429 (demasiadas peticiones): Ticketmax empezó a responderlo el 18 dic 2026 a mitad de su lista de eventos.
+    # Se espera lo que pida Retry-After (o 30 s, 60 s...), sin pasar de RATE_LIMIT_MAX_WAIT, y desde ahí ese sitio
+    # va más despacio el resto de la corrida (la pausa entre peticiones se duplica, hasta RATE_LIMIT_MAX_DELAY).
+    RATE_LIMIT_ATTEMPTS = 3
+    RATE_LIMIT_WAIT = 30.0
+    RATE_LIMIT_MAX_WAIT = 120.0
+    RATE_LIMIT_MAX_DELAY = 20.0
 
     def __init__(
         self,
@@ -47,6 +72,7 @@ class Fetcher:
         )
         self._robots: dict[str, Protego] = {}
         self._last: dict[str, float] = {}
+        self._slow: dict[str, float] = {}  # pausa mínima subida para un sitio que respondió 429
 
     def close(self) -> None:
         self._client.close()
@@ -91,14 +117,16 @@ class Fetcher:
         if not rp.can_fetch(url, AGENT):
             raise Disallowed(f"robots.txt no permite {url}")
         host = urlparse(url).netloc
-        wait = max(self.default_delay if delay is None else delay, rp.crawl_delay(AGENT) or 0)
+        wait = max(self.default_delay if delay is None else delay, rp.crawl_delay(AGENT) or 0, self._slow.get(host, 0))
         last = self._last.get(host)
         if last is not None:
             elapsed = self._clock() - last
             if elapsed < wait:
                 self._sleep(wait - elapsed)
         err: Exception | None = None
-        for attempt in range(3):
+        failures = 0  # caídas de red o 5xx: hasta 3 intentos, como antes
+        limited = 0  # respuestas 429: su propia cuenta, hasta RATE_LIMIT_ATTEMPTS
+        while True:
             try:
                 r = self._client.get(url, params=params)
                 self._last[host] = self._clock()
@@ -109,8 +137,21 @@ class Fetcher:
             except (httpx.TimeoutException, httpx.TransportError, httpx.HTTPStatusError) as e:
                 err = e
                 self._last[host] = self._clock()
-                if isinstance(e, httpx.HTTPStatusError) and e.response.status_code < 500:
+                status = e.response.status_code if isinstance(e, httpx.HTTPStatusError) else None
+                if status == 429:
+                    limited += 1
+                    self._slow[host] = min(max(wait, 1.0) * 2, self.RATE_LIMIT_MAX_DELAY)
+                    if limited >= self.RATE_LIMIT_ATTEMPTS:
+                        break
+                    asked = retry_after_seconds(e.response.headers.get("Retry-After"))
+                    pause = asked if asked is not None else self.RATE_LIMIT_WAIT * limited
+                    self._sleep(min(pause, self.RATE_LIMIT_MAX_WAIT))
+                    continue
+                if status is not None and status < 500:
                     break
-                self._sleep(2 * (attempt + 1))
+                failures += 1
+                if failures >= 3:
+                    break
+                self._sleep(2 * failures)
         assert err is not None
         raise err

@@ -48,6 +48,11 @@ Si un documento y el código no coinciden, manda el código; actualiza el docume
    seguidas; alerta (rojo y correo) a la 3.ª y luego una vez por semana mientras siga caído. La racha vive en la tabla
    `source_failures` de `data/agenda.db` y se borra cuando la fuente vuelve. Un error de otro tipo (la página cambió, un bug)
    alerta enseguida. Antes del 3 dic 2026 el Teatro Nacional ponía en rojo casi cada corrida por fallas de DNS desde GitHub.
+   Un 429 (demasiadas peticiones) cuenta igual que una caída de red: `agenda/http.py` espera lo que pida `Retry-After`
+   (o 30 y 60 s, nunca más de 120 s), reintenta hasta 3 veces y desde ahí va más despacio con ese sitio. Lo que una fuente leyó
+   antes de fallar se guarda. Ticketmax empezó a responder 429 el 18 dic 2026 y eso puso en rojo las corridas del 18 y 19.
+   La base `data/agenda.db` se guarda en la caché de GitHub también cuando la corrida termina en rojo (antes solo en verde,
+   y los días con una falla se perdía lo leído y la racha de fallas).
 4. **Sitio** (`docs/index.html`, con su CSS en `docs/app.css` y su JavaScript en `docs/app.js`, compartidos por todas las páginas):
    una sola página sin dependencias que carga `/events.json`. Al compartir el enlace sale una vista
    previa (etiquetas Open Graph y `docs/og.png`, 1200×630). Pantallas Bienvenida, Hoy,

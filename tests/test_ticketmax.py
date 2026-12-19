@@ -138,3 +138,28 @@ def test_run_reads_only_santo_domingo_and_skips_unchanged_pages():
 
 def test_registered():
     assert SOURCES["ticketmax"] is Ticketmax
+
+
+def test_a_429_halfway_keeps_what_was_already_read():
+    other = "https://ticketmax.org/evento/999/"
+    home = (
+        '<div class="tm-event-card" data-city="Santo Domingo" data-venue="Casa de Teatro" data-cats="comedia">'
+        f'<a href="{ROBIN}x/">x</a></div>'
+        '<div class="tm-event-card" data-city="Santo Domingo" data-venue="Casa de Teatro" data-cats="comedia">'
+        f'<a href="{other}y/">x</a></div>'
+    )
+
+    def handler(req):
+        if req.url.path == "/robots.txt":
+            return httpx.Response(200, text="User-agent: *\nDisallow: /wp-admin/\n")
+        if str(req.url) == "https://ticketmax.org/":
+            return httpx.Response(200, text=home)
+        return httpx.Response(200, text=EVENT) if str(req.url) == ROBIN else httpx.Response(429)
+
+    f = Fetcher(transport=httpx.MockTransport(handler), sleep=lambda s: None, clock=lambda: 0.0)
+    try:
+        Ticketmax(f, DB(":memory:"), TODAY, "2026-10-07T12:00:00+00:00", log=lambda *_: None).run()
+        raise AssertionError("debió lanzar el 429")
+    except httpx.HTTPStatusError as e:
+        assert e.response.status_code == 429
+        assert [x.url for x in e.partial_events] == [ROBIN]

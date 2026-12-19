@@ -294,3 +294,81 @@ def test_fetcher_gives_up_on_robots_after_three_network_errors():
         assert "tras 3 intentos" in str(e)
     assert calls == ["/robots.txt"] * 3
     assert sleeps == [10.0, 20.0]
+
+
+# --- 429 (demasiadas peticiones): Ticketmax empezó a responderlo el 18 dic 2026 ---
+
+
+def test_fetcher_waits_what_retry_after_asks_on_429_and_retries():
+    sleeps, calls = [], []
+
+    def handler(req):
+        if req.url.path == "/robots.txt":
+            return httpx.Response(404)
+        calls.append(req.url.path)
+        if calls.count("/a") == 1:
+            return httpx.Response(429, headers={"Retry-After": "45"})
+        return httpx.Response(200, text="ok")
+
+    f = _fetcher(handler, sleeps)
+    assert f.get("https://example.org/a").text == "ok"
+    assert calls == ["/a", "/a"]
+    assert sleeps == [45.0]
+
+
+def test_fetcher_429_without_retry_after_backs_off_and_gives_up_after_three():
+    sleeps, calls = [], []
+
+    def handler(req):
+        if req.url.path == "/robots.txt":
+            return httpx.Response(404)
+        calls.append(req.url.path)
+        return httpx.Response(429)
+
+    f = _fetcher(handler, sleeps)
+    try:
+        f.get("https://example.org/a")
+        raise AssertionError("debió lanzar HTTPStatusError")
+    except httpx.HTTPStatusError as e:
+        assert e.response.status_code == 429
+    assert calls == ["/a"] * 3
+    assert sleeps == [30.0, 60.0]
+
+
+def test_fetcher_caps_a_long_retry_after():
+    sleeps, n = [], []
+
+    def handler(req):
+        if req.url.path == "/robots.txt":
+            return httpx.Response(404)
+        n.append(1)
+        return httpx.Response(429, headers={"Retry-After": "3600"}) if len(n) == 1 else httpx.Response(200, text="ok")
+
+    f = _fetcher(handler, sleeps)
+    f.get("https://example.org/a")
+    assert sleeps == [120.0]
+
+
+def test_fetcher_slows_down_a_host_after_429():
+    sleeps, n = [], []
+
+    def handler(req):
+        if req.url.path == "/robots.txt":
+            return httpx.Response(404)
+        n.append(1)
+        return httpx.Response(429, headers={"Retry-After": "0"}) if len(n) == 1 else httpx.Response(200, text="ok")
+
+    f = _fetcher(handler, sleeps)  # pausa normal: 2 s
+    f.get("https://example.org/a")
+    f.get("https://example.org/b")
+    f.get("https://otro.org/c")  # otro sitio: sin cambios
+    assert sleeps == [0.0, 4.0]
+
+
+def test_retry_after_as_http_date():
+    from agenda.http import retry_after_seconds
+
+    assert retry_after_seconds("120") == 120.0
+    assert retry_after_seconds("Wed, 21 Oct 2015 07:28:00 GMT") == 0.0  # ya pasó
+    assert retry_after_seconds("mañana") is None
+    assert retry_after_seconds(None) is None

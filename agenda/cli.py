@@ -25,7 +25,7 @@ def _today(args) -> date:
 
 ALERT_FILE = "data/alerta.txt"
 
-# Un sitio que no responde (DNS, conexión, 5xx) suele volver solo: el Teatro Nacional falla así desde GitHub algunos
+# Un sitio que no responde (DNS, conexión, 5xx) o que pide ir más despacio (429) suele volver solo: el Teatro Nacional falla así desde GitHub algunos
 # días. Esas caídas solo son aviso hasta la 3.ª corrida seguida; desde ahí alertan (corrida en rojo y correo) ese día
 # y luego una vez por semana mientras siga caído. Un error de otro tipo (la página cambió, un bug) alerta enseguida.
 UNREACHABLE_ALERT_AFTER = 3
@@ -37,7 +37,8 @@ def _is_unreachable(e: Exception) -> bool:
         return True
     if isinstance(e, (httpx.TimeoutException, httpx.TransportError)):
         return True
-    return isinstance(e, httpx.HTTPStatusError) and e.response.status_code >= 500
+    # 429 (demasiadas peticiones) es pasajero: Ticketmax lo respondió el 18 y 19 dic 2026 y puso la corrida en rojo.
+    return isinstance(e, httpx.HTTPStatusError) and (e.response.status_code >= 500 or e.response.status_code == 429)
 
 
 def unreachable_should_alert(streak: int) -> bool:
@@ -77,6 +78,10 @@ def cmd_run(args) -> int:
                 events = src.run()
             except Exception as e:  # una fuente rota no debe tumbar a las demás
                 failures += 1
+                # Lo que la fuente alcanzó a leer antes de fallar se guarda: sus páginas ya quedaron marcadas como
+                # vistas y, si no, la próxima corrida las saltaría sin haber guardado nunca sus eventos.
+                for ev in getattr(e, "partial_events", None) or []:
+                    db.upsert_event(ev, now)
                 streak = db.bump_failure(sid, now)
                 if isinstance(e, Disallowed):
                     print(f"   omitida: {e}")

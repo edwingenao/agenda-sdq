@@ -173,7 +173,12 @@ class Ticketmax(Source):
         self.log(f"[{self.id}] {len(cards)} eventos en la portada, {len(wanted)} de Santo Domingo por leer")
         out = []
         for card in wanted:
-            html, fp, changed = self.fetch_page(card["url"])
+            try:
+                html, fp, changed = self.fetch_page(card["url"])
+            except Exception as e:
+                # Si el sitio corta a mitad (p. ej. 429), lo ya leído no se pierde: `agenda run` lo guarda igual.
+                e.partial_events = out  # type: ignore[attr-defined]
+                raise
             if not changed:
                 continue
             ev = parse_event(card, html, self.today)

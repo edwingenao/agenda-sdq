@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-18T16:26:25+00:00",
-  "count": 19,
+  "generated_at": "2026-12-19T15:33:49+00:00",
+  "count": 17,
   "venues": [
     {
       "id": "auditorio-casa-san-pablo",
@@ -39,15 +39,6 @@
       "precision": null
     },
     {
-      "id": "dominican-fiesta",
-      "name": "Dominican Fiesta Hotel & Casino",
-      "address": null,
-      "zone": "Mirador Sur",
-      "lat": null,
-      "lng": null,
-      "precision": null
-    },
-    {
       "id": "escenario-360",
       "name": "Escenario 360",
       "address": null,
@@ -77,15 +68,6 @@
     {
       "id": "iglesia-metodista-libre",
       "name": "Iglesia Metodista Libre",
-      "address": null,
-      "zone": "",
-      "lat": null,
-      "lng": null,
-      "precision": null
-    },
-    {
-      "id": "izbira",
-      "name": "Izbira Centro de Eventos",
       "address": null,
       "zone": "",
       "lat": null,

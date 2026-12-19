@@ -169,9 +169,10 @@
     "ef2fcba62fee462f"
    ],
    "datos": {
-    "id": "ef2fcba62fee462f",
+    "id": "caeae21559164576",
     "date": "2026-12-18",
-    "title": "ANDRÉS RUBIO Y SUS AMIGOS",
+    "end": "2026-12-19",
+    "title": "Andres Rubio y sus amigos",
     "venue": "Casa de Teatro",
     "zone": "Ciudad Colonial",
     "address": "Calle Arzobispo Meriño, Ciudad Colonial",
@@ -180,18 +181,11 @@
     "cats": [
      "Música"
     ],
-    "price": 500,
-    "price_max": 500,
-    "time": "20:00",
     "description": "¡Hola amig@! Espero te encuentres muy bien. Aprovecho para invitarte a mi próximo concierto acustico. Será en mi casa @Casadeteatro en la ciudad colonial. ¡Te espero para que cantemos juntos puro rock en español y algo mas!😎🤠🎸🎶",
     "ticketUrl": "https://tix.do/event/AndresRubioysusamigos-5",
-    "srcName": "Zona Colonial",
-    "srcUrl": "https://zonacolonial.do/actividad/andres-rubio-y-sus-amigos/",
+    "srcName": "TIX",
+    "srcUrl": "https://tix.do/event/AndresRubioysusamigos-5",
     "sources": [
-     {
-      "srcName": "Zona Colonial",
-      "srcUrl": "https://zonacolonial.do/actividad/andres-rubio-y-sus-amigos/"
-     },
      {
       "srcName": "TIX",
       "srcUrl": "https://tix.do/event/AndresRubioysusamigos-5"
@@ -447,6 +441,31 @@
      {
       "srcName": "Zona Colonial",
       "srcUrl": "https://zonacolonial.do/actividad/arbol-de-los-deseos-18-de-diciembre/"
+     }
+    ]
+   }
+  },
+  "arbol-de-los-deseos-19-de-diciembre-2026-12-19": {
+   "ids": [
+    "f0f070c01259d31e"
+   ],
+   "datos": {
+    "id": "f0f070c01259d31e",
+    "date": "2026-12-19",
+    "title": "ÁRBOL DE LOS DESEOS · 19 DE DICIEMBRE",
+    "venue": "Explanada del Convento de los Dominicos, Ciudad Colonial",
+    "zone": "Ciudad Colonial",
+    "cat": "Cultura",
+    "cats": [
+     "Cultura"
+    ],
+    "price": 0,
+    "srcName": "Zona Colonial",
+    "srcUrl": "https://zonacolonial.do/actividad/arbol-de-los-deseos-19-de-diciembre/",
+    "sources": [
+     {
+      "srcName": "Zona Colonial",
+      "srcUrl": "https://zonacolonial.do/actividad/arbol-de-los-deseos-19-de-diciembre/"
      }
     ]
    }
@@ -1478,6 +1497,58 @@
     ]
    }
   },
+  "coro-sacro-polifonico-capilla-de-nuestra-senora-de-los-2026-12-19": {
+   "ids": [
+    "408cfd1e2b37f21e"
+   ],
+   "datos": {
+    "id": "408cfd1e2b37f21e",
+    "date": "2026-12-19",
+    "title": "CORO SACRO POLIFÓNICO · CAPILLA DE NUESTRA SEÑORA DE LOS REMEDIOS · TEMPLOS DE LUZ",
+    "venue": "Capilla de Nuestra Señora de los Remedios, Ciudad Colonial",
+    "zone": "Ciudad Colonial",
+    "cat": "Cultura",
+    "cats": [
+     "Cultura"
+    ],
+    "price": 0,
+    "time": "20:00",
+    "srcName": "Zona Colonial",
+    "srcUrl": "https://zonacolonial.do/actividad/coro-sacro-polifonico-%c2%b7-capilla-de-nuestra-senora-de-los-remedios-%c2%b7-templos-de-luz/",
+    "sources": [
+     {
+      "srcName": "Zona Colonial",
+      "srcUrl": "https://zonacolonial.do/actividad/coro-sacro-polifonico-%c2%b7-capilla-de-nuestra-senora-de-los-remedios-%c2%b7-templos-de-luz/"
+     }
+    ]
+   }
+  },
+  "coro-tropical-navideno-convento-de-los-dominicos-templos-de-2026-12-19": {
+   "ids": [
+    "51137b1b938bdbd9"
+   ],
+   "datos": {
+    "id": "51137b1b938bdbd9",
+    "date": "2026-12-19",
+    "title": "CORO TROPICAL NAVIDEÑO · CONVENTO DE LOS DOMINICOS · TEMPLOS DE LUZ",
+    "venue": "Convento de los Dominicos, calle Padre Billini esquina Hostos, Ciudad Colonial",
+    "zone": "Ciudad Colonial",
+    "cat": "Cultura",
+    "cats": [
+     "Cultura"
+    ],
+    "price": 0,
+    "time": "21:00",
+    "srcName": "Zona Colonial",
+    "srcUrl": "https://zonacolonial.do/actividad/coro-tropical-navideno-%c2%b7-convento-de-los-dominicos-%c2%b7-templos-de-luz/",
+    "sources": [
+     {
+      "srcName": "Zona Colonial",
+      "srcUrl": "https://zonacolonial.do/actividad/coro-tropical-navideno-%c2%b7-convento-de-los-dominicos-%c2%b7-templos-de-luz/"
+     }
+    ]
+   }
+  },
   "cosecha-visual-del-campo-al-concepto-productos-agricolas-2026-12-18": {
    "ids": [
     "222bd6b8aa016abc"
@@ -2472,6 +2543,33 @@
     ]
    }
   },
+  "exposicion-arqueologia-del-conectar-de-carmen-talavera-19-2026-12-19": {
+   "ids": [
+    "db071921dbada70c"
+   ],
+   "datos": {
+    "id": "db071921dbada70c",
+    "date": "2026-12-19",
+    "title": "EXPOSICIÓN: «ARQUEOLOGÍA DEL CONECTAR» DE CARMEN TALAVERA · 19 DE DICIEMBRE",
+    "venue": "Centro Cultural de España en Santo Domingo",
+    "zone": "Ciudad Colonial",
+    "address": "Calle Arzobispo Meriño 2, Ciudad Colonial",
+    "venueId": "centro-cultural-de-espana",
+    "cat": "Arte",
+    "cats": [
+     "Arte"
+    ],
+    "price": 0,
+    "srcName": "Zona Colonial",
+    "srcUrl": "https://zonacolonial.do/actividad/exposicion-arqueologia-del-conectar-de-carmen-talavera-%c2%b7-19-de-diciembre/",
+    "sources": [
+     {
+      "srcName": "Zona Colonial",
+      "srcUrl": "https://zonacolonial.do/actividad/exposicion-arqueologia-del-conectar-de-carmen-talavera-%c2%b7-19-de-diciembre/"
+     }
+    ]
+   }
+  },
   "exposicion-arqueologia-del-conectar-de-carmen-talavera-4-de-2026-12-04": {
    "ids": [
     "67a7d81f528d937e"
@@ -3043,6 +3141,31 @@
     ]
    }
   },
+  "fiesta-sunset-jazz-no-tendra-evento-navidad-2026-2026-12-25": {
+   "ids": [
+    "4ade221d20761eb8"
+   ],
+   "datos": {
+    "id": "4ade221d20761eb8",
+    "date": "2026-12-25",
+    "title": "Fiesta Sunset Jazz no tendrá evento Navidad 2026",
+    "cat": "Música",
+    "cats": [
+     "Música"
+    ],
+    "price": 0,
+    "time": "20:00",
+    "description": "Los organizadores del Fiesta Sunset Jazz, el Dominican Fiesta Hotel y Jazz en Dominicana desean a todos una muy feliz Navidad! Fiesta Sunset Jazz es celebrado cada viernes a partir de las 8:00PM en el Dominican Fiesta Hotel, Piso 8. El hotel está en la Avenida Anacaona 101 del se",
+    "srcName": "Jazz en Dominicana",
+    "srcUrl": "https://www.jazzendominicana.com/2026/12/jazz-en-vivo-en-rd-del-20-al-26-de.html#2026-12-25-fiesta-sunset-jazz-no-tendrá-evento-navidad-2026",
+    "sources": [
+     {
+      "srcName": "Jazz en Dominicana",
+      "srcUrl": "https://www.jazzendominicana.com/2026/12/jazz-en-vivo-en-rd-del-20-al-26-de.html#2026-12-25-fiesta-sunset-jazz-no-tendrá-evento-navidad-2026"
+     }
+    ]
+   }
+  },
   "fiesta-sunset-jazz-presenta-al-edwin-benzo-jazz-quartet-2026-12-18": {
    "ids": [
     "ed15a8f22ab72fbb"
@@ -3510,6 +3633,34 @@
      {
       "srcName": "Jazz en Dominicana",
       "srcUrl": "https://www.jazzendominicana.com/2026/12/jazz-en-vivo-en-rd-del-6-al-12-de.html#2026-12-10-jazz-night"
+     }
+    ]
+   }
+  },
+  "jazz-night-2026-12-24": {
+   "ids": [
+    "c37d88bd63f2a8ed"
+   ],
+   "datos": {
+    "id": "c37d88bd63f2a8ed",
+    "date": "2026-12-24",
+    "title": "Jazz Night",
+    "venue": "The Green Room",
+    "zone": "Piantini",
+    "venueId": "the-green-room",
+    "cat": "Música",
+    "cats": [
+     "Música"
+    ],
+    "price": 0,
+    "time": "21:30",
+    "description": "No habrá - Navidad 2026 Jazz Night at The Green Room, cada jueves a partir de las 9:30PM en The Green Room en la Calle Andrés Julio Aybar 17 segundo piso, del Ensanche Piantini. No cover. Telef de contacto para informaciones y reservas: 809-740-4601. Reserva de boletas a través d",
+    "srcName": "Jazz en Dominicana",
+    "srcUrl": "https://www.jazzendominicana.com/2026/12/jazz-en-vivo-en-rd-del-20-al-26-de.html#2026-12-24-jazz-night",
+    "sources": [
+     {
+      "srcName": "Jazz en Dominicana",
+      "srcUrl": "https://www.jazzendominicana.com/2026/12/jazz-en-vivo-en-rd-del-20-al-26-de.html#2026-12-24-jazz-night"
      }
     ]
    }
@@ -4778,7 +4929,7 @@
    ],
    "datos": {
     "id": "0addca6c0292ae72",
-    "date": "2026-12-18",
+    "date": "2026-12-19",
     "end": "2026-12-23",
     "title": "Pavel Núñez: Tú en mi vida Sessions",
     "venue": "Casa de Teatro",
@@ -4826,6 +4977,34 @@
      {
       "srcName": "TIX",
       "srcUrl": "https://tix.do/event/PavelNunezTuenmividasessions2027-1"
+     }
+    ]
+   }
+  },
+  "pavel-nunez-tu-en-mi-vida-sessions-2027-2027-01-20": {
+   "ids": [
+    "125513c4ef74f886"
+   ],
+   "datos": {
+    "id": "125513c4ef74f886",
+    "date": "2027-01-20",
+    "end": "2027-01-27",
+    "title": "Pavel Núñez: Tú en mi vida sessions 2027",
+    "venue": "The Green Room",
+    "zone": "Piantini",
+    "venueId": "the-green-room",
+    "cat": "Música",
+    "cats": [
+     "Música"
+    ],
+    "description": "Luego de su paso por Estados Unidos con su “Tu en vida Tour “, Pavel y el Corredor de la 27 regresan a RD con “Tú en mi vida SESSIONS”. Hasta entonces la canción queda pausa, suspendida en el espacio que estos compañeros de carretera, El Corredor de la 27 y Pavel, llenarán con c…",
+    "ticketUrl": "https://tix.do/event/PavelNunezTuenmividasessions2027-2",
+    "srcName": "TIX",
+    "srcUrl": "https://tix.do/event/PavelNunezTuenmividasessions2027-2",
+    "sources": [
+     {
+      "srcName": "TIX",
+      "srcUrl": "https://tix.do/event/PavelNunezTuenmividasessions2027-2"
      }
     ]
    }
@@ -5526,6 +5705,32 @@
      {
       "srcName": "Jazz en Dominicana",
       "srcUrl": "https://www.jazzendominicana.com/2026/12/jazz-en-vivo-en-rd-del-13-al-19-de.html#2026-12-17-sandy-gabriel-jazz-residence"
+     }
+    ]
+   }
+  },
+  "serenata-navidena-al-violin-iglesia-de-nuestra-senora-de-la-2026-12-19": {
+   "ids": [
+    "2ef12393b0094a89"
+   ],
+   "datos": {
+    "id": "2ef12393b0094a89",
+    "date": "2026-12-19",
+    "title": "SERENATA NAVIDEÑA AL VIOLÍN · IGLESIA DE NUESTRA SEÑORA DE LA ALTAGRACIA · TEMPLOS DE LUZ",
+    "venue": "Iglesia de Nuestra Señora de la Altagracia, Ciudad Colonial",
+    "zone": "Ciudad Colonial",
+    "cat": "Cultura",
+    "cats": [
+     "Cultura"
+    ],
+    "price": 0,
+    "time": "21:00",
+    "srcName": "Zona Colonial",
+    "srcUrl": "https://zonacolonial.do/actividad/serenata-navidena-al-violin-%c2%b7-iglesia-de-nuestra-senora-de-la-altagracia-%c2%b7-templos-de-luz/",
+    "sources": [
+     {
+      "srcName": "Zona Colonial",
+      "srcUrl": "https://zonacolonial.do/actividad/serenata-navidena-al-violin-%c2%b7-iglesia-de-nuestra-senora-de-la-altagracia-%c2%b7-templos-de-luz/"
      }
     ]
    }
@@ -6492,6 +6697,30 @@
     ]
    }
   },
+  "turizoneando-2026-en-la-ciudad-colonial-19-de-diciembre-2026-12-19": {
+   "ids": [
+    "5cc0e865b113f7e7"
+   ],
+   "datos": {
+    "id": "5cc0e865b113f7e7",
+    "date": "2026-12-19",
+    "title": "TURIZONEANDO 2026 EN LA CIUDAD COLONIAL · 19 DE DICIEMBRE",
+    "venue": "Ciudad Colonial",
+    "zone": "Ciudad Colonial",
+    "cat": "Cultura",
+    "cats": [
+     "Cultura"
+    ],
+    "srcName": "Zona Colonial",
+    "srcUrl": "https://zonacolonial.do/actividad/turizoneando-2026-en-la-ciudad-colonial-%c2%b7-19-de-diciembre/",
+    "sources": [
+     {
+      "srcName": "Zona Colonial",
+      "srcUrl": "https://zonacolonial.do/actividad/turizoneando-2026-en-la-ciudad-colonial-%c2%b7-19-de-diciembre/"
+     }
+    ]
+   }
+  },
   "turizoneando-2026-en-la-ciudad-colonial-2026-12-04": {
    "ids": [
     "56378731d31079ff"
@@ -6739,6 +6968,32 @@
      {
       "srcName": "Zona Colonial",
       "srcUrl": "https://zonacolonial.do/actividad/velada-conmemorativa-natalicio-carlos-gardel/"
+     }
+    ]
+   }
+  },
+  "velada-de-piano-iglesia-regina-angelorum-templos-de-luz-2026-12-19": {
+   "ids": [
+    "7b9fcb3364e5fae7"
+   ],
+   "datos": {
+    "id": "7b9fcb3364e5fae7",
+    "date": "2026-12-19",
+    "title": "VELADA DE PIANO · IGLESIA REGINA ANGELORUM · TEMPLOS DE LUZ",
+    "venue": "Iglesia Regina Angelorum, calle Padre Billini esquina José Reyes, Ciudad Colonial",
+    "zone": "Ciudad Colonial",
+    "cat": "Cultura",
+    "cats": [
+     "Cultura"
+    ],
+    "price": 0,
+    "time": "20:00",
+    "srcName": "Zona Colonial",
+    "srcUrl": "https://zonacolonial.do/actividad/velada-de-piano-%c2%b7-iglesia-regina-angelorum-%c2%b7-templos-de-luz/",
+    "sources": [
+     {
+      "srcName": "Zona Colonial",
+      "srcUrl": "https://zonacolonial.do/actividad/velada-de-piano-%c2%b7-iglesia-regina-angelorum-%c2%b7-templos-de-luz/"
      }
     ]
    }

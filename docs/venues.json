@@ -1,19 +1,10 @@
 {
-  "generated_at": "2026-12-19T15:33:49+00:00",
+  "generated_at": "2026-12-20T15:48:29+00:00",
   "count": 17,
   "venues": [
     {
       "id": "auditorio-casa-san-pablo",
       "name": "Auditorio Casa San Pablo",
-      "address": null,
-      "zone": "",
-      "lat": null,
-      "lng": null,
-      "precision": null
-    },
-    {
-      "id": "bloom-sdq",
-      "name": "Bloom SDQ",
       "address": null,
       "zone": "",
       "lat": null,
@@ -84,6 +75,15 @@
       "precision": null
     },
     {
+      "id": "museo-de-la-catedral",
+      "name": "Museo de la Catedral",
+      "address": "Calle Isabel la Católica 103, Ciudad Colonial",
+      "zone": "Ciudad Colonial",
+      "lat": null,
+      "lng": null,
+      "precision": null
+    },
+    {
       "id": "pabellon-fama-deporte",
       "name": "Pabellón de la Fama del Deporte Dominicano",
       "address": null,
@@ -102,19 +102,10 @@
       "precision": null
     },
     {
-      "id": "quinta-dominica",
-      "name": "Quinta Dominica",
-      "address": "Calle Padre Billini 202, Ciudad Colonial",
-      "zone": "Ciudad Colonial",
-      "lat": null,
-      "lng": null,
-      "precision": null
-    },
-    {
-      "id": "republica-brewing",
-      "name": "República Brewing",
+      "id": "plaza-de-espana",
+      "name": "Plaza de España",
       "address": null,
-      "zone": "",
+      "zone": "Ciudad Colonial",
       "lat": null,
       "lng": null,
       "precision": null
@@ -127,6 +118,15 @@
       "lat": 18.47694,
       "lng": -69.88567,
       "precision": "edificio"
+    },
+    {
+      "id": "teatro-guloya",
+      "name": "Teatro Guloya",
+      "address": "Arzobispo Portes 205, Ciudad Colonial",
+      "zone": "Ciudad Colonial",
+      "lat": null,
+      "lng": null,
+      "precision": null
     },
     {
       "id": "teatro-nacional",

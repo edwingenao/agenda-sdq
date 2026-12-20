@@ -83,6 +83,32 @@
     ]
    }
   },
+  "aguinaldo-navideno-chu-chu-colonial-20-de-diciembre-2026-12-20": {
+   "ids": [
+    "086888ea2765850b"
+   ],
+   "datos": {
+    "id": "086888ea2765850b",
+    "date": "2026-12-20",
+    "title": "AGUINALDO NAVIDEÑO · CHU CHU COLONIAL · 20 DE DICIEMBRE",
+    "venue": "Recorrido",
+    "zone": "Ciudad Colonial",
+    "cat": "Cultura",
+    "cats": [
+     "Cultura"
+    ],
+    "price": 0,
+    "time": "18:00",
+    "srcName": "Zona Colonial",
+    "srcUrl": "https://zonacolonial.do/actividad/aguinaldo-navideno-%c2%b7-chu-chu-colonial-%c2%b7-20-de-diciembre/",
+    "sources": [
+     {
+      "srcName": "Zona Colonial",
+      "srcUrl": "https://zonacolonial.do/actividad/aguinaldo-navideno-%c2%b7-chu-chu-colonial-%c2%b7-20-de-diciembre/"
+     }
+    ]
+   }
+  },
   "aguinaldo-navideno-navidad-centro-leon-2026-2026-12-05": {
    "ids": [
     "588b7ef95f47aa6e"
@@ -470,6 +496,31 @@
     ]
    }
   },
+  "arbol-de-los-deseos-20-de-diciembre-2026-12-20": {
+   "ids": [
+    "7eedd8ab56af1f1b"
+   ],
+   "datos": {
+    "id": "7eedd8ab56af1f1b",
+    "date": "2026-12-20",
+    "title": "ÁRBOL DE LOS DESEOS · 20 DE DICIEMBRE",
+    "venue": "Explanada del Convento de los Dominicos, Ciudad Colonial",
+    "zone": "Ciudad Colonial",
+    "cat": "Cultura",
+    "cats": [
+     "Cultura"
+    ],
+    "price": 0,
+    "srcName": "Zona Colonial",
+    "srcUrl": "https://zonacolonial.do/actividad/arbol-de-los-deseos-20-de-diciembre/",
+    "sources": [
+     {
+      "srcName": "Zona Colonial",
+      "srcUrl": "https://zonacolonial.do/actividad/arbol-de-los-deseos-20-de-diciembre/"
+     }
+    ]
+   }
+  },
   "arbol-de-los-deseos-4-de-diciembre-2026-12-04": {
    "ids": [
     "95faef8c9cd69e09"
@@ -728,6 +779,34 @@
      {
       "srcName": "Zona Colonial",
       "srcUrl": "https://zonacolonial.do/actividad/bodas-de-sangre-en-casa-de-teatro-%c2%b7-4-de-diciembre/"
+     }
+    ]
+   }
+  },
+  "bonye-en-las-ruinas-de-san-francisco-20-de-diciembre-2026-12-20": {
+   "ids": [
+    "ebd3fc4be593ef58"
+   ],
+   "datos": {
+    "id": "ebd3fc4be593ef58",
+    "date": "2026-12-20",
+    "title": "BONYÉ EN LAS RUINAS DE SAN FRANCISCO · 20 DE DICIEMBRE",
+    "venue": "Ruinas de San Francisco, Ciudad Colonial",
+    "zone": "Ciudad Colonial",
+    "address": "Calle Hostos, Zona Colonial",
+    "venueId": "ruinas-san-francisco",
+    "cat": "Cultura",
+    "cats": [
+     "Cultura"
+    ],
+    "price": 0,
+    "time": "18:00",
+    "srcName": "Zona Colonial",
+    "srcUrl": "https://zonacolonial.do/actividad/bonye-en-las-ruinas-de-san-francisco-%c2%b7-20-de-diciembre/",
+    "sources": [
+     {
+      "srcName": "Zona Colonial",
+      "srcUrl": "https://zonacolonial.do/actividad/bonye-en-las-ruinas-de-san-francisco-%c2%b7-20-de-diciembre/"
      }
     ]
    }
@@ -1523,6 +1602,32 @@
     ]
    }
   },
+  "coro-sacro-polifonico-capilla-de-nuestra-senora-de-los-2026-12-20": {
+   "ids": [
+    "431749e7ca009c3d"
+   ],
+   "datos": {
+    "id": "431749e7ca009c3d",
+    "date": "2026-12-20",
+    "title": "CORO SACRO POLIFÓNICO · CAPILLA DE NUESTRA SEÑORA DE LOS REMEDIOS · TEMPLOS DE LUZ · 20 DE DICIEMBRE",
+    "venue": "Capilla de Nuestra Señora de los Remedios, Ciudad Colonial",
+    "zone": "Ciudad Colonial",
+    "cat": "Cultura",
+    "cats": [
+     "Cultura"
+    ],
+    "price": 0,
+    "time": "20:00",
+    "srcName": "Zona Colonial",
+    "srcUrl": "https://zonacolonial.do/actividad/coro-sacro-polifonico-%c2%b7-capilla-de-nuestra-senora-de-los-remedios-%c2%b7-templos-de-luz-%c2%b7-20-de-diciembre/",
+    "sources": [
+     {
+      "srcName": "Zona Colonial",
+      "srcUrl": "https://zonacolonial.do/actividad/coro-sacro-polifonico-%c2%b7-capilla-de-nuestra-senora-de-los-remedios-%c2%b7-templos-de-luz-%c2%b7-20-de-diciembre/"
+     }
+    ]
+   }
+  },
   "coro-tropical-navideno-convento-de-los-dominicos-templos-de-2026-12-19": {
    "ids": [
     "51137b1b938bdbd9"
@@ -1545,6 +1650,32 @@
      {
       "srcName": "Zona Colonial",
       "srcUrl": "https://zonacolonial.do/actividad/coro-tropical-navideno-%c2%b7-convento-de-los-dominicos-%c2%b7-templos-de-luz/"
+     }
+    ]
+   }
+  },
+  "coro-tropical-navideno-convento-de-los-dominicos-templos-de-2026-12-20": {
+   "ids": [
+    "087f117da82e881f"
+   ],
+   "datos": {
+    "id": "087f117da82e881f",
+    "date": "2026-12-20",
+    "title": "CORO TROPICAL NAVIDEÑO · CONVENTO DE LOS DOMINICOS · TEMPLOS DE LUZ · 20 DE DICIEMBRE",
+    "venue": "Convento de los Dominicos, calle Padre Billini esquina Hostos, Ciudad Colonial",
+    "zone": "Ciudad Colonial",
+    "cat": "Cultura",
+    "cats": [
+     "Cultura"
+    ],
+    "price": 0,
+    "time": "18:00",
+    "srcName": "Zona Colonial",
+    "srcUrl": "https://zonacolonial.do/actividad/coro-tropical-navideno-%c2%b7-convento-de-los-dominicos-%c2%b7-templos-de-luz-%c2%b7-20-de-diciembre/",
+    "sources": [
+     {
+      "srcName": "Zona Colonial",
+      "srcUrl": "https://zonacolonial.do/actividad/coro-tropical-navideno-%c2%b7-convento-de-los-dominicos-%c2%b7-templos-de-luz-%c2%b7-20-de-diciembre/"
      }
     ]
    }
@@ -1825,6 +1956,34 @@
      {
       "srcName": "Zona Colonial",
       "srcUrl": "https://zonacolonial.do/actividad/dapatres-musica-en-el-parque/"
+     }
+    ]
+   }
+  },
+  "de-lorca-elvira-taveras-teatro-guloya-2026-12-21": {
+   "ids": [
+    "3bd5edb52b5df73d"
+   ],
+   "datos": {
+    "id": "3bd5edb52b5df73d",
+    "date": "2026-12-21",
+    "title": "DE LORCA · ELVIRA TAVERAS · TEATRO GULOYA",
+    "venue": "Sala Otto Coro, Teatro Guloya",
+    "address": "Arzobispo Portes 205, Ciudad Colonial",
+    "venueId": "teatro-guloya",
+    "cat": "Teatro",
+    "cats": [
+     "Teatro"
+    ],
+    "price": 500,
+    "price_max": 500,
+    "time": "20:00",
+    "srcName": "Zona Colonial",
+    "srcUrl": "https://zonacolonial.do/actividad/de-lorca-%c2%b7-elvira-taveras-%c2%b7-teatro-guloya/",
+    "sources": [
+     {
+      "srcName": "Zona Colonial",
+      "srcUrl": "https://zonacolonial.do/actividad/de-lorca-%c2%b7-elvira-taveras-%c2%b7-teatro-guloya/"
      }
     ]
    }
@@ -2273,6 +2432,32 @@
     ]
    }
   },
+  "ensamble-de-camara-navideno-iglesia-de-nuestra-senora-de-2026-12-20": {
+   "ids": [
+    "fb05a53c6bbce1d5"
+   ],
+   "datos": {
+    "id": "fb05a53c6bbce1d5",
+    "date": "2026-12-20",
+    "title": "ENSAMBLE DE CÁMARA NAVIDEÑO · IGLESIA DE NUESTRA SEÑORA DE LAS MERCEDES · TEMPLOS DE LUZ · 20 DE DICIEMBRE",
+    "venue": "Iglesia de Nuestra Señora de las Mercedes, calle Las Mercedes, Ciudad Colonial",
+    "zone": "Ciudad Colonial",
+    "cat": "Cultura",
+    "cats": [
+     "Cultura"
+    ],
+    "price": 0,
+    "time": "19:00",
+    "srcName": "Zona Colonial",
+    "srcUrl": "https://zonacolonial.do/actividad/ensamble-de-camara-navideno-%c2%b7-iglesia-de-nuestra-senora-de-las-mercedes-%c2%b7-templos-de-luz-%c2%b7-20-de-diciembre/",
+    "sources": [
+     {
+      "srcName": "Zona Colonial",
+      "srcUrl": "https://zonacolonial.do/actividad/ensamble-de-camara-navideno-%c2%b7-iglesia-de-nuestra-senora-de-las-mercedes-%c2%b7-templos-de-luz-%c2%b7-20-de-diciembre/"
+     }
+    ]
+   }
+  },
   "entrepatio-navideno-tardeo-cultural-2026-12-05": {
    "ids": [
     "5217e4b0f26186a0"
@@ -2566,6 +2751,33 @@
      {
       "srcName": "Zona Colonial",
       "srcUrl": "https://zonacolonial.do/actividad/exposicion-arqueologia-del-conectar-de-carmen-talavera-%c2%b7-19-de-diciembre/"
+     }
+    ]
+   }
+  },
+  "exposicion-arqueologia-del-conectar-de-carmen-talavera-20-2026-12-20": {
+   "ids": [
+    "10d2e323e8615ca2"
+   ],
+   "datos": {
+    "id": "10d2e323e8615ca2",
+    "date": "2026-12-20",
+    "title": "EXPOSICIÓN: «ARQUEOLOGÍA DEL CONECTAR» DE CARMEN TALAVERA · 20 DE DICIEMBRE",
+    "venue": "Centro Cultural de España en Santo Domingo",
+    "zone": "Ciudad Colonial",
+    "address": "Calle Arzobispo Meriño 2, Ciudad Colonial",
+    "venueId": "centro-cultural-de-espana",
+    "cat": "Arte",
+    "cats": [
+     "Arte"
+    ],
+    "price": 0,
+    "srcName": "Zona Colonial",
+    "srcUrl": "https://zonacolonial.do/actividad/exposicion-arqueologia-del-conectar-de-carmen-talavera-%c2%b7-20-de-diciembre/",
+    "sources": [
+     {
+      "srcName": "Zona Colonial",
+      "srcUrl": "https://zonacolonial.do/actividad/exposicion-arqueologia-del-conectar-de-carmen-talavera-%c2%b7-20-de-diciembre/"
      }
     ]
    }
@@ -3027,6 +3239,32 @@
      {
       "srcName": "Zona Colonial",
       "srcUrl": "https://zonacolonial.do/actividad/feria-del-libro-de-la-zona-colonial/"
+     }
+    ]
+   }
+  },
+  "feria-del-libro-de-la-zona-colonial-20-de-diciembre-2026-12-20": {
+   "ids": [
+    "d19d23e7fddc7774"
+   ],
+   "datos": {
+    "id": "d19d23e7fddc7774",
+    "date": "2026-12-20",
+    "title": "Feria del Libro de la Zona Colonial · 20 DE DICIEMBRE",
+    "venue": "El Conde esquina Duarte",
+    "zone": "Ciudad Colonial",
+    "cat": "Cultura",
+    "cats": [
+     "Cultura"
+    ],
+    "price": 0,
+    "time": "10:00",
+    "srcName": "Zona Colonial",
+    "srcUrl": "https://zonacolonial.do/actividad/feria-del-libro-de-la-zona-colonial-%c2%b7-20-de-diciembre/",
+    "sources": [
+     {
+      "srcName": "Zona Colonial",
+      "srcUrl": "https://zonacolonial.do/actividad/feria-del-libro-de-la-zona-colonial-%c2%b7-20-de-diciembre/"
      }
     ]
    }
@@ -3779,6 +4017,33 @@
     ]
    }
   },
+  "la-marimba-grandes-conciertos-turizoneando-20-de-diciembre-2026-12-20": {
+   "ids": [
+    "bcf1de24f1e97e46"
+   ],
+   "datos": {
+    "id": "bcf1de24f1e97e46",
+    "date": "2026-12-20",
+    "title": "LA MARIMBA · GRANDES CONCIERTOS · TURIZONEANDO · 20 DE DICIEMBRE",
+    "venue": "Plaza de España, Ciudad Colonial",
+    "zone": "Ciudad Colonial",
+    "venueId": "plaza-de-espana",
+    "cat": "Música",
+    "cats": [
+     "Música"
+    ],
+    "price": 0,
+    "time": "19:00",
+    "srcName": "Zona Colonial",
+    "srcUrl": "https://zonacolonial.do/actividad/la-marimba-%c2%b7-grandes-conciertos-%c2%b7-turizoneando-%c2%b7-20-de-diciembre/",
+    "sources": [
+     {
+      "srcName": "Zona Colonial",
+      "srcUrl": "https://zonacolonial.do/actividad/la-marimba-%c2%b7-grandes-conciertos-%c2%b7-turizoneando-%c2%b7-20-de-diciembre/"
+     }
+    ]
+   }
+  },
   "la-orden-del-tropico-2026-12-18": {
    "ids": [
     "2a57b916a607fd56"
@@ -4439,6 +4704,32 @@
     ]
    }
   },
+  "museo-vivo-en-el-alcazar-de-colon-turizoneando-navidad-20-2026-12-20": {
+   "ids": [
+    "8d5e0d1bce151242"
+   ],
+   "datos": {
+    "id": "8d5e0d1bce151242",
+    "date": "2026-12-20",
+    "title": "Museo Vivo en el Alcázar de Colón: Turizoneando Navidad · 20 DE DICIEMBRE",
+    "venue": "Museo Palacio Virreinal Diego Colón",
+    "zone": "Ciudad Colonial",
+    "cat": "Cultura",
+    "cats": [
+     "Cultura"
+    ],
+    "price": 0,
+    "time": "18:00",
+    "srcName": "Zona Colonial",
+    "srcUrl": "https://zonacolonial.do/actividad/museo-vivo-en-el-alcazar-de-colon-turizoneando-navidad-%c2%b7-20-de-diciembre/",
+    "sources": [
+     {
+      "srcName": "Zona Colonial",
+      "srcUrl": "https://zonacolonial.do/actividad/museo-vivo-en-el-alcazar-de-colon-turizoneando-navidad-%c2%b7-20-de-diciembre/"
+     }
+    ]
+   }
+  },
   "musical-infantil-tunicas-de-colores-2027-01-09": {
    "ids": [
     "786e3a4c632c6a65"
@@ -4518,6 +4809,35 @@
      {
       "srcName": "Zona Colonial",
       "srcUrl": "https://zonacolonial.do/actividad/navidad-colonial-vol-4-%c2%b7-pesebres-mistica-y-maravillas/"
+     }
+    ]
+   }
+  },
+  "navidad-como-en-casa-con-maria-gracia-y-sibelle-marquez-2026-12-21": {
+   "ids": [
+    "a54cd82ca1399b09"
+   ],
+   "datos": {
+    "id": "a54cd82ca1399b09",
+    "date": "2026-12-21",
+    "title": "NAVIDAD COMO EN CASA · CON MARÍA GRACIA Y SIBELLE MÁRQUEZ",
+    "venue": "Claustro del Museo de la Catedral, calle Isabel la Católica #103, Ciudad Colonial",
+    "zone": "Ciudad Colonial",
+    "address": "Calle Isabel la Católica 103, Ciudad Colonial",
+    "venueId": "museo-de-la-catedral",
+    "cat": "Cultura",
+    "cats": [
+     "Cultura"
+    ],
+    "price": 2000,
+    "price_max": 2000,
+    "time": "20:00",
+    "srcName": "Zona Colonial",
+    "srcUrl": "https://zonacolonial.do/actividad/navidad-como-en-casa-%c2%b7-con-maria-gracia-y-sibelle-marquez/",
+    "sources": [
+     {
+      "srcName": "Zona Colonial",
+      "srcUrl": "https://zonacolonial.do/actividad/navidad-como-en-casa-%c2%b7-con-maria-gracia-y-sibelle-marquez/"
      }
     ]
    }
@@ -4695,7 +5015,7 @@
      "Teatro"
     ],
     "price": 500,
-    "time": "18:00",
+    "time": "20:00",
     "description": "NOTI-ANTAÑO Nuestros corresponsales están listos para compartir la mejor noticia de hace 2mil años. Un elenco integrado por cantores, actores y reporteros te hará vivir la Navidad otra vez. Obra de Navidad. Los fondos serán usados para la construcción de un aula para los niños d…",
     "ticketUrl": "https://ticketmax.org/evento/259078/",
     "srcName": "Ticketmax",
@@ -4892,6 +5212,32 @@
     ]
    }
   },
+  "paseo-con-turi-y-grinch-20-de-diciembre-2026-12-20": {
+   "ids": [
+    "f5f898e92860b588"
+   ],
+   "datos": {
+    "id": "f5f898e92860b588",
+    "date": "2026-12-20",
+    "title": "PASEO CON TURI Y GRINCH · 20 DE DICIEMBRE",
+    "venue": "Parque Colón, Ciudad Colonial",
+    "zone": "Ciudad Colonial",
+    "cat": "Cultura",
+    "cats": [
+     "Cultura"
+    ],
+    "price": 0,
+    "time": "16:00",
+    "srcName": "Zona Colonial",
+    "srcUrl": "https://zonacolonial.do/actividad/paseo-con-turi-y-grinch-%c2%b7-20-de-diciembre/",
+    "sources": [
+     {
+      "srcName": "Zona Colonial",
+      "srcUrl": "https://zonacolonial.do/actividad/paseo-con-turi-y-grinch-%c2%b7-20-de-diciembre/"
+     }
+    ]
+   }
+  },
   "pavel-nunez-el-corredor-de-la-27-tu-en-mi-vida-sessions-16-2026-12-16": {
    "ids": [
     "94d36718609b6ae0"
@@ -4929,7 +5275,7 @@
    ],
    "datos": {
     "id": "0addca6c0292ae72",
-    "date": "2026-12-19",
+    "date": "2026-12-20",
     "end": "2026-12-23",
     "title": "Pavel Núñez: Tú en mi vida Sessions",
     "venue": "Casa de Teatro",
@@ -5735,6 +6081,32 @@
     ]
    }
   },
+  "serenata-navidena-al-violin-iglesia-de-nuestra-senora-de-la-2026-12-20": {
+   "ids": [
+    "dbef73c4b4bb1439"
+   ],
+   "datos": {
+    "id": "dbef73c4b4bb1439",
+    "date": "2026-12-20",
+    "title": "SERENATA NAVIDEÑA AL VIOLÍN · IGLESIA DE NUESTRA SEÑORA DE LA ALTAGRACIA · TEMPLOS DE LUZ · 20 DE DICIEMBRE",
+    "venue": "Iglesia de Nuestra Señora de la Altagracia, Ciudad Colonial",
+    "zone": "Ciudad Colonial",
+    "cat": "Cultura",
+    "cats": [
+     "Cultura"
+    ],
+    "price": 0,
+    "time": "18:00",
+    "srcName": "Zona Colonial",
+    "srcUrl": "https://zonacolonial.do/actividad/serenata-navidena-al-violin-%c2%b7-iglesia-de-nuestra-senora-de-la-altagracia-%c2%b7-templos-de-luz-%c2%b7-20-de-diciembre/",
+    "sources": [
+     {
+      "srcName": "Zona Colonial",
+      "srcUrl": "https://zonacolonial.do/actividad/serenata-navidena-al-violin-%c2%b7-iglesia-de-nuestra-senora-de-la-altagracia-%c2%b7-templos-de-luz-%c2%b7-20-de-diciembre/"
+     }
+    ]
+   }
+  },
   "shalim-y-dos-veintiseis-tributo-a-mana-2026-12-05": {
    "ids": [
     "1c9142c2ebea655c"
@@ -5906,6 +6278,32 @@
     ]
    }
   },
+  "suspiritos-de-la-fortuna-20-de-diciembre-2026-12-20": {
+   "ids": [
+    "fcc410285d12d7a8"
+   ],
+   "datos": {
+    "id": "fcc410285d12d7a8",
+    "date": "2026-12-20",
+    "title": "SUSPIRITOS DE LA FORTUNA · 20 DE DICIEMBRE",
+    "venue": "Convento de los Dominicos, Ciudad Colonial",
+    "zone": "Ciudad Colonial",
+    "cat": "Cultura",
+    "cats": [
+     "Cultura"
+    ],
+    "price": 0,
+    "time": "18:00",
+    "srcName": "Zona Colonial",
+    "srcUrl": "https://zonacolonial.do/actividad/suspiritos-de-la-fortuna-%c2%b7-20-de-diciembre/",
+    "sources": [
+     {
+      "srcName": "Zona Colonial",
+      "srcUrl": "https://zonacolonial.do/actividad/suspiritos-de-la-fortuna-%c2%b7-20-de-diciembre/"
+     }
+    ]
+   }
+  },
   "suspiritos-de-la-fortuna-2026-12-06": {
    "ids": [
     "1a86ea402b11c687"
@@ -6053,6 +6451,33 @@
     ]
    }
   },
+  "tarde-de-parque-conjunto-santo-domingo-20-de-diciembre-2026-12-20": {
+   "ids": [
+    "22c8ba0f131b625e"
+   ],
+   "datos": {
+    "id": "22c8ba0f131b625e",
+    "date": "2026-12-20",
+    "title": "TARDE DE PARQUE · CONJUNTO SANTO DOMINGO · 20 DE DICIEMBRE",
+    "venue": "Parque Pellerano Castro, Ciudad Colonial",
+    "zone": "Ciudad Colonial",
+    "venueId": "parque-pellerano-castro",
+    "cat": "Cultura",
+    "cats": [
+     "Cultura"
+    ],
+    "price": 0,
+    "time": "18:00",
+    "srcName": "Zona Colonial",
+    "srcUrl": "https://zonacolonial.do/actividad/tarde-de-parque-%c2%b7-conjunto-santo-domingo-%c2%b7-20-de-diciembre/",
+    "sources": [
+     {
+      "srcName": "Zona Colonial",
+      "srcUrl": "https://zonacolonial.do/actividad/tarde-de-parque-%c2%b7-conjunto-santo-domingo-%c2%b7-20-de-diciembre/"
+     }
+    ]
+   }
+  },
   "tarde-de-parque-conjunto-santo-domingo-2026-12-05": {
    "ids": [
     "0212595601da26d5"
@@ -6157,6 +6582,32 @@
      {
       "srcName": "Zona Colonial",
       "srcUrl": "https://zonacolonial.do/actividad/templos-de-luz-%c2%b7-19-de-diciembre/"
+     }
+    ]
+   }
+  },
+  "templos-de-luz-20-de-diciembre-2026-12-20": {
+   "ids": [
+    "d72e9f3b9785a0c1"
+   ],
+   "datos": {
+    "id": "d72e9f3b9785a0c1",
+    "date": "2026-12-20",
+    "title": "TEMPLOS DE LUZ · 20 DE DICIEMBRE",
+    "venue": "Templos de la Zona",
+    "zone": "Ciudad Colonial",
+    "cat": "Cultura",
+    "cats": [
+     "Cultura"
+    ],
+    "price": 0,
+    "time": "18:00",
+    "srcName": "Zona Colonial",
+    "srcUrl": "https://zonacolonial.do/actividad/templos-de-luz-%c2%b7-20-de-diciembre/",
+    "sources": [
+     {
+      "srcName": "Zona Colonial",
+      "srcUrl": "https://zonacolonial.do/actividad/templos-de-luz-%c2%b7-20-de-diciembre/"
      }
     ]
    }
@@ -6307,6 +6758,33 @@
      {
       "srcName": "Zona Colonial",
       "srcUrl": "https://zonacolonial.do/actividad/obra-teatral-y-musical-todo-estara-bien-%c2%b7-11-de-diciembre/"
+     }
+    ]
+   }
+  },
+  "toque-profundo-grandes-conciertos-turizoneando-20-de-2026-12-20": {
+   "ids": [
+    "217dc2bff0ea38b3"
+   ],
+   "datos": {
+    "id": "217dc2bff0ea38b3",
+    "date": "2026-12-20",
+    "title": "TOQUE PROFUNDO · GRANDES CONCIERTOS · TURIZONEANDO · 20 DE DICIEMBRE",
+    "venue": "Plaza de España, Ciudad Colonial",
+    "zone": "Ciudad Colonial",
+    "venueId": "plaza-de-espana",
+    "cat": "Música",
+    "cats": [
+     "Música"
+    ],
+    "price": 0,
+    "time": "19:00",
+    "srcName": "Zona Colonial",
+    "srcUrl": "https://zonacolonial.do/actividad/toque-profundo-%c2%b7-grandes-conciertos-%c2%b7-turizoneando-%c2%b7-20-de-diciembre/",
+    "sources": [
+     {
+      "srcName": "Zona Colonial",
+      "srcUrl": "https://zonacolonial.do/actividad/toque-profundo-%c2%b7-grandes-conciertos-%c2%b7-turizoneando-%c2%b7-20-de-diciembre/"
      }
     ]
    }
@@ -6721,6 +7199,30 @@
     ]
    }
   },
+  "turizoneando-2026-en-la-ciudad-colonial-20-de-diciembre-2026-12-20": {
+   "ids": [
+    "32ac1cf231c0a283"
+   ],
+   "datos": {
+    "id": "32ac1cf231c0a283",
+    "date": "2026-12-20",
+    "title": "TURIZONEANDO 2026 EN LA CIUDAD COLONIAL · 20 DE DICIEMBRE",
+    "venue": "Ciudad Colonial",
+    "zone": "Ciudad Colonial",
+    "cat": "Cultura",
+    "cats": [
+     "Cultura"
+    ],
+    "srcName": "Zona Colonial",
+    "srcUrl": "https://zonacolonial.do/actividad/turizoneando-2026-en-la-ciudad-colonial-%c2%b7-20-de-diciembre/",
+    "sources": [
+     {
+      "srcName": "Zona Colonial",
+      "srcUrl": "https://zonacolonial.do/actividad/turizoneando-2026-en-la-ciudad-colonial-%c2%b7-20-de-diciembre/"
+     }
+    ]
+   }
+  },
   "turizoneando-2026-en-la-ciudad-colonial-2026-12-04": {
    "ids": [
     "56378731d31079ff"
@@ -6968,6 +7470,32 @@
      {
       "srcName": "Zona Colonial",
       "srcUrl": "https://zonacolonial.do/actividad/velada-conmemorativa-natalicio-carlos-gardel/"
+     }
+    ]
+   }
+  },
+  "velada-de-piano-iglesia-regina-angelorum-templos-de-luz-20-2026-12-20": {
+   "ids": [
+    "d2fdcae8290d2a39"
+   ],
+   "datos": {
+    "id": "d2fdcae8290d2a39",
+    "date": "2026-12-20",
+    "title": "VELADA DE PIANO · IGLESIA REGINA ANGELORUM · TEMPLOS DE LUZ · 20 DE DICIEMBRE",
+    "venue": "Iglesia Regina Angelorum, calle Padre Billini esquina José Reyes, Ciudad Colonial",
+    "zone": "Ciudad Colonial",
+    "cat": "Cultura",
+    "cats": [
+     "Cultura"
+    ],
+    "price": 0,
+    "time": "18:00",
+    "srcName": "Zona Colonial",
+    "srcUrl": "https://zonacolonial.do/actividad/velada-de-piano-%c2%b7-iglesia-regina-angelorum-%c2%b7-templos-de-luz-%c2%b7-20-de-diciembre/",
+    "sources": [
+     {
+      "srcName": "Zona Colonial",
+      "srcUrl": "https://zonacolonial.do/actividad/velada-de-piano-%c2%b7-iglesia-regina-angelorum-%c2%b7-templos-de-luz-%c2%b7-20-de-diciembre/"
      }
     ]
    }
@@ -7338,7 +7866,7 @@
      }
     ]
    },
-   "ultima": "2027-01-10"
+   "ultima": "2027-01-17"
   }
  }
 }

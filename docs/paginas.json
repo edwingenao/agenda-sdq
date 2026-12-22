@@ -550,6 +550,31 @@
     ]
    }
   },
+  "arbol-de-los-deseos-22-de-diciembre-2026-12-22": {
+   "ids": [
+    "567c830cfb59ef8a"
+   ],
+   "datos": {
+    "id": "567c830cfb59ef8a",
+    "date": "2026-12-22",
+    "title": "ÁRBOL DE LOS DESEOS · 22 DE DICIEMBRE",
+    "venue": "Explanada del Convento de los Dominicos, Ciudad Colonial",
+    "zone": "Ciudad Colonial",
+    "cat": "Cultura",
+    "cats": [
+     "Cultura"
+    ],
+    "price": 0,
+    "srcName": "Zona Colonial",
+    "srcUrl": "https://zonacolonial.do/actividad/arbol-de-los-deseos-22-de-diciembre/",
+    "sources": [
+     {
+      "srcName": "Zona Colonial",
+      "srcUrl": "https://zonacolonial.do/actividad/arbol-de-los-deseos-22-de-diciembre/"
+     }
+    ]
+   }
+  },
   "arbol-de-los-deseos-4-de-diciembre-2026-12-04": {
    "ids": [
     "95faef8c9cd69e09"
@@ -1004,6 +1029,34 @@
      {
       "srcName": "TIX",
       "srcUrl": "https://tix.do/event/CarlosSanchezenTheGreenRoom-6"
+     }
+    ]
+   }
+  },
+  "carlos-sanchez-en-the-green-room-2027-01-06": {
+   "ids": [
+    "d050be713913cd0b"
+   ],
+   "datos": {
+    "id": "d050be713913cd0b",
+    "date": "2027-01-06",
+    "title": "Carlos Sánchez en The Green Room",
+    "venue": "The Green Room",
+    "zone": "Piantini",
+    "venueId": "the-green-room",
+    "cat": "Teatro",
+    "cats": [
+     "Teatro"
+    ],
+    "time": "20:30",
+    "description": "Carlos está armando este nuevo concepto. Carlos les cuenta sus últimos anécdotas y chismes, el público le cuenta a Carlos sus chismes. Quien sabe si hasta terminamos cantando todos al final. Es decir: una cura. Para reservaciones de mesas llamar al 809 -740-4601 La compra de bol…",
+    "ticketUrl": "https://tix.do/event/CarlosSanchezenTheGreenRoom-7",
+    "srcName": "TIX",
+    "srcUrl": "https://tix.do/event/CarlosSanchezenTheGreenRoom-7",
+    "sources": [
+     {
+      "srcName": "TIX",
+      "srcUrl": "https://tix.do/event/CarlosSanchezenTheGreenRoom-7"
      }
     ]
    }
@@ -2887,6 +2940,33 @@
      {
       "srcName": "Zona Colonial",
       "srcUrl": "https://zonacolonial.do/actividad/exposicion-arqueologia-del-conectar-de-carmen-talavera-%c2%b7-21-de-diciembre/"
+     }
+    ]
+   }
+  },
+  "exposicion-arqueologia-del-conectar-de-carmen-talavera-22-2026-12-22": {
+   "ids": [
+    "8ca5daeac35cf64f"
+   ],
+   "datos": {
+    "id": "8ca5daeac35cf64f",
+    "date": "2026-12-22",
+    "title": "EXPOSICIÓN: «ARQUEOLOGÍA DEL CONECTAR» DE CARMEN TALAVERA · 22 DE DICIEMBRE",
+    "venue": "Centro Cultural de España en Santo Domingo",
+    "zone": "Ciudad Colonial",
+    "address": "Calle Arzobispo Meriño 2, Ciudad Colonial",
+    "venueId": "centro-cultural-de-espana",
+    "cat": "Arte",
+    "cats": [
+     "Arte"
+    ],
+    "price": 0,
+    "srcName": "Zona Colonial",
+    "srcUrl": "https://zonacolonial.do/actividad/exposicion-arqueologia-del-conectar-de-carmen-talavera-%c2%b7-22-de-diciembre/",
+    "sources": [
+     {
+      "srcName": "Zona Colonial",
+      "srcUrl": "https://zonacolonial.do/actividad/exposicion-arqueologia-del-conectar-de-carmen-talavera-%c2%b7-22-de-diciembre/"
      }
     ]
    }
@@ -4927,6 +5007,35 @@
     ]
    }
   },
+  "mitski-tributo-en-vivo-2027-02-13": {
+   "ids": [
+    "8515ca2ab65158e5"
+   ],
+   "datos": {
+    "id": "8515ca2ab65158e5",
+    "date": "2027-02-13",
+    "title": "MITSKI · TRIBUTO EN VIVO",
+    "venue": "Casa de Teatro, calle Arzobispo Meriño 110, Zona Colonial, Santo Domingo",
+    "zone": "Ciudad Colonial",
+    "address": "Calle Arzobispo Meriño, Ciudad Colonial",
+    "venueId": "casa-de-teatro",
+    "cat": "Cultura",
+    "cats": [
+     "Cultura"
+    ],
+    "price": 500,
+    "price_max": 500,
+    "time": "22:00",
+    "srcName": "Zona Colonial",
+    "srcUrl": "https://zonacolonial.do/actividad/mitski-%c2%b7-tributo-en-vivo/",
+    "sources": [
+     {
+      "srcName": "Zona Colonial",
+      "srcUrl": "https://zonacolonial.do/actividad/mitski-%c2%b7-tributo-en-vivo/"
+     }
+    ]
+   }
+  },
   "mohikaa-friends-2026-12-05": {
    "ids": [
     "37be24b203cc76df"
@@ -5604,13 +5713,13 @@
    "ids": [
     "0a2ef37789b5b024",
     "0addca6c0292ae72",
-    "94d36718609b6ae0"
+    "94d36718609b6ae0",
+    "e6e121196edbe7e0"
    ],
    "datos": {
-    "id": "0addca6c0292ae72",
-    "date": "2026-12-21",
-    "end": "2026-12-23",
-    "title": "Pavel Núñez: Tú en mi vida Sessions",
+    "id": "e6e121196edbe7e0",
+    "date": "2026-12-23",
+    "title": "PAVEL NÚÑEZ & EL CORREDOR DE LA 27: «TÚ EN MI VIDA SESSIONS» · 23 DE DICIEMBRE",
     "venue": "Casa de Teatro",
     "zone": "Ciudad Colonial",
     "address": "Calle Arzobispo Meriño, Ciudad Colonial",
@@ -5619,11 +5728,18 @@
     "cats": [
      "Música"
     ],
+    "price": 2000,
+    "price_max": 2000,
+    "time": "21:00",
     "description": "Luego de su paso por Estados Unidos con su “Tu en vida Tour “, Pavel y el Corredor de la 27 regresan a RD con “Tu en mi vida SESSIONS” para una hermosa residencia melódica en Casa De teatro, los primeros 4 miércoles de diciembre. Hasta entonces la canción queda pausa, suspendida…",
     "ticketUrl": "https://tix.do/event/Pavel-19",
-    "srcName": "TIX",
-    "srcUrl": "https://tix.do/event/Pavel-19",
+    "srcName": "Zona Colonial",
+    "srcUrl": "https://zonacolonial.do/actividad/pavel-nunez-el-corredor-de-la-27-tu-en-mi-vida-sessions-%c2%b7-23-de-diciembre/",
     "sources": [
+     {
+      "srcName": "Zona Colonial",
+      "srcUrl": "https://zonacolonial.do/actividad/pavel-nunez-el-corredor-de-la-27-tu-en-mi-vida-sessions-%c2%b7-23-de-diciembre/"
+     },
      {
       "srcName": "TIX",
       "srcUrl": "https://tix.do/event/Pavel-19"
@@ -6469,6 +6585,35 @@
      {
       "srcName": "Jazz en Dominicana",
       "srcUrl": "https://www.jazzendominicana.com/2026/12/jazz-en-vivo-en-rd-del-13-al-19-de.html#2026-12-17-sandy-gabriel-jazz-residence"
+     }
+    ]
+   }
+  },
+  "santa-yo-puedo-explicar-martes-22-al-martes-29-diciembre-2026-12-22": {
+   "ids": [
+    "a7f3ef1c686fe07c"
+   ],
+   "datos": {
+    "id": "a7f3ef1c686fe07c",
+    "date": "2026-12-22",
+    "end": "2026-12-29",
+    "title": "SANTA YO PUEDO EXPLICAR | Martes 22 al Martes 29 Diciembre 2026",
+    "venue": "Centro Cultural Casa Libros",
+    "cat": "Arte",
+    "cats": [
+     "Arte"
+    ],
+    "price": 500,
+    "price_max": 800,
+    "time": "20:00",
+    "description": "🎅🏼 ¡SANTA, YO PUEDO EXPLICAR…! 🤣 En diciembre, el dominicano tiene más invitaciones que dinero, más compromisos que tiempo y más excusas que un político en campaña. 😂 «¡Ya voy saliendo!»… Y todavía está buscando la toalla. 😂 «Voy a ver si puedo pasar»… Traducción dominicana de n…",
+    "ticketUrl": "https://ticketmax.org/evento/901847/",
+    "srcName": "Ticketmax",
+    "srcUrl": "https://ticketmax.org/evento/901847/",
+    "sources": [
+     {
+      "srcName": "Ticketmax",
+      "srcUrl": "https://ticketmax.org/evento/901847/"
      }
     ]
    }
@@ -7800,6 +7945,30 @@
      {
       "srcName": "Zona Colonial",
       "srcUrl": "https://zonacolonial.do/actividad/turizoneando-2026-en-la-ciudad-colonial-%c2%b7-21-de-diciembre/"
+     }
+    ]
+   }
+  },
+  "turizoneando-2026-en-la-ciudad-colonial-22-de-diciembre-2026-12-22": {
+   "ids": [
+    "23088adb6f25ce41"
+   ],
+   "datos": {
+    "id": "23088adb6f25ce41",
+    "date": "2026-12-22",
+    "title": "TURIZONEANDO 2026 EN LA CIUDAD COLONIAL · 22 DE DICIEMBRE",
+    "venue": "Ciudad Colonial",
+    "zone": "Ciudad Colonial",
+    "cat": "Cultura",
+    "cats": [
+     "Cultura"
+    ],
+    "srcName": "Zona Colonial",
+    "srcUrl": "https://zonacolonial.do/actividad/turizoneando-2026-en-la-ciudad-colonial-%c2%b7-22-de-diciembre/",
+    "sources": [
+     {
+      "srcName": "Zona Colonial",
+      "srcUrl": "https://zonacolonial.do/actividad/turizoneando-2026-en-la-ciudad-colonial-%c2%b7-22-de-diciembre/"
      }
     ]
    }

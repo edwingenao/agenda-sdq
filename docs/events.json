@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-21T19:56:09+00:00",
-  "today": "2026-12-21",
+  "generated_at": "2026-12-22T17:39:24+00:00",
+  "today": "2026-12-22",
   "count": 63,
   "events": [
     {
@@ -94,12 +94,42 @@
       "url": "/evento/dona-con-amor-un-juguete-una-gran-sonrisa-martes-15-al-2026-12-15/"
     },
     {
-      "id": "6ef7fe869d5291b8",
+      "id": "567c830cfb59ef8a",
       "source": "zona_colonial",
-      "date": "2026-12-21",
+      "date": "2026-12-22",
       "end": null,
       "sessions": null,
-      "title": "EXPOSICIÓN: «ARQUEOLOGÍA DEL CONECTAR» DE CARMEN TALAVERA · 21 DE DICIEMBRE",
+      "title": "ÁRBOL DE LOS DESEOS · 22 DE DICIEMBRE",
+      "venue": "Explanada del Convento de los Dominicos, Ciudad Colonial",
+      "zone": "Ciudad Colonial",
+      "cat": "Cultura",
+      "cats": [
+        "Cultura"
+      ],
+      "price": 0,
+      "price_max": null,
+      "time": "",
+      "kids": false,
+      "tags": [],
+      "description": "",
+      "ticketUrl": "",
+      "srcName": "Zona Colonial",
+      "srcUrl": "https://zonacolonial.do/actividad/arbol-de-los-deseos-22-de-diciembre/",
+      "sources": [
+        {
+          "srcName": "Zona Colonial",
+          "srcUrl": "https://zonacolonial.do/actividad/arbol-de-los-deseos-22-de-diciembre/"
+        }
+      ],
+      "url": "/evento/arbol-de-los-deseos-22-de-diciembre-2026-12-22/"
+    },
+    {
+      "id": "8ca5daeac35cf64f",
+      "source": "zona_colonial",
+      "date": "2026-12-22",
+      "end": null,
+      "sessions": null,
+      "title": "EXPOSICIÓN: «ARQUEOLOGÍA DEL CONECTAR» DE CARMEN TALAVERA · 22 DE DICIEMBRE",
       "venue": "Centro Cultural de España en Santo Domingo",
       "zone": "Ciudad Colonial",
       "cat": "Arte",
@@ -114,56 +144,24 @@
       "description": "",
       "ticketUrl": "",
       "srcName": "Zona Colonial",
-      "srcUrl": "https://zonacolonial.do/actividad/exposicion-arqueologia-del-conectar-de-carmen-talavera-%c2%b7-21-de-diciembre/",
+      "srcUrl": "https://zonacolonial.do/actividad/exposicion-arqueologia-del-conectar-de-carmen-talavera-%c2%b7-22-de-diciembre/",
       "sources": [
         {
           "srcName": "Zona Colonial",
-          "srcUrl": "https://zonacolonial.do/actividad/exposicion-arqueologia-del-conectar-de-carmen-talavera-%c2%b7-21-de-diciembre/"
+          "srcUrl": "https://zonacolonial.do/actividad/exposicion-arqueologia-del-conectar-de-carmen-talavera-%c2%b7-22-de-diciembre/"
         }
       ],
       "venueId": "centro-cultural-de-espana",
       "address": "Calle Arzobispo Meriño 2, Ciudad Colonial",
-      "url": "/evento/exposicion-arqueologia-del-conectar-de-carmen-talavera-21-2026-12-21/"
+      "url": "/evento/exposicion-arqueologia-del-conectar-de-carmen-talavera-22-2026-12-22/"
     },
     {
-      "id": "0addca6c0292ae72",
-      "source": "tix",
-      "date": "2026-12-21",
-      "end": "2026-12-23",
-      "sessions": null,
-      "title": "Pavel Núñez: Tú en mi vida Sessions",
-      "venue": "Casa de Teatro",
-      "zone": "Ciudad Colonial",
-      "cat": "Música",
-      "cats": [
-        "Música"
-      ],
-      "price": null,
-      "price_max": null,
-      "time": "",
-      "kids": false,
-      "tags": [],
-      "description": "Luego de su paso por Estados Unidos con su “Tu en vida Tour “, Pavel y el Corredor de la 27 regresan a RD con “Tu en mi vida SESSIONS” para una hermosa residencia melódica en Casa De teatro, los primeros 4 miércoles de diciembre. Hasta entonces la canción queda pausa, suspendida…",
-      "ticketUrl": "https://tix.do/event/Pavel-19",
-      "srcName": "TIX",
-      "srcUrl": "https://tix.do/event/Pavel-19",
-      "sources": [
-        {
-          "srcName": "TIX",
-          "srcUrl": "https://tix.do/event/Pavel-19"
-        }
-      ],
-      "venueId": "casa-de-teatro",
-      "address": "Calle Arzobispo Meriño, Ciudad Colonial",
-      "url": "/evento/pavel-nunez-tu-en-mi-vida-sessions-2026-12-09/"
-    },
-    {
-      "id": "94f67a2680d5bcf1",
+      "id": "23088adb6f25ce41",
       "source": "zona_colonial",
-      "date": "2026-12-21",
+      "date": "2026-12-22",
       "end": null,
       "sessions": null,
-      "title": "TURIZONEANDO 2026 EN LA CIUDAD COLONIAL · 21 DE DICIEMBRE",
+      "title": "TURIZONEANDO 2026 EN LA CIUDAD COLONIAL · 22 DE DICIEMBRE",
       "venue": "Ciudad Colonial",
       "zone": "Ciudad Colonial",
       "cat": "Cultura",
@@ -178,109 +176,44 @@
       "description": "",
       "ticketUrl": "",
       "srcName": "Zona Colonial",
-      "srcUrl": "https://zonacolonial.do/actividad/turizoneando-2026-en-la-ciudad-colonial-%c2%b7-21-de-diciembre/",
+      "srcUrl": "https://zonacolonial.do/actividad/turizoneando-2026-en-la-ciudad-colonial-%c2%b7-22-de-diciembre/",
       "sources": [
         {
           "srcName": "Zona Colonial",
-          "srcUrl": "https://zonacolonial.do/actividad/turizoneando-2026-en-la-ciudad-colonial-%c2%b7-21-de-diciembre/"
+          "srcUrl": "https://zonacolonial.do/actividad/turizoneando-2026-en-la-ciudad-colonial-%c2%b7-22-de-diciembre/"
         }
       ],
-      "url": "/evento/turizoneando-2026-en-la-ciudad-colonial-21-de-diciembre-2026-12-21/"
+      "url": "/evento/turizoneando-2026-en-la-ciudad-colonial-22-de-diciembre-2026-12-22/"
     },
     {
-      "id": "45ce26c73ace1ea5",
+      "id": "a7f3ef1c686fe07c",
       "source": "ticketmax",
-      "date": "2026-12-21",
-      "end": null,
+      "date": "2026-12-22",
+      "end": "2026-12-29",
       "sessions": null,
-      "title": "Sordera Selectiva",
-      "venue": "Velvet Room",
+      "title": "SANTA YO PUEDO EXPLICAR | Martes 22 al Martes 29 Diciembre 2026",
+      "venue": "Centro Cultural Casa Libros",
       "zone": "",
-      "cat": "Teatro",
+      "cat": "Arte",
       "cats": [
-        "Teatro"
+        "Arte"
       ],
-      "price": 1000,
-      "price_max": null,
-      "time": "19:30",
-      "kids": false,
+      "price": 500,
+      "price_max": 800,
+      "time": "20:00",
+      "kids": true,
       "tags": [],
-      "description": "85% de pérdida auditiva en el oído derecho. 100% de historias graciosas que contar. 🎤 Estrené esta rutina que tenía un año escribiendo SORDERA SELECTIVA, donde la discapacidad se convierte en el chiste más fino de la noche y transformo mi pérdida auditiva en un monólogo honesto…",
-      "ticketUrl": "https://ticketmax.org/evento/900891/",
+      "description": "🎅🏼 ¡SANTA, YO PUEDO EXPLICAR…! 🤣 En diciembre, el dominicano tiene más invitaciones que dinero, más compromisos que tiempo y más excusas que un político en campaña. 😂 «¡Ya voy saliendo!»… Y todavía está buscando la toalla. 😂 «Voy a ver si puedo pasar»… Traducción dominicana de n…",
+      "ticketUrl": "https://ticketmax.org/evento/901847/",
       "srcName": "Ticketmax",
-      "srcUrl": "https://ticketmax.org/evento/900891/",
+      "srcUrl": "https://ticketmax.org/evento/901847/",
       "sources": [
         {
           "srcName": "Ticketmax",
-          "srcUrl": "https://ticketmax.org/evento/900891/"
+          "srcUrl": "https://ticketmax.org/evento/901847/"
         }
       ],
-      "venueId": "velvet-room",
-      "url": "/evento/sordera-selectiva-2026-12-21/"
-    },
-    {
-      "id": "3bd5edb52b5df73d",
-      "source": "zona_colonial",
-      "date": "2026-12-21",
-      "end": null,
-      "sessions": null,
-      "title": "DE LORCA · ELVIRA TAVERAS · TEATRO GULOYA",
-      "venue": "Sala Otto Coro, Teatro Guloya",
-      "zone": "",
-      "cat": "Teatro",
-      "cats": [
-        "Teatro"
-      ],
-      "price": 500,
-      "price_max": 500,
-      "time": "20:00",
-      "kids": false,
-      "tags": [],
-      "description": "",
-      "ticketUrl": "",
-      "srcName": "Zona Colonial",
-      "srcUrl": "https://zonacolonial.do/actividad/de-lorca-%c2%b7-elvira-taveras-%c2%b7-teatro-guloya/",
-      "sources": [
-        {
-          "srcName": "Zona Colonial",
-          "srcUrl": "https://zonacolonial.do/actividad/de-lorca-%c2%b7-elvira-taveras-%c2%b7-teatro-guloya/"
-        }
-      ],
-      "venueId": "teatro-guloya",
-      "address": "Arzobispo Portes 205, Ciudad Colonial",
-      "url": "/evento/de-lorca-elvira-taveras-teatro-guloya-2026-12-21/"
-    },
-    {
-      "id": "a54cd82ca1399b09",
-      "source": "zona_colonial",
-      "date": "2026-12-21",
-      "end": null,
-      "sessions": null,
-      "title": "NAVIDAD COMO EN CASA · CON MARÍA GRACIA Y SIBELLE MÁRQUEZ",
-      "venue": "Claustro del Museo de la Catedral, calle Isabel la Católica #103, Ciudad Colonial",
-      "zone": "Ciudad Colonial",
-      "cat": "Cultura",
-      "cats": [
-        "Cultura"
-      ],
-      "price": 2000,
-      "price_max": 2000,
-      "time": "20:00",
-      "kids": false,
-      "tags": [],
-      "description": "",
-      "ticketUrl": "",
-      "srcName": "Zona Colonial",
-      "srcUrl": "https://zonacolonial.do/actividad/navidad-como-en-casa-%c2%b7-con-maria-gracia-y-sibelle-marquez/",
-      "sources": [
-        {
-          "srcName": "Zona Colonial",
-          "srcUrl": "https://zonacolonial.do/actividad/navidad-como-en-casa-%c2%b7-con-maria-gracia-y-sibelle-marquez/"
-        }
-      ],
-      "venueId": "museo-de-la-catedral",
-      "address": "Calle Isabel la Católica 103, Ciudad Colonial",
-      "url": "/evento/navidad-como-en-casa-con-maria-gracia-y-sibelle-marquez-2026-12-21/"
+      "url": "/evento/santa-yo-puedo-explicar-martes-22-al-martes-29-diciembre-2026-12-22/"
     },
     {
       "id": "346cb754dd0b5594",
@@ -394,19 +327,23 @@
       "time": "21:00",
       "kids": false,
       "tags": [],
-      "description": "",
-      "ticketUrl": "",
+      "description": "Luego de su paso por Estados Unidos con su “Tu en vida Tour “, Pavel y el Corredor de la 27 regresan a RD con “Tu en mi vida SESSIONS” para una hermosa residencia melódica en Casa De teatro, los primeros 4 miércoles de diciembre. Hasta entonces la canción queda pausa, suspendida…",
+      "ticketUrl": "https://tix.do/event/Pavel-19",
       "srcName": "Zona Colonial",
       "srcUrl": "https://zonacolonial.do/actividad/pavel-nunez-el-corredor-de-la-27-tu-en-mi-vida-sessions-%c2%b7-23-de-diciembre/",
       "sources": [
         {
           "srcName": "Zona Colonial",
           "srcUrl": "https://zonacolonial.do/actividad/pavel-nunez-el-corredor-de-la-27-tu-en-mi-vida-sessions-%c2%b7-23-de-diciembre/"
+        },
+        {
+          "srcName": "TIX",
+          "srcUrl": "https://tix.do/event/Pavel-19"
         }
       ],
       "venueId": "casa-de-teatro",
       "address": "Calle Arzobispo Meriño, Ciudad Colonial",
-      "url": "/evento/pavel-nunez-el-corredor-de-la-27-tu-en-mi-vida-sessions-23-2026-12-23/"
+      "url": "/evento/pavel-nunez-tu-en-mi-vida-sessions-2026-12-09/"
     },
     {
       "id": "c37d88bd63f2a8ed",
@@ -960,6 +897,37 @@
       "lng": -69.88567,
       "geoPrecision": "edificio",
       "url": "/serie/domingos-de-bonye/"
+    },
+    {
+      "id": "d050be713913cd0b",
+      "source": "tix",
+      "date": "2027-01-06",
+      "end": null,
+      "sessions": null,
+      "title": "Carlos Sánchez en The Green Room",
+      "venue": "The Green Room",
+      "zone": "Piantini",
+      "cat": "Teatro",
+      "cats": [
+        "Teatro"
+      ],
+      "price": null,
+      "price_max": null,
+      "time": "20:30",
+      "kids": false,
+      "tags": [],
+      "description": "Carlos está armando este nuevo concepto. Carlos les cuenta sus últimos anécdotas y chismes, el público le cuenta a Carlos sus chismes. Quien sabe si hasta terminamos cantando todos al final. Es decir: una cura. Para reservaciones de mesas llamar al 809 -740-4601 La compra de bol…",
+      "ticketUrl": "https://tix.do/event/CarlosSanchezenTheGreenRoom-7",
+      "srcName": "TIX",
+      "srcUrl": "https://tix.do/event/CarlosSanchezenTheGreenRoom-7",
+      "sources": [
+        {
+          "srcName": "TIX",
+          "srcUrl": "https://tix.do/event/CarlosSanchezenTheGreenRoom-7"
+        }
+      ],
+      "venueId": "the-green-room",
+      "url": "/evento/carlos-sanchez-en-the-green-room-2027-01-06/"
     },
     {
       "id": "71676bac0d4fd3a9",
@@ -1741,6 +1709,38 @@
         }
       ],
       "url": "/evento/clasicos-romanticos-de-san-valentin-carlos-moore-2027-02-13/"
+    },
+    {
+      "id": "8515ca2ab65158e5",
+      "source": "zona_colonial",
+      "date": "2027-02-13",
+      "end": null,
+      "sessions": null,
+      "title": "MITSKI · TRIBUTO EN VIVO",
+      "venue": "Casa de Teatro, calle Arzobispo Meriño 110, Zona Colonial, Santo Domingo",
+      "zone": "Ciudad Colonial",
+      "cat": "Cultura",
+      "cats": [
+        "Cultura"
+      ],
+      "price": 500,
+      "price_max": 500,
+      "time": "22:00",
+      "kids": false,
+      "tags": [],
+      "description": "",
+      "ticketUrl": "",
+      "srcName": "Zona Colonial",
+      "srcUrl": "https://zonacolonial.do/actividad/mitski-%c2%b7-tributo-en-vivo/",
+      "sources": [
+        {
+          "srcName": "Zona Colonial",
+          "srcUrl": "https://zonacolonial.do/actividad/mitski-%c2%b7-tributo-en-vivo/"
+        }
+      ],
+      "venueId": "casa-de-teatro",
+      "address": "Calle Arzobispo Meriño, Ciudad Colonial",
+      "url": "/evento/mitski-tributo-en-vivo-2027-02-13/"
     },
     {
       "id": "3f2ee6ab2c9344d4",

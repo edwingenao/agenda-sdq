@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-21T19:56:09+00:00",
-  "count": 16,
+  "generated_at": "2026-12-22T17:39:24+00:00",
+  "count": 14,
   "venues": [
     {
       "id": "auditorio-casa-san-pablo",
@@ -75,15 +75,6 @@
       "precision": null
     },
     {
-      "id": "museo-de-la-catedral",
-      "name": "Museo de la Catedral",
-      "address": "Calle Isabel la Católica 103, Ciudad Colonial",
-      "zone": "Ciudad Colonial",
-      "lat": null,
-      "lng": null,
-      "precision": null
-    },
-    {
       "id": "pabellon-fama-deporte",
       "name": "Pabellón de la Fama del Deporte Dominicano",
       "address": null,
@@ -109,15 +100,6 @@
       "lat": 18.47694,
       "lng": -69.88567,
       "precision": "edificio"
-    },
-    {
-      "id": "teatro-guloya",
-      "name": "Teatro Guloya",
-      "address": "Arzobispo Portes 205, Ciudad Colonial",
-      "zone": "Ciudad Colonial",
-      "lat": null,
-      "lng": null,
-      "precision": null
     },
     {
       "id": "teatro-nacional",

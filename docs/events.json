@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-22T17:39:24+00:00",
-  "today": "2026-12-22",
-  "count": 63,
+  "generated_at": "2026-12-23T17:30:16+00:00",
+  "today": "2026-12-23",
+  "count": 62,
   "events": [
     {
       "id": "b6aea8882f385f54",
@@ -94,98 +94,6 @@
       "url": "/evento/dona-con-amor-un-juguete-una-gran-sonrisa-martes-15-al-2026-12-15/"
     },
     {
-      "id": "567c830cfb59ef8a",
-      "source": "zona_colonial",
-      "date": "2026-12-22",
-      "end": null,
-      "sessions": null,
-      "title": "ÁRBOL DE LOS DESEOS · 22 DE DICIEMBRE",
-      "venue": "Explanada del Convento de los Dominicos, Ciudad Colonial",
-      "zone": "Ciudad Colonial",
-      "cat": "Cultura",
-      "cats": [
-        "Cultura"
-      ],
-      "price": 0,
-      "price_max": null,
-      "time": "",
-      "kids": false,
-      "tags": [],
-      "description": "",
-      "ticketUrl": "",
-      "srcName": "Zona Colonial",
-      "srcUrl": "https://zonacolonial.do/actividad/arbol-de-los-deseos-22-de-diciembre/",
-      "sources": [
-        {
-          "srcName": "Zona Colonial",
-          "srcUrl": "https://zonacolonial.do/actividad/arbol-de-los-deseos-22-de-diciembre/"
-        }
-      ],
-      "url": "/evento/arbol-de-los-deseos-22-de-diciembre-2026-12-22/"
-    },
-    {
-      "id": "8ca5daeac35cf64f",
-      "source": "zona_colonial",
-      "date": "2026-12-22",
-      "end": null,
-      "sessions": null,
-      "title": "EXPOSICIÓN: «ARQUEOLOGÍA DEL CONECTAR» DE CARMEN TALAVERA · 22 DE DICIEMBRE",
-      "venue": "Centro Cultural de España en Santo Domingo",
-      "zone": "Ciudad Colonial",
-      "cat": "Arte",
-      "cats": [
-        "Arte"
-      ],
-      "price": 0,
-      "price_max": null,
-      "time": "",
-      "kids": false,
-      "tags": [],
-      "description": "",
-      "ticketUrl": "",
-      "srcName": "Zona Colonial",
-      "srcUrl": "https://zonacolonial.do/actividad/exposicion-arqueologia-del-conectar-de-carmen-talavera-%c2%b7-22-de-diciembre/",
-      "sources": [
-        {
-          "srcName": "Zona Colonial",
-          "srcUrl": "https://zonacolonial.do/actividad/exposicion-arqueologia-del-conectar-de-carmen-talavera-%c2%b7-22-de-diciembre/"
-        }
-      ],
-      "venueId": "centro-cultural-de-espana",
-      "address": "Calle Arzobispo Meriño 2, Ciudad Colonial",
-      "url": "/evento/exposicion-arqueologia-del-conectar-de-carmen-talavera-22-2026-12-22/"
-    },
-    {
-      "id": "23088adb6f25ce41",
-      "source": "zona_colonial",
-      "date": "2026-12-22",
-      "end": null,
-      "sessions": null,
-      "title": "TURIZONEANDO 2026 EN LA CIUDAD COLONIAL · 22 DE DICIEMBRE",
-      "venue": "Ciudad Colonial",
-      "zone": "Ciudad Colonial",
-      "cat": "Cultura",
-      "cats": [
-        "Cultura"
-      ],
-      "price": null,
-      "price_max": null,
-      "time": "",
-      "kids": false,
-      "tags": [],
-      "description": "",
-      "ticketUrl": "",
-      "srcName": "Zona Colonial",
-      "srcUrl": "https://zonacolonial.do/actividad/turizoneando-2026-en-la-ciudad-colonial-%c2%b7-22-de-diciembre/",
-      "sources": [
-        {
-          "srcName": "Zona Colonial",
-          "srcUrl": "https://zonacolonial.do/actividad/turizoneando-2026-en-la-ciudad-colonial-%c2%b7-22-de-diciembre/"
-        }
-      ],
-      "url": "/evento/turizoneando-2026-en-la-ciudad-colonial-22-de-diciembre-2026-12-22/"
-    },
-    {
       "id": "a7f3ef1c686fe07c",
       "source": "ticketmax",
       "date": "2026-12-22",
@@ -216,36 +124,96 @@
       "url": "/evento/santa-yo-puedo-explicar-martes-22-al-martes-29-diciembre-2026-12-22/"
     },
     {
-      "id": "346cb754dd0b5594",
+      "id": "63aaa9abff10b9c9",
       "source": "zona_colonial",
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "end": null,
       "sessions": null,
-      "title": "Nueva Trova con PP Bernal: Desde Cuba · 22 de diciembre",
-      "venue": "Casa de Teatro",
+      "title": "ÁRBOL DE LOS DESEOS · 23 DE DICIEMBRE",
+      "venue": "Explanada del Convento de los Dominicos, Ciudad Colonial",
       "zone": "Ciudad Colonial",
-      "cat": "Música",
+      "cat": "Cultura",
       "cats": [
-        "Música"
+        "Cultura"
       ],
-      "price": 1000,
-      "price_max": 1000,
-      "time": "22:00",
+      "price": 0,
+      "price_max": null,
+      "time": "",
       "kids": false,
       "tags": [],
       "description": "",
       "ticketUrl": "",
       "srcName": "Zona Colonial",
-      "srcUrl": "https://zonacolonial.do/actividad/nueva-trova-con-pp-bernal-desde-cuba-22-de-diciembre/",
+      "srcUrl": "https://zonacolonial.do/actividad/arbol-de-los-deseos-23-de-diciembre/",
       "sources": [
         {
           "srcName": "Zona Colonial",
-          "srcUrl": "https://zonacolonial.do/actividad/nueva-trova-con-pp-bernal-desde-cuba-22-de-diciembre/"
+          "srcUrl": "https://zonacolonial.do/actividad/arbol-de-los-deseos-23-de-diciembre/"
         }
       ],
-      "venueId": "casa-de-teatro",
-      "address": "Calle Arzobispo Meriño, Ciudad Colonial",
-      "url": "/evento/nueva-trova-con-pp-bernal-desde-cuba-22-de-diciembre-2026-12-22/"
+      "url": "/evento/arbol-de-los-deseos-23-de-diciembre-2026-12-23/"
+    },
+    {
+      "id": "21a584b58119a13c",
+      "source": "zona_colonial",
+      "date": "2026-12-23",
+      "end": null,
+      "sessions": null,
+      "title": "EXPOSICIÓN: «ARQUEOLOGÍA DEL CONECTAR» DE CARMEN TALAVERA · 23 DE DICIEMBRE",
+      "venue": "Centro Cultural de España en Santo Domingo",
+      "zone": "Ciudad Colonial",
+      "cat": "Arte",
+      "cats": [
+        "Arte"
+      ],
+      "price": 0,
+      "price_max": null,
+      "time": "",
+      "kids": false,
+      "tags": [],
+      "description": "",
+      "ticketUrl": "",
+      "srcName": "Zona Colonial",
+      "srcUrl": "https://zonacolonial.do/actividad/exposicion-arqueologia-del-conectar-de-carmen-talavera-%c2%b7-23-de-diciembre/",
+      "sources": [
+        {
+          "srcName": "Zona Colonial",
+          "srcUrl": "https://zonacolonial.do/actividad/exposicion-arqueologia-del-conectar-de-carmen-talavera-%c2%b7-23-de-diciembre/"
+        }
+      ],
+      "venueId": "centro-cultural-de-espana",
+      "address": "Calle Arzobispo Meriño 2, Ciudad Colonial",
+      "url": "/evento/exposicion-arqueologia-del-conectar-de-carmen-talavera-23-2026-12-23/"
+    },
+    {
+      "id": "5cbea37eaafede92",
+      "source": "zona_colonial",
+      "date": "2026-12-23",
+      "end": null,
+      "sessions": null,
+      "title": "TURIZONEANDO 2026 EN LA CIUDAD COLONIAL · 23 DE DICIEMBRE",
+      "venue": "Ciudad Colonial",
+      "zone": "Ciudad Colonial",
+      "cat": "Cultura",
+      "cats": [
+        "Cultura"
+      ],
+      "price": null,
+      "price_max": null,
+      "time": "",
+      "kids": false,
+      "tags": [],
+      "description": "",
+      "ticketUrl": "",
+      "srcName": "Zona Colonial",
+      "srcUrl": "https://zonacolonial.do/actividad/turizoneando-2026-en-la-ciudad-colonial-%c2%b7-23-de-diciembre/",
+      "sources": [
+        {
+          "srcName": "Zona Colonial",
+          "srcUrl": "https://zonacolonial.do/actividad/turizoneando-2026-en-la-ciudad-colonial-%c2%b7-23-de-diciembre/"
+        }
+      ],
+      "url": "/evento/turizoneando-2026-en-la-ciudad-colonial-23-de-diciembre-2026-12-23/"
     },
     {
       "id": "20ed32f923a3e2d8",

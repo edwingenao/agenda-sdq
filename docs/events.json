@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-23T17:30:16+00:00",
-  "today": "2026-12-23",
-  "count": 62,
+  "generated_at": "2026-12-24T17:23:07+00:00",
+  "today": "2026-12-24",
+  "count": 61,
   "events": [
     {
       "id": "b6aea8882f385f54",
@@ -124,12 +124,12 @@
       "url": "/evento/santa-yo-puedo-explicar-martes-22-al-martes-29-diciembre-2026-12-22/"
     },
     {
-      "id": "63aaa9abff10b9c9",
+      "id": "a126fe3b53cc9768",
       "source": "zona_colonial",
-      "date": "2026-12-23",
+      "date": "2026-12-24",
       "end": null,
       "sessions": null,
-      "title": "ÁRBOL DE LOS DESEOS · 23 DE DICIEMBRE",
+      "title": "ÁRBOL DE LOS DESEOS · 24 DE DICIEMBRE",
       "venue": "Explanada del Convento de los Dominicos, Ciudad Colonial",
       "zone": "Ciudad Colonial",
       "cat": "Cultura",
@@ -144,22 +144,22 @@
       "description": "",
       "ticketUrl": "",
       "srcName": "Zona Colonial",
-      "srcUrl": "https://zonacolonial.do/actividad/arbol-de-los-deseos-23-de-diciembre/",
+      "srcUrl": "https://zonacolonial.do/actividad/arbol-de-los-deseos-24-de-diciembre/",
       "sources": [
         {
           "srcName": "Zona Colonial",
-          "srcUrl": "https://zonacolonial.do/actividad/arbol-de-los-deseos-23-de-diciembre/"
+          "srcUrl": "https://zonacolonial.do/actividad/arbol-de-los-deseos-24-de-diciembre/"
         }
       ],
-      "url": "/evento/arbol-de-los-deseos-23-de-diciembre-2026-12-23/"
+      "url": "/evento/arbol-de-los-deseos-24-de-diciembre-2026-12-24/"
     },
     {
-      "id": "21a584b58119a13c",
+      "id": "91171e46a03c11bf",
       "source": "zona_colonial",
-      "date": "2026-12-23",
+      "date": "2026-12-24",
       "end": null,
       "sessions": null,
-      "title": "EXPOSICIÓN: «ARQUEOLOGÍA DEL CONECTAR» DE CARMEN TALAVERA · 23 DE DICIEMBRE",
+      "title": "EXPOSICIÓN: «ARQUEOLOGÍA DEL CONECTAR» DE CARMEN TALAVERA · 24 DE DICIEMBRE",
       "venue": "Centro Cultural de España en Santo Domingo",
       "zone": "Ciudad Colonial",
       "cat": "Arte",
@@ -174,24 +174,24 @@
       "description": "",
       "ticketUrl": "",
       "srcName": "Zona Colonial",
-      "srcUrl": "https://zonacolonial.do/actividad/exposicion-arqueologia-del-conectar-de-carmen-talavera-%c2%b7-23-de-diciembre/",
+      "srcUrl": "https://zonacolonial.do/actividad/exposicion-arqueologia-del-conectar-de-carmen-talavera-%c2%b7-24-de-diciembre/",
       "sources": [
         {
           "srcName": "Zona Colonial",
-          "srcUrl": "https://zonacolonial.do/actividad/exposicion-arqueologia-del-conectar-de-carmen-talavera-%c2%b7-23-de-diciembre/"
+          "srcUrl": "https://zonacolonial.do/actividad/exposicion-arqueologia-del-conectar-de-carmen-talavera-%c2%b7-24-de-diciembre/"
         }
       ],
       "venueId": "centro-cultural-de-espana",
       "address": "Calle Arzobispo Meriño 2, Ciudad Colonial",
-      "url": "/evento/exposicion-arqueologia-del-conectar-de-carmen-talavera-23-2026-12-23/"
+      "url": "/evento/exposicion-arqueologia-del-conectar-de-carmen-talavera-24-2026-12-24/"
     },
     {
-      "id": "5cbea37eaafede92",
+      "id": "781a99d686eed512",
       "source": "zona_colonial",
-      "date": "2026-12-23",
+      "date": "2026-12-24",
       "end": null,
       "sessions": null,
-      "title": "TURIZONEANDO 2026 EN LA CIUDAD COLONIAL · 23 DE DICIEMBRE",
+      "title": "TURIZONEANDO 2026 EN LA CIUDAD COLONIAL · 24 DE DICIEMBRE",
       "venue": "Ciudad Colonial",
       "zone": "Ciudad Colonial",
       "cat": "Cultura",
@@ -206,112 +206,14 @@
       "description": "",
       "ticketUrl": "",
       "srcName": "Zona Colonial",
-      "srcUrl": "https://zonacolonial.do/actividad/turizoneando-2026-en-la-ciudad-colonial-%c2%b7-23-de-diciembre/",
+      "srcUrl": "https://zonacolonial.do/actividad/turizoneando-2026-en-la-ciudad-colonial-%c2%b7-24-de-diciembre/",
       "sources": [
         {
           "srcName": "Zona Colonial",
-          "srcUrl": "https://zonacolonial.do/actividad/turizoneando-2026-en-la-ciudad-colonial-%c2%b7-23-de-diciembre/"
+          "srcUrl": "https://zonacolonial.do/actividad/turizoneando-2026-en-la-ciudad-colonial-%c2%b7-24-de-diciembre/"
         }
       ],
-      "url": "/evento/turizoneando-2026-en-la-ciudad-colonial-23-de-diciembre-2026-12-23/"
-    },
-    {
-      "id": "20ed32f923a3e2d8",
-      "source": "ticketmax",
-      "date": "2026-12-23",
-      "end": null,
-      "sessions": null,
-      "title": "JAZZ A DÚO: MANUEL TEJADA & DIEGO PAYAN",
-      "venue": "Velvet Room",
-      "zone": "",
-      "cat": "Música",
-      "cats": [
-        "Música"
-      ],
-      "price": 2000,
-      "price_max": null,
-      "time": "20:00",
-      "kids": false,
-      "tags": [],
-      "description": "Jazz a Dúo con Manuel Tejada y Diego Payan Este 23 de diciembre, Manuel Tejada al piano y Diego Payan al contrabajo se reúnen en Velvet Room para una noche de jazz en vivo. Desde tu mesa podrás escuchar de cerca cómo el piano propone una melodía, el contrabajo le responde y la m…",
-      "ticketUrl": "https://ticketmax.org/evento/900837/",
-      "srcName": "Ticketmax",
-      "srcUrl": "https://ticketmax.org/evento/900837/",
-      "sources": [
-        {
-          "srcName": "Ticketmax",
-          "srcUrl": "https://ticketmax.org/evento/900837/"
-        }
-      ],
-      "venueId": "velvet-room",
-      "url": "/evento/jazz-a-duo-manuel-tejada-diego-payan-2026-12-23/"
-    },
-    {
-      "id": "1d4be3cbb01c1b07",
-      "source": "tix",
-      "date": "2026-12-23",
-      "end": null,
-      "sessions": null,
-      "title": "Carlos Sánchez en The Green Room",
-      "venue": "The Green Room",
-      "zone": "Piantini",
-      "cat": "Teatro",
-      "cats": [
-        "Teatro"
-      ],
-      "price": null,
-      "price_max": null,
-      "time": "20:30",
-      "kids": false,
-      "tags": [],
-      "description": "Carlos está armando este nuevo concepto. Carlos les cuenta sus últimos anécdotas y chismes, el público le cuenta a Carlos sus chismes. Quien sabe si hasta terminamos cantando todos al final. Es decir: una cura. Para reservaciones de mesas llamar al 809 -740-4601 La compra de bol…",
-      "ticketUrl": "https://tix.do/event/CarlosSanchezenTheGreenRoom-6",
-      "srcName": "TIX",
-      "srcUrl": "https://tix.do/event/CarlosSanchezenTheGreenRoom-6",
-      "sources": [
-        {
-          "srcName": "TIX",
-          "srcUrl": "https://tix.do/event/CarlosSanchezenTheGreenRoom-6"
-        }
-      ],
-      "venueId": "the-green-room",
-      "url": "/evento/carlos-sanchez-en-the-green-room-2026-12-23/"
-    },
-    {
-      "id": "e6e121196edbe7e0",
-      "source": "zona_colonial",
-      "date": "2026-12-23",
-      "end": null,
-      "sessions": null,
-      "title": "PAVEL NÚÑEZ & EL CORREDOR DE LA 27: «TÚ EN MI VIDA SESSIONS» · 23 DE DICIEMBRE",
-      "venue": "Casa de Teatro",
-      "zone": "Ciudad Colonial",
-      "cat": "Música",
-      "cats": [
-        "Música"
-      ],
-      "price": 2000,
-      "price_max": 2000,
-      "time": "21:00",
-      "kids": false,
-      "tags": [],
-      "description": "Luego de su paso por Estados Unidos con su “Tu en vida Tour “, Pavel y el Corredor de la 27 regresan a RD con “Tu en mi vida SESSIONS” para una hermosa residencia melódica en Casa De teatro, los primeros 4 miércoles de diciembre. Hasta entonces la canción queda pausa, suspendida…",
-      "ticketUrl": "https://tix.do/event/Pavel-19",
-      "srcName": "Zona Colonial",
-      "srcUrl": "https://zonacolonial.do/actividad/pavel-nunez-el-corredor-de-la-27-tu-en-mi-vida-sessions-%c2%b7-23-de-diciembre/",
-      "sources": [
-        {
-          "srcName": "Zona Colonial",
-          "srcUrl": "https://zonacolonial.do/actividad/pavel-nunez-el-corredor-de-la-27-tu-en-mi-vida-sessions-%c2%b7-23-de-diciembre/"
-        },
-        {
-          "srcName": "TIX",
-          "srcUrl": "https://tix.do/event/Pavel-19"
-        }
-      ],
-      "venueId": "casa-de-teatro",
-      "address": "Calle Arzobispo Meriño, Ciudad Colonial",
-      "url": "/evento/pavel-nunez-tu-en-mi-vida-sessions-2026-12-09/"
+      "url": "/evento/turizoneando-2026-en-la-ciudad-colonial-24-de-diciembre-2026-12-24/"
     },
     {
       "id": "c37d88bd63f2a8ed",
@@ -635,6 +537,36 @@
       "url": "/serie/domingos-de-bonye/"
     },
     {
+      "id": "1834fd966c442105",
+      "source": "zona_colonial",
+      "date": "2026-12-27",
+      "end": null,
+      "sessions": null,
+      "title": "DOMINGO DE TIMBALEROS · TURIZONEANDO · 27 DE DICIEMBRE",
+      "venue": "Plazoleta María Trinidad Sánchez",
+      "zone": "Ciudad Colonial",
+      "cat": "Música",
+      "cats": [
+        "Música"
+      ],
+      "price": 0,
+      "price_max": null,
+      "time": "18:30",
+      "kids": false,
+      "tags": [],
+      "description": "",
+      "ticketUrl": "",
+      "srcName": "Zona Colonial",
+      "srcUrl": "https://zonacolonial.do/actividad/domingo-de-timbaleros-%c2%b7-turizoneando-%c2%b7-27-de-diciembre/",
+      "sources": [
+        {
+          "srcName": "Zona Colonial",
+          "srcUrl": "https://zonacolonial.do/actividad/domingo-de-timbaleros-%c2%b7-turizoneando-%c2%b7-27-de-diciembre/"
+        }
+      ],
+      "url": "/evento/domingo-de-timbaleros-turizoneando-27-de-diciembre-2026-12-27/"
+    },
+    {
       "id": "0bec52e698297a7a",
       "source": "zona_colonial",
       "date": "2026-12-27",
@@ -796,6 +728,36 @@
       ],
       "venueId": "velvet-room",
       "url": "/evento/retro-jazz-the-velvet-sessions-martes-29-al-miercoles-30-2026-12-29/"
+    },
+    {
+      "id": "719b6db6032767eb",
+      "source": "zona_colonial",
+      "date": "2026-12-30",
+      "end": null,
+      "sessions": null,
+      "title": "ALCANTARILLA DE LAS ATARAZANAS REALES · 30 DE DICIEMBRE",
+      "venue": "Museo Mundo del Ámbar",
+      "zone": "Ciudad Colonial",
+      "cat": "Cultura",
+      "cats": [
+        "Cultura"
+      ],
+      "price": 750,
+      "price_max": 750,
+      "time": "09:30",
+      "kids": false,
+      "tags": [],
+      "description": "",
+      "ticketUrl": "",
+      "srcName": "Zona Colonial",
+      "srcUrl": "https://zonacolonial.do/actividad/alcantarilla-de-las-atarazanas-reales-%c2%b7-30-de-diciembre/",
+      "sources": [
+        {
+          "srcName": "Zona Colonial",
+          "srcUrl": "https://zonacolonial.do/actividad/alcantarilla-de-las-atarazanas-reales-%c2%b7-30-de-diciembre/"
+        }
+      ],
+      "url": "/evento/alcantarilla-de-las-atarazanas-reales-30-de-diciembre-2026-12-30/"
     },
     {
       "id": "809fb615a79c191e",

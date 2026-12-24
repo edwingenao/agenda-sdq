@@ -161,6 +161,33 @@
     ]
    }
   },
+  "alcantarilla-de-las-atarazanas-reales-30-de-diciembre-2026-12-30": {
+   "ids": [
+    "719b6db6032767eb"
+   ],
+   "datos": {
+    "id": "719b6db6032767eb",
+    "date": "2026-12-30",
+    "title": "ALCANTARILLA DE LAS ATARAZANAS REALES · 30 DE DICIEMBRE",
+    "venue": "Museo Mundo del Ámbar",
+    "zone": "Ciudad Colonial",
+    "cat": "Cultura",
+    "cats": [
+     "Cultura"
+    ],
+    "price": 750,
+    "price_max": 750,
+    "time": "09:30",
+    "srcName": "Zona Colonial",
+    "srcUrl": "https://zonacolonial.do/actividad/alcantarilla-de-las-atarazanas-reales-%c2%b7-30-de-diciembre/",
+    "sources": [
+     {
+      "srcName": "Zona Colonial",
+      "srcUrl": "https://zonacolonial.do/actividad/alcantarilla-de-las-atarazanas-reales-%c2%b7-30-de-diciembre/"
+     }
+    ]
+   }
+  },
   "alex-ferreira-28-29-y-30-de-diciembre-2026-12-28": {
    "ids": [
     "3f3fd1c35fac58ba"
@@ -596,6 +623,31 @@
      {
       "srcName": "Zona Colonial",
       "srcUrl": "https://zonacolonial.do/actividad/arbol-de-los-deseos-23-de-diciembre/"
+     }
+    ]
+   }
+  },
+  "arbol-de-los-deseos-24-de-diciembre-2026-12-24": {
+   "ids": [
+    "a126fe3b53cc9768"
+   ],
+   "datos": {
+    "id": "a126fe3b53cc9768",
+    "date": "2026-12-24",
+    "title": "ÁRBOL DE LOS DESEOS · 24 DE DICIEMBRE",
+    "venue": "Explanada del Convento de los Dominicos, Ciudad Colonial",
+    "zone": "Ciudad Colonial",
+    "cat": "Cultura",
+    "cats": [
+     "Cultura"
+    ],
+    "price": 0,
+    "srcName": "Zona Colonial",
+    "srcUrl": "https://zonacolonial.do/actividad/arbol-de-los-deseos-24-de-diciembre/",
+    "sources": [
+     {
+      "srcName": "Zona Colonial",
+      "srcUrl": "https://zonacolonial.do/actividad/arbol-de-los-deseos-24-de-diciembre/"
      }
     ]
    }
@@ -2178,6 +2230,32 @@
     ]
    }
   },
+  "domingo-de-timbaleros-turizoneando-27-de-diciembre-2026-12-27": {
+   "ids": [
+    "1834fd966c442105"
+   ],
+   "datos": {
+    "id": "1834fd966c442105",
+    "date": "2026-12-27",
+    "title": "DOMINGO DE TIMBALEROS · TURIZONEANDO · 27 DE DICIEMBRE",
+    "venue": "Plazoleta María Trinidad Sánchez",
+    "zone": "Ciudad Colonial",
+    "cat": "Música",
+    "cats": [
+     "Música"
+    ],
+    "price": 0,
+    "time": "18:30",
+    "srcName": "Zona Colonial",
+    "srcUrl": "https://zonacolonial.do/actividad/domingo-de-timbaleros-%c2%b7-turizoneando-%c2%b7-27-de-diciembre/",
+    "sources": [
+     {
+      "srcName": "Zona Colonial",
+      "srcUrl": "https://zonacolonial.do/actividad/domingo-de-timbaleros-%c2%b7-turizoneando-%c2%b7-27-de-diciembre/"
+     }
+    ]
+   }
+  },
   "dona-con-amor-un-juguete-una-gran-sonrisa-martes-15-al-2026-12-15": {
    "ids": [
     "af5d1e0230a3f285"
@@ -3019,6 +3097,33 @@
      {
       "srcName": "Zona Colonial",
       "srcUrl": "https://zonacolonial.do/actividad/exposicion-arqueologia-del-conectar-de-carmen-talavera-%c2%b7-23-de-diciembre/"
+     }
+    ]
+   }
+  },
+  "exposicion-arqueologia-del-conectar-de-carmen-talavera-24-2026-12-24": {
+   "ids": [
+    "91171e46a03c11bf"
+   ],
+   "datos": {
+    "id": "91171e46a03c11bf",
+    "date": "2026-12-24",
+    "title": "EXPOSICIÓN: «ARQUEOLOGÍA DEL CONECTAR» DE CARMEN TALAVERA · 24 DE DICIEMBRE",
+    "venue": "Centro Cultural de España en Santo Domingo",
+    "zone": "Ciudad Colonial",
+    "address": "Calle Arzobispo Meriño 2, Ciudad Colonial",
+    "venueId": "centro-cultural-de-espana",
+    "cat": "Arte",
+    "cats": [
+     "Arte"
+    ],
+    "price": 0,
+    "srcName": "Zona Colonial",
+    "srcUrl": "https://zonacolonial.do/actividad/exposicion-arqueologia-del-conectar-de-carmen-talavera-%c2%b7-24-de-diciembre/",
+    "sources": [
+     {
+      "srcName": "Zona Colonial",
+      "srcUrl": "https://zonacolonial.do/actividad/exposicion-arqueologia-del-conectar-de-carmen-talavera-%c2%b7-24-de-diciembre/"
      }
     ]
    }
@@ -8045,6 +8150,30 @@
      {
       "srcName": "Zona Colonial",
       "srcUrl": "https://zonacolonial.do/actividad/turizoneando-2026-en-la-ciudad-colonial-%c2%b7-23-de-diciembre/"
+     }
+    ]
+   }
+  },
+  "turizoneando-2026-en-la-ciudad-colonial-24-de-diciembre-2026-12-24": {
+   "ids": [
+    "781a99d686eed512"
+   ],
+   "datos": {
+    "id": "781a99d686eed512",
+    "date": "2026-12-24",
+    "title": "TURIZONEANDO 2026 EN LA CIUDAD COLONIAL · 24 DE DICIEMBRE",
+    "venue": "Ciudad Colonial",
+    "zone": "Ciudad Colonial",
+    "cat": "Cultura",
+    "cats": [
+     "Cultura"
+    ],
+    "srcName": "Zona Colonial",
+    "srcUrl": "https://zonacolonial.do/actividad/turizoneando-2026-en-la-ciudad-colonial-%c2%b7-24-de-diciembre/",
+    "sources": [
+     {
+      "srcName": "Zona Colonial",
+      "srcUrl": "https://zonacolonial.do/actividad/turizoneando-2026-en-la-ciudad-colonial-%c2%b7-24-de-diciembre/"
      }
     ]
    }

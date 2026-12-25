@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-24T17:23:07+00:00",
-  "today": "2026-12-24",
-  "count": 61,
+  "generated_at": "2026-12-25T17:19:03+00:00",
+  "today": "2026-12-25",
+  "count": 66,
   "events": [
     {
       "id": "b6aea8882f385f54",
@@ -94,6 +94,36 @@
       "url": "/evento/dona-con-amor-un-juguete-una-gran-sonrisa-martes-15-al-2026-12-15/"
     },
     {
+      "id": "dea90bc3475c1b44",
+      "source": "zona_colonial",
+      "date": "2026-12-18",
+      "end": "2027-03-18",
+      "sessions": null,
+      "title": "VELEROS EN EL MAR · EXPOSICIÓN DE ALEJANDRO ASCUASIATI · MUSEO DE LAS ATARAZANAS REALES",
+      "venue": "Museo de las Atarazanas Reales",
+      "zone": "Ciudad Colonial",
+      "cat": "Arte",
+      "cats": [
+        "Arte"
+      ],
+      "price": 0,
+      "price_max": null,
+      "time": "",
+      "kids": false,
+      "tags": [],
+      "description": "",
+      "ticketUrl": "",
+      "srcName": "Zona Colonial",
+      "srcUrl": "https://zonacolonial.do/actividad/veleros-en-el-mar-%c2%b7-exposicion-de-alejandro-ascuasiati-%c2%b7-museo-de-las-atarazanas-reales/",
+      "sources": [
+        {
+          "srcName": "Zona Colonial",
+          "srcUrl": "https://zonacolonial.do/actividad/veleros-en-el-mar-%c2%b7-exposicion-de-alejandro-ascuasiati-%c2%b7-museo-de-las-atarazanas-reales/"
+        }
+      ],
+      "url": "/evento/veleros-en-el-mar-exposicion-de-alejandro-ascuasiati-museo-2026-12-18/"
+    },
+    {
       "id": "a7f3ef1c686fe07c",
       "source": "ticketmax",
       "date": "2026-12-22",
@@ -124,12 +154,12 @@
       "url": "/evento/santa-yo-puedo-explicar-martes-22-al-martes-29-diciembre-2026-12-22/"
     },
     {
-      "id": "a126fe3b53cc9768",
+      "id": "9237ea1240996bd8",
       "source": "zona_colonial",
-      "date": "2026-12-24",
+      "date": "2026-12-25",
       "end": null,
       "sessions": null,
-      "title": "ÁRBOL DE LOS DESEOS · 24 DE DICIEMBRE",
+      "title": "ÁRBOL DE LOS DESEOS · 25 DE DICIEMBRE",
       "venue": "Explanada del Convento de los Dominicos, Ciudad Colonial",
       "zone": "Ciudad Colonial",
       "cat": "Cultura",
@@ -144,22 +174,22 @@
       "description": "",
       "ticketUrl": "",
       "srcName": "Zona Colonial",
-      "srcUrl": "https://zonacolonial.do/actividad/arbol-de-los-deseos-24-de-diciembre/",
+      "srcUrl": "https://zonacolonial.do/actividad/arbol-de-los-deseos-25-de-diciembre/",
       "sources": [
         {
           "srcName": "Zona Colonial",
-          "srcUrl": "https://zonacolonial.do/actividad/arbol-de-los-deseos-24-de-diciembre/"
+          "srcUrl": "https://zonacolonial.do/actividad/arbol-de-los-deseos-25-de-diciembre/"
         }
       ],
-      "url": "/evento/arbol-de-los-deseos-24-de-diciembre-2026-12-24/"
+      "url": "/evento/arbol-de-los-deseos-25-de-diciembre-2026-12-25/"
     },
     {
-      "id": "91171e46a03c11bf",
+      "id": "cc81f8d2d063d9d7",
       "source": "zona_colonial",
-      "date": "2026-12-24",
+      "date": "2026-12-25",
       "end": null,
       "sessions": null,
-      "title": "EXPOSICIÓN: «ARQUEOLOGÍA DEL CONECTAR» DE CARMEN TALAVERA · 24 DE DICIEMBRE",
+      "title": "EXPOSICIÓN: «ARQUEOLOGÍA DEL CONECTAR» DE CARMEN TALAVERA · 25 DE DICIEMBRE",
       "venue": "Centro Cultural de España en Santo Domingo",
       "zone": "Ciudad Colonial",
       "cat": "Arte",
@@ -174,24 +204,24 @@
       "description": "",
       "ticketUrl": "",
       "srcName": "Zona Colonial",
-      "srcUrl": "https://zonacolonial.do/actividad/exposicion-arqueologia-del-conectar-de-carmen-talavera-%c2%b7-24-de-diciembre/",
+      "srcUrl": "https://zonacolonial.do/actividad/exposicion-arqueologia-del-conectar-de-carmen-talavera-%c2%b7-25-de-diciembre/",
       "sources": [
         {
           "srcName": "Zona Colonial",
-          "srcUrl": "https://zonacolonial.do/actividad/exposicion-arqueologia-del-conectar-de-carmen-talavera-%c2%b7-24-de-diciembre/"
+          "srcUrl": "https://zonacolonial.do/actividad/exposicion-arqueologia-del-conectar-de-carmen-talavera-%c2%b7-25-de-diciembre/"
         }
       ],
       "venueId": "centro-cultural-de-espana",
       "address": "Calle Arzobispo Meriño 2, Ciudad Colonial",
-      "url": "/evento/exposicion-arqueologia-del-conectar-de-carmen-talavera-24-2026-12-24/"
+      "url": "/evento/exposicion-arqueologia-del-conectar-de-carmen-talavera-25-2026-12-25/"
     },
     {
-      "id": "781a99d686eed512",
+      "id": "348831f6a916d812",
       "source": "zona_colonial",
-      "date": "2026-12-24",
+      "date": "2026-12-25",
       "end": null,
       "sessions": null,
-      "title": "TURIZONEANDO 2026 EN LA CIUDAD COLONIAL · 24 DE DICIEMBRE",
+      "title": "TURIZONEANDO 2026 EN LA CIUDAD COLONIAL · 25 DE DICIEMBRE",
       "venue": "Ciudad Colonial",
       "zone": "Ciudad Colonial",
       "cat": "Cultura",
@@ -206,47 +236,74 @@
       "description": "",
       "ticketUrl": "",
       "srcName": "Zona Colonial",
-      "srcUrl": "https://zonacolonial.do/actividad/turizoneando-2026-en-la-ciudad-colonial-%c2%b7-24-de-diciembre/",
+      "srcUrl": "https://zonacolonial.do/actividad/turizoneando-2026-en-la-ciudad-colonial-%c2%b7-25-de-diciembre/",
       "sources": [
         {
           "srcName": "Zona Colonial",
-          "srcUrl": "https://zonacolonial.do/actividad/turizoneando-2026-en-la-ciudad-colonial-%c2%b7-24-de-diciembre/"
+          "srcUrl": "https://zonacolonial.do/actividad/turizoneando-2026-en-la-ciudad-colonial-%c2%b7-25-de-diciembre/"
         }
       ],
-      "url": "/evento/turizoneando-2026-en-la-ciudad-colonial-24-de-diciembre-2026-12-24/"
+      "url": "/evento/turizoneando-2026-en-la-ciudad-colonial-25-de-diciembre-2026-12-25/"
     },
     {
-      "id": "c37d88bd63f2a8ed",
-      "source": "jazz_en_dominicana",
-      "date": "2026-12-24",
+      "id": "ef01ad5703ef5f3c",
+      "source": "zona_colonial",
+      "date": "2026-12-25",
       "end": null,
       "sessions": null,
-      "title": "Jazz Night",
-      "venue": "The Green Room",
-      "zone": "Piantini",
+      "title": "MISA DE NAVIDAD · CATEDRAL PRIMADA DE AMÉRICA",
+      "venue": "Catedral Primada de América",
+      "zone": "Ciudad Colonial",
+      "cat": "Cultura",
+      "cats": [
+        "Cultura"
+      ],
+      "price": 0,
+      "price_max": null,
+      "time": "12:00",
+      "kids": false,
+      "tags": [],
+      "description": "",
+      "ticketUrl": "",
+      "srcName": "Zona Colonial",
+      "srcUrl": "https://zonacolonial.do/actividad/misa-de-navidad-%c2%b7-catedral-primada-de-america/",
+      "sources": [
+        {
+          "srcName": "Zona Colonial",
+          "srcUrl": "https://zonacolonial.do/actividad/misa-de-navidad-%c2%b7-catedral-primada-de-america/"
+        }
+      ],
+      "url": "/evento/misa-de-navidad-catedral-primada-de-america-2026-12-25/"
+    },
+    {
+      "id": "22dc0931d9bcbd65",
+      "source": "zona_colonial",
+      "date": "2026-12-25",
+      "end": null,
+      "sessions": null,
+      "title": "XXXVI CONCIERTO DE LA NATIVIDAD DEL SEÑOR · CORO DE LA CATEDRAL PRIMADA DE AMÉRICA",
+      "venue": "Basílica Catedral Metropolitana de Santo Domingo, Santa María de la Encarnación, Primada de América, Ciudad Colonial",
+      "zone": "Ciudad Colonial",
       "cat": "Música",
       "cats": [
         "Música"
       ],
       "price": 0,
       "price_max": null,
-      "time": "21:30",
+      "time": "19:00",
       "kids": false,
-      "tags": [
-        "jazz"
-      ],
-      "description": "No habrá - Navidad 2026 Jazz Night at The Green Room, cada jueves a partir de las 9:30PM en The Green Room en la Calle Andrés Julio Aybar 17 segundo piso, del Ensanche Piantini. No cover. Telef de contacto para informaciones y reservas: 809-740-4601. Reserva de boletas a través d",
+      "tags": [],
+      "description": "",
       "ticketUrl": "",
-      "srcName": "Jazz en Dominicana",
-      "srcUrl": "https://www.jazzendominicana.com/2026/12/jazz-en-vivo-en-rd-del-20-al-26-de.html#2026-12-24-jazz-night",
+      "srcName": "Zona Colonial",
+      "srcUrl": "https://zonacolonial.do/actividad/xxxvi-concierto-de-la-natividad-del-senor-%c2%b7-coro-de-la-catedral-primada-de-america/",
       "sources": [
         {
-          "srcName": "Jazz en Dominicana",
-          "srcUrl": "https://www.jazzendominicana.com/2026/12/jazz-en-vivo-en-rd-del-20-al-26-de.html#2026-12-24-jazz-night"
+          "srcName": "Zona Colonial",
+          "srcUrl": "https://zonacolonial.do/actividad/xxxvi-concierto-de-la-natividad-del-senor-%c2%b7-coro-de-la-catedral-primada-de-america/"
         }
       ],
-      "venueId": "the-green-room",
-      "url": "/evento/jazz-night-2026-12-24/"
+      "url": "/evento/xxxvi-concierto-de-la-natividad-del-senor-coro-de-la-2026-12-25/"
     },
     {
       "id": "4ade221d20761eb8",
@@ -760,6 +817,66 @@
       "url": "/evento/alcantarilla-de-las-atarazanas-reales-30-de-diciembre-2026-12-30/"
     },
     {
+      "id": "3327da5d7f3e2e87",
+      "source": "zona_colonial",
+      "date": "2026-12-31",
+      "end": null,
+      "sessions": null,
+      "title": "MISA DE FIN DE AÑO · CATEDRAL PRIMADA DE AMÉRICA",
+      "venue": "Catedral Primada de América",
+      "zone": "Ciudad Colonial",
+      "cat": "Cultura",
+      "cats": [
+        "Cultura"
+      ],
+      "price": 0,
+      "price_max": null,
+      "time": "19:00",
+      "kids": false,
+      "tags": [],
+      "description": "",
+      "ticketUrl": "",
+      "srcName": "Zona Colonial",
+      "srcUrl": "https://zonacolonial.do/actividad/misa-de-fin-de-ano-%c2%b7-catedral-primada-de-america/",
+      "sources": [
+        {
+          "srcName": "Zona Colonial",
+          "srcUrl": "https://zonacolonial.do/actividad/misa-de-fin-de-ano-%c2%b7-catedral-primada-de-america/"
+        }
+      ],
+      "url": "/evento/misa-de-fin-de-ano-catedral-primada-de-america-2026-12-31/"
+    },
+    {
+      "id": "207e8165fd79cc05",
+      "source": "zona_colonial",
+      "date": "2027-01-01",
+      "end": null,
+      "sessions": null,
+      "title": "MISA DE AÑO NUEVO · CATEDRAL PRIMADA DE AMÉRICA",
+      "venue": "Catedral Primada de América",
+      "zone": "Ciudad Colonial",
+      "cat": "Cultura",
+      "cats": [
+        "Cultura"
+      ],
+      "price": 0,
+      "price_max": null,
+      "time": "12:00",
+      "kids": false,
+      "tags": [],
+      "description": "",
+      "ticketUrl": "",
+      "srcName": "Zona Colonial",
+      "srcUrl": "https://zonacolonial.do/actividad/misa-de-ano-nuevo-%c2%b7-catedral-primada-de-america/",
+      "sources": [
+        {
+          "srcName": "Zona Colonial",
+          "srcUrl": "https://zonacolonial.do/actividad/misa-de-ano-nuevo-%c2%b7-catedral-primada-de-america/"
+        }
+      ],
+      "url": "/evento/misa-de-ano-nuevo-catedral-primada-de-america-2027-01-01/"
+    },
+    {
       "id": "809fb615a79c191e",
       "source": "ticketmax",
       "date": "2027-01-03",
@@ -827,6 +944,36 @@
       "lng": -69.88567,
       "geoPrecision": "edificio",
       "url": "/serie/domingos-de-bonye/"
+    },
+    {
+      "id": "95f6285655f8c413",
+      "source": "zona_colonial",
+      "date": "2027-01-06",
+      "end": null,
+      "sessions": null,
+      "title": "SOLEMNIDAD DE LA EPIFANÍA · CATEDRAL PRIMADA DE AMÉRICA",
+      "venue": "Catedral Primada de América",
+      "zone": "Ciudad Colonial",
+      "cat": "Cultura",
+      "cats": [
+        "Cultura"
+      ],
+      "price": 0,
+      "price_max": null,
+      "time": "17:00",
+      "kids": false,
+      "tags": [],
+      "description": "",
+      "ticketUrl": "",
+      "srcName": "Zona Colonial",
+      "srcUrl": "https://zonacolonial.do/actividad/solemnidad-de-la-epifania-%c2%b7-catedral-primada-de-america/",
+      "sources": [
+        {
+          "srcName": "Zona Colonial",
+          "srcUrl": "https://zonacolonial.do/actividad/solemnidad-de-la-epifania-%c2%b7-catedral-primada-de-america/"
+        }
+      ],
+      "url": "/evento/solemnidad-de-la-epifania-catedral-primada-de-america-2027-01-06/"
     },
     {
       "id": "d050be713913cd0b",
@@ -1617,7 +1764,7 @@
       "end": null,
       "sessions": null,
       "title": "Clásicos Románticos de San Valentín- Carlos Moore",
-      "venue": "Monte Cristo",
+      "venue": "Seven Lounge",
       "zone": "",
       "cat": "Música",
       "cats": [
@@ -1638,6 +1785,7 @@
           "srcUrl": "https://ticketmax.org/evento/901804/"
         }
       ],
+      "venueId": "seven-lounge",
       "url": "/evento/clasicos-romanticos-de-san-valentin-carlos-moore-2027-02-13/"
     },
     {
@@ -1755,7 +1903,7 @@
       "time": "20:00",
       "kids": false,
       "tags": [],
-      "description": "🟣 PREVENTA EXCLUSIVA: 20% OFF en las primeras 100 entradas (aplicado automáticamente al momento de pagar). CONCIERTO CONCEPTUAL: “CUANDO EL AMOR SONABA ASÍ…” La banda sonora de toda una generación, reunida en un solo escenario. Este domingo 14 de febrero, Día de los Enamorados,…",
+      "description": "🟣 PREVENTA EXCLUSIVA: 20% OFF en las primeras 100 entradas (AGOTADO). CONCIERTO CONCEPTUAL: “CUANDO EL AMOR SONABA ASÍ…” La banda sonora de toda una generación, reunida en un solo escenario. Este domingo 14 de febrero, Día de los Enamorados, celebra el amor como antes. Tras 4 ed…",
       "ticketUrl": "https://ticketmax.org/evento/900098/",
       "srcName": "Ticketmax",
       "srcUrl": "https://ticketmax.org/evento/900098/",

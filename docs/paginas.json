@@ -677,6 +677,31 @@
     ]
    }
   },
+  "arbol-de-los-deseos-26-de-diciembre-2026-12-26": {
+   "ids": [
+    "32463c4d0e82848d"
+   ],
+   "datos": {
+    "id": "32463c4d0e82848d",
+    "date": "2026-12-26",
+    "title": "ÁRBOL DE LOS DESEOS · 26 DE DICIEMBRE",
+    "venue": "Explanada del Convento de los Dominicos, Ciudad Colonial",
+    "zone": "Ciudad Colonial",
+    "cat": "Cultura",
+    "cats": [
+     "Cultura"
+    ],
+    "price": 0,
+    "srcName": "Zona Colonial",
+    "srcUrl": "https://zonacolonial.do/actividad/arbol-de-los-deseos-26-de-diciembre/",
+    "sources": [
+     {
+      "srcName": "Zona Colonial",
+      "srcUrl": "https://zonacolonial.do/actividad/arbol-de-los-deseos-26-de-diciembre/"
+     }
+    ]
+   }
+  },
   "arbol-de-los-deseos-4-de-diciembre-2026-12-04": {
    "ids": [
     "95faef8c9cd69e09"
@@ -3177,6 +3202,33 @@
      {
       "srcName": "Zona Colonial",
       "srcUrl": "https://zonacolonial.do/actividad/exposicion-arqueologia-del-conectar-de-carmen-talavera-%c2%b7-25-de-diciembre/"
+     }
+    ]
+   }
+  },
+  "exposicion-arqueologia-del-conectar-de-carmen-talavera-26-2026-12-26": {
+   "ids": [
+    "70cf8e8473ea50f2"
+   ],
+   "datos": {
+    "id": "70cf8e8473ea50f2",
+    "date": "2026-12-26",
+    "title": "EXPOSICIÓN: «ARQUEOLOGÍA DEL CONECTAR» DE CARMEN TALAVERA · 26 DE DICIEMBRE",
+    "venue": "Centro Cultural de España en Santo Domingo",
+    "zone": "Ciudad Colonial",
+    "address": "Calle Arzobispo Meriño 2, Ciudad Colonial",
+    "venueId": "centro-cultural-de-espana",
+    "cat": "Arte",
+    "cats": [
+     "Arte"
+    ],
+    "price": 0,
+    "srcName": "Zona Colonial",
+    "srcUrl": "https://zonacolonial.do/actividad/exposicion-arqueologia-del-conectar-de-carmen-talavera-%c2%b7-26-de-diciembre/",
+    "sources": [
+     {
+      "srcName": "Zona Colonial",
+      "srcUrl": "https://zonacolonial.do/actividad/exposicion-arqueologia-del-conectar-de-carmen-talavera-%c2%b7-26-de-diciembre/"
      }
     ]
    }
@@ -8355,6 +8407,30 @@
      {
       "srcName": "Zona Colonial",
       "srcUrl": "https://zonacolonial.do/actividad/turizoneando-2026-en-la-ciudad-colonial-%c2%b7-25-de-diciembre/"
+     }
+    ]
+   }
+  },
+  "turizoneando-2026-en-la-ciudad-colonial-26-de-diciembre-2026-12-26": {
+   "ids": [
+    "96b47136f186b7fa"
+   ],
+   "datos": {
+    "id": "96b47136f186b7fa",
+    "date": "2026-12-26",
+    "title": "TURIZONEANDO 2026 EN LA CIUDAD COLONIAL · 26 DE DICIEMBRE",
+    "venue": "Ciudad Colonial",
+    "zone": "Ciudad Colonial",
+    "cat": "Cultura",
+    "cats": [
+     "Cultura"
+    ],
+    "srcName": "Zona Colonial",
+    "srcUrl": "https://zonacolonial.do/actividad/turizoneando-2026-en-la-ciudad-colonial-%c2%b7-26-de-diciembre/",
+    "sources": [
+     {
+      "srcName": "Zona Colonial",
+      "srcUrl": "https://zonacolonial.do/actividad/turizoneando-2026-en-la-ciudad-colonial-%c2%b7-26-de-diciembre/"
      }
     ]
    }

@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-25T17:19:03+00:00",
-  "today": "2026-12-25",
-  "count": 66,
+  "generated_at": "2026-12-26T16:33:16+00:00",
+  "today": "2026-12-26",
+  "count": 62,
   "events": [
     {
       "id": "b6aea8882f385f54",
@@ -154,12 +154,12 @@
       "url": "/evento/santa-yo-puedo-explicar-martes-22-al-martes-29-diciembre-2026-12-22/"
     },
     {
-      "id": "9237ea1240996bd8",
+      "id": "32463c4d0e82848d",
       "source": "zona_colonial",
-      "date": "2026-12-25",
+      "date": "2026-12-26",
       "end": null,
       "sessions": null,
-      "title": "ÁRBOL DE LOS DESEOS · 25 DE DICIEMBRE",
+      "title": "ÁRBOL DE LOS DESEOS · 26 DE DICIEMBRE",
       "venue": "Explanada del Convento de los Dominicos, Ciudad Colonial",
       "zone": "Ciudad Colonial",
       "cat": "Cultura",
@@ -174,22 +174,22 @@
       "description": "",
       "ticketUrl": "",
       "srcName": "Zona Colonial",
-      "srcUrl": "https://zonacolonial.do/actividad/arbol-de-los-deseos-25-de-diciembre/",
+      "srcUrl": "https://zonacolonial.do/actividad/arbol-de-los-deseos-26-de-diciembre/",
       "sources": [
         {
           "srcName": "Zona Colonial",
-          "srcUrl": "https://zonacolonial.do/actividad/arbol-de-los-deseos-25-de-diciembre/"
+          "srcUrl": "https://zonacolonial.do/actividad/arbol-de-los-deseos-26-de-diciembre/"
         }
       ],
-      "url": "/evento/arbol-de-los-deseos-25-de-diciembre-2026-12-25/"
+      "url": "/evento/arbol-de-los-deseos-26-de-diciembre-2026-12-26/"
     },
     {
-      "id": "cc81f8d2d063d9d7",
+      "id": "70cf8e8473ea50f2",
       "source": "zona_colonial",
-      "date": "2026-12-25",
+      "date": "2026-12-26",
       "end": null,
       "sessions": null,
-      "title": "EXPOSICIÓN: «ARQUEOLOGÍA DEL CONECTAR» DE CARMEN TALAVERA · 25 DE DICIEMBRE",
+      "title": "EXPOSICIÓN: «ARQUEOLOGÍA DEL CONECTAR» DE CARMEN TALAVERA · 26 DE DICIEMBRE",
       "venue": "Centro Cultural de España en Santo Domingo",
       "zone": "Ciudad Colonial",
       "cat": "Arte",
@@ -204,24 +204,24 @@
       "description": "",
       "ticketUrl": "",
       "srcName": "Zona Colonial",
-      "srcUrl": "https://zonacolonial.do/actividad/exposicion-arqueologia-del-conectar-de-carmen-talavera-%c2%b7-25-de-diciembre/",
+      "srcUrl": "https://zonacolonial.do/actividad/exposicion-arqueologia-del-conectar-de-carmen-talavera-%c2%b7-26-de-diciembre/",
       "sources": [
         {
           "srcName": "Zona Colonial",
-          "srcUrl": "https://zonacolonial.do/actividad/exposicion-arqueologia-del-conectar-de-carmen-talavera-%c2%b7-25-de-diciembre/"
+          "srcUrl": "https://zonacolonial.do/actividad/exposicion-arqueologia-del-conectar-de-carmen-talavera-%c2%b7-26-de-diciembre/"
         }
       ],
       "venueId": "centro-cultural-de-espana",
       "address": "Calle Arzobispo Meriño 2, Ciudad Colonial",
-      "url": "/evento/exposicion-arqueologia-del-conectar-de-carmen-talavera-25-2026-12-25/"
+      "url": "/evento/exposicion-arqueologia-del-conectar-de-carmen-talavera-26-2026-12-26/"
     },
     {
-      "id": "348831f6a916d812",
+      "id": "96b47136f186b7fa",
       "source": "zona_colonial",
-      "date": "2026-12-25",
+      "date": "2026-12-26",
       "end": null,
       "sessions": null,
-      "title": "TURIZONEANDO 2026 EN LA CIUDAD COLONIAL · 25 DE DICIEMBRE",
+      "title": "TURIZONEANDO 2026 EN LA CIUDAD COLONIAL · 26 DE DICIEMBRE",
       "venue": "Ciudad Colonial",
       "zone": "Ciudad Colonial",
       "cat": "Cultura",
@@ -236,136 +236,14 @@
       "description": "",
       "ticketUrl": "",
       "srcName": "Zona Colonial",
-      "srcUrl": "https://zonacolonial.do/actividad/turizoneando-2026-en-la-ciudad-colonial-%c2%b7-25-de-diciembre/",
+      "srcUrl": "https://zonacolonial.do/actividad/turizoneando-2026-en-la-ciudad-colonial-%c2%b7-26-de-diciembre/",
       "sources": [
         {
           "srcName": "Zona Colonial",
-          "srcUrl": "https://zonacolonial.do/actividad/turizoneando-2026-en-la-ciudad-colonial-%c2%b7-25-de-diciembre/"
+          "srcUrl": "https://zonacolonial.do/actividad/turizoneando-2026-en-la-ciudad-colonial-%c2%b7-26-de-diciembre/"
         }
       ],
-      "url": "/evento/turizoneando-2026-en-la-ciudad-colonial-25-de-diciembre-2026-12-25/"
-    },
-    {
-      "id": "ef01ad5703ef5f3c",
-      "source": "zona_colonial",
-      "date": "2026-12-25",
-      "end": null,
-      "sessions": null,
-      "title": "MISA DE NAVIDAD · CATEDRAL PRIMADA DE AMÉRICA",
-      "venue": "Catedral Primada de América",
-      "zone": "Ciudad Colonial",
-      "cat": "Cultura",
-      "cats": [
-        "Cultura"
-      ],
-      "price": 0,
-      "price_max": null,
-      "time": "12:00",
-      "kids": false,
-      "tags": [],
-      "description": "",
-      "ticketUrl": "",
-      "srcName": "Zona Colonial",
-      "srcUrl": "https://zonacolonial.do/actividad/misa-de-navidad-%c2%b7-catedral-primada-de-america/",
-      "sources": [
-        {
-          "srcName": "Zona Colonial",
-          "srcUrl": "https://zonacolonial.do/actividad/misa-de-navidad-%c2%b7-catedral-primada-de-america/"
-        }
-      ],
-      "url": "/evento/misa-de-navidad-catedral-primada-de-america-2026-12-25/"
-    },
-    {
-      "id": "22dc0931d9bcbd65",
-      "source": "zona_colonial",
-      "date": "2026-12-25",
-      "end": null,
-      "sessions": null,
-      "title": "XXXVI CONCIERTO DE LA NATIVIDAD DEL SEÑOR · CORO DE LA CATEDRAL PRIMADA DE AMÉRICA",
-      "venue": "Basílica Catedral Metropolitana de Santo Domingo, Santa María de la Encarnación, Primada de América, Ciudad Colonial",
-      "zone": "Ciudad Colonial",
-      "cat": "Música",
-      "cats": [
-        "Música"
-      ],
-      "price": 0,
-      "price_max": null,
-      "time": "19:00",
-      "kids": false,
-      "tags": [],
-      "description": "",
-      "ticketUrl": "",
-      "srcName": "Zona Colonial",
-      "srcUrl": "https://zonacolonial.do/actividad/xxxvi-concierto-de-la-natividad-del-senor-%c2%b7-coro-de-la-catedral-primada-de-america/",
-      "sources": [
-        {
-          "srcName": "Zona Colonial",
-          "srcUrl": "https://zonacolonial.do/actividad/xxxvi-concierto-de-la-natividad-del-senor-%c2%b7-coro-de-la-catedral-primada-de-america/"
-        }
-      ],
-      "url": "/evento/xxxvi-concierto-de-la-natividad-del-senor-coro-de-la-2026-12-25/"
-    },
-    {
-      "id": "4ade221d20761eb8",
-      "source": "jazz_en_dominicana",
-      "date": "2026-12-25",
-      "end": null,
-      "sessions": null,
-      "title": "Fiesta Sunset Jazz no tendrá evento Navidad 2026",
-      "venue": "",
-      "zone": "",
-      "cat": "Música",
-      "cats": [
-        "Música"
-      ],
-      "price": 0,
-      "price_max": null,
-      "time": "20:00",
-      "kids": false,
-      "tags": [
-        "jazz"
-      ],
-      "description": "Los organizadores del Fiesta Sunset Jazz, el Dominican Fiesta Hotel y Jazz en Dominicana desean a todos una muy feliz Navidad! Fiesta Sunset Jazz es celebrado cada viernes a partir de las 8:00PM en el Dominican Fiesta Hotel, Piso 8. El hotel está en la Avenida Anacaona 101 del se",
-      "ticketUrl": "",
-      "srcName": "Jazz en Dominicana",
-      "srcUrl": "https://www.jazzendominicana.com/2026/12/jazz-en-vivo-en-rd-del-20-al-26-de.html#2026-12-25-fiesta-sunset-jazz-no-tendrá-evento-navidad-2026",
-      "sources": [
-        {
-          "srcName": "Jazz en Dominicana",
-          "srcUrl": "https://www.jazzendominicana.com/2026/12/jazz-en-vivo-en-rd-del-20-al-26-de.html#2026-12-25-fiesta-sunset-jazz-no-tendrá-evento-navidad-2026"
-        }
-      ],
-      "url": "/evento/fiesta-sunset-jazz-no-tendra-evento-navidad-2026-2026-12-25/"
-    },
-    {
-      "id": "7c5d8ac5dc08e0fd",
-      "source": "zona_colonial",
-      "date": "2026-12-25",
-      "end": null,
-      "sessions": null,
-      "title": "Merengue en San Antón con Sarante y Ya · Turizoneando Navidad",
-      "venue": "Plaza San Antón",
-      "zone": "Ciudad Colonial",
-      "cat": "Cultura",
-      "cats": [
-        "Cultura"
-      ],
-      "price": 0,
-      "price_max": null,
-      "time": "21:00",
-      "kids": false,
-      "tags": [],
-      "description": "",
-      "ticketUrl": "",
-      "srcName": "Zona Colonial",
-      "srcUrl": "https://zonacolonial.do/actividad/merengue-en-san-anton-con-sarante-y-ya-turizoneando-navidad/",
-      "sources": [
-        {
-          "srcName": "Zona Colonial",
-          "srcUrl": "https://zonacolonial.do/actividad/merengue-en-san-anton-con-sarante-y-ya-turizoneando-navidad/"
-        }
-      ],
-      "url": "/evento/merengue-en-san-anton-con-sarante-y-ya-turizoneando-navidad-2026-12-25/"
+      "url": "/evento/turizoneando-2026-en-la-ciudad-colonial-26-de-diciembre-2026-12-26/"
     },
     {
       "id": "d4d552df80f7da9d",

@@ -702,6 +702,31 @@
     ]
    }
   },
+  "arbol-de-los-deseos-27-de-diciembre-2026-12-27": {
+   "ids": [
+    "19399669d5c57d4a"
+   ],
+   "datos": {
+    "id": "19399669d5c57d4a",
+    "date": "2026-12-27",
+    "title": "ÁRBOL DE LOS DESEOS · 27 DE DICIEMBRE",
+    "venue": "Explanada del Convento de los Dominicos, Ciudad Colonial",
+    "zone": "Ciudad Colonial",
+    "cat": "Cultura",
+    "cats": [
+     "Cultura"
+    ],
+    "price": 0,
+    "srcName": "Zona Colonial",
+    "srcUrl": "https://zonacolonial.do/actividad/arbol-de-los-deseos-27-de-diciembre/",
+    "sources": [
+     {
+      "srcName": "Zona Colonial",
+      "srcUrl": "https://zonacolonial.do/actividad/arbol-de-los-deseos-27-de-diciembre/"
+     }
+    ]
+   }
+  },
   "arbol-de-los-deseos-4-de-diciembre-2026-12-04": {
    "ids": [
     "95faef8c9cd69e09"
@@ -1592,6 +1617,32 @@
      {
       "srcName": "Jazz en Dominicana",
       "srcUrl": "https://www.jazzendominicana.com/2026/12/concierto-navijazz-2026.html"
+     }
+    ]
+   }
+  },
+  "concierto-para-mis-amigos-en-el-cineforum-adrian-ramon-2027-01-14": {
+   "ids": [
+    "cbc04e508ab95453"
+   ],
+   "datos": {
+    "id": "cbc04e508ab95453",
+    "date": "2027-01-14",
+    "title": "CONCIERTO PARA MIS AMIGOS EN EL CINEFÓRUM · ADRIÁN RAMÓN ROBLES MERÁN · MUSEO MEMORIAL DE LA RESISTENCIA DOMINICANA",
+    "venue": "Museo Memorial de la Resistencia Dominicana",
+    "zone": "Ciudad Colonial",
+    "cat": "Cine",
+    "cats": [
+     "Cine",
+     "Música"
+    ],
+    "price": 0,
+    "srcName": "Zona Colonial",
+    "srcUrl": "https://zonacolonial.do/actividad/concierto-para-mis-amigos-en-el-cineforum-%c2%b7-adrian-ramon-robles-meran-%c2%b7-museo-memorial-de-la-resistencia-dominicana/",
+    "sources": [
+     {
+      "srcName": "Zona Colonial",
+      "srcUrl": "https://zonacolonial.do/actividad/concierto-para-mis-amigos-en-el-cineforum-%c2%b7-adrian-ramon-robles-meran-%c2%b7-museo-memorial-de-la-resistencia-dominicana/"
      }
     ]
    }
@@ -3233,6 +3284,33 @@
     ]
    }
   },
+  "exposicion-arqueologia-del-conectar-de-carmen-talavera-27-2026-12-27": {
+   "ids": [
+    "a94c89ba2bf8a9ab"
+   ],
+   "datos": {
+    "id": "a94c89ba2bf8a9ab",
+    "date": "2026-12-27",
+    "title": "EXPOSICIÓN: «ARQUEOLOGÍA DEL CONECTAR» DE CARMEN TALAVERA · 27 DE DICIEMBRE",
+    "venue": "Centro Cultural de España en Santo Domingo",
+    "zone": "Ciudad Colonial",
+    "address": "Calle Arzobispo Meriño 2, Ciudad Colonial",
+    "venueId": "centro-cultural-de-espana",
+    "cat": "Arte",
+    "cats": [
+     "Arte"
+    ],
+    "price": 0,
+    "srcName": "Zona Colonial",
+    "srcUrl": "https://zonacolonial.do/actividad/exposicion-arqueologia-del-conectar-de-carmen-talavera-%c2%b7-27-de-diciembre/",
+    "sources": [
+     {
+      "srcName": "Zona Colonial",
+      "srcUrl": "https://zonacolonial.do/actividad/exposicion-arqueologia-del-conectar-de-carmen-talavera-%c2%b7-27-de-diciembre/"
+     }
+    ]
+   }
+  },
   "exposicion-arqueologia-del-conectar-de-carmen-talavera-4-de-2026-12-04": {
    "ids": [
     "67a7d81f528d937e"
@@ -4465,6 +4543,32 @@
      {
       "srcName": "Zona Colonial",
       "srcUrl": "https://zonacolonial.do/actividad/kaovanny-agua-en-vivo-casa-de-teatro/"
+     }
+    ]
+   }
+  },
+  "katseye-4-30-pm-12-00-am-2027-01-24": {
+   "ids": [
+    "972f07a31ebce7ce"
+   ],
+   "datos": {
+    "id": "972f07a31ebce7ce",
+    "date": "2027-01-24",
+    "title": "KATSEYE | 4:30 PM - 12:00 AM",
+    "venue": "Auditorio Casa San Pablo",
+    "venueId": "auditorio-casa-san-pablo",
+    "cat": "Música",
+    "cats": [
+     "Música"
+    ],
+    "time": "16:30",
+    "ticketUrl": "https://ticketmax.org/evento/901874/",
+    "srcName": "Ticketmax",
+    "srcUrl": "https://ticketmax.org/evento/901874/",
+    "sources": [
+     {
+      "srcName": "Ticketmax",
+      "srcUrl": "https://ticketmax.org/evento/901874/"
      }
     ]
    }
@@ -6565,6 +6669,31 @@
     ]
    }
   },
+  "regreso-del-cineforum-museo-memorial-de-la-resistencia-2027-01-14": {
+   "ids": [
+    "a6419f23704e256c"
+   ],
+   "datos": {
+    "id": "a6419f23704e256c",
+    "date": "2027-01-14",
+    "title": "REGRESO DEL CINEFÓRUM · MUSEO MEMORIAL DE LA RESISTENCIA DOMINICANA",
+    "venue": "Museo Memorial de la Resistencia Dominicana",
+    "zone": "Ciudad Colonial",
+    "cat": "Cine",
+    "cats": [
+     "Cine"
+    ],
+    "price": 0,
+    "srcName": "Zona Colonial",
+    "srcUrl": "https://zonacolonial.do/actividad/regreso-del-cineforum-%c2%b7-museo-memorial-de-la-resistencia-dominicana/",
+    "sources": [
+     {
+      "srcName": "Zona Colonial",
+      "srcUrl": "https://zonacolonial.do/actividad/regreso-del-cineforum-%c2%b7-museo-memorial-de-la-resistencia-dominicana/"
+     }
+    ]
+   }
+  },
   "renaldy-presenta-a-buen-tiempo-2026-12-17": {
    "ids": [
     "3befe3c16b74f655"
@@ -7998,6 +8127,33 @@
     ]
    }
   },
+  "traslado-viernes-12-y-domingo-14-febrero-2027-2027-02-12": {
+   "ids": [
+    "2e38aef04951dc62"
+   ],
+   "datos": {
+    "id": "2e38aef04951dc62",
+    "date": "2027-02-12",
+    "end": "2027-02-14",
+    "title": "TRASLADO | Viernes 12 y Domingo 14 Febrero 2027",
+    "venue": "Mcdonalds Nuñez de Caceres",
+    "cat": "Cultura",
+    "cats": [
+     "Cultura"
+    ],
+    "price": 2300,
+    "time": "14:30",
+    "ticketUrl": "https://ticketmax.org/evento/901875/",
+    "srcName": "Ticketmax",
+    "srcUrl": "https://ticketmax.org/evento/901875/",
+    "sources": [
+     {
+      "srcName": "Ticketmax",
+      "srcUrl": "https://ticketmax.org/evento/901875/"
+     }
+    ]
+   }
+  },
   "tributo-a-marc-anthony-mas-que-tributo-2027-01-30": {
    "ids": [
     "8a17df1deabca3fa"
@@ -8431,6 +8587,30 @@
      {
       "srcName": "Zona Colonial",
       "srcUrl": "https://zonacolonial.do/actividad/turizoneando-2026-en-la-ciudad-colonial-%c2%b7-26-de-diciembre/"
+     }
+    ]
+   }
+  },
+  "turizoneando-2026-en-la-ciudad-colonial-27-de-diciembre-2026-12-27": {
+   "ids": [
+    "d7b8ac8114afcb1c"
+   ],
+   "datos": {
+    "id": "d7b8ac8114afcb1c",
+    "date": "2026-12-27",
+    "title": "TURIZONEANDO 2026 EN LA CIUDAD COLONIAL · 27 DE DICIEMBRE",
+    "venue": "Ciudad Colonial",
+    "zone": "Ciudad Colonial",
+    "cat": "Cultura",
+    "cats": [
+     "Cultura"
+    ],
+    "srcName": "Zona Colonial",
+    "srcUrl": "https://zonacolonial.do/actividad/turizoneando-2026-en-la-ciudad-colonial-%c2%b7-27-de-diciembre/",
+    "sources": [
+     {
+      "srcName": "Zona Colonial",
+      "srcUrl": "https://zonacolonial.do/actividad/turizoneando-2026-en-la-ciudad-colonial-%c2%b7-27-de-diciembre/"
      }
     ]
    }
@@ -9106,7 +9286,7 @@
      }
     ]
    },
-   "ultima": "2027-01-17"
+   "ultima": "2027-01-24"
   }
  }
 }

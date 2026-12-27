@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-26T16:33:16+00:00",
-  "today": "2026-12-26",
-  "count": 62,
+  "generated_at": "2026-12-27T17:02:27+00:00",
+  "today": "2026-12-27",
+  "count": 61,
   "events": [
     {
       "id": "b6aea8882f385f54",
@@ -154,12 +154,12 @@
       "url": "/evento/santa-yo-puedo-explicar-martes-22-al-martes-29-diciembre-2026-12-22/"
     },
     {
-      "id": "32463c4d0e82848d",
+      "id": "19399669d5c57d4a",
       "source": "zona_colonial",
-      "date": "2026-12-26",
+      "date": "2026-12-27",
       "end": null,
       "sessions": null,
-      "title": "ÁRBOL DE LOS DESEOS · 26 DE DICIEMBRE",
+      "title": "ÁRBOL DE LOS DESEOS · 27 DE DICIEMBRE",
       "venue": "Explanada del Convento de los Dominicos, Ciudad Colonial",
       "zone": "Ciudad Colonial",
       "cat": "Cultura",
@@ -174,22 +174,22 @@
       "description": "",
       "ticketUrl": "",
       "srcName": "Zona Colonial",
-      "srcUrl": "https://zonacolonial.do/actividad/arbol-de-los-deseos-26-de-diciembre/",
+      "srcUrl": "https://zonacolonial.do/actividad/arbol-de-los-deseos-27-de-diciembre/",
       "sources": [
         {
           "srcName": "Zona Colonial",
-          "srcUrl": "https://zonacolonial.do/actividad/arbol-de-los-deseos-26-de-diciembre/"
+          "srcUrl": "https://zonacolonial.do/actividad/arbol-de-los-deseos-27-de-diciembre/"
         }
       ],
-      "url": "/evento/arbol-de-los-deseos-26-de-diciembre-2026-12-26/"
+      "url": "/evento/arbol-de-los-deseos-27-de-diciembre-2026-12-27/"
     },
     {
-      "id": "70cf8e8473ea50f2",
+      "id": "a94c89ba2bf8a9ab",
       "source": "zona_colonial",
-      "date": "2026-12-26",
+      "date": "2026-12-27",
       "end": null,
       "sessions": null,
-      "title": "EXPOSICIÓN: «ARQUEOLOGÍA DEL CONECTAR» DE CARMEN TALAVERA · 26 DE DICIEMBRE",
+      "title": "EXPOSICIÓN: «ARQUEOLOGÍA DEL CONECTAR» DE CARMEN TALAVERA · 27 DE DICIEMBRE",
       "venue": "Centro Cultural de España en Santo Domingo",
       "zone": "Ciudad Colonial",
       "cat": "Arte",
@@ -204,24 +204,24 @@
       "description": "",
       "ticketUrl": "",
       "srcName": "Zona Colonial",
-      "srcUrl": "https://zonacolonial.do/actividad/exposicion-arqueologia-del-conectar-de-carmen-talavera-%c2%b7-26-de-diciembre/",
+      "srcUrl": "https://zonacolonial.do/actividad/exposicion-arqueologia-del-conectar-de-carmen-talavera-%c2%b7-27-de-diciembre/",
       "sources": [
         {
           "srcName": "Zona Colonial",
-          "srcUrl": "https://zonacolonial.do/actividad/exposicion-arqueologia-del-conectar-de-carmen-talavera-%c2%b7-26-de-diciembre/"
+          "srcUrl": "https://zonacolonial.do/actividad/exposicion-arqueologia-del-conectar-de-carmen-talavera-%c2%b7-27-de-diciembre/"
         }
       ],
       "venueId": "centro-cultural-de-espana",
       "address": "Calle Arzobispo Meriño 2, Ciudad Colonial",
-      "url": "/evento/exposicion-arqueologia-del-conectar-de-carmen-talavera-26-2026-12-26/"
+      "url": "/evento/exposicion-arqueologia-del-conectar-de-carmen-talavera-27-2026-12-27/"
     },
     {
-      "id": "96b47136f186b7fa",
+      "id": "d7b8ac8114afcb1c",
       "source": "zona_colonial",
-      "date": "2026-12-26",
+      "date": "2026-12-27",
       "end": null,
       "sessions": null,
-      "title": "TURIZONEANDO 2026 EN LA CIUDAD COLONIAL · 26 DE DICIEMBRE",
+      "title": "TURIZONEANDO 2026 EN LA CIUDAD COLONIAL · 27 DE DICIEMBRE",
       "venue": "Ciudad Colonial",
       "zone": "Ciudad Colonial",
       "cat": "Cultura",
@@ -236,201 +236,14 @@
       "description": "",
       "ticketUrl": "",
       "srcName": "Zona Colonial",
-      "srcUrl": "https://zonacolonial.do/actividad/turizoneando-2026-en-la-ciudad-colonial-%c2%b7-26-de-diciembre/",
+      "srcUrl": "https://zonacolonial.do/actividad/turizoneando-2026-en-la-ciudad-colonial-%c2%b7-27-de-diciembre/",
       "sources": [
         {
           "srcName": "Zona Colonial",
-          "srcUrl": "https://zonacolonial.do/actividad/turizoneando-2026-en-la-ciudad-colonial-%c2%b7-26-de-diciembre/"
+          "srcUrl": "https://zonacolonial.do/actividad/turizoneando-2026-en-la-ciudad-colonial-%c2%b7-27-de-diciembre/"
         }
       ],
-      "url": "/evento/turizoneando-2026-en-la-ciudad-colonial-26-de-diciembre-2026-12-26/"
-    },
-    {
-      "id": "d4d552df80f7da9d",
-      "source": "ticketmax",
-      "date": "2026-12-26",
-      "end": null,
-      "sessions": null,
-      "title": "EL PARTY - LA ÚLTIMA CENA | 6:00 PM - 12:00 AM",
-      "venue": "Auditorio Casa San Pablo",
-      "zone": "",
-      "cat": "Música",
-      "cats": [
-        "Música"
-      ],
-      "price": 1500,
-      "price_max": null,
-      "time": "18:00",
-      "kids": false,
-      "tags": [],
-      "description": "",
-      "ticketUrl": "https://ticketmax.org/evento/900518/",
-      "srcName": "Ticketmax",
-      "srcUrl": "https://ticketmax.org/evento/900518/",
-      "sources": [
-        {
-          "srcName": "Ticketmax",
-          "srcUrl": "https://ticketmax.org/evento/900518/"
-        }
-      ],
-      "venueId": "auditorio-casa-san-pablo",
-      "url": "/evento/el-party-la-ultima-cena-6-00-pm-12-00-am-2026-12-26/"
-    },
-    {
-      "id": "d9df4cd87b0f1716",
-      "source": "zona_colonial",
-      "date": "2026-12-26",
-      "end": null,
-      "sessions": null,
-      "title": "Ayluin Castro en Música en el Parque",
-      "venue": "Parque Duarte, Ciudad Colonial",
-      "zone": "Ciudad Colonial",
-      "cat": "Música",
-      "cats": [
-        "Música"
-      ],
-      "price": 0,
-      "price_max": null,
-      "time": "20:00",
-      "kids": false,
-      "tags": [],
-      "description": "",
-      "ticketUrl": "",
-      "srcName": "Zona Colonial",
-      "srcUrl": "https://zonacolonial.do/actividad/ayluin-castro-musica-en-el-parque/",
-      "sources": [
-        {
-          "srcName": "Zona Colonial",
-          "srcUrl": "https://zonacolonial.do/actividad/ayluin-castro-musica-en-el-parque/"
-        }
-      ],
-      "url": "/evento/ayluin-castro-en-musica-en-el-parque-2026-12-26/"
-    },
-    {
-      "id": "e150055a97513356",
-      "source": "zona_colonial",
-      "date": "2026-12-26",
-      "end": null,
-      "sessions": null,
-      "title": "RINCONCITO TIMBALERO · TURIZONEANDO NAVIDAD · 26 DE DICIEMBRE",
-      "venue": "Ruinas de San Francisco",
-      "zone": "Ciudad Colonial",
-      "cat": "Música",
-      "cats": [
-        "Música"
-      ],
-      "price": 0,
-      "price_max": null,
-      "time": "21:00",
-      "kids": false,
-      "tags": [],
-      "description": "",
-      "ticketUrl": "",
-      "srcName": "Zona Colonial",
-      "srcUrl": "https://zonacolonial.do/actividad/rinconcito-timbalero-%c2%b7-turizoneando-navidad-%c2%b7-26-de-diciembre/",
-      "sources": [
-        {
-          "srcName": "Zona Colonial",
-          "srcUrl": "https://zonacolonial.do/actividad/rinconcito-timbalero-%c2%b7-turizoneando-navidad-%c2%b7-26-de-diciembre/"
-        }
-      ],
-      "venueId": "ruinas-san-francisco",
-      "address": "Calle Hostos, Zona Colonial",
-      "lat": 18.47694,
-      "lng": -69.88567,
-      "geoPrecision": "edificio",
-      "url": "/evento/rinconcito-timbalero-turizoneando-navidad-26-de-diciembre-2026-12-26/"
-    },
-    {
-      "id": "9ab529fd25a6e5a5",
-      "source": "ticketmax",
-      "date": "2026-12-26",
-      "end": null,
-      "sessions": null,
-      "title": "Sí y… Nights! Improv Show",
-      "venue": "Velvet Room",
-      "zone": "",
-      "cat": "Teatro",
-      "cats": [
-        "Teatro"
-      ],
-      "price": 700,
-      "price_max": null,
-      "time": "21:00",
-      "kids": false,
-      "tags": [],
-      "description": "Sí y Nights: Improv Show Una noche de pura improvisación. Cinco actores en escena, una músico-improvisadora. Sin guion ni dirección: lo que pase dependerá del momento… y del público. ¡Entretenimiento fuera de lo común y risas garantizadas! 📍 Velvet Room, Bloom, Av. Enriquillo 28…",
-      "ticketUrl": "https://ticketmax.org/evento/901835/",
-      "srcName": "Ticketmax",
-      "srcUrl": "https://ticketmax.org/evento/901835/",
-      "sources": [
-        {
-          "srcName": "Ticketmax",
-          "srcUrl": "https://ticketmax.org/evento/901835/"
-        }
-      ],
-      "venueId": "velvet-room",
-      "url": "/evento/si-y-nights-improv-show-2026-12-26/"
-    },
-    {
-      "id": "84d84f5d66efe2f7",
-      "source": "zona_colonial",
-      "date": "2026-12-26",
-      "end": null,
-      "sessions": null,
-      "title": "ESTACIÓN SUB_TRÓPICO · VIAJE A LAS ESTRELLAS",
-      "venue": "Mercedes 313",
-      "zone": "Ciudad Colonial",
-      "cat": "Cultura",
-      "cats": [
-        "Cultura"
-      ],
-      "price": 500,
-      "price_max": 500,
-      "time": "21:30",
-      "kids": false,
-      "tags": [],
-      "description": "",
-      "ticketUrl": "",
-      "srcName": "Zona Colonial",
-      "srcUrl": "https://zonacolonial.do/actividad/estacion-sub_tropico-%c2%b7-viaje-a-las-estrellas/",
-      "sources": [
-        {
-          "srcName": "Zona Colonial",
-          "srcUrl": "https://zonacolonial.do/actividad/estacion-sub_tropico-%c2%b7-viaje-a-las-estrellas/"
-        }
-      ],
-      "url": "/evento/estacion-sub-tropico-viaje-a-las-estrellas-2026-12-26/"
-    },
-    {
-      "id": "37d1b887dc99a010",
-      "source": "zona_colonial",
-      "date": "2026-12-26",
-      "end": null,
-      "sessions": null,
-      "title": "Mercedes en Vivo · Turizoneando Navidad · 26 de diciembre",
-      "venue": "Plaza Tirso de Molina, Ciudad Colonial",
-      "zone": "Ciudad Colonial",
-      "cat": "Cultura",
-      "cats": [
-        "Cultura"
-      ],
-      "price": 0,
-      "price_max": null,
-      "time": "22:00",
-      "kids": false,
-      "tags": [],
-      "description": "",
-      "ticketUrl": "",
-      "srcName": "Zona Colonial",
-      "srcUrl": "https://zonacolonial.do/actividad/mercedes-en-vivo-turizoneando-navidad-26-de-diciembre/",
-      "sources": [
-        {
-          "srcName": "Zona Colonial",
-          "srcUrl": "https://zonacolonial.do/actividad/mercedes-en-vivo-turizoneando-navidad-26-de-diciembre/"
-        }
-      ],
-      "url": "/evento/mercedes-en-vivo-turizoneando-navidad-26-de-diciembre-2026-12-26/"
+      "url": "/evento/turizoneando-2026-en-la-ciudad-colonial-27-de-diciembre-2026-12-27/"
     },
     {
       "id": "9a2da45627a1ce09",
@@ -1082,6 +895,37 @@
       "url": "/evento/comedy-coro-2027-01-12/"
     },
     {
+      "id": "cbc04e508ab95453",
+      "source": "zona_colonial",
+      "date": "2027-01-14",
+      "end": null,
+      "sessions": null,
+      "title": "CONCIERTO PARA MIS AMIGOS EN EL CINEFÓRUM · ADRIÁN RAMÓN ROBLES MERÁN · MUSEO MEMORIAL DE LA RESISTENCIA DOMINICANA",
+      "venue": "Museo Memorial de la Resistencia Dominicana",
+      "zone": "Ciudad Colonial",
+      "cat": "Cine",
+      "cats": [
+        "Cine",
+        "Música"
+      ],
+      "price": 0,
+      "price_max": null,
+      "time": "",
+      "kids": false,
+      "tags": [],
+      "description": "",
+      "ticketUrl": "",
+      "srcName": "Zona Colonial",
+      "srcUrl": "https://zonacolonial.do/actividad/concierto-para-mis-amigos-en-el-cineforum-%c2%b7-adrian-ramon-robles-meran-%c2%b7-museo-memorial-de-la-resistencia-dominicana/",
+      "sources": [
+        {
+          "srcName": "Zona Colonial",
+          "srcUrl": "https://zonacolonial.do/actividad/concierto-para-mis-amigos-en-el-cineforum-%c2%b7-adrian-ramon-robles-meran-%c2%b7-museo-memorial-de-la-resistencia-dominicana/"
+        }
+      ],
+      "url": "/evento/concierto-para-mis-amigos-en-el-cineforum-adrian-ramon-2027-01-14/"
+    },
+    {
       "id": "d1748f7cfdf64126",
       "source": "teatro_nacional",
       "date": "2027-01-14",
@@ -1115,6 +959,36 @@
       "lng": -69.91083,
       "geoPrecision": "edificio",
       "url": "/evento/metastasis-2027-01-14/"
+    },
+    {
+      "id": "a6419f23704e256c",
+      "source": "zona_colonial",
+      "date": "2027-01-14",
+      "end": null,
+      "sessions": null,
+      "title": "REGRESO DEL CINEFÓRUM · MUSEO MEMORIAL DE LA RESISTENCIA DOMINICANA",
+      "venue": "Museo Memorial de la Resistencia Dominicana",
+      "zone": "Ciudad Colonial",
+      "cat": "Cine",
+      "cats": [
+        "Cine"
+      ],
+      "price": 0,
+      "price_max": null,
+      "time": "",
+      "kids": false,
+      "tags": [],
+      "description": "",
+      "ticketUrl": "",
+      "srcName": "Zona Colonial",
+      "srcUrl": "https://zonacolonial.do/actividad/regreso-del-cineforum-%c2%b7-museo-memorial-de-la-resistencia-dominicana/",
+      "sources": [
+        {
+          "srcName": "Zona Colonial",
+          "srcUrl": "https://zonacolonial.do/actividad/regreso-del-cineforum-%c2%b7-museo-memorial-de-la-resistencia-dominicana/"
+        }
+      ],
+      "url": "/evento/regreso-del-cineforum-museo-memorial-de-la-resistencia-2027-01-14/"
     },
     {
       "id": "91c12332cf14a805",
@@ -1313,6 +1187,37 @@
       "url": "/evento/pavel-nunez-tu-en-mi-vida-sessions-2027-2027-01-20/"
     },
     {
+      "id": "972f07a31ebce7ce",
+      "source": "ticketmax",
+      "date": "2027-01-24",
+      "end": null,
+      "sessions": null,
+      "title": "KATSEYE | 4:30 PM - 12:00 AM",
+      "venue": "Auditorio Casa San Pablo",
+      "zone": "",
+      "cat": "Música",
+      "cats": [
+        "Música"
+      ],
+      "price": null,
+      "price_max": null,
+      "time": "16:30",
+      "kids": false,
+      "tags": [],
+      "description": "",
+      "ticketUrl": "https://ticketmax.org/evento/901874/",
+      "srcName": "Ticketmax",
+      "srcUrl": "https://ticketmax.org/evento/901874/",
+      "sources": [
+        {
+          "srcName": "Ticketmax",
+          "srcUrl": "https://ticketmax.org/evento/901874/"
+        }
+      ],
+      "venueId": "auditorio-casa-san-pablo",
+      "url": "/evento/katseye-4-30-pm-12-00-am-2027-01-24/"
+    },
+    {
       "id": "7bd974c97f55eac5",
       "source": "ticketmax",
       "date": "2027-01-24",
@@ -1342,6 +1247,45 @@
       ],
       "venueId": "auditorio-casa-san-pablo",
       "url": "/evento/katseye-the-tribute-experience-2027-01-24/"
+    },
+    {
+      "id": "fbbb5fdd836d007c",
+      "source": "recurring",
+      "date": "2027-01-24",
+      "end": null,
+      "sessions": null,
+      "title": "Domingos de Bonyé",
+      "venue": "Ruinas de San Francisco, calle Hostos, Zona Colonial",
+      "zone": "Ciudad Colonial",
+      "cat": "Música",
+      "cats": [
+        "Música",
+        "Cultura"
+      ],
+      "price": 0,
+      "price_max": null,
+      "time": "18:00",
+      "kids": false,
+      "tags": [
+        "cultura",
+        "serie"
+      ],
+      "description": "Música en vivo al aire libre con el grupo Bonyé: tambora, son, salsa y merengue.",
+      "ticketUrl": "",
+      "srcName": "SalsaVida",
+      "srcUrl": "https://www.salsavida.com/event/dominican-republic/santo-domingo/bonye-at-the-ruins-of-san-francisco/#bonye-domingos-2027-01-24",
+      "sources": [
+        {
+          "srcName": "SalsaVida",
+          "srcUrl": "https://www.salsavida.com/event/dominican-republic/santo-domingo/bonye-at-the-ruins-of-san-francisco/#bonye-domingos-2027-01-24"
+        }
+      ],
+      "venueId": "ruinas-san-francisco",
+      "address": "Calle Hostos, Zona Colonial",
+      "lat": 18.47694,
+      "lng": -69.88567,
+      "geoPrecision": "edificio",
+      "url": "/serie/domingos-de-bonye/"
     },
     {
       "id": "8277cb21f147cef8",
@@ -1604,6 +1548,36 @@
       ],
       "venueId": "auditorio-casa-san-pablo",
       "url": "/evento/blipi-santo-domingo-2027-02-06/"
+    },
+    {
+      "id": "2e38aef04951dc62",
+      "source": "ticketmax",
+      "date": "2027-02-12",
+      "end": "2027-02-14",
+      "sessions": null,
+      "title": "TRASLADO | Viernes 12 y Domingo 14 Febrero 2027",
+      "venue": "Mcdonalds Nuñez de Caceres",
+      "zone": "",
+      "cat": "Cultura",
+      "cats": [
+        "Cultura"
+      ],
+      "price": 2300,
+      "price_max": null,
+      "time": "14:30",
+      "kids": false,
+      "tags": [],
+      "description": "",
+      "ticketUrl": "https://ticketmax.org/evento/901875/",
+      "srcName": "Ticketmax",
+      "srcUrl": "https://ticketmax.org/evento/901875/",
+      "sources": [
+        {
+          "srcName": "Ticketmax",
+          "srcUrl": "https://ticketmax.org/evento/901875/"
+        }
+      ],
+      "url": "/evento/traslado-viernes-12-y-domingo-14-febrero-2027-2027-02-12/"
     },
     {
       "id": "c1ef0a4ea164ac25",

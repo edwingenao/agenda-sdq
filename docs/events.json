@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-27T17:02:27+00:00",
-  "today": "2026-12-27",
-  "count": 61,
+  "generated_at": "2026-12-28T20:57:37+00:00",
+  "today": "2026-12-28",
+  "count": 57,
   "events": [
     {
       "id": "b6aea8882f385f54",
@@ -154,12 +154,12 @@
       "url": "/evento/santa-yo-puedo-explicar-martes-22-al-martes-29-diciembre-2026-12-22/"
     },
     {
-      "id": "19399669d5c57d4a",
+      "id": "ff3d761b0c035714",
       "source": "zona_colonial",
-      "date": "2026-12-27",
+      "date": "2026-12-28",
       "end": null,
       "sessions": null,
-      "title": "ÁRBOL DE LOS DESEOS · 27 DE DICIEMBRE",
+      "title": "ÁRBOL DE LOS DESEOS · 28 DE DICIEMBRE",
       "venue": "Explanada del Convento de los Dominicos, Ciudad Colonial",
       "zone": "Ciudad Colonial",
       "cat": "Cultura",
@@ -174,22 +174,22 @@
       "description": "",
       "ticketUrl": "",
       "srcName": "Zona Colonial",
-      "srcUrl": "https://zonacolonial.do/actividad/arbol-de-los-deseos-27-de-diciembre/",
+      "srcUrl": "https://zonacolonial.do/actividad/arbol-de-los-deseos-28-de-diciembre/",
       "sources": [
         {
           "srcName": "Zona Colonial",
-          "srcUrl": "https://zonacolonial.do/actividad/arbol-de-los-deseos-27-de-diciembre/"
+          "srcUrl": "https://zonacolonial.do/actividad/arbol-de-los-deseos-28-de-diciembre/"
         }
       ],
-      "url": "/evento/arbol-de-los-deseos-27-de-diciembre-2026-12-27/"
+      "url": "/evento/arbol-de-los-deseos-28-de-diciembre-2026-12-28/"
     },
     {
-      "id": "a94c89ba2bf8a9ab",
+      "id": "5f21ca6dcd74b939",
       "source": "zona_colonial",
-      "date": "2026-12-27",
+      "date": "2026-12-28",
       "end": null,
       "sessions": null,
-      "title": "EXPOSICIÓN: «ARQUEOLOGÍA DEL CONECTAR» DE CARMEN TALAVERA · 27 DE DICIEMBRE",
+      "title": "EXPOSICIÓN: «ARQUEOLOGÍA DEL CONECTAR» DE CARMEN TALAVERA · 28 DE DICIEMBRE",
       "venue": "Centro Cultural de España en Santo Domingo",
       "zone": "Ciudad Colonial",
       "cat": "Arte",
@@ -204,24 +204,24 @@
       "description": "",
       "ticketUrl": "",
       "srcName": "Zona Colonial",
-      "srcUrl": "https://zonacolonial.do/actividad/exposicion-arqueologia-del-conectar-de-carmen-talavera-%c2%b7-27-de-diciembre/",
+      "srcUrl": "https://zonacolonial.do/actividad/exposicion-arqueologia-del-conectar-de-carmen-talavera-%c2%b7-28-de-diciembre/",
       "sources": [
         {
           "srcName": "Zona Colonial",
-          "srcUrl": "https://zonacolonial.do/actividad/exposicion-arqueologia-del-conectar-de-carmen-talavera-%c2%b7-27-de-diciembre/"
+          "srcUrl": "https://zonacolonial.do/actividad/exposicion-arqueologia-del-conectar-de-carmen-talavera-%c2%b7-28-de-diciembre/"
         }
       ],
       "venueId": "centro-cultural-de-espana",
       "address": "Calle Arzobispo Meriño 2, Ciudad Colonial",
-      "url": "/evento/exposicion-arqueologia-del-conectar-de-carmen-talavera-27-2026-12-27/"
+      "url": "/evento/exposicion-arqueologia-del-conectar-de-carmen-talavera-28-2026-12-28/"
     },
     {
-      "id": "d7b8ac8114afcb1c",
+      "id": "1e67fc86894558e5",
       "source": "zona_colonial",
-      "date": "2026-12-27",
+      "date": "2026-12-28",
       "end": null,
       "sessions": null,
-      "title": "TURIZONEANDO 2026 EN LA CIUDAD COLONIAL · 27 DE DICIEMBRE",
+      "title": "TURIZONEANDO 2026 EN LA CIUDAD COLONIAL · 28 DE DICIEMBRE",
       "venue": "Ciudad Colonial",
       "zone": "Ciudad Colonial",
       "cat": "Cultura",
@@ -236,177 +236,14 @@
       "description": "",
       "ticketUrl": "",
       "srcName": "Zona Colonial",
-      "srcUrl": "https://zonacolonial.do/actividad/turizoneando-2026-en-la-ciudad-colonial-%c2%b7-27-de-diciembre/",
+      "srcUrl": "https://zonacolonial.do/actividad/turizoneando-2026-en-la-ciudad-colonial-%c2%b7-28-de-diciembre/",
       "sources": [
         {
           "srcName": "Zona Colonial",
-          "srcUrl": "https://zonacolonial.do/actividad/turizoneando-2026-en-la-ciudad-colonial-%c2%b7-27-de-diciembre/"
+          "srcUrl": "https://zonacolonial.do/actividad/turizoneando-2026-en-la-ciudad-colonial-%c2%b7-28-de-diciembre/"
         }
       ],
-      "url": "/evento/turizoneando-2026-en-la-ciudad-colonial-27-de-diciembre-2026-12-27/"
-    },
-    {
-      "id": "9a2da45627a1ce09",
-      "source": "recurring",
-      "date": "2026-12-27",
-      "end": null,
-      "sessions": null,
-      "title": "Domingos de Bonyé",
-      "venue": "Ruinas de San Francisco, calle Hostos, Zona Colonial",
-      "zone": "Ciudad Colonial",
-      "cat": "Música",
-      "cats": [
-        "Música",
-        "Cultura"
-      ],
-      "price": 0,
-      "price_max": null,
-      "time": "18:00",
-      "kids": false,
-      "tags": [
-        "cultura",
-        "serie"
-      ],
-      "description": "Música en vivo al aire libre con el grupo Bonyé: tambora, son, salsa y merengue.",
-      "ticketUrl": "",
-      "srcName": "SalsaVida",
-      "srcUrl": "https://www.salsavida.com/event/dominican-republic/santo-domingo/bonye-at-the-ruins-of-san-francisco/#bonye-domingos-2026-12-27",
-      "sources": [
-        {
-          "srcName": "SalsaVida",
-          "srcUrl": "https://www.salsavida.com/event/dominican-republic/santo-domingo/bonye-at-the-ruins-of-san-francisco/#bonye-domingos-2026-12-27"
-        }
-      ],
-      "venueId": "ruinas-san-francisco",
-      "address": "Calle Hostos, Zona Colonial",
-      "lat": 18.47694,
-      "lng": -69.88567,
-      "geoPrecision": "edificio",
-      "url": "/serie/domingos-de-bonye/"
-    },
-    {
-      "id": "1834fd966c442105",
-      "source": "zona_colonial",
-      "date": "2026-12-27",
-      "end": null,
-      "sessions": null,
-      "title": "DOMINGO DE TIMBALEROS · TURIZONEANDO · 27 DE DICIEMBRE",
-      "venue": "Plazoleta María Trinidad Sánchez",
-      "zone": "Ciudad Colonial",
-      "cat": "Música",
-      "cats": [
-        "Música"
-      ],
-      "price": 0,
-      "price_max": null,
-      "time": "18:30",
-      "kids": false,
-      "tags": [],
-      "description": "",
-      "ticketUrl": "",
-      "srcName": "Zona Colonial",
-      "srcUrl": "https://zonacolonial.do/actividad/domingo-de-timbaleros-%c2%b7-turizoneando-%c2%b7-27-de-diciembre/",
-      "sources": [
-        {
-          "srcName": "Zona Colonial",
-          "srcUrl": "https://zonacolonial.do/actividad/domingo-de-timbaleros-%c2%b7-turizoneando-%c2%b7-27-de-diciembre/"
-        }
-      ],
-      "url": "/evento/domingo-de-timbaleros-turizoneando-27-de-diciembre-2026-12-27/"
-    },
-    {
-      "id": "0bec52e698297a7a",
-      "source": "zona_colonial",
-      "date": "2026-12-27",
-      "end": null,
-      "sessions": null,
-      "title": "MARTEEN FRANKO · GRANDES CONCIERTOS · TURIZONEANDO · 27 DE DICIEMBRE",
-      "venue": "Plaza de España, Ciudad Colonial",
-      "zone": "Ciudad Colonial",
-      "cat": "Música",
-      "cats": [
-        "Música"
-      ],
-      "price": 0,
-      "price_max": null,
-      "time": "19:00",
-      "kids": false,
-      "tags": [],
-      "description": "",
-      "ticketUrl": "",
-      "srcName": "Zona Colonial",
-      "srcUrl": "https://zonacolonial.do/actividad/marteen-franko-%c2%b7-grandes-conciertos-%c2%b7-turizoneando-%c2%b7-27-de-diciembre/",
-      "sources": [
-        {
-          "srcName": "Zona Colonial",
-          "srcUrl": "https://zonacolonial.do/actividad/marteen-franko-%c2%b7-grandes-conciertos-%c2%b7-turizoneando-%c2%b7-27-de-diciembre/"
-        }
-      ],
-      "venueId": "plaza-de-espana",
-      "url": "/evento/marteen-franko-grandes-conciertos-turizoneando-27-de-2026-12-27/"
-    },
-    {
-      "id": "ad4136c050fdf1bb",
-      "source": "zona_colonial",
-      "date": "2026-12-27",
-      "end": null,
-      "sessions": null,
-      "title": "RICCIE ORIACH · GRANDES CONCIERTOS · TURIZONEANDO · 27 DE DICIEMBRE",
-      "venue": "Plaza de España, Ciudad Colonial",
-      "zone": "Ciudad Colonial",
-      "cat": "Música",
-      "cats": [
-        "Música"
-      ],
-      "price": 0,
-      "price_max": null,
-      "time": "19:00",
-      "kids": false,
-      "tags": [],
-      "description": "",
-      "ticketUrl": "",
-      "srcName": "Zona Colonial",
-      "srcUrl": "https://zonacolonial.do/actividad/riccie-oriach-%c2%b7-grandes-conciertos-%c2%b7-turizoneando-%c2%b7-27-de-diciembre/",
-      "sources": [
-        {
-          "srcName": "Zona Colonial",
-          "srcUrl": "https://zonacolonial.do/actividad/riccie-oriach-%c2%b7-grandes-conciertos-%c2%b7-turizoneando-%c2%b7-27-de-diciembre/"
-        }
-      ],
-      "venueId": "plaza-de-espana",
-      "url": "/evento/riccie-oriach-grandes-conciertos-turizoneando-27-de-2026-12-27/"
-    },
-    {
-      "id": "1fc41c7590434c64",
-      "source": "zona_colonial",
-      "date": "2026-12-27",
-      "end": null,
-      "sessions": null,
-      "title": "MAREL ALEMANY: LA TRADICIÓN",
-      "venue": "Casa de Teatro",
-      "zone": "Ciudad Colonial",
-      "cat": "Música",
-      "cats": [
-        "Música"
-      ],
-      "price": 1000,
-      "price_max": 1000,
-      "time": "20:00",
-      "kids": false,
-      "tags": [],
-      "description": "",
-      "ticketUrl": "",
-      "srcName": "Zona Colonial",
-      "srcUrl": "https://zonacolonial.do/actividad/marel-alemany-la-tradicion/",
-      "sources": [
-        {
-          "srcName": "Zona Colonial",
-          "srcUrl": "https://zonacolonial.do/actividad/marel-alemany-la-tradicion/"
-        }
-      ],
-      "venueId": "casa-de-teatro",
-      "address": "Calle Arzobispo Meriño, Ciudad Colonial",
-      "url": "/evento/marel-alemany-la-tradicion-2026-12-27/"
+      "url": "/evento/turizoneando-2026-en-la-ciudad-colonial-28-de-diciembre-2026-12-28/"
     },
     {
       "id": "3f3fd1c35fac58ba",
@@ -506,6 +343,37 @@
         }
       ],
       "url": "/evento/alcantarilla-de-las-atarazanas-reales-30-de-diciembre-2026-12-30/"
+    },
+    {
+      "id": "b2c2fb5662ad891d",
+      "source": "ticketmax",
+      "date": "2026-12-30",
+      "end": null,
+      "sessions": null,
+      "title": "EL PIO RD: LO MEJOR DE LO PEOR",
+      "venue": "Velvet Room",
+      "zone": "",
+      "cat": "Teatro",
+      "cats": [
+        "Teatro"
+      ],
+      "price": 1500,
+      "price_max": null,
+      "time": "20:00",
+      "kids": false,
+      "tags": [],
+      "description": "Hay días en que todo te sale mal… y después son los que mejor se cuentan. El Pio RD llega a Velvet con Lo mejor de lo peor un show de comedia para reírnos juntos de esos momentos en que lo único que falta es que alguien pregunte «¿y qué más te puede pasar?».",
+      "ticketUrl": "https://ticketmax.org/evento/901927/",
+      "srcName": "Ticketmax",
+      "srcUrl": "https://ticketmax.org/evento/901927/",
+      "sources": [
+        {
+          "srcName": "Ticketmax",
+          "srcUrl": "https://ticketmax.org/evento/901927/"
+        }
+      ],
+      "venueId": "velvet-room",
+      "url": "/evento/el-pio-rd-lo-mejor-de-lo-peor-2026-12-30/"
     },
     {
       "id": "3327da5d7f3e2e87",
@@ -864,37 +732,6 @@
       "url": "/serie/domingos-de-bonye/"
     },
     {
-      "id": "b867046060968580",
-      "source": "ticketmax",
-      "date": "2027-01-12",
-      "end": null,
-      "sessions": null,
-      "title": "Comedy Coro",
-      "venue": "Velvet Room",
-      "zone": "",
-      "cat": "Teatro",
-      "cats": [
-        "Teatro"
-      ],
-      "price": 600,
-      "price_max": null,
-      "time": "20:00",
-      "kids": false,
-      "tags": [],
-      "description": "Ahora los martes son de Comedy Coro. Show de stand up. Jinita y Yabra con un/a invitado/a.",
-      "ticketUrl": "https://ticketmax.org/evento/900810/",
-      "srcName": "Ticketmax",
-      "srcUrl": "https://ticketmax.org/evento/900810/",
-      "sources": [
-        {
-          "srcName": "Ticketmax",
-          "srcUrl": "https://ticketmax.org/evento/900810/"
-        }
-      ],
-      "venueId": "velvet-room",
-      "url": "/evento/comedy-coro-2027-01-12/"
-    },
-    {
       "id": "cbc04e508ab95453",
       "source": "zona_colonial",
       "date": "2027-01-14",
@@ -1021,6 +858,37 @@
       "venueId": "casa-de-teatro",
       "address": "Calle Arzobispo Meriño, Ciudad Colonial",
       "url": "/evento/meddy-gerville-trio-casa-de-teatro-2027-01-14/"
+    },
+    {
+      "id": "b867046060968580",
+      "source": "ticketmax",
+      "date": "2027-01-14",
+      "end": null,
+      "sessions": null,
+      "title": "Comedy Coro",
+      "venue": "Velvet Room",
+      "zone": "",
+      "cat": "Teatro",
+      "cats": [
+        "Teatro"
+      ],
+      "price": 600,
+      "price_max": null,
+      "time": "20:00",
+      "kids": false,
+      "tags": [],
+      "description": "Comedy Coro. Show de stand up. Jinita y Yabra con un/a invitado/a.",
+      "ticketUrl": "https://ticketmax.org/evento/900810/",
+      "srcName": "Ticketmax",
+      "srcUrl": "https://ticketmax.org/evento/900810/",
+      "sources": [
+        {
+          "srcName": "Ticketmax",
+          "srcUrl": "https://ticketmax.org/evento/900810/"
+        }
+      ],
+      "venueId": "velvet-room",
+      "url": "/evento/comedy-coro-2027-01-12/"
     },
     {
       "id": "576ac6bfe3d44821",
@@ -1337,7 +1205,8 @@
       "kids": false,
       "tags": [
         "cultura",
-        "serie"
+        "serie",
+        "confirmar"
       ],
       "description": "«XIX Festival de Cine Global Santo Domingo» Organizado por la Fundación Global Democracia y Desarrollo (Funglode) El evento cinematográfico más importante del Caribe Información : https://tamoencine.org/",
       "ticketUrl": "",

@@ -727,6 +727,31 @@
     ]
    }
   },
+  "arbol-de-los-deseos-28-de-diciembre-2026-12-28": {
+   "ids": [
+    "ff3d761b0c035714"
+   ],
+   "datos": {
+    "id": "ff3d761b0c035714",
+    "date": "2026-12-28",
+    "title": "ÁRBOL DE LOS DESEOS · 28 DE DICIEMBRE",
+    "venue": "Explanada del Convento de los Dominicos, Ciudad Colonial",
+    "zone": "Ciudad Colonial",
+    "cat": "Cultura",
+    "cats": [
+     "Cultura"
+    ],
+    "price": 0,
+    "srcName": "Zona Colonial",
+    "srcUrl": "https://zonacolonial.do/actividad/arbol-de-los-deseos-28-de-diciembre/",
+    "sources": [
+     {
+      "srcName": "Zona Colonial",
+      "srcUrl": "https://zonacolonial.do/actividad/arbol-de-los-deseos-28-de-diciembre/"
+     }
+    ]
+   }
+  },
   "arbol-de-los-deseos-4-de-diciembre-2026-12-04": {
    "ids": [
     "95faef8c9cd69e09"
@@ -1460,7 +1485,7 @@
    ],
    "datos": {
     "id": "b867046060968580",
-    "date": "2027-01-12",
+    "date": "2027-01-14",
     "title": "Comedy Coro",
     "venue": "Velvet Room",
     "venueId": "velvet-room",
@@ -1470,7 +1495,7 @@
     ],
     "price": 600,
     "time": "20:00",
-    "description": "Ahora los martes son de Comedy Coro. Show de stand up. Jinita y Yabra con un/a invitado/a.",
+    "description": "Comedy Coro. Show de stand up. Jinita y Yabra con un/a invitado/a.",
     "ticketUrl": "https://ticketmax.org/evento/900810/",
     "srcName": "Ticketmax",
     "srcUrl": "https://ticketmax.org/evento/900810/",
@@ -2608,6 +2633,34 @@
     ]
    }
   },
+  "el-pio-rd-lo-mejor-de-lo-peor-2026-12-30": {
+   "ids": [
+    "b2c2fb5662ad891d"
+   ],
+   "datos": {
+    "id": "b2c2fb5662ad891d",
+    "date": "2026-12-30",
+    "title": "EL PIO RD: LO MEJOR DE LO PEOR",
+    "venue": "Velvet Room",
+    "venueId": "velvet-room",
+    "cat": "Teatro",
+    "cats": [
+     "Teatro"
+    ],
+    "price": 1500,
+    "time": "20:00",
+    "description": "Hay días en que todo te sale mal… y después son los que mejor se cuentan. El Pio RD llega a Velvet con Lo mejor de lo peor un show de comedia para reírnos juntos de esos momentos en que lo único que falta es que alguien pregunte «¿y qué más te puede pasar?».",
+    "ticketUrl": "https://ticketmax.org/evento/901927/",
+    "srcName": "Ticketmax",
+    "srcUrl": "https://ticketmax.org/evento/901927/",
+    "sources": [
+     {
+      "srcName": "Ticketmax",
+      "srcUrl": "https://ticketmax.org/evento/901927/"
+     }
+    ]
+   }
+  },
   "el-rey-latino-show-by-carlos-moore-2026-12-05": {
    "ids": [
     "2fd79917e6539551"
@@ -3307,6 +3360,33 @@
      {
       "srcName": "Zona Colonial",
       "srcUrl": "https://zonacolonial.do/actividad/exposicion-arqueologia-del-conectar-de-carmen-talavera-%c2%b7-27-de-diciembre/"
+     }
+    ]
+   }
+  },
+  "exposicion-arqueologia-del-conectar-de-carmen-talavera-28-2026-12-28": {
+   "ids": [
+    "5f21ca6dcd74b939"
+   ],
+   "datos": {
+    "id": "5f21ca6dcd74b939",
+    "date": "2026-12-28",
+    "title": "EXPOSICIÓN: «ARQUEOLOGÍA DEL CONECTAR» DE CARMEN TALAVERA · 28 DE DICIEMBRE",
+    "venue": "Centro Cultural de España en Santo Domingo",
+    "zone": "Ciudad Colonial",
+    "address": "Calle Arzobispo Meriño 2, Ciudad Colonial",
+    "venueId": "centro-cultural-de-espana",
+    "cat": "Arte",
+    "cats": [
+     "Arte"
+    ],
+    "price": 0,
+    "srcName": "Zona Colonial",
+    "srcUrl": "https://zonacolonial.do/actividad/exposicion-arqueologia-del-conectar-de-carmen-talavera-%c2%b7-28-de-diciembre/",
+    "sources": [
+     {
+      "srcName": "Zona Colonial",
+      "srcUrl": "https://zonacolonial.do/actividad/exposicion-arqueologia-del-conectar-de-carmen-talavera-%c2%b7-28-de-diciembre/"
      }
     ]
    }
@@ -8615,6 +8695,30 @@
     ]
    }
   },
+  "turizoneando-2026-en-la-ciudad-colonial-28-de-diciembre-2026-12-28": {
+   "ids": [
+    "1e67fc86894558e5"
+   ],
+   "datos": {
+    "id": "1e67fc86894558e5",
+    "date": "2026-12-28",
+    "title": "TURIZONEANDO 2026 EN LA CIUDAD COLONIAL · 28 DE DICIEMBRE",
+    "venue": "Ciudad Colonial",
+    "zone": "Ciudad Colonial",
+    "cat": "Cultura",
+    "cats": [
+     "Cultura"
+    ],
+    "srcName": "Zona Colonial",
+    "srcUrl": "https://zonacolonial.do/actividad/turizoneando-2026-en-la-ciudad-colonial-%c2%b7-28-de-diciembre/",
+    "sources": [
+     {
+      "srcName": "Zona Colonial",
+      "srcUrl": "https://zonacolonial.do/actividad/turizoneando-2026-en-la-ciudad-colonial-%c2%b7-28-de-diciembre/"
+     }
+    ]
+   }
+  },
   "turizoneando-2026-en-la-ciudad-colonial-5-de-diciembre-2026-12-05": {
    "ids": [
     "03a31529d1a8ce3e"
@@ -9262,8 +9366,8 @@
   "domingos-de-bonye": {
    "sid": "bonye-domingos",
    "datos": {
-    "id": "9a2da45627a1ce09",
-    "date": "2026-12-27",
+    "id": "1c2dd0ba71672a21",
+    "date": "2027-01-03",
     "title": "Domingos de Bonyé",
     "venue": "Ruinas de San Francisco, calle Hostos, Zona Colonial",
     "zone": "Ciudad Colonial",
@@ -9278,11 +9382,11 @@
     "time": "18:00",
     "description": "Música en vivo al aire libre con el grupo Bonyé: tambora, son, salsa y merengue.",
     "srcName": "SalsaVida",
-    "srcUrl": "https://www.salsavida.com/event/dominican-republic/santo-domingo/bonye-at-the-ruins-of-san-francisco/#bonye-domingos-2026-12-27",
+    "srcUrl": "https://www.salsavida.com/event/dominican-republic/santo-domingo/bonye-at-the-ruins-of-san-francisco/#bonye-domingos-2027-01-03",
     "sources": [
      {
       "srcName": "SalsaVida",
-      "srcUrl": "https://www.salsavida.com/event/dominican-republic/santo-domingo/bonye-at-the-ruins-of-san-francisco/#bonye-domingos-2026-12-27"
+      "srcUrl": "https://www.salsavida.com/event/dominican-republic/santo-domingo/bonye-at-the-ruins-of-san-francisco/#bonye-domingos-2027-01-03"
      }
     ]
    },

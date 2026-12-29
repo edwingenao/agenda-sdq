@@ -1,38 +1,8 @@
 {
-  "generated_at": "2026-12-28T20:57:37+00:00",
-  "today": "2026-12-28",
-  "count": 57,
+  "generated_at": "2026-12-29T18:12:07+00:00",
+  "today": "2026-12-29",
+  "count": 59,
   "events": [
-    {
-      "id": "b6aea8882f385f54",
-      "source": "ticketmax",
-      "date": "2026-12-05",
-      "end": "2026-12-28",
-      "sessions": null,
-      "title": "Microrrelato en Casa | Sábado 5 al Lunes 28 Diciembre 2026",
-      "venue": "Centro Cultural Casa Libros",
-      "zone": "",
-      "cat": "Arte",
-      "cats": [
-        "Arte"
-      ],
-      "price": 300,
-      "price_max": null,
-      "time": "20:30",
-      "kids": true,
-      "tags": [],
-      "description": "El Centro Cultural Casa Libros presenta Norman, una propuesta teatral de suspenso en un ambiente íntimo, bajo la dirección de Pilar Pineda, con actuación de David Melo y dramaturgia de Ariel Feliciano. Funciones: 5, 6, 12, 19, 20, 26, 27 y 28 de diciembre de 2026. Horario: 8:30…",
-      "ticketUrl": "https://ticketmax.org/evento/900749/",
-      "srcName": "Ticketmax",
-      "srcUrl": "https://ticketmax.org/evento/900749/",
-      "sources": [
-        {
-          "srcName": "Ticketmax",
-          "srcUrl": "https://ticketmax.org/evento/900749/"
-        }
-      ],
-      "url": "/evento/microrrelato-en-casa-sabado-5-al-lunes-28-diciembre-2026-2026-12-05/"
-    },
     {
       "id": "25efce7b62dca4d6",
       "source": "ticketmax",
@@ -154,12 +124,12 @@
       "url": "/evento/santa-yo-puedo-explicar-martes-22-al-martes-29-diciembre-2026-12-22/"
     },
     {
-      "id": "ff3d761b0c035714",
+      "id": "9998156ccadd0196",
       "source": "zona_colonial",
-      "date": "2026-12-28",
+      "date": "2026-12-29",
       "end": null,
       "sessions": null,
-      "title": "ÁRBOL DE LOS DESEOS · 28 DE DICIEMBRE",
+      "title": "ÁRBOL DE LOS DESEOS · 29 DE DICIEMBRE",
       "venue": "Explanada del Convento de los Dominicos, Ciudad Colonial",
       "zone": "Ciudad Colonial",
       "cat": "Cultura",
@@ -174,22 +144,22 @@
       "description": "",
       "ticketUrl": "",
       "srcName": "Zona Colonial",
-      "srcUrl": "https://zonacolonial.do/actividad/arbol-de-los-deseos-28-de-diciembre/",
+      "srcUrl": "https://zonacolonial.do/actividad/arbol-de-los-deseos-29-de-diciembre/",
       "sources": [
         {
           "srcName": "Zona Colonial",
-          "srcUrl": "https://zonacolonial.do/actividad/arbol-de-los-deseos-28-de-diciembre/"
+          "srcUrl": "https://zonacolonial.do/actividad/arbol-de-los-deseos-29-de-diciembre/"
         }
       ],
-      "url": "/evento/arbol-de-los-deseos-28-de-diciembre-2026-12-28/"
+      "url": "/evento/arbol-de-los-deseos-29-de-diciembre-2026-12-29/"
     },
     {
-      "id": "5f21ca6dcd74b939",
+      "id": "6a2a3460aa53e3b3",
       "source": "zona_colonial",
-      "date": "2026-12-28",
+      "date": "2026-12-29",
       "end": null,
       "sessions": null,
-      "title": "EXPOSICIÓN: «ARQUEOLOGÍA DEL CONECTAR» DE CARMEN TALAVERA · 28 DE DICIEMBRE",
+      "title": "EXPOSICIÓN: «ARQUEOLOGÍA DEL CONECTAR» DE CARMEN TALAVERA · 29 DE DICIEMBRE",
       "venue": "Centro Cultural de España en Santo Domingo",
       "zone": "Ciudad Colonial",
       "cat": "Arte",
@@ -204,24 +174,24 @@
       "description": "",
       "ticketUrl": "",
       "srcName": "Zona Colonial",
-      "srcUrl": "https://zonacolonial.do/actividad/exposicion-arqueologia-del-conectar-de-carmen-talavera-%c2%b7-28-de-diciembre/",
+      "srcUrl": "https://zonacolonial.do/actividad/exposicion-arqueologia-del-conectar-de-carmen-talavera-%c2%b7-29-de-diciembre/",
       "sources": [
         {
           "srcName": "Zona Colonial",
-          "srcUrl": "https://zonacolonial.do/actividad/exposicion-arqueologia-del-conectar-de-carmen-talavera-%c2%b7-28-de-diciembre/"
+          "srcUrl": "https://zonacolonial.do/actividad/exposicion-arqueologia-del-conectar-de-carmen-talavera-%c2%b7-29-de-diciembre/"
         }
       ],
       "venueId": "centro-cultural-de-espana",
       "address": "Calle Arzobispo Meriño 2, Ciudad Colonial",
-      "url": "/evento/exposicion-arqueologia-del-conectar-de-carmen-talavera-28-2026-12-28/"
+      "url": "/evento/exposicion-arqueologia-del-conectar-de-carmen-talavera-29-2026-12-29/"
     },
     {
-      "id": "1e67fc86894558e5",
+      "id": "6d0811da7f70737f",
       "source": "zona_colonial",
-      "date": "2026-12-28",
+      "date": "2026-12-29",
       "end": null,
       "sessions": null,
-      "title": "TURIZONEANDO 2026 EN LA CIUDAD COLONIAL · 28 DE DICIEMBRE",
+      "title": "TURIZONEANDO 2026 EN LA CIUDAD COLONIAL · 29 DE DICIEMBRE",
       "venue": "Ciudad Colonial",
       "zone": "Ciudad Colonial",
       "cat": "Cultura",
@@ -236,22 +206,55 @@
       "description": "",
       "ticketUrl": "",
       "srcName": "Zona Colonial",
-      "srcUrl": "https://zonacolonial.do/actividad/turizoneando-2026-en-la-ciudad-colonial-%c2%b7-28-de-diciembre/",
+      "srcUrl": "https://zonacolonial.do/actividad/turizoneando-2026-en-la-ciudad-colonial-%c2%b7-29-de-diciembre/",
       "sources": [
         {
           "srcName": "Zona Colonial",
-          "srcUrl": "https://zonacolonial.do/actividad/turizoneando-2026-en-la-ciudad-colonial-%c2%b7-28-de-diciembre/"
+          "srcUrl": "https://zonacolonial.do/actividad/turizoneando-2026-en-la-ciudad-colonial-%c2%b7-29-de-diciembre/"
         }
       ],
-      "url": "/evento/turizoneando-2026-en-la-ciudad-colonial-28-de-diciembre-2026-12-28/"
+      "url": "/evento/turizoneando-2026-en-la-ciudad-colonial-29-de-diciembre-2026-12-29/"
     },
     {
-      "id": "3f3fd1c35fac58ba",
+      "id": "f9ae41c5d487ab29",
+      "source": "jazz_en_dominicana",
+      "date": "2026-12-29",
+      "end": "2026-12-30",
+      "sessions": null,
+      "title": "The Velvet Sessions - Retro Jazz",
+      "venue": "The Velvet Room, Av. Enriquillo 28, Plaza Bloom, 2do nivel, Urb. Renacimiento",
+      "zone": "",
+      "cat": "Música",
+      "cats": [
+        "Música"
+      ],
+      "price": 2800,
+      "price_max": 2800,
+      "time": "20:30",
+      "kids": false,
+      "tags": [
+        "jazz"
+      ],
+      "description": "",
+      "ticketUrl": "",
+      "srcName": "Jazz en Dominicana",
+      "srcUrl": "https://www.jazzendominicana.com/2026/12/retro-jazz-anuncia-velvet-sessions.html",
+      "sources": [
+        {
+          "srcName": "Jazz en Dominicana",
+          "srcUrl": "https://www.jazzendominicana.com/2026/12/retro-jazz-anuncia-velvet-sessions.html"
+        }
+      ],
+      "venueId": "velvet-room",
+      "url": "/evento/retro-jazz-the-velvet-sessions-martes-29-al-miercoles-30-2026-12-29/"
+    },
+    {
+      "id": "68f7dad05023e00c",
       "source": "zona_colonial",
-      "date": "2026-12-28",
+      "date": "2026-12-29",
       "end": null,
       "sessions": null,
-      "title": "ALEX FERREIRA: 28, 29 Y 30 DE DICIEMBRE",
+      "title": "ALEX FERREIRA · 29 DE DICIEMBRE",
       "venue": "Casa de Teatro",
       "zone": "Ciudad Colonial",
       "cat": "Música",
@@ -266,53 +269,16 @@
       "description": "",
       "ticketUrl": "",
       "srcName": "Zona Colonial",
-      "srcUrl": "https://zonacolonial.do/actividad/alex-ferreira-28-29-y-30-de-diciembre/",
+      "srcUrl": "https://zonacolonial.do/actividad/alex-ferreira-%c2%b7-29-de-diciembre/",
       "sources": [
         {
           "srcName": "Zona Colonial",
-          "srcUrl": "https://zonacolonial.do/actividad/alex-ferreira-28-29-y-30-de-diciembre/"
+          "srcUrl": "https://zonacolonial.do/actividad/alex-ferreira-%c2%b7-29-de-diciembre/"
         }
       ],
       "venueId": "casa-de-teatro",
       "address": "Calle Arzobispo Meriño, Ciudad Colonial",
-      "url": "/evento/alex-ferreira-28-29-y-30-de-diciembre-2026-12-28/"
-    },
-    {
-      "id": "942f744fe0686eda",
-      "source": "ticketmax",
-      "date": "2026-12-29",
-      "end": "2026-12-30",
-      "sessions": null,
-      "title": "Retro Jazz: The Velvet Sessions | Martes 29 al Miércoles 30 Diciembre 2026",
-      "venue": "Velvet Room",
-      "zone": "",
-      "cat": "Música",
-      "cats": [
-        "Música"
-      ],
-      "price": 2800,
-      "price_max": null,
-      "time": "20:30",
-      "kids": false,
-      "tags": [
-        "jazz"
-      ],
-      "description": "",
-      "ticketUrl": "https://ticketmax.org/evento/900565/",
-      "srcName": "Ticketmax",
-      "srcUrl": "https://ticketmax.org/evento/900565/",
-      "sources": [
-        {
-          "srcName": "Ticketmax",
-          "srcUrl": "https://ticketmax.org/evento/900565/"
-        },
-        {
-          "srcName": "Jazz en Dominicana",
-          "srcUrl": "https://www.jazzendominicana.com/2026/12/retro-jazz-anuncia-velvet-sessions.html"
-        }
-      ],
-      "venueId": "velvet-room",
-      "url": "/evento/retro-jazz-the-velvet-sessions-martes-29-al-miercoles-30-2026-12-29/"
+      "url": "/evento/alex-ferreira-29-de-diciembre-2026-12-29/"
     },
     {
       "id": "719b6db6032767eb",
@@ -1325,6 +1291,37 @@
       "url": "/evento/taller-sensorial-los-girasoles-de-van-gogh-2027-01-30/"
     },
     {
+      "id": "942f744fe0686eda",
+      "source": "ticketmax",
+      "date": "2027-01-30",
+      "end": null,
+      "sessions": null,
+      "title": "Retro Jazz: The Velvet Sessions",
+      "venue": "Velvet Room",
+      "zone": "",
+      "cat": "Música",
+      "cats": [
+        "Música"
+      ],
+      "price": 2800,
+      "price_max": null,
+      "time": "20:30",
+      "kids": false,
+      "tags": [],
+      "description": "",
+      "ticketUrl": "https://ticketmax.org/evento/900565/",
+      "srcName": "Ticketmax",
+      "srcUrl": "https://ticketmax.org/evento/900565/",
+      "sources": [
+        {
+          "srcName": "Ticketmax",
+          "srcUrl": "https://ticketmax.org/evento/900565/"
+        }
+      ],
+      "venueId": "velvet-room",
+      "url": "/evento/retro-jazz-the-velvet-sessions-2027-01-30/"
+    },
+    {
       "id": "8a17df1deabca3fa",
       "source": "zona_colonial",
       "date": "2027-01-30",
@@ -1447,6 +1444,38 @@
         }
       ],
       "url": "/evento/traslado-viernes-12-y-domingo-14-febrero-2027-2027-02-12/"
+    },
+    {
+      "id": "e085c3335ca6c833",
+      "source": "ticketmax",
+      "date": "2027-02-12",
+      "end": "2027-02-13",
+      "sessions": null,
+      "title": "Las Brujas de Salem - Versión Libre | Viernes 12 al Sábado 13 Febrero 2027",
+      "venue": "Sala Manuel Rueda: Escuela de Bellas Artes",
+      "zone": "",
+      "cat": "Teatro",
+      "cats": [
+        "Teatro"
+      ],
+      "price": 800,
+      "price_max": null,
+      "time": "20:00",
+      "kids": false,
+      "tags": [],
+      "description": "",
+      "ticketUrl": "https://ticketmax.org/evento/902366/",
+      "srcName": "Ticketmax",
+      "srcUrl": "https://ticketmax.org/evento/902366/",
+      "sources": [
+        {
+          "srcName": "Ticketmax",
+          "srcUrl": "https://ticketmax.org/evento/902366/"
+        }
+      ],
+      "venueId": "sala-manuel-rueda",
+      "address": "Palacio de Bellas Artes, Av. Máximo Gómez esq. Av. Independencia",
+      "url": "/evento/las-brujas-de-salem-version-libre-viernes-12-al-sabado-13-2027-02-12/"
     },
     {
       "id": "c1ef0a4ea164ac25",
@@ -1825,6 +1854,37 @@
       ],
       "venueId": "pabellon-fama-deporte",
       "url": "/evento/dalia-gutmann-no-me-calmo-nada-2027-03-10/"
+    },
+    {
+      "id": "fb1e57872b8096f2",
+      "source": "ticketmax",
+      "date": "2027-04-30",
+      "end": null,
+      "sessions": null,
+      "title": "ALEJANDRA AZCÁRATE | LO QUE SE PERMITE SE REPITE",
+      "venue": "Escenario 360",
+      "zone": "",
+      "cat": "Teatro",
+      "cats": [
+        "Teatro"
+      ],
+      "price": 1600,
+      "price_max": 2500,
+      "time": "20:00",
+      "kids": false,
+      "tags": [],
+      "description": "SINOPSIS LO QUE SE PERMITE SE REPITE – ALEJANDRA AZCÁRATE En Lo que se permite se repite, Alejandra Azcárate se sube al escenario con su humor ácido, directo y sin anestesia para desmenuzar una verdad incómoda: las relaciones, los trabajos y hasta las amistades no solo se constr…",
+      "ticketUrl": "https://ticketmax.org/evento/902144/",
+      "srcName": "Ticketmax",
+      "srcUrl": "https://ticketmax.org/evento/902144/",
+      "sources": [
+        {
+          "srcName": "Ticketmax",
+          "srcUrl": "https://ticketmax.org/evento/902144/"
+        }
+      ],
+      "venueId": "escenario-360",
+      "url": "/evento/alejandra-azcarate-lo-que-se-permite-se-repite-2027-04-30/"
     }
   ]
 }

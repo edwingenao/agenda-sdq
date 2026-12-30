@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-29T18:12:07+00:00",
-  "today": "2026-12-29",
+  "generated_at": "2026-12-30T22:17:30+00:00",
+  "today": "2026-12-30",
   "count": 59,
   "events": [
     {
@@ -94,128 +94,6 @@
       "url": "/evento/veleros-en-el-mar-exposicion-de-alejandro-ascuasiati-museo-2026-12-18/"
     },
     {
-      "id": "a7f3ef1c686fe07c",
-      "source": "ticketmax",
-      "date": "2026-12-22",
-      "end": "2026-12-29",
-      "sessions": null,
-      "title": "SANTA YO PUEDO EXPLICAR | Martes 22 al Martes 29 Diciembre 2026",
-      "venue": "Centro Cultural Casa Libros",
-      "zone": "",
-      "cat": "Arte",
-      "cats": [
-        "Arte"
-      ],
-      "price": 500,
-      "price_max": 800,
-      "time": "20:00",
-      "kids": true,
-      "tags": [],
-      "description": "🎅🏼 ¡SANTA, YO PUEDO EXPLICAR…! 🤣 En diciembre, el dominicano tiene más invitaciones que dinero, más compromisos que tiempo y más excusas que un político en campaña. 😂 «¡Ya voy saliendo!»… Y todavía está buscando la toalla. 😂 «Voy a ver si puedo pasar»… Traducción dominicana de n…",
-      "ticketUrl": "https://ticketmax.org/evento/901847/",
-      "srcName": "Ticketmax",
-      "srcUrl": "https://ticketmax.org/evento/901847/",
-      "sources": [
-        {
-          "srcName": "Ticketmax",
-          "srcUrl": "https://ticketmax.org/evento/901847/"
-        }
-      ],
-      "url": "/evento/santa-yo-puedo-explicar-martes-22-al-martes-29-diciembre-2026-12-22/"
-    },
-    {
-      "id": "9998156ccadd0196",
-      "source": "zona_colonial",
-      "date": "2026-12-29",
-      "end": null,
-      "sessions": null,
-      "title": "ÁRBOL DE LOS DESEOS · 29 DE DICIEMBRE",
-      "venue": "Explanada del Convento de los Dominicos, Ciudad Colonial",
-      "zone": "Ciudad Colonial",
-      "cat": "Cultura",
-      "cats": [
-        "Cultura"
-      ],
-      "price": 0,
-      "price_max": null,
-      "time": "",
-      "kids": false,
-      "tags": [],
-      "description": "",
-      "ticketUrl": "",
-      "srcName": "Zona Colonial",
-      "srcUrl": "https://zonacolonial.do/actividad/arbol-de-los-deseos-29-de-diciembre/",
-      "sources": [
-        {
-          "srcName": "Zona Colonial",
-          "srcUrl": "https://zonacolonial.do/actividad/arbol-de-los-deseos-29-de-diciembre/"
-        }
-      ],
-      "url": "/evento/arbol-de-los-deseos-29-de-diciembre-2026-12-29/"
-    },
-    {
-      "id": "6a2a3460aa53e3b3",
-      "source": "zona_colonial",
-      "date": "2026-12-29",
-      "end": null,
-      "sessions": null,
-      "title": "EXPOSICIÓN: «ARQUEOLOGÍA DEL CONECTAR» DE CARMEN TALAVERA · 29 DE DICIEMBRE",
-      "venue": "Centro Cultural de España en Santo Domingo",
-      "zone": "Ciudad Colonial",
-      "cat": "Arte",
-      "cats": [
-        "Arte"
-      ],
-      "price": 0,
-      "price_max": null,
-      "time": "",
-      "kids": false,
-      "tags": [],
-      "description": "",
-      "ticketUrl": "",
-      "srcName": "Zona Colonial",
-      "srcUrl": "https://zonacolonial.do/actividad/exposicion-arqueologia-del-conectar-de-carmen-talavera-%c2%b7-29-de-diciembre/",
-      "sources": [
-        {
-          "srcName": "Zona Colonial",
-          "srcUrl": "https://zonacolonial.do/actividad/exposicion-arqueologia-del-conectar-de-carmen-talavera-%c2%b7-29-de-diciembre/"
-        }
-      ],
-      "venueId": "centro-cultural-de-espana",
-      "address": "Calle Arzobispo Meriño 2, Ciudad Colonial",
-      "url": "/evento/exposicion-arqueologia-del-conectar-de-carmen-talavera-29-2026-12-29/"
-    },
-    {
-      "id": "6d0811da7f70737f",
-      "source": "zona_colonial",
-      "date": "2026-12-29",
-      "end": null,
-      "sessions": null,
-      "title": "TURIZONEANDO 2026 EN LA CIUDAD COLONIAL · 29 DE DICIEMBRE",
-      "venue": "Ciudad Colonial",
-      "zone": "Ciudad Colonial",
-      "cat": "Cultura",
-      "cats": [
-        "Cultura"
-      ],
-      "price": null,
-      "price_max": null,
-      "time": "",
-      "kids": false,
-      "tags": [],
-      "description": "",
-      "ticketUrl": "",
-      "srcName": "Zona Colonial",
-      "srcUrl": "https://zonacolonial.do/actividad/turizoneando-2026-en-la-ciudad-colonial-%c2%b7-29-de-diciembre/",
-      "sources": [
-        {
-          "srcName": "Zona Colonial",
-          "srcUrl": "https://zonacolonial.do/actividad/turizoneando-2026-en-la-ciudad-colonial-%c2%b7-29-de-diciembre/"
-        }
-      ],
-      "url": "/evento/turizoneando-2026-en-la-ciudad-colonial-29-de-diciembre-2026-12-29/"
-    },
-    {
       "id": "f9ae41c5d487ab29",
       "source": "jazz_en_dominicana",
       "date": "2026-12-29",
@@ -249,36 +127,96 @@
       "url": "/evento/retro-jazz-the-velvet-sessions-martes-29-al-miercoles-30-2026-12-29/"
     },
     {
-      "id": "68f7dad05023e00c",
+      "id": "386cd5d203943fd7",
       "source": "zona_colonial",
-      "date": "2026-12-29",
+      "date": "2026-12-30",
       "end": null,
       "sessions": null,
-      "title": "ALEX FERREIRA · 29 DE DICIEMBRE",
-      "venue": "Casa de Teatro",
+      "title": "ÁRBOL DE LOS DESEOS · 30 DE DICIEMBRE",
+      "venue": "Explanada del Convento de los Dominicos, Ciudad Colonial",
       "zone": "Ciudad Colonial",
-      "cat": "Música",
+      "cat": "Cultura",
       "cats": [
-        "Música"
+        "Cultura"
       ],
-      "price": 3500,
-      "price_max": 3500,
-      "time": "21:00",
+      "price": 0,
+      "price_max": null,
+      "time": "",
       "kids": false,
       "tags": [],
       "description": "",
       "ticketUrl": "",
       "srcName": "Zona Colonial",
-      "srcUrl": "https://zonacolonial.do/actividad/alex-ferreira-%c2%b7-29-de-diciembre/",
+      "srcUrl": "https://zonacolonial.do/actividad/arbol-de-los-deseos-30-de-diciembre/",
       "sources": [
         {
           "srcName": "Zona Colonial",
-          "srcUrl": "https://zonacolonial.do/actividad/alex-ferreira-%c2%b7-29-de-diciembre/"
+          "srcUrl": "https://zonacolonial.do/actividad/arbol-de-los-deseos-30-de-diciembre/"
         }
       ],
-      "venueId": "casa-de-teatro",
-      "address": "Calle Arzobispo Meriño, Ciudad Colonial",
-      "url": "/evento/alex-ferreira-29-de-diciembre-2026-12-29/"
+      "url": "/evento/arbol-de-los-deseos-30-de-diciembre-2026-12-30/"
+    },
+    {
+      "id": "a1f714b85ab2cfd4",
+      "source": "zona_colonial",
+      "date": "2026-12-30",
+      "end": null,
+      "sessions": null,
+      "title": "EXPOSICIÓN: «ARQUEOLOGÍA DEL CONECTAR» DE CARMEN TALAVERA · 30 DE DICIEMBRE",
+      "venue": "Centro Cultural de España en Santo Domingo",
+      "zone": "Ciudad Colonial",
+      "cat": "Arte",
+      "cats": [
+        "Arte"
+      ],
+      "price": 0,
+      "price_max": null,
+      "time": "",
+      "kids": false,
+      "tags": [],
+      "description": "",
+      "ticketUrl": "",
+      "srcName": "Zona Colonial",
+      "srcUrl": "https://zonacolonial.do/actividad/exposicion-arqueologia-del-conectar-de-carmen-talavera-%c2%b7-30-de-diciembre/",
+      "sources": [
+        {
+          "srcName": "Zona Colonial",
+          "srcUrl": "https://zonacolonial.do/actividad/exposicion-arqueologia-del-conectar-de-carmen-talavera-%c2%b7-30-de-diciembre/"
+        }
+      ],
+      "venueId": "centro-cultural-de-espana",
+      "address": "Calle Arzobispo Meriño 2, Ciudad Colonial",
+      "url": "/evento/exposicion-arqueologia-del-conectar-de-carmen-talavera-30-2026-12-30/"
+    },
+    {
+      "id": "a5de65bdab301d8d",
+      "source": "zona_colonial",
+      "date": "2026-12-30",
+      "end": null,
+      "sessions": null,
+      "title": "TURIZONEANDO 2026 EN LA CIUDAD COLONIAL · 30 DE DICIEMBRE",
+      "venue": "Ciudad Colonial",
+      "zone": "Ciudad Colonial",
+      "cat": "Cultura",
+      "cats": [
+        "Cultura"
+      ],
+      "price": null,
+      "price_max": null,
+      "time": "",
+      "kids": false,
+      "tags": [],
+      "description": "",
+      "ticketUrl": "",
+      "srcName": "Zona Colonial",
+      "srcUrl": "https://zonacolonial.do/actividad/turizoneando-2026-en-la-ciudad-colonial-%c2%b7-30-de-diciembre/",
+      "sources": [
+        {
+          "srcName": "Zona Colonial",
+          "srcUrl": "https://zonacolonial.do/actividad/turizoneando-2026-en-la-ciudad-colonial-%c2%b7-30-de-diciembre/"
+        }
+      ],
+      "url": "/evento/turizoneando-2026-en-la-ciudad-colonial-30-de-diciembre-2026-12-30/"
     },
     {
       "id": "719b6db6032767eb",
@@ -340,6 +278,38 @@
       ],
       "venueId": "velvet-room",
       "url": "/evento/el-pio-rd-lo-mejor-de-lo-peor-2026-12-30/"
+    },
+    {
+      "id": "2dfa55a26da10f70",
+      "source": "zona_colonial",
+      "date": "2026-12-30",
+      "end": null,
+      "sessions": null,
+      "title": "ALEX FERREIRA · 30 DE DICIEMBRE",
+      "venue": "Casa de Teatro",
+      "zone": "Ciudad Colonial",
+      "cat": "Música",
+      "cats": [
+        "Música"
+      ],
+      "price": 3500,
+      "price_max": 3500,
+      "time": "21:00",
+      "kids": false,
+      "tags": [],
+      "description": "",
+      "ticketUrl": "",
+      "srcName": "Zona Colonial",
+      "srcUrl": "https://zonacolonial.do/actividad/alex-ferreira-%c2%b7-30-de-diciembre/",
+      "sources": [
+        {
+          "srcName": "Zona Colonial",
+          "srcUrl": "https://zonacolonial.do/actividad/alex-ferreira-%c2%b7-30-de-diciembre/"
+        }
+      ],
+      "venueId": "casa-de-teatro",
+      "address": "Calle Arzobispo Meriño, Ciudad Colonial",
+      "url": "/evento/alex-ferreira-30-de-diciembre-2026-12-30/"
     },
     {
       "id": "3327da5d7f3e2e87",
@@ -626,6 +596,37 @@
       "venueId": "casa-de-teatro",
       "address": "Calle Arzobispo Meriño, Ciudad Colonial",
       "url": "/evento/ponle-la-clave-jazz-en-casa-de-teatro-2027-01-08/"
+    },
+    {
+      "id": "c2489085eea40f83",
+      "source": "museosrd",
+      "date": "2027-01-08",
+      "end": null,
+      "sessions": null,
+      "title": "Viernes Musicales — Bienvenida al Nuevo Año 2027",
+      "venue": "Patio Caribeño, Centro León",
+      "zone": "",
+      "cat": "Cine",
+      "cats": [
+        "Cine",
+        "Música"
+      ],
+      "price": null,
+      "price_max": null,
+      "time": "20:00",
+      "kids": false,
+      "tags": [],
+      "description": "Una noche de proyección musical para dar la bienvenida al 2027 en el Patio Caribeño del Centro León.",
+      "ticketUrl": "",
+      "srcName": "Red Nacional de Museos",
+      "srcUrl": "https://museosrd.gob.do/evento/viernes-musicales-bienvenida-al-nuevo-ano-2027/",
+      "sources": [
+        {
+          "srcName": "Red Nacional de Museos",
+          "srcUrl": "https://museosrd.gob.do/evento/viernes-musicales-bienvenida-al-nuevo-ano-2027/"
+        }
+      ],
+      "url": "/evento/viernes-musicales-bienvenida-al-nuevo-ano-2027-2027-01-08/"
     },
     {
       "id": "786e3a4c632c6a65",
@@ -1319,7 +1320,7 @@
         }
       ],
       "venueId": "velvet-room",
-      "url": "/evento/retro-jazz-the-velvet-sessions-2027-01-30/"
+      "url": "/evento/retro-jazz-the-velvet-sessions-2027-01-30-2/"
     },
     {
       "id": "8a17df1deabca3fa",

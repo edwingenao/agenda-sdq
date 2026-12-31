@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-30T22:17:30+00:00",
-  "count": 15,
+  "generated_at": "2026-12-31T18:01:20+00:00",
+  "count": 17,
   "venues": [
     {
       "id": "auditorio-casa-san-pablo",
@@ -24,6 +24,15 @@
       "id": "casa-de-teatro",
       "name": "Casa de Teatro",
       "address": "Calle Arzobispo Meriño, Ciudad Colonial",
+      "zone": "Ciudad Colonial",
+      "lat": null,
+      "lng": null,
+      "precision": null
+    },
+    {
+      "id": "centro-cultural-banreservas",
+      "name": "Centro Cultural Banreservas",
+      "address": null,
       "zone": "Ciudad Colonial",
       "lat": null,
       "lng": null,
@@ -70,6 +79,15 @@
       "name": "Jardín Botánico Nacional Dr. Rafael María Moscoso",
       "address": "Av. República de Colombia esq. Av. Los Próceres, Los Altos de Galá",
       "zone": "",
+      "lat": null,
+      "lng": null,
+      "precision": null
+    },
+    {
+      "id": "museo-de-la-catedral",
+      "name": "Museo de la Catedral",
+      "address": "Calle Isabel la Católica 103, Ciudad Colonial",
+      "zone": "Ciudad Colonial",
       "lat": null,
       "lng": null,
       "precision": null

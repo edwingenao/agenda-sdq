@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-30T22:17:30+00:00",
-  "today": "2026-12-30",
-  "count": 59,
+  "generated_at": "2026-12-31T18:01:20+00:00",
+  "today": "2026-12-31",
+  "count": 61,
   "events": [
     {
       "id": "25efce7b62dca4d6",
@@ -94,75 +94,12 @@
       "url": "/evento/veleros-en-el-mar-exposicion-de-alejandro-ascuasiati-museo-2026-12-18/"
     },
     {
-      "id": "f9ae41c5d487ab29",
-      "source": "jazz_en_dominicana",
-      "date": "2026-12-29",
-      "end": "2026-12-30",
-      "sessions": null,
-      "title": "The Velvet Sessions - Retro Jazz",
-      "venue": "The Velvet Room, Av. Enriquillo 28, Plaza Bloom, 2do nivel, Urb. Renacimiento",
-      "zone": "",
-      "cat": "Música",
-      "cats": [
-        "Música"
-      ],
-      "price": 2800,
-      "price_max": 2800,
-      "time": "20:30",
-      "kids": false,
-      "tags": [
-        "jazz"
-      ],
-      "description": "",
-      "ticketUrl": "",
-      "srcName": "Jazz en Dominicana",
-      "srcUrl": "https://www.jazzendominicana.com/2026/12/retro-jazz-anuncia-velvet-sessions.html",
-      "sources": [
-        {
-          "srcName": "Jazz en Dominicana",
-          "srcUrl": "https://www.jazzendominicana.com/2026/12/retro-jazz-anuncia-velvet-sessions.html"
-        }
-      ],
-      "venueId": "velvet-room",
-      "url": "/evento/retro-jazz-the-velvet-sessions-martes-29-al-miercoles-30-2026-12-29/"
-    },
-    {
-      "id": "386cd5d203943fd7",
+      "id": "6654e9f76bdd7fc1",
       "source": "zona_colonial",
-      "date": "2026-12-30",
+      "date": "2026-12-31",
       "end": null,
       "sessions": null,
-      "title": "ÁRBOL DE LOS DESEOS · 30 DE DICIEMBRE",
-      "venue": "Explanada del Convento de los Dominicos, Ciudad Colonial",
-      "zone": "Ciudad Colonial",
-      "cat": "Cultura",
-      "cats": [
-        "Cultura"
-      ],
-      "price": 0,
-      "price_max": null,
-      "time": "",
-      "kids": false,
-      "tags": [],
-      "description": "",
-      "ticketUrl": "",
-      "srcName": "Zona Colonial",
-      "srcUrl": "https://zonacolonial.do/actividad/arbol-de-los-deseos-30-de-diciembre/",
-      "sources": [
-        {
-          "srcName": "Zona Colonial",
-          "srcUrl": "https://zonacolonial.do/actividad/arbol-de-los-deseos-30-de-diciembre/"
-        }
-      ],
-      "url": "/evento/arbol-de-los-deseos-30-de-diciembre-2026-12-30/"
-    },
-    {
-      "id": "a1f714b85ab2cfd4",
-      "source": "zona_colonial",
-      "date": "2026-12-30",
-      "end": null,
-      "sessions": null,
-      "title": "EXPOSICIÓN: «ARQUEOLOGÍA DEL CONECTAR» DE CARMEN TALAVERA · 30 DE DICIEMBRE",
+      "title": "EXPOSICIÓN: «ARQUEOLOGÍA DEL CONECTAR» DE CARMEN TALAVERA · 31 DE DICIEMBRE",
       "venue": "Centro Cultural de España en Santo Domingo",
       "zone": "Ciudad Colonial",
       "cat": "Arte",
@@ -177,24 +114,24 @@
       "description": "",
       "ticketUrl": "",
       "srcName": "Zona Colonial",
-      "srcUrl": "https://zonacolonial.do/actividad/exposicion-arqueologia-del-conectar-de-carmen-talavera-%c2%b7-30-de-diciembre/",
+      "srcUrl": "https://zonacolonial.do/actividad/exposicion-arqueologia-del-conectar-de-carmen-talavera-%c2%b7-31-de-diciembre/",
       "sources": [
         {
           "srcName": "Zona Colonial",
-          "srcUrl": "https://zonacolonial.do/actividad/exposicion-arqueologia-del-conectar-de-carmen-talavera-%c2%b7-30-de-diciembre/"
+          "srcUrl": "https://zonacolonial.do/actividad/exposicion-arqueologia-del-conectar-de-carmen-talavera-%c2%b7-31-de-diciembre/"
         }
       ],
       "venueId": "centro-cultural-de-espana",
       "address": "Calle Arzobispo Meriño 2, Ciudad Colonial",
-      "url": "/evento/exposicion-arqueologia-del-conectar-de-carmen-talavera-30-2026-12-30/"
+      "url": "/evento/exposicion-arqueologia-del-conectar-de-carmen-talavera-31-2026-12-31/"
     },
     {
-      "id": "a5de65bdab301d8d",
+      "id": "0397c4bdf50754ba",
       "source": "zona_colonial",
-      "date": "2026-12-30",
+      "date": "2026-12-31",
       "end": null,
       "sessions": null,
-      "title": "TURIZONEANDO 2026 EN LA CIUDAD COLONIAL · 30 DE DICIEMBRE",
+      "title": "TURIZONEANDO 2026 EN LA CIUDAD COLONIAL · 31 DE DICIEMBRE",
       "venue": "Ciudad Colonial",
       "zone": "Ciudad Colonial",
       "cat": "Cultura",
@@ -209,107 +146,14 @@
       "description": "",
       "ticketUrl": "",
       "srcName": "Zona Colonial",
-      "srcUrl": "https://zonacolonial.do/actividad/turizoneando-2026-en-la-ciudad-colonial-%c2%b7-30-de-diciembre/",
+      "srcUrl": "https://zonacolonial.do/actividad/turizoneando-2026-en-la-ciudad-colonial-%c2%b7-31-de-diciembre/",
       "sources": [
         {
           "srcName": "Zona Colonial",
-          "srcUrl": "https://zonacolonial.do/actividad/turizoneando-2026-en-la-ciudad-colonial-%c2%b7-30-de-diciembre/"
+          "srcUrl": "https://zonacolonial.do/actividad/turizoneando-2026-en-la-ciudad-colonial-%c2%b7-31-de-diciembre/"
         }
       ],
-      "url": "/evento/turizoneando-2026-en-la-ciudad-colonial-30-de-diciembre-2026-12-30/"
-    },
-    {
-      "id": "719b6db6032767eb",
-      "source": "zona_colonial",
-      "date": "2026-12-30",
-      "end": null,
-      "sessions": null,
-      "title": "ALCANTARILLA DE LAS ATARAZANAS REALES · 30 DE DICIEMBRE",
-      "venue": "Museo Mundo del Ámbar",
-      "zone": "Ciudad Colonial",
-      "cat": "Cultura",
-      "cats": [
-        "Cultura"
-      ],
-      "price": 750,
-      "price_max": 750,
-      "time": "09:30",
-      "kids": false,
-      "tags": [],
-      "description": "",
-      "ticketUrl": "",
-      "srcName": "Zona Colonial",
-      "srcUrl": "https://zonacolonial.do/actividad/alcantarilla-de-las-atarazanas-reales-%c2%b7-30-de-diciembre/",
-      "sources": [
-        {
-          "srcName": "Zona Colonial",
-          "srcUrl": "https://zonacolonial.do/actividad/alcantarilla-de-las-atarazanas-reales-%c2%b7-30-de-diciembre/"
-        }
-      ],
-      "url": "/evento/alcantarilla-de-las-atarazanas-reales-30-de-diciembre-2026-12-30/"
-    },
-    {
-      "id": "b2c2fb5662ad891d",
-      "source": "ticketmax",
-      "date": "2026-12-30",
-      "end": null,
-      "sessions": null,
-      "title": "EL PIO RD: LO MEJOR DE LO PEOR",
-      "venue": "Velvet Room",
-      "zone": "",
-      "cat": "Teatro",
-      "cats": [
-        "Teatro"
-      ],
-      "price": 1500,
-      "price_max": null,
-      "time": "20:00",
-      "kids": false,
-      "tags": [],
-      "description": "Hay días en que todo te sale mal… y después son los que mejor se cuentan. El Pio RD llega a Velvet con Lo mejor de lo peor un show de comedia para reírnos juntos de esos momentos en que lo único que falta es que alguien pregunte «¿y qué más te puede pasar?».",
-      "ticketUrl": "https://ticketmax.org/evento/901927/",
-      "srcName": "Ticketmax",
-      "srcUrl": "https://ticketmax.org/evento/901927/",
-      "sources": [
-        {
-          "srcName": "Ticketmax",
-          "srcUrl": "https://ticketmax.org/evento/901927/"
-        }
-      ],
-      "venueId": "velvet-room",
-      "url": "/evento/el-pio-rd-lo-mejor-de-lo-peor-2026-12-30/"
-    },
-    {
-      "id": "2dfa55a26da10f70",
-      "source": "zona_colonial",
-      "date": "2026-12-30",
-      "end": null,
-      "sessions": null,
-      "title": "ALEX FERREIRA · 30 DE DICIEMBRE",
-      "venue": "Casa de Teatro",
-      "zone": "Ciudad Colonial",
-      "cat": "Música",
-      "cats": [
-        "Música"
-      ],
-      "price": 3500,
-      "price_max": 3500,
-      "time": "21:00",
-      "kids": false,
-      "tags": [],
-      "description": "",
-      "ticketUrl": "",
-      "srcName": "Zona Colonial",
-      "srcUrl": "https://zonacolonial.do/actividad/alex-ferreira-%c2%b7-30-de-diciembre/",
-      "sources": [
-        {
-          "srcName": "Zona Colonial",
-          "srcUrl": "https://zonacolonial.do/actividad/alex-ferreira-%c2%b7-30-de-diciembre/"
-        }
-      ],
-      "venueId": "casa-de-teatro",
-      "address": "Calle Arzobispo Meriño, Ciudad Colonial",
-      "url": "/evento/alex-ferreira-30-de-diciembre-2026-12-30/"
+      "url": "/evento/turizoneando-2026-en-la-ciudad-colonial-31-de-diciembre-2026-12-31/"
     },
     {
       "id": "3327da5d7f3e2e87",
@@ -441,6 +285,69 @@
       "url": "/serie/domingos-de-bonye/"
     },
     {
+      "id": "762f57fd5eda63fb",
+      "source": "zona_colonial",
+      "date": "2027-01-03",
+      "end": null,
+      "sessions": null,
+      "title": "¡YA VIENEN LOS REYES! · CORITO CHICHIGUA · MUSEO DE LA CATEDRAL",
+      "venue": "Museo de la Catedral",
+      "zone": "Ciudad Colonial",
+      "cat": "Música",
+      "cats": [
+        "Música"
+      ],
+      "price": 0,
+      "price_max": null,
+      "time": "18:00",
+      "kids": false,
+      "tags": [],
+      "description": "",
+      "ticketUrl": "",
+      "srcName": "Zona Colonial",
+      "srcUrl": "https://zonacolonial.do/actividad/ya-vienen-los-reyes-%c2%b7-corito-chichigua-%c2%b7-museo-de-la-catedral/",
+      "sources": [
+        {
+          "srcName": "Zona Colonial",
+          "srcUrl": "https://zonacolonial.do/actividad/ya-vienen-los-reyes-%c2%b7-corito-chichigua-%c2%b7-museo-de-la-catedral/"
+        }
+      ],
+      "venueId": "museo-de-la-catedral",
+      "address": "Calle Isabel la Católica 103, Ciudad Colonial",
+      "url": "/evento/ya-vienen-los-reyes-corito-chichigua-museo-de-la-catedral-2027-01-03/"
+    },
+    {
+      "id": "94254d2880a003b2",
+      "source": "zona_colonial",
+      "date": "2027-01-04",
+      "end": null,
+      "sessions": null,
+      "title": "MUESTRA DEL 57.º CONCURSO NACIONAL DE PINTURA INFANTIL NAVIDEÑO NIDIA SERRA · CENTRO CULTURAL BANRESERVAS",
+      "venue": "Centro Cultural Banreservas, calle Isabel la Católica #202",
+      "zone": "Ciudad Colonial",
+      "cat": "Arte",
+      "cats": [
+        "Arte"
+      ],
+      "price": null,
+      "price_max": null,
+      "time": "11:00",
+      "kids": true,
+      "tags": [],
+      "description": "",
+      "ticketUrl": "",
+      "srcName": "Zona Colonial",
+      "srcUrl": "https://zonacolonial.do/actividad/muestra-del-57-o-concurso-nacional-de-pintura-infantil-navideno-nidia-serra-%c2%b7-centro-cultural-banreservas/",
+      "sources": [
+        {
+          "srcName": "Zona Colonial",
+          "srcUrl": "https://zonacolonial.do/actividad/muestra-del-57-o-concurso-nacional-de-pintura-infantil-navideno-nidia-serra-%c2%b7-centro-cultural-banreservas/"
+        }
+      ],
+      "venueId": "centro-cultural-banreservas",
+      "url": "/evento/muestra-del-57-o-concurso-nacional-de-pintura-infantil-2027-01-04/"
+    },
+    {
       "id": "95f6285655f8c413",
       "source": "zona_colonial",
       "date": "2027-01-06",
@@ -469,6 +376,38 @@
         }
       ],
       "url": "/evento/solemnidad-de-la-epifania-catedral-primada-de-america-2027-01-06/"
+    },
+    {
+      "id": "9be2892c0fcb8b61",
+      "source": "zona_colonial",
+      "date": "2027-01-06",
+      "end": null,
+      "sessions": null,
+      "title": "«VIDIMUS STELLAM»: LA PRIMERA MISA EN AMÉRICA · CHARLA DEL ARQ. CHRISTIAN MARTÍNEZ · MUSEO DE LA CATEDRAL",
+      "venue": "Museo de la Catedral",
+      "zone": "Ciudad Colonial",
+      "cat": "Cultura",
+      "cats": [
+        "Cultura"
+      ],
+      "price": 0,
+      "price_max": null,
+      "time": "19:30",
+      "kids": false,
+      "tags": [],
+      "description": "",
+      "ticketUrl": "",
+      "srcName": "Zona Colonial",
+      "srcUrl": "https://zonacolonial.do/actividad/vidimus-stellam-la-primera-misa-en-america-%c2%b7-charla-del-arq-christian-martinez-%c2%b7-museo-de-la-catedral/",
+      "sources": [
+        {
+          "srcName": "Zona Colonial",
+          "srcUrl": "https://zonacolonial.do/actividad/vidimus-stellam-la-primera-misa-en-america-%c2%b7-charla-del-arq-christian-martinez-%c2%b7-museo-de-la-catedral/"
+        }
+      ],
+      "venueId": "museo-de-la-catedral",
+      "address": "Calle Isabel la Católica 103, Ciudad Colonial",
+      "url": "/evento/vidimus-stellam-la-primera-misa-en-america-charla-del-arq-2027-01-06/"
     },
     {
       "id": "d050be713913cd0b",
@@ -500,6 +439,38 @@
       ],
       "venueId": "the-green-room",
       "url": "/evento/carlos-sanchez-en-the-green-room-2027-01-06/"
+    },
+    {
+      "id": "65b32fe0395cfe98",
+      "source": "zona_colonial",
+      "date": "2027-01-06",
+      "end": null,
+      "sessions": null,
+      "title": "KARAOKE NIGHT: EL KARAOKE DE LOS ARTISTAS · CASA DE TEATRO",
+      "venue": "Casa de Teatro, calle Arzobispo Meriño #110",
+      "zone": "Ciudad Colonial",
+      "cat": "Teatro",
+      "cats": [
+        "Teatro"
+      ],
+      "price": 0,
+      "price_max": null,
+      "time": "20:30",
+      "kids": false,
+      "tags": [],
+      "description": "",
+      "ticketUrl": "",
+      "srcName": "Zona Colonial",
+      "srcUrl": "https://zonacolonial.do/actividad/karaoke-night-el-karaoke-de-los-artistas-%c2%b7-casa-de-teatro/",
+      "sources": [
+        {
+          "srcName": "Zona Colonial",
+          "srcUrl": "https://zonacolonial.do/actividad/karaoke-night-el-karaoke-de-los-artistas-%c2%b7-casa-de-teatro/"
+        }
+      ],
+      "venueId": "casa-de-teatro",
+      "address": "Calle Arzobispo Meriño, Ciudad Colonial",
+      "url": "/evento/karaoke-night-el-karaoke-de-los-artistas-casa-de-teatro-2027-01-06/"
     },
     {
       "id": "71676bac0d4fd3a9",
@@ -827,6 +798,38 @@
       "url": "/evento/meddy-gerville-trio-casa-de-teatro-2027-01-14/"
     },
     {
+      "id": "73b786dadcd68988",
+      "source": "zona_colonial",
+      "date": "2027-01-14",
+      "end": null,
+      "sessions": null,
+      "title": "LA DEVOCIÓN ALTAGRACIANA DURANTE LA DICTADURA · CHARLA DE JOSÉ MÉNDEZ · MUSEO DE LA CATEDRAL",
+      "venue": "Museo de la Catedral",
+      "zone": "Ciudad Colonial",
+      "cat": "Cultura",
+      "cats": [
+        "Cultura"
+      ],
+      "price": 0,
+      "price_max": null,
+      "time": "19:30",
+      "kids": false,
+      "tags": [],
+      "description": "",
+      "ticketUrl": "",
+      "srcName": "Zona Colonial",
+      "srcUrl": "https://zonacolonial.do/actividad/la-devocion-altagraciana-durante-la-dictadura-%c2%b7-charla-de-jose-mendez-%c2%b7-museo-de-la-catedral/",
+      "sources": [
+        {
+          "srcName": "Zona Colonial",
+          "srcUrl": "https://zonacolonial.do/actividad/la-devocion-altagraciana-durante-la-dictadura-%c2%b7-charla-de-jose-mendez-%c2%b7-museo-de-la-catedral/"
+        }
+      ],
+      "venueId": "museo-de-la-catedral",
+      "address": "Calle Isabel la Católica 103, Ciudad Colonial",
+      "url": "/evento/la-devocion-altagraciana-durante-la-dictadura-charla-de-2027-01-14/"
+    },
+    {
       "id": "b867046060968580",
       "source": "ticketmax",
       "date": "2027-01-14",
@@ -919,6 +922,38 @@
       "venueId": "jardin-botanico",
       "address": "Av. República de Colombia esq. Av. Los Próceres, Los Altos de Galá",
       "url": "/evento/next-gen-run-5k-run-connect-wellness-2027-01-16/"
+    },
+    {
+      "id": "3a08186bbaaf1645",
+      "source": "zona_colonial",
+      "date": "2027-01-16",
+      "end": null,
+      "sessions": null,
+      "title": "CONCIERTO ALTAGRACIANO: UNA NOCHE DE FE, MÚSICA Y TRADICIÓN · MUSEO DE LA CATEDRAL",
+      "venue": "Museo de la Catedral",
+      "zone": "Ciudad Colonial",
+      "cat": "Música",
+      "cats": [
+        "Música"
+      ],
+      "price": 1000,
+      "price_max": 1000,
+      "time": "20:00",
+      "kids": false,
+      "tags": [],
+      "description": "",
+      "ticketUrl": "",
+      "srcName": "Zona Colonial",
+      "srcUrl": "https://zonacolonial.do/actividad/concierto-altagraciano-una-noche-de-fe-musica-y-tradicion-%c2%b7-museo-de-la-catedral/",
+      "sources": [
+        {
+          "srcName": "Zona Colonial",
+          "srcUrl": "https://zonacolonial.do/actividad/concierto-altagraciano-una-noche-de-fe-musica-y-tradicion-%c2%b7-museo-de-la-catedral/"
+        }
+      ],
+      "venueId": "museo-de-la-catedral",
+      "address": "Calle Isabel la Católica 103, Ciudad Colonial",
+      "url": "/evento/concierto-altagraciano-una-noche-de-fe-musica-y-tradicion-2027-01-16/"
     },
     {
       "id": "8893b0a95e233726",
@@ -1020,6 +1055,38 @@
       ],
       "venueId": "the-green-room",
       "url": "/evento/pavel-nunez-tu-en-mi-vida-sessions-2027-2027-01-20/"
+    },
+    {
+      "id": "d17067c276a35ccb",
+      "source": "zona_colonial",
+      "date": "2027-01-20",
+      "end": null,
+      "sessions": null,
+      "title": "«DEL ALMIRANTE AL MONUMENTO» · PUESTA EN CIRCULACIÓN DEL LIBRO DE DANILO A. MUESES Y JUAN MANUEL PRIDA · MUSEO DE LA CATEDRAL",
+      "venue": "Museo de la Catedral",
+      "zone": "Ciudad Colonial",
+      "cat": "Cultura",
+      "cats": [
+        "Cultura"
+      ],
+      "price": 0,
+      "price_max": null,
+      "time": "19:30",
+      "kids": false,
+      "tags": [],
+      "description": "",
+      "ticketUrl": "",
+      "srcName": "Zona Colonial",
+      "srcUrl": "https://zonacolonial.do/actividad/del-almirante-al-monumento-%c2%b7-puesta-en-circulacion-del-libro-de-danilo-a-mueses-y-juan-manuel-prida-%c2%b7-museo-de-la-catedral/",
+      "sources": [
+        {
+          "srcName": "Zona Colonial",
+          "srcUrl": "https://zonacolonial.do/actividad/del-almirante-al-monumento-%c2%b7-puesta-en-circulacion-del-libro-de-danilo-a-mueses-y-juan-manuel-prida-%c2%b7-museo-de-la-catedral/"
+        }
+      ],
+      "venueId": "museo-de-la-catedral",
+      "address": "Calle Isabel la Católica 103, Ciudad Colonial",
+      "url": "/evento/del-almirante-al-monumento-puesta-en-circulacion-del-libro-2027-01-20/"
     },
     {
       "id": "972f07a31ebce7ce",
@@ -1320,7 +1387,7 @@
         }
       ],
       "venueId": "velvet-room",
-      "url": "/evento/retro-jazz-the-velvet-sessions-2027-01-30-2/"
+      "url": "/evento/retro-jazz-the-velvet-sessions-martes-29-al-miercoles-30-2026-12-29/"
     },
     {
       "id": "8a17df1deabca3fa",

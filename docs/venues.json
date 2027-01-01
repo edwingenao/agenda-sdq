@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T18:01:20+00:00",
+  "generated_at": "2027-01-01T18:22:50+00:00",
   "count": 17,
   "venues": [
     {
@@ -33,15 +33,6 @@
       "id": "centro-cultural-banreservas",
       "name": "Centro Cultural Banreservas",
       "address": null,
-      "zone": "Ciudad Colonial",
-      "lat": null,
-      "lng": null,
-      "precision": null
-    },
-    {
-      "id": "centro-cultural-de-espana",
-      "name": "Centro Cultural de España (CCE)",
-      "address": "Calle Arzobispo Meriño 2, Ciudad Colonial",
       "zone": "Ciudad Colonial",
       "lat": null,
       "lng": null,
@@ -124,6 +115,15 @@
       "name": "Seven Lounge",
       "address": null,
       "zone": "",
+      "lat": null,
+      "lng": null,
+      "precision": null
+    },
+    {
+      "id": "teatro-las-mascaras",
+      "name": "Teatro Las Máscaras",
+      "address": null,
+      "zone": "Ciudad Colonial",
       "lat": null,
       "lng": null,
       "precision": null

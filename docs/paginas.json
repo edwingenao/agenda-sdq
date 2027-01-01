@@ -2855,6 +2855,34 @@
     ]
    }
   },
+  "el-pio-rd-lo-mejor-de-lo-peor-2027-01-08": {
+   "ids": [
+    "f8354dc36d7178cc"
+   ],
+   "datos": {
+    "id": "f8354dc36d7178cc",
+    "date": "2027-01-08",
+    "title": "EL PIO RD: LO MEJOR DE LO PEOR",
+    "venue": "Velvet Room",
+    "venueId": "velvet-room",
+    "cat": "Teatro",
+    "cats": [
+     "Teatro"
+    ],
+    "price": 1500,
+    "time": "20:00",
+    "description": "Hay días en que todo te sale mal… y después son los que mejor se cuentan. El Pío RD regresa a Velvet Room con Lo mejor de lo peor, un show de comedia para reírnos juntos de esos momentos en que lo único que falta es que alguien pregunte: «¿y qué más te puede pasar?».",
+    "ticketUrl": "https://ticketmax.org/evento/902695/",
+    "srcName": "Ticketmax",
+    "srcUrl": "https://ticketmax.org/evento/902695/",
+    "sources": [
+     {
+      "srcName": "Ticketmax",
+      "srcUrl": "https://ticketmax.org/evento/902695/"
+     }
+    ]
+   }
+  },
   "el-rey-latino-show-by-carlos-moore-2026-12-05": {
    "ids": [
     "2fd79917e6539551"
@@ -7602,6 +7630,36 @@
     ]
    }
   },
+  "senora-me-presta-su-marido-2027-11-13": {
+   "ids": [
+    "27fd3306c86532bc"
+   ],
+   "datos": {
+    "id": "27fd3306c86532bc",
+    "date": "2027-11-13",
+    "end": "2027-11-29",
+    "title": "Señora, ¿Me Presta su Marido?",
+    "venue": "Teatro Las Máscaras",
+    "zone": "Ciudad Colonial",
+    "venueId": "teatro-las-mascaras",
+    "cat": "Teatro",
+    "cats": [
+     "Teatro"
+    ],
+    "price": 875,
+    "price_max": 875,
+    "description": "Funciones: Viernes y Sábados 8:30 p.m. | Domingos 6:30 p.m. «Señora, ¿me presta su marido?» Una comedia audaz, ingeniosa y llena de verdades conyugales.",
+    "ticketUrl": "https://tix.do/event/Senorameprestasumarido-1",
+    "srcName": "Teatro Las Máscaras",
+    "srcUrl": "https://teatrolasmascaras.com/#senora-me-presta-su-marido",
+    "sources": [
+     {
+      "srcName": "Teatro Las Máscaras",
+      "srcUrl": "https://teatrolasmascaras.com/#senora-me-presta-su-marido"
+     }
+    ]
+   }
+  },
   "serenata-navidena-al-violin-iglesia-de-nuestra-senora-de-la-2026-12-19": {
    "ids": [
     "2ef12393b0094a89"
@@ -7754,7 +7812,7 @@
      "Música",
      "Gastronomía"
     ],
-    "price": 3000,
+    "price": 2500,
     "time": "10:00",
     "description": "SOCIAL BRUNCH PARTY ☀️🥂 | 30 de enero Early Bird RD$2,500 Válido hasta agotar existencias o hasta el 29 de enero, lo que ocurra primero. Entrada general: RD$3,000 Tu entrada incluye 4 horas de Open Bar de 11:00 a.m. a 3:00p.m. con: 🍾 Mimosas 🍹 Palomas 🍷 Bandarra Spritz 🍺 Cerveza…",
     "ticketUrl": "https://ticketmax.org/evento/901845/",

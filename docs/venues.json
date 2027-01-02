@@ -1,6 +1,6 @@
 {
-  "generated_at": "2027-01-01T18:22:50+00:00",
-  "count": 17,
+  "generated_at": "2027-01-02T17:01:10+00:00",
+  "count": 18,
   "venues": [
     {
       "id": "auditorio-casa-san-pablo",
@@ -33,6 +33,15 @@
       "id": "centro-cultural-banreservas",
       "name": "Centro Cultural Banreservas",
       "address": null,
+      "zone": "Ciudad Colonial",
+      "lat": null,
+      "lng": null,
+      "precision": null
+    },
+    {
+      "id": "centro-cultural-de-espana",
+      "name": "Centro Cultural de España (CCE)",
+      "address": "Calle Arzobispo Meriño 2, Ciudad Colonial",
       "zone": "Ciudad Colonial",
       "lat": null,
       "lng": null,

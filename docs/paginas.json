@@ -1233,6 +1233,34 @@
     ]
    }
   },
+  "bonye-en-las-ruinas-de-san-francisco-todos-los-domingos-2027-01-03": {
+   "ids": [
+    "36e3acd687c562a6"
+   ],
+   "datos": {
+    "id": "36e3acd687c562a6",
+    "date": "2027-01-03",
+    "title": "Bonyé en las Ruinas de San Francisco · Todos los domingos",
+    "venue": "Ruinas de San Francisco, Ciudad Colonial",
+    "zone": "Ciudad Colonial",
+    "address": "Calle Hostos, Zona Colonial",
+    "venueId": "ruinas-san-francisco",
+    "cat": "Danza",
+    "cats": [
+     "Danza"
+    ],
+    "price": 0,
+    "time": "18:00",
+    "srcName": "Zona Colonial",
+    "srcUrl": "https://zonacolonial.do/actividad/bonye-en-las-ruinas-de-san-francisco-%c2%b7-todos-los-domingos/",
+    "sources": [
+     {
+      "srcName": "Zona Colonial",
+      "srcUrl": "https://zonacolonial.do/actividad/bonye-en-las-ruinas-de-san-francisco-%c2%b7-todos-los-domingos/"
+     }
+    ]
+   }
+  },
   "brito-2026-12-04": {
    "ids": [
     "7621121fef173804"
@@ -1677,7 +1705,7 @@
    "datos": {
     "id": "3a08186bbaaf1645",
     "date": "2027-01-16",
-    "title": "CONCIERTO ALTAGRACIANO: UNA NOCHE DE FE, MÚSICA Y TRADICIÓN · MUSEO DE LA CATEDRAL",
+    "title": "Concierto Altagraciano: Una Noche de Fe, Música y Tradición · Museo de la Catedral",
     "venue": "Museo de la Catedral",
     "zone": "Ciudad Colonial",
     "address": "Calle Isabel la Católica 103, Ciudad Colonial",
@@ -1819,7 +1847,7 @@
    "datos": {
     "id": "cbc04e508ab95453",
     "date": "2027-01-14",
-    "title": "CONCIERTO PARA MIS AMIGOS EN EL CINEFÓRUM · ADRIÁN RAMÓN ROBLES MERÁN · MUSEO MEMORIAL DE LA RESISTENCIA DOMINICANA",
+    "title": "Concierto para mis Amigos en el Cinefórum · Adrián Ramón Robles Merán · Museo Memorial de la Resistencia Dominicana",
     "venue": "Museo Memorial de la Resistencia Dominicana",
     "zone": "Ciudad Colonial",
     "cat": "Cine",
@@ -2473,7 +2501,7 @@
    "datos": {
     "id": "d17067c276a35ccb",
     "date": "2027-01-20",
-    "title": "«DEL ALMIRANTE AL MONUMENTO» · PUESTA EN CIRCULACIÓN DEL LIBRO DE DANILO A. MUESES Y JUAN MANUEL PRIDA · MUSEO DE LA CATEDRAL",
+    "title": "«Del Almirante al Monumento» · Puesta en Circulación del Libro de Danilo A. Mueses y Juan Manuel Prida · Museo de la Catedral",
     "venue": "Museo de la Catedral",
     "zone": "Ciudad Colonial",
     "address": "Calle Isabel la Católica 103, Ciudad Colonial",
@@ -3370,6 +3398,33 @@
     ]
    }
   },
+  "exposicion-arqueologia-del-conectar-de-carmen-talavera-2-de-2027-01-02": {
+   "ids": [
+    "e4345e878244ff7d"
+   ],
+   "datos": {
+    "id": "e4345e878244ff7d",
+    "date": "2027-01-02",
+    "title": "Exposición: «Arqueología del Conectar» de Carmen Talavera · 2 de enero",
+    "venue": "Centro Cultural de España en Santo Domingo",
+    "zone": "Ciudad Colonial",
+    "address": "Calle Arzobispo Meriño 2, Ciudad Colonial",
+    "venueId": "centro-cultural-de-espana",
+    "cat": "Arte",
+    "cats": [
+     "Arte"
+    ],
+    "price": 0,
+    "srcName": "Zona Colonial",
+    "srcUrl": "https://zonacolonial.do/actividad/exposicion-arqueologia-del-conectar-de-carmen-talavera-%c2%b7-2-de-enero/",
+    "sources": [
+     {
+      "srcName": "Zona Colonial",
+      "srcUrl": "https://zonacolonial.do/actividad/exposicion-arqueologia-del-conectar-de-carmen-talavera-%c2%b7-2-de-enero/"
+     }
+    ]
+   }
+  },
   "exposicion-arqueologia-del-conectar-de-carmen-talavera-20-2026-12-20": {
    "ids": [
     "10d2e323e8615ca2"
@@ -3863,7 +3918,7 @@
    "datos": {
     "id": "3b3a66f16c1101a0",
     "date": "2027-01-08",
-    "title": "EXPOSICIÓN CONCURSO DE PINTURA 2026 Y PREMIACIÓN DE GANADORES · CASA DE TEATRO",
+    "title": "Exposición Concurso de Pintura 2026 y Premiación de Ganadores · Casa de Teatro",
     "venue": "Sala Paul Giudicelli, Casa de Teatro, calle Arzobispo Meriño #110",
     "zone": "Ciudad Colonial",
     "address": "Calle Arzobispo Meriño, Ciudad Colonial",
@@ -4937,7 +4992,7 @@
    "datos": {
     "id": "65b32fe0395cfe98",
     "date": "2027-01-06",
-    "title": "KARAOKE NIGHT: EL KARAOKE DE LOS ARTISTAS · CASA DE TEATRO",
+    "title": "Karaoke Night: El Karaoke de los Artistas · Casa de Teatro",
     "venue": "Casa de Teatro, calle Arzobispo Meriño #110",
     "zone": "Ciudad Colonial",
     "address": "Calle Arzobispo Meriño, Ciudad Colonial",
@@ -5019,7 +5074,7 @@
    "datos": {
     "id": "73b786dadcd68988",
     "date": "2027-01-14",
-    "title": "LA DEVOCIÓN ALTAGRACIANA DURANTE LA DICTADURA · CHARLA DE JOSÉ MÉNDEZ · MUSEO DE LA CATEDRAL",
+    "title": "La Devoción Altagraciana durante la Dictadura · Charla de José Méndez · Museo de la Catedral",
     "venue": "Museo de la Catedral",
     "zone": "Ciudad Colonial",
     "address": "Calle Isabel la Católica 103, Ciudad Colonial",
@@ -5036,6 +5091,35 @@
      {
       "srcName": "Zona Colonial",
       "srcUrl": "https://zonacolonial.do/actividad/la-devocion-altagraciana-durante-la-dictadura-%c2%b7-charla-de-jose-mendez-%c2%b7-museo-de-la-catedral/"
+     }
+    ]
+   }
+  },
+  "la-magia-de-la-percusion-adrian-ramon-robles-meran-casa-de-2027-02-10": {
+   "ids": [
+    "43be03d58d6137f1"
+   ],
+   "datos": {
+    "id": "43be03d58d6137f1",
+    "date": "2027-02-10",
+    "title": "La Magia de la Percusión · Adrián Ramón Robles Merán · Casa de Teatro",
+    "venue": "Casa de Teatro",
+    "zone": "Ciudad Colonial",
+    "address": "Calle Arzobispo Meriño, Ciudad Colonial",
+    "venueId": "casa-de-teatro",
+    "cat": "Música",
+    "cats": [
+     "Música",
+     "Teatro"
+    ],
+    "price": 0,
+    "time": "20:00",
+    "srcName": "Zona Colonial",
+    "srcUrl": "https://zonacolonial.do/actividad/la-magia-de-la-percusion-%c2%b7-adrian-ramon-robles-meran-%c2%b7-casa-de-teatro/",
+    "sources": [
+     {
+      "srcName": "Zona Colonial",
+      "srcUrl": "https://zonacolonial.do/actividad/la-magia-de-la-percusion-%c2%b7-adrian-ramon-robles-meran-%c2%b7-casa-de-teatro/"
      }
     ]
    }
@@ -5409,7 +5493,7 @@
    "datos": {
     "id": "91c12332cf14a805",
     "date": "2027-01-14",
-    "title": "MEDDY GERVILLE TRIO · CASA DE TEATRO",
+    "title": "Meddy Gerville Trio · Casa de Teatro",
     "venue": "Casa de Teatro, calle Arzobispo Meriño #110",
     "zone": "Ciudad Colonial",
     "address": "Calle Arzobispo Meriño, Ciudad Colonial",
@@ -5926,7 +6010,7 @@
    "datos": {
     "id": "8515ca2ab65158e5",
     "date": "2027-02-13",
-    "title": "MITSKI · TRIBUTO EN VIVO",
+    "title": "Mitski · Tributo en Vivo",
     "venue": "Casa de Teatro, calle Arzobispo Meriño 110, Zona Colonial, Santo Domingo",
     "zone": "Ciudad Colonial",
     "address": "Calle Arzobispo Meriño, Ciudad Colonial",
@@ -5981,7 +6065,7 @@
    "datos": {
     "id": "94254d2880a003b2",
     "date": "2027-01-04",
-    "title": "MUESTRA DEL 57.º CONCURSO NACIONAL DE PINTURA INFANTIL NAVIDEÑO NIDIA SERRA · CENTRO CULTURAL BANRESERVAS",
+    "title": "Muestra del 57.º Concurso Nacional de Pintura Infantil Navideño Nidia Serra · Centro Cultural Banreservas",
     "venue": "Centro Cultural Banreservas, calle Isabel la Católica #202",
     "zone": "Ciudad Colonial",
     "venueId": "centro-cultural-banreservas",
@@ -5989,6 +6073,7 @@
     "cats": [
      "Arte"
     ],
+    "price": 0,
     "time": "11:00",
     "srcName": "Zona Colonial",
     "srcUrl": "https://zonacolonial.do/actividad/muestra-del-57-o-concurso-nacional-de-pintura-infantil-navideno-nidia-serra-%c2%b7-centro-cultural-banreservas/",
@@ -7862,7 +7947,7 @@
    "datos": {
     "id": "95f6285655f8c413",
     "date": "2027-01-06",
-    "title": "SOLEMNIDAD DE LA EPIFANÍA · CATEDRAL PRIMADA DE AMÉRICA",
+    "title": "Solemnidad de la Epifanía · Catedral Primada de América",
     "venue": "Catedral Primada de América",
     "zone": "Ciudad Colonial",
     "cat": "Cultura",
@@ -8506,6 +8591,32 @@
     ]
    }
   },
+  "tours-carnaval-vegano-2027-domingo-21-al-domingo-28-febrero-2027-02-21": {
+   "ids": [
+    "5188eb7341eed216"
+   ],
+   "datos": {
+    "id": "5188eb7341eed216",
+    "date": "2027-02-21",
+    "end": "2027-02-28",
+    "title": "TOURS CARNAVAL VEGANO 2027 | Domingo 21 al Domingo 28 Febrero 2027",
+    "venue": "Mcdonalds Nuñez de Caceres",
+    "cat": "Cultura",
+    "cats": [
+     "Cultura"
+    ],
+    "time": "09:00",
+    "ticketUrl": "https://ticketmax.org/evento/902722/",
+    "srcName": "Ticketmax",
+    "srcUrl": "https://ticketmax.org/evento/902722/",
+    "sources": [
+     {
+      "srcName": "Ticketmax",
+      "srcUrl": "https://ticketmax.org/evento/902722/"
+     }
+    ]
+   }
+  },
   "traslado-a-alex-zurdo-2026-12-16": {
    "ids": [
     "18b32beaac34b3b3"
@@ -8734,7 +8845,7 @@
    "datos": {
     "id": "8a17df1deabca3fa",
     "date": "2027-01-30",
-    "title": "TRIBUTO A MARC ANTHONY · MÁS QUE TRIBUTO",
+    "title": "Tributo a Marc Anthony · Más que Tributo",
     "venue": "Casa de Teatro, calle Arzobispo Meriño 110, Zona Colonial",
     "zone": "Ciudad Colonial",
     "address": "Calle Arzobispo Meriño, Ciudad Colonial",
@@ -9571,7 +9682,7 @@
     "id": "dea90bc3475c1b44",
     "date": "2026-12-18",
     "end": "2027-03-18",
-    "title": "VELEROS EN EL MAR · EXPOSICIÓN DE ALEJANDRO ASCUASIATI · MUSEO DE LAS ATARAZANAS REALES",
+    "title": "Veleros en el Mar · Exposición de Alejandro Ascuasiati · Museo de las Atarazanas Reales",
     "venue": "Museo de las Atarazanas Reales",
     "zone": "Ciudad Colonial",
     "cat": "Arte",
@@ -9627,7 +9738,7 @@
    "datos": {
     "id": "9be2892c0fcb8b61",
     "date": "2027-01-06",
-    "title": "«VIDIMUS STELLAM»: LA PRIMERA MISA EN AMÉRICA · CHARLA DEL ARQ. CHRISTIAN MARTÍNEZ · MUSEO DE LA CATEDRAL",
+    "title": "«Vidimus Stellam»: La Primera Misa en América · Charla del Arq. Christian Martínez · Museo de la Catedral",
     "venue": "Museo de la Catedral",
     "zone": "Ciudad Colonial",
     "address": "Calle Isabel la Católica 103, Ciudad Colonial",
@@ -9987,7 +10098,7 @@
    "datos": {
     "id": "762f57fd5eda63fb",
     "date": "2027-01-03",
-    "title": "¡YA VIENEN LOS REYES! · CORITO CHICHIGUA · MUSEO DE LA CATEDRAL",
+    "title": "¡Ya Vienen los Reyes! · Corito Chichigua · Museo de la Catedral",
     "venue": "Museo de la Catedral",
     "zone": "Ciudad Colonial",
     "address": "Calle Isabel la Católica 103, Ciudad Colonial",

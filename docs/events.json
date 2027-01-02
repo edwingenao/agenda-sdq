@@ -1,7 +1,7 @@
 {
-  "generated_at": "2027-01-01T18:22:50+00:00",
-  "today": "2027-01-01",
-  "count": 58,
+  "generated_at": "2027-01-02T17:01:10+00:00",
+  "today": "2027-01-02",
+  "count": 61,
   "events": [
     {
       "id": "dea90bc3475c1b44",
@@ -9,7 +9,7 @@
       "date": "2026-12-18",
       "end": "2027-03-18",
       "sessions": null,
-      "title": "VELEROS EN EL MAR · EXPOSICIÓN DE ALEJANDRO ASCUASIATI · MUSEO DE LAS ATARAZANAS REALES",
+      "title": "Veleros en el Mar · Exposición de Alejandro Ascuasiati · Museo de las Atarazanas Reales",
       "venue": "Museo de las Atarazanas Reales",
       "zone": "Ciudad Colonial",
       "cat": "Arte",
@@ -34,34 +34,36 @@
       "url": "/evento/veleros-en-el-mar-exposicion-de-alejandro-ascuasiati-museo-2026-12-18/"
     },
     {
-      "id": "207e8165fd79cc05",
+      "id": "e4345e878244ff7d",
       "source": "zona_colonial",
-      "date": "2027-01-01",
+      "date": "2027-01-02",
       "end": null,
       "sessions": null,
-      "title": "MISA DE AÑO NUEVO · CATEDRAL PRIMADA DE AMÉRICA",
-      "venue": "Catedral Primada de América",
+      "title": "Exposición: «Arqueología del Conectar» de Carmen Talavera · 2 de enero",
+      "venue": "Centro Cultural de España en Santo Domingo",
       "zone": "Ciudad Colonial",
-      "cat": "Cultura",
+      "cat": "Arte",
       "cats": [
-        "Cultura"
+        "Arte"
       ],
       "price": 0,
       "price_max": null,
-      "time": "12:00",
+      "time": "",
       "kids": false,
       "tags": [],
       "description": "",
       "ticketUrl": "",
       "srcName": "Zona Colonial",
-      "srcUrl": "https://zonacolonial.do/actividad/misa-de-ano-nuevo-%c2%b7-catedral-primada-de-america/",
+      "srcUrl": "https://zonacolonial.do/actividad/exposicion-arqueologia-del-conectar-de-carmen-talavera-%c2%b7-2-de-enero/",
       "sources": [
         {
           "srcName": "Zona Colonial",
-          "srcUrl": "https://zonacolonial.do/actividad/misa-de-ano-nuevo-%c2%b7-catedral-primada-de-america/"
+          "srcUrl": "https://zonacolonial.do/actividad/exposicion-arqueologia-del-conectar-de-carmen-talavera-%c2%b7-2-de-enero/"
         }
       ],
-      "url": "/evento/misa-de-ano-nuevo-catedral-primada-de-america-2027-01-01/"
+      "venueId": "centro-cultural-de-espana",
+      "address": "Calle Arzobispo Meriño 2, Ciudad Colonial",
+      "url": "/evento/exposicion-arqueologia-del-conectar-de-carmen-talavera-2-de-2027-01-02/"
     },
     {
       "id": "809fb615a79c191e",
@@ -92,6 +94,41 @@
         }
       ],
       "url": "/evento/playa-ermitano-2027-01-03/"
+    },
+    {
+      "id": "36e3acd687c562a6",
+      "source": "zona_colonial",
+      "date": "2027-01-03",
+      "end": null,
+      "sessions": null,
+      "title": "Bonyé en las Ruinas de San Francisco · Todos los domingos",
+      "venue": "Ruinas de San Francisco, Ciudad Colonial",
+      "zone": "Ciudad Colonial",
+      "cat": "Danza",
+      "cats": [
+        "Danza"
+      ],
+      "price": 0,
+      "price_max": null,
+      "time": "18:00",
+      "kids": false,
+      "tags": [],
+      "description": "",
+      "ticketUrl": "",
+      "srcName": "Zona Colonial",
+      "srcUrl": "https://zonacolonial.do/actividad/bonye-en-las-ruinas-de-san-francisco-%c2%b7-todos-los-domingos/",
+      "sources": [
+        {
+          "srcName": "Zona Colonial",
+          "srcUrl": "https://zonacolonial.do/actividad/bonye-en-las-ruinas-de-san-francisco-%c2%b7-todos-los-domingos/"
+        }
+      ],
+      "venueId": "ruinas-san-francisco",
+      "address": "Calle Hostos, Zona Colonial",
+      "lat": 18.47694,
+      "lng": -69.88567,
+      "geoPrecision": "edificio",
+      "url": "/evento/bonye-en-las-ruinas-de-san-francisco-todos-los-domingos-2027-01-03/"
     },
     {
       "id": "1c2dd0ba71672a21",
@@ -138,7 +175,7 @@
       "date": "2027-01-03",
       "end": null,
       "sessions": null,
-      "title": "¡YA VIENEN LOS REYES! · CORITO CHICHIGUA · MUSEO DE LA CATEDRAL",
+      "title": "¡Ya Vienen los Reyes! · Corito Chichigua · Museo de la Catedral",
       "venue": "Museo de la Catedral",
       "zone": "Ciudad Colonial",
       "cat": "Música",
@@ -170,14 +207,14 @@
       "date": "2027-01-04",
       "end": null,
       "sessions": null,
-      "title": "MUESTRA DEL 57.º CONCURSO NACIONAL DE PINTURA INFANTIL NAVIDEÑO NIDIA SERRA · CENTRO CULTURAL BANRESERVAS",
+      "title": "Muestra del 57.º Concurso Nacional de Pintura Infantil Navideño Nidia Serra · Centro Cultural Banreservas",
       "venue": "Centro Cultural Banreservas, calle Isabel la Católica #202",
       "zone": "Ciudad Colonial",
       "cat": "Arte",
       "cats": [
         "Arte"
       ],
-      "price": null,
+      "price": 0,
       "price_max": null,
       "time": "11:00",
       "kids": true,
@@ -201,7 +238,7 @@
       "date": "2027-01-06",
       "end": null,
       "sessions": null,
-      "title": "SOLEMNIDAD DE LA EPIFANÍA · CATEDRAL PRIMADA DE AMÉRICA",
+      "title": "Solemnidad de la Epifanía · Catedral Primada de América",
       "venue": "Catedral Primada de América",
       "zone": "Ciudad Colonial",
       "cat": "Cultura",
@@ -231,7 +268,7 @@
       "date": "2027-01-06",
       "end": null,
       "sessions": null,
-      "title": "«VIDIMUS STELLAM»: LA PRIMERA MISA EN AMÉRICA · CHARLA DEL ARQ. CHRISTIAN MARTÍNEZ · MUSEO DE LA CATEDRAL",
+      "title": "«Vidimus Stellam»: La Primera Misa en América · Charla del Arq. Christian Martínez · Museo de la Catedral",
       "venue": "Museo de la Catedral",
       "zone": "Ciudad Colonial",
       "cat": "Cultura",
@@ -294,7 +331,7 @@
       "date": "2027-01-06",
       "end": null,
       "sessions": null,
-      "title": "KARAOKE NIGHT: EL KARAOKE DE LOS ARTISTAS · CASA DE TEATRO",
+      "title": "Karaoke Night: El Karaoke de los Artistas · Casa de Teatro",
       "venue": "Casa de Teatro, calle Arzobispo Meriño #110",
       "zone": "Ciudad Colonial",
       "cat": "Teatro",
@@ -356,7 +393,7 @@
       "date": "2027-01-08",
       "end": null,
       "sessions": null,
-      "title": "EXPOSICIÓN CONCURSO DE PINTURA 2026 Y PREMIACIÓN DE GANADORES · CASA DE TEATRO",
+      "title": "Exposición Concurso de Pintura 2026 y Premiación de Ganadores · Casa de Teatro",
       "venue": "Sala Paul Giudicelli, Casa de Teatro, calle Arzobispo Meriño #110",
       "zone": "Ciudad Colonial",
       "cat": "Teatro",
@@ -554,7 +591,7 @@
       "date": "2027-01-14",
       "end": null,
       "sessions": null,
-      "title": "CONCIERTO PARA MIS AMIGOS EN EL CINEFÓRUM · ADRIÁN RAMÓN ROBLES MERÁN · MUSEO MEMORIAL DE LA RESISTENCIA DOMINICANA",
+      "title": "Concierto para mis Amigos en el Cinefórum · Adrián Ramón Robles Merán · Museo Memorial de la Resistencia Dominicana",
       "venue": "Museo Memorial de la Resistencia Dominicana",
       "zone": "Ciudad Colonial",
       "cat": "Cine",
@@ -650,7 +687,7 @@
       "date": "2027-01-14",
       "end": null,
       "sessions": null,
-      "title": "MEDDY GERVILLE TRIO · CASA DE TEATRO",
+      "title": "Meddy Gerville Trio · Casa de Teatro",
       "venue": "Casa de Teatro, calle Arzobispo Meriño #110",
       "zone": "Ciudad Colonial",
       "cat": "Teatro",
@@ -682,7 +719,7 @@
       "date": "2027-01-14",
       "end": null,
       "sessions": null,
-      "title": "LA DEVOCIÓN ALTAGRACIANA DURANTE LA DICTADURA · CHARLA DE JOSÉ MÉNDEZ · MUSEO DE LA CATEDRAL",
+      "title": "La Devoción Altagraciana durante la Dictadura · Charla de José Méndez · Museo de la Catedral",
       "venue": "Museo de la Catedral",
       "zone": "Ciudad Colonial",
       "cat": "Cultura",
@@ -808,7 +845,7 @@
       "date": "2027-01-16",
       "end": null,
       "sessions": null,
-      "title": "CONCIERTO ALTAGRACIANO: UNA NOCHE DE FE, MÚSICA Y TRADICIÓN · MUSEO DE LA CATEDRAL",
+      "title": "Concierto Altagraciano: Una Noche de Fe, Música y Tradición · Museo de la Catedral",
       "venue": "Museo de la Catedral",
       "zone": "Ciudad Colonial",
       "cat": "Música",
@@ -941,7 +978,7 @@
       "date": "2027-01-20",
       "end": null,
       "sessions": null,
-      "title": "«DEL ALMIRANTE AL MONUMENTO» · PUESTA EN CIRCULACIÓN DEL LIBRO DE DANILO A. MUESES Y JUAN MANUEL PRIDA · MUSEO DE LA CATEDRAL",
+      "title": "«Del Almirante al Monumento» · Puesta en Circulación del Libro de Danilo A. Mueses y Juan Manuel Prida · Museo de la Catedral",
       "venue": "Museo de la Catedral",
       "zone": "Ciudad Colonial",
       "cat": "Cultura",
@@ -1274,7 +1311,7 @@
       "date": "2027-01-30",
       "end": null,
       "sessions": null,
-      "title": "TRIBUTO A MARC ANTHONY · MÁS QUE TRIBUTO",
+      "title": "Tributo a Marc Anthony · Más que Tributo",
       "venue": "Casa de Teatro, calle Arzobispo Meriño 110, Zona Colonial",
       "zone": "Ciudad Colonial",
       "cat": "Cultura",
@@ -1361,6 +1398,39 @@
       ],
       "venueId": "auditorio-casa-san-pablo",
       "url": "/evento/blipi-santo-domingo-2027-02-06/"
+    },
+    {
+      "id": "43be03d58d6137f1",
+      "source": "zona_colonial",
+      "date": "2027-02-10",
+      "end": null,
+      "sessions": null,
+      "title": "La Magia de la Percusión · Adrián Ramón Robles Merán · Casa de Teatro",
+      "venue": "Casa de Teatro",
+      "zone": "Ciudad Colonial",
+      "cat": "Música",
+      "cats": [
+        "Música",
+        "Teatro"
+      ],
+      "price": 0,
+      "price_max": null,
+      "time": "20:00",
+      "kids": false,
+      "tags": [],
+      "description": "",
+      "ticketUrl": "",
+      "srcName": "Zona Colonial",
+      "srcUrl": "https://zonacolonial.do/actividad/la-magia-de-la-percusion-%c2%b7-adrian-ramon-robles-meran-%c2%b7-casa-de-teatro/",
+      "sources": [
+        {
+          "srcName": "Zona Colonial",
+          "srcUrl": "https://zonacolonial.do/actividad/la-magia-de-la-percusion-%c2%b7-adrian-ramon-robles-meran-%c2%b7-casa-de-teatro/"
+        }
+      ],
+      "venueId": "casa-de-teatro",
+      "address": "Calle Arzobispo Meriño, Ciudad Colonial",
+      "url": "/evento/la-magia-de-la-percusion-adrian-ramon-robles-meran-casa-de-2027-02-10/"
     },
     {
       "id": "2e38aef04951dc62",
@@ -1491,7 +1561,7 @@
       "date": "2027-02-13",
       "end": null,
       "sessions": null,
-      "title": "MITSKI · TRIBUTO EN VIVO",
+      "title": "Mitski · Tributo en Vivo",
       "venue": "Casa de Teatro, calle Arzobispo Meriño 110, Zona Colonial, Santo Domingo",
       "zone": "Ciudad Colonial",
       "cat": "Cultura",
@@ -1678,6 +1748,36 @@
       ],
       "venueId": "velvet-room",
       "url": "/evento/poly-diaz-santo-domingo-2027-02-19/"
+    },
+    {
+      "id": "5188eb7341eed216",
+      "source": "ticketmax",
+      "date": "2027-02-21",
+      "end": "2027-02-28",
+      "sessions": null,
+      "title": "TOURS CARNAVAL VEGANO 2027 | Domingo 21 al Domingo 28 Febrero 2027",
+      "venue": "Mcdonalds Nuñez de Caceres",
+      "zone": "",
+      "cat": "Cultura",
+      "cats": [
+        "Cultura"
+      ],
+      "price": null,
+      "price_max": null,
+      "time": "09:00",
+      "kids": false,
+      "tags": [],
+      "description": "",
+      "ticketUrl": "https://ticketmax.org/evento/902722/",
+      "srcName": "Ticketmax",
+      "srcUrl": "https://ticketmax.org/evento/902722/",
+      "sources": [
+        {
+          "srcName": "Ticketmax",
+          "srcUrl": "https://ticketmax.org/evento/902722/"
+        }
+      ],
+      "url": "/evento/tours-carnaval-vegano-2027-domingo-21-al-domingo-28-febrero-2027-02-21/"
     },
     {
       "id": "8bc28a060a5aeb2f",
